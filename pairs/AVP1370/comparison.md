@@ -1,18 +1,23 @@
-# AVP1370 — Single visual target
-
-MathVista:991 / MathVerse:521 · same type · Numeric representation and conversion
+# AVP1370 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The exponent 3 in x³.
+The raised numeral 3 in x³.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation x³ appears in the formula h: y = x³ in the color legend.
-- Right image: The notation x³ appears in the leading term of y = x³ − x² − x.
+Left image: The notation x³ appears in the formula h: y = x³ in the color legend. Right image: The notation x³ appears in the leading term of y = x³ − x² − x.
+
+## Binding
+
+Left image: The base x in the formula for trace h. Right image: The base x in the leading term x³ of the cubic function.
+
+## Mathematical type
+
+Left image: exponent Right image: exponent
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-The exponent 3 applies cubing to the base shown in each formula.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation x³ appears in the formula h: y = x³ in the color legend. In the right image, the notation x³ appears in the leading term of y = x³ − x² − x. The raised numeral applies the same operation, cubing, to the displayed base in each formula.

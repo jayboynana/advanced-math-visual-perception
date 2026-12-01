@@ -1,22 +1,27 @@
-# AVP1203 — Single visual target
-
-We-Math:366 / MathVerse:569 · different type · Geometric markers
+# AVP1203 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A dashed curve.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The dashed back curve bordering the shaded bottom oval.
-- Right image: The dashed magenta parabola below the other parabola near the vertical axis.
+Left image: The dashed back curve bordering the shaded bottom oval. Right image: The dashed magenta parabola below the other parabola near the vertical axis.
+
+## Binding
+
+Left image: The rim of the shaded lower circular base of the cylinder. Right image: The magenta parabola labeled g.
+
+## Mathematical type
+
+Left image: boundary Right image: function
 
 ## Mathematical meanings
 
-Left image: The arc traces the hidden rear part of the cylinder base rim. Right image: The curve is the second function graph, distinguished by its dashed treatment.
+Left image: The arc traces the hidden rear part of the cylinder base rim. Right image: The dashed magenta parabola plots the function g.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the dashes trace an occluded portion of a circular rim in a solid diagram. In the right image, the dashed curve itself plots a function.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the dashed back curve bordering the shaded bottom oval, where the dashed arc depicts the far portion of a circular contour in a three-dimensional view. The right image shows the dashed magenta parabola below the other parabola near the vertical axis, where the dashed curve plots the function’s output against its input.

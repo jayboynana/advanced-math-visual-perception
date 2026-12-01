@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The horizontal graph piece plots constant position across a time interval. Right image: The horizontal segment is the base CB of the triangle.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The feature plots a constant function output over an interval in the left image and forms a horizontal side of a polygon in the right image. The horizontal graph segment between rising and falling pieces of the s-versus-time trace. The side from C to B labeled 18."
+  "Binding": "Left image: The interval of the s-versus-time plot between the rising and falling portions. Right image: Vertices C and B at the bottom of triangle ABC.",
+  "Mathematical_type": "Left image: function Right image: segment",
+  "Mathematical_meanings": "Left image: The plotted horizontal segment shows that s, measured in meters, remains constant across the interval between the rising and falling pieces. Right image: The horizontal segment is the base CB of the triangle.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the feature shows that the plotted output stays constant over an interval, as shown by the horizontal graph segment between rising and falling pieces of the s-versus-time trace. In the right image, it forms the horizontal base of a triangle, as shown by the side from C to B labeled 18."
 }

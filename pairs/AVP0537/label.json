@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: 40° gives the measure of the angle between the horizontal ray toward D and the slanted ray toward C. Right image: 40 is a tick value on the temperature axis.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The notation on the left represents an angle measure. The notation on the right represents a temperature scale value."
+  "Binding": "Left image: The angle at O between rays OD and OC. Right image: The highest labeled tick on the temperature axis of the monthly plot.",
+  "Mathematical_type": "Left image: angle Right image: temperature",
+  "Mathematical_meanings": "Left image: 40° measures the angle at O formed by rays OD and OC. Right image: 40 is a tick value on the temperature axis.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the notation 40° appears beside the arc at O. In the right image, the notation 40 appears at the top of the vertical scale. The left number represents an angle measure. The right number represents a temperature."
 }

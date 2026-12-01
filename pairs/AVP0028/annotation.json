@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP0028",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP0028",
+  "authoring_id": "v10_AVP0028",
   "condition": "geometric_markers",
   "condition_name": "Geometric markers",
   "subcondition": "same_shaded_angle_marker",
@@ -11,13 +11,17 @@
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "A shaded angle wedge.",
+    "visual_information": "A shaded wedge.",
     "left_evidence": "The red wedge at A between the two rays.",
     "right_evidence": "The purple wedge at the sector vertex.",
     "left_meaning": "The wedge marks the angle between the two rays at A, measuring 45°.",
     "right_meaning": "The wedge marks the angle between the two radii of the sector, measuring 36°.",
     "same_meaning": true,
-    "reason": "The colored wedge identifies which pair of rays bounds the labeled angle in each diagram."
+    "reason": "The left image shows the red wedge at A between the two rays. The wedge marks the angle between the two rays at A, measuring 45°. The right image shows the purple wedge at the sector vertex. The wedge marks the angle between the two radii of the sector, measuring 36°. The target plays the same mathematical role in both diagrams.",
+    "left_binding": "The angle at A between AP and the north ray.",
+    "right_binding": "The central angle between the two radii of the sector.",
+    "left_type": "angle",
+    "right_type": "angle"
   },
   "left": {
     "dataset": "MathVerse",
@@ -70,21 +74,23 @@
     "condition": "condition/geometric_markers/AVP0028"
   },
   "label": {
-    "mathematical_meanings": "Left image: The wedge marks the angle between the two rays at A, measuring 45°. Right image: The wedge marks the angle between the two radii of the sector, measuring 36°.",
-    "same_mathematical_meanings": "yes",
-    "Rationales": "The colored wedge identifies which pair of rays bounds the labeled angle in each diagram."
+    "Binding": "Left image: The angle at A between AP and the north ray. Right image: The central angle between the two radii of the sector.",
+    "Mathematical_type": "Left image: angle Right image: angle",
+    "Mathematical_meanings": "Left image: The wedge marks the angle between the two rays at A, measuring 45°. Right image: The wedge marks the angle between the two radii of the sector, measuring 36°.",
+    "Same_mathematical_meanings": "yes",
+    "Rationales": "The left image shows the red wedge at A between the two rays. The wedge marks the angle between the two rays at A, measuring 45°. The right image shows the purple wedge at the sector vertex. The wedge marks the angle between the two radii of the sector, measuring 36°. The target plays the same mathematical role in both diagrams."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: A shaded angle wedge.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A shaded wedge.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The red wedge at A between the two rays. The purple wedge at the sector vertex.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The red wedge at A between the two rays. Right image: The purple wedge at the sector vertex.",
     "eligible_for_strict_scoring": true
   }
 }

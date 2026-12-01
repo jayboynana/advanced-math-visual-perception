@@ -15,6 +15,7 @@ condition_names={
     'graphical_roles':'Graphical roles',
 }
 cards=[]
+mathematical_types = set()
 
 def image_panel(annotation, side):
     pair_id = annotation['pair_id']
@@ -38,18 +39,23 @@ for annotation in annotations:
     pid=annotation['pair_id'];target=annotation['target'];label=annotation['label']
     sources=' / '.join(f"{annotation[s]['dataset']}:{annotation[s]['problem_index']}" for s in ['left','right'])
     datasets=' '.join(sorted({annotation[s]['dataset'] for s in ['left','right']}))
+    categories = {target[f'{side}_type'] for side in ('left', 'right')}
+    mathematical_types.update(categories)
+    type_values = escape('|'.join(sorted(categories)))
     type_text='Same type' if annotation['type_class']=='same type' else 'Different types'
     left_panel, left_link = image_panel(annotation, 'left')
     right_panel, right_link = image_panel(annotation, 'right')
-    cards.append(f'''<article id="{pid}" data-type="{annotation['type_class']}" data-condition="{annotation['condition']}" data-semantic="{annotation['semantic_relation']}" data-datasets="{datasets}">
+    cards.append(f'''<article id="{pid}" data-type="{annotation['type_class']}" data-math-types="{type_values}" data-condition="{annotation['condition']}" data-semantic="{annotation['semantic_relation']}" data-datasets="{datasets}">
 <h2>{pid}<span>{condition_names[annotation['condition']]}</span></h2>
 <p class="meta">{type_text} · {escape(annotation['left']['image_type'])} / {escape(annotation['right']['image_type'])}<br>{escape(sources)}</p>
 <div class="pair-images">{left_panel}{right_panel}</div>
 <p class="target"><b>Visual target given in the prompt</b> {escape(target['visual_information'])}</p>
 <details><summary>View model prompt</summary><p style="white-space:pre-wrap">{escape(annotation['prompt'])}</p></details>
 <details><summary>View label</summary>
-<p><b>Same mathematical meanings:</b> <span class="judgment">{label['same_mathematical_meanings']}</span></p>
-<p>{escape(label['mathematical_meanings'])}</p>
+<p><b>Binding</b><br>{escape(label['Binding'])}</p>
+<p><b>Mathematical type</b><br>{escape(label['Mathematical_type'])}</p>
+<p><b>Mathematical meanings</b><br>{escape(label['Mathematical_meanings'])}</p>
+<p><b>Same mathematical meanings</b> <span class="judgment">{escape(label['Same_mathematical_meanings'])}</span></p>
 <h3>Rationales</h3><p>{escape(label['Rationales'])}</p>
 <p class="evidence"><b>Left-image evidence:</b> {escape(target['left_evidence'])}<br><b>Right-image evidence:</b> {escape(target['right_evidence'])}</p>
 <p class="files">{left_link} · {right_link}<br><a href="pairs/{pid}/prompt.json">Prompt JSON</a> · <a href="pairs/{pid}/labels.json">Label JSON</a> · <a href="pairs/{pid}/annotation.json">Full annotation</a></p>
@@ -67,6 +73,9 @@ page = (template.replace('PAIR_COUNT', str(len(cards)))
         .replace('PAGE_COUNT', str(math.ceil(len(cards) / 24)))
         .replace('RELEASE_VERSION', escape(registry['release']))
         .replace('<!-- SOURCE OPTIONS -->', ''.join(source_options))
+        .replace('<!-- MATH TYPE OPTIONS -->', ''.join(
+            f'<option value="{escape(category)}">{escape(category.capitalize())}</option>'
+            for category in sorted(mathematical_types)))
         .replace('<!-- SOURCE LINKS -->', ' · '.join(source_links))
         .replace('<!-- PAIRS -->', '\n'.join(cards)))
 (ROOT/'index.html').write_text(page,encoding='utf-8')

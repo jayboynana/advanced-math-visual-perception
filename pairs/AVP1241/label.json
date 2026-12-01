@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: 3.000000 gives the x-coordinate where the calculator finds a maximum. Right image: 3 gives the first coordinate of the blue point.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "3.000000 and 3 denote equal values, and both give a horizontal coordinate."
+  "Binding": "Left image: The marked maximum of the parabola on the calculator display. Right image: The blue point of tangency between the circle and the blue line.",
+  "Mathematical_type": "Left image: coordinate Right image: coordinate",
+  "Mathematical_meanings": "Left image: 3.000000 gives the x-coordinate where the calculator finds a maximum. Right image: The x-coordinate of the blue tangency point is 3.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "In the left image, the notation 3.000000 appears in the calculator display under the word Maximum. In the right image, the number 3 is the first component of the blue tangency point label (3, −4). 3.000000 and 3 denote equal values, and both give a horizontal coordinate."
 }

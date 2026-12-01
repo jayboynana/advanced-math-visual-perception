@@ -1,29 +1,32 @@
-# AVP0441 — Single visual target
-
-MathVista:738 / MathVerse:535 · same type · Mathematical roles of graphical elements
+# AVP0441 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A horizontal dashed line.
+A horizontal dashed or dotted line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The red dotted horizontal line through the 0.2 tick.
-- Right image: The magenta dashed horizontal line through the upper marked point.
+Left image: The red dotted horizontal line through the 0.2 mark on the vertical scale. Right image: The magenta dashed horizontal line through the upper marked point.
+
+## Binding
+
+Left image: The level 1/N = 0.2 on the plotted coordinate plane. Right image: The midline at y = 1.2 halfway between the peaks and troughs of the wave.
+
+## Mathematical type
+
+Left image: reference line Right image: midline
 
 ## Mathematical meanings
 
-Left image: The dotted line supplies a comparison level of 0.2 for the plotted points. Right image: The dashed line shows the fixed output level y = 1.2.
+Left image: The dotted line marks the comparison level 1/N = 0.2 across the plotted data. Right image: The horizontal guide indicates that the oscillation is centered on y = 1.2.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-In both images the feature marks a fixed output level for comparison. The red dotted horizontal line through the 0.2 tick. The magenta dashed horizontal line through the upper marked point.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the red dotted horizontal line through the 0.2 mark on the vertical scale. The right image shows the magenta dashed horizontal line through the upper marked point. The left horizontal reference aligns with 1/N = 0.2, and the right horizontal reference aligns with y = 1.2. The two lines specify different vertical levels.

@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The open endpoint excludes (−3, 0) from the function graph. Right image: The open endpoint excludes the origin from the plotted relation.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "In both images the feature marks an ordered pair excluded from the plotted trace. The hollow circle at the left end of the curve at (−3, 0). The hollow circle at O at the start of the piecewise straight trace."
+  "Binding": "Left image: The left-hand endpoint (−3, 0) of the blue trace. Right image: The origin O at the start of the piecewise trace.",
+  "Mathematical_type": "Left image: point Right image: point",
+  "Mathematical_meanings": "Left image: The open endpoint excludes (−3, 0) from the function graph. Right image: The open endpoint excludes the origin from the plotted relation.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the hollow circle at the left end of the curve at (−3, 0). The right image shows the hollow circle at O at the start of the piecewise trace. Each hollow marker excludes its bound ordered pair from the plotted graph. The positions of the two excluded points belong to their respective bindings."
 }

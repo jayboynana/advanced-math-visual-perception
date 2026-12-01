@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP1782",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP1782",
+  "authoring_id": "v10_AVP1782",
   "condition": "symbolic_roles",
   "condition_name": "Mathematical roles of symbols",
   "subcondition": "point_vs_set_name",
@@ -14,10 +14,14 @@
     "visual_information": "The uppercase letter A.",
     "left_evidence": "A at the upper-left vertex of the trapezoid.",
     "right_evidence": "A at the label inside the larger green circle.",
-    "left_meaning": "A names a specific point in the diagram (the upper-left vertex of the trapezoid).",
-    "right_meaning": "A names the set represented by the circle (the label inside the larger green circle).",
+    "left_meaning": "A identifies the upper-left vertex of the trapezoid.",
+    "right_meaning": "A names the set inside the larger green circle, including its overlap with B.",
     "same_meaning": false,
-    "reason": "On the left, A names a specific point in the diagram (the upper-left vertex of the trapezoid). On the right, A names the set represented by the circle (the label inside the larger green circle)."
+    "reason": "On the left, A identifies the upper-left vertex of the trapezoid. On the right, A names the set inside the larger green circle, including its overlap with B.",
+    "left_binding": "The upper-left vertex of the trapezoid.",
+    "right_binding": "The set inside the larger green circle, including its overlap with B.",
+    "left_type": "point",
+    "right_type": "set"
   },
   "left": {
     "dataset": "DynaMath",
@@ -66,21 +70,23 @@
     "condition": "condition/symbolic_roles/AVP1782"
   },
   "label": {
-    "mathematical_meanings": "Left image: A names a specific point in the diagram (the upper-left vertex of the trapezoid). Right image: A names the set represented by the circle (the label inside the larger green circle).",
-    "same_mathematical_meanings": "no",
-    "Rationales": "On the left, A names a specific point in the diagram (the upper-left vertex of the trapezoid). On the right, A names the set represented by the circle (the label inside the larger green circle)."
+    "Binding": "Left image: The upper-left vertex of the trapezoid. Right image: The set inside the larger green circle, including its overlap with B.",
+    "Mathematical_type": "Left image: point Right image: set",
+    "Mathematical_meanings": "Left image: A identifies the upper-left vertex of the trapezoid. Right image: A names the set inside the larger green circle, including its overlap with B.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "On the left, A identifies the upper-left vertex of the trapezoid. On the right, A names the set inside the larger green circle, including its overlap with B."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: The uppercase letter A.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The uppercase letter A.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "A at the upper-left vertex of the trapezoid. A at the label inside the larger green circle.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: A at the upper-left vertex of the trapezoid. Right image: A at the label inside the larger green circle.",
     "eligible_for_strict_scoring": true
   }
 }

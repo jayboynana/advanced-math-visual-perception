@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP1021",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP1021",
+  "authoring_id": "v10_AVP1021",
   "condition": "geometric_markers",
   "condition_name": "Geometric markers",
   "subcondition": "vertical_dashed_line_asymptote_vs_perpendicular_height",
@@ -17,7 +17,11 @@
     "left_meaning": "The line marks the vertical asymptote approached by the two branches.",
     "right_meaning": "The line represents the perpendicular height of the parallelogram.",
     "same_meaning": false,
-    "reason": "In the left image, the dashed line marks a vertical asymptote approached by the curve. In the right image, a vertical auxiliary segment marks a perpendicular height relative to a geometric base."
+    "reason": "The left image shows the vertical dashed reference between the two black branches, where the dashed vertical line marks the input value that the graph’s nearby unbounded branches approach. The right image shows the magenta dashed vertical segment from the upper-left vertex, where the vertical dashes trace a perpendicular separation from a point or side to the horizontal reference.",
+    "left_binding": "The two black graph branches on opposite sides of the vertical line.",
+    "right_binding": "The upper-left vertex and its projection on the lower base of the parallelogram.",
+    "left_type": "graph asymptote",
+    "right_type": "length"
   },
   "left": {
     "dataset": "MathVerse",
@@ -79,21 +83,23 @@
     "condition": "condition/geometric_markers/AVP1021"
   },
   "label": {
-    "mathematical_meanings": "Left image: The line marks the vertical asymptote approached by the two branches. Right image: The line represents the perpendicular height of the parallelogram.",
-    "same_mathematical_meanings": "no",
-    "Rationales": "In the left image, the dashed line marks a vertical asymptote approached by the curve. In the right image, a vertical auxiliary segment marks a perpendicular height relative to a geometric base."
+    "Binding": "Left image: The two black graph branches on opposite sides of the vertical line. Right image: The upper-left vertex and its projection on the lower base of the parallelogram.",
+    "Mathematical_type": "Left image: graph asymptote Right image: length",
+    "Mathematical_meanings": "Left image: The line marks the vertical asymptote approached by the two branches. Right image: The line represents the perpendicular height of the parallelogram.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "The left image shows the vertical dashed reference between the two black branches, where the dashed vertical line marks the input value that the graph’s nearby unbounded branches approach. The right image shows the magenta dashed vertical segment from the upper-left vertex, where the vertical dashes trace a perpendicular separation from a point or side to the horizontal reference."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: A vertical dashed line.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A vertical dashed line.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The vertical dashed reference between the two black branches. The magenta dashed vertical segment from the upper-left vertex.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The vertical dashed reference between the two black branches. Right image: The magenta dashed vertical segment from the upper-left vertex.",
     "eligible_for_strict_scoring": true
   }
 }

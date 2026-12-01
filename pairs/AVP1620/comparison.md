@@ -1,29 +1,32 @@
-# AVP1620 — Single visual target
-
-DynaMath:109 / MathVerse:591 · same type · Mathematical roles of graphical elements
+# AVP1620 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A solid straight line descending from left to right.
+A solid straight line sloping downward from left to right.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The green line through the marked point near (−1, 0).
-- Right image: The cyan falling line crossing the y-axis at 2 and x-axis at 1.
+Left image: The green line through the marked point near (−1, 0). Right image: The cyan falling line crossing the y-axis at 2 and x-axis at 1.
+
+## Binding
+
+Left image: The input-output relation traced by the green line through the highlighted intercept. Right image: The input-output relation with intercepts (1, 0) and (0, 2).
+
+## Mathematical type
+
+Left image: function Right image: function
 
 ## Mathematical meanings
 
-Left image: The straight trace plots a linear function decreasing at a constant rate. Right image: The straight trace plots a decreasing linear function.
+Left image: The straight graph represents a function with a negative slope and a negative vertical intercept. Right image: The straight graph represents a function with a negative slope and crosses the vertical axis at y = 2.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-In both images the feature plots a linear relationship between coordinates. The green line through the marked point near (−1, 0). The cyan falling line crossing the y-axis at 2 and x-axis at 1.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the green line through the marked point near (−1, 0). The right image shows the cyan falling line crossing the y-axis at 2 and x-axis at 1. The left graph meets the vertical axis below the origin, while the right graph meets the vertical axis at y = 2. The straight traces share a function type and encode different intercepts.

@@ -1,29 +1,32 @@
-# AVP1187 — Single visual target
-
-We-Math:654 / We-Math:442 · same type · Geometric markers
+# AVP1187 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A horizontal double-headed arrow separate from the coordinate axes.
+A horizontal double-headed arrow.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The long horizontal double-headed arrow above the cylinder.
-- Right image: The horizontal double-headed arrow across the lower circular face.
+Left image: The long horizontal double-headed arrow above the cylinder. Right image: The horizontal double-headed arrow across the lower circular face.
+
+## Binding
+
+Left image: The axial span between the two circular ends of the cylinder. Right image: The diameter of the cylinder's lower base.
+
+## Mathematical type
+
+Left image: length Right image: length
 
 ## Mathematical meanings
 
-Left image: The arrow gives the cylinder's 9 dm axial length. Right image: The arrow gives the cylinder's base diameter, 6 dm.
+Left image: The double-headed arrow marks the cylinder’s full length along its axis. Right image: The double-headed arrow marks the diameter across the cylinder’s lower circular base.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-Both images use the mark in the same way: the endpoints of the arrow delimit a spatial length on the construction.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the long horizontal double-headed arrow above the cylinder. The double-headed arrow marks the cylinder’s full length along its axis. The right image shows the horizontal double-headed arrow across the lower circular face. The double-headed arrow marks the diameter across the cylinder’s lower circular base. The endpoints of the two arrows select different mathematical dimensions.

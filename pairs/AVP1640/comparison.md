@@ -1,18 +1,23 @@
-# AVP1640 — Single visual target
-
-VisioMath:210_A / DynaMath:143 · same type · Mathematical roles of graphical elements
+# AVP1640 — Mathematical roles of graphical elements
 
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/210_A.jpg`
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-An unfilled circular outline.
+A circular outline with an unfilled interior.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The hollow circle on the vertical axis between the two curved branches.
-- Right image: The hollow circle on the purple curve at x = 1, below the filled point.
+Left image: The hollow circle on the vertical axis between the two curved branches. Right image: The hollow circle on the purple curve at x = 1, below the filled point.
+
+## Binding
+
+Left image: The meeting point of the two curved branches on the vertical axis. Right image: The position (1, −4) on the purple curve, below the filled point at the same input.
+
+## Mathematical type
+
+Left image: point Right image: point
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images the feature marks an ordered pair excluded from the plotted trace. The hollow circle on the vertical axis between the two curved branches. The hollow circle on the purple curve at x = 1, below the filled point.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the hollow circle on the vertical axis between the two curved branches. The right image shows the hollow circle on the purple curve at x = 1, below the filled point. Each hollow marker excludes its bound ordered pair from the plotted graph. The positions of the two excluded points belong to their respective bindings.

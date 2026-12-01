@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The axis gives the horizontal coordinate in the plane containing the unit circle. Right image: The axis measures the independent coordinate of the plotted relation.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "In both images the feature measures the horizontal Cartesian coordinate. The horizontal coordinate line through the origin above the point A. The x-axis across the middle of the coordinate grid."
+  "Binding": "Left image: The coordinate plane carrying the unit circle and point A. Right image: The coordinate plane carrying the smooth plotted curve.",
+  "Mathematical_type": "Left image: coordinate axis Right image: coordinate axis",
+  "Mathematical_meanings": "Left image: The axis gives the horizontal coordinate in the plane containing the unit circle. Right image: The axis measures the independent coordinate of the plotted relation.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the horizontal coordinate line through the origin above the point A. The right image shows the x-axis across the middle of the coordinate grid. Both axes give the first Cartesian coordinate of points in their respective plots."
 }

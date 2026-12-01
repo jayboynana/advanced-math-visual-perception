@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The arc marks the 28-degree angle between the east ray and OA. Right image: The arc identifies the triangle apex angle labeled 1.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "Both images use the mark in the same way: the arc is drawn inside a vertex angle to show which angle is selected."
+  "Binding": "Left image: The angle at O between the east ray and ray OA. Right image: The apex angle of the outer triangle, labeled 1.",
+  "Mathematical_type": "Left image: angle Right image: angle",
+  "Mathematical_meanings": "Left image: The arc marks the 28-degree angle between the east ray and OA. Right image: The arc identifies the triangle apex angle labeled 1.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the arc at O along the curved edge of the blue wedge, and the right image shows the short curved mark just inside the orange apex. In both images, the arc marks the vertex angle between its two enclosing rays or sides."
 }

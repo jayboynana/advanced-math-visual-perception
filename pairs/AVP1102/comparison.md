@@ -1,18 +1,23 @@
-# AVP1102 — Single visual target
-
-MathVision:2157 / We-Math:240 · same type · Geometric markers
+# AVP1102 — Geometric markers
 
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A circular arc.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The large semicircular outline with a dashed diameter.
-- Right image: The arc just below the top vertex of the pentagon.
+Left image: The large semicircular outline with a dashed diameter. Right image: The arc just below the top vertex of the pentagon.
+
+## Binding
+
+Left image: The semicircular region above the dashed diameter. Right image: Interior angle 2 at the top vertex of the pentagon.
+
+## Mathematical type
+
+Left image: boundary Right image: angle
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the arc forms a part of the boundary of a geometric figure. In the right image, the arc is drawn inside a vertex angle to show which angle is selected.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the large semicircular outline with a dashed diameter, where the curve runs between the ends of the diameter and traces the semicircle’s outer boundary. The right image shows the arc just below the top vertex of the pentagon, where the arc marks the vertex angle between its two enclosing rays or sides.

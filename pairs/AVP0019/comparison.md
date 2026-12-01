@@ -1,22 +1,27 @@
-# AVP0019 — Single visual target
-
-MathVerse:373 / MathVerse:530 · different type · Numeric representation and conversion
+# AVP0019 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-Decimal notations differing only by a minus sign: 8.5 and −8.5.
+The decimal labels 8.5 (left) and −8.5 (right).
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The label 8.5 beside the short side on the left of the triangle.
-- Right image: The second component, −8.5, of the lower orange point's coordinate label ((3/4)π,−8.5).
+Left image: The label 8.5 beside the short side on the left of the triangle. Right image: The second component, −8.5, of the lower orange point's coordinate label ((3/4)π,−8.5).
+
+## Binding
+
+Left image: The left sloping leg leading to the right-angle marker of triangle P. Right image: The lower orange point at the trough of the oscillating curve.
+
+## Mathematical type
+
+Left image: length Right image: coordinate
 
 ## Mathematical meanings
 
-Left image: The corresponding triangle side has positive length value 8.5. Right image: The function's trough point has negative y-coordinate −8.5.
+Left image: 8.5 gives the length of the left leg of the right triangle. Right image: The function's trough point has negative y-coordinate −8.5.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The minus sign changes the complete numerical value; a side length and a y-coordinate also serve different roles.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The label beside the left triangle side gives its positive length, 8.5. The second component of the right trough’s coordinate pair is −8.5. Their signed values and their mathematical types differ.

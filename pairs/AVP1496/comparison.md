@@ -1,18 +1,23 @@
-# AVP1496 — Single visual target
-
-DynaMath:80 / MathVista:179 · same type · Mathematical roles of graphical elements
+# AVP1496 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A solid straight line descending from left to right.
+A solid straight line sloping downward from left to right.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The descending segment joining A to B within the square.
-- Right image: The downward sloping segment AC inside the parallelogram.
+Left image: The descending segment joining A to B within the square. Right image: The downward sloping segment AC inside the parallelogram.
+
+## Binding
+
+Left image: Opposite vertices A and B of the square. Right image: Opposite vertices A and C of the parallelogram.
+
+## Mathematical type
+
+Left image: segment Right image: segment
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images the feature connects opposite vertices of a quadrilateral. The descending segment joining A to B within the square. The downward sloping segment AC inside the parallelogram.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the descending segment joining A to B within the square, and the right image shows the downward sloping segment AC inside the parallelogram. In each context, the specified feature connects opposite vertices as a quadrilateral diagonal.

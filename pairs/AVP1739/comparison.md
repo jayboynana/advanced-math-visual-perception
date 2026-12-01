@@ -1,22 +1,27 @@
-# AVP1739 — Single visual target
-
-MathVerse:349 / MathVista:408 · same type · Mathematical roles of symbols
+# AVP1739 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The lowercase letter x.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: x at the wedge between dotted BD and diagonal BC.
-- Right image: x at the label beside the perpendicular from the lower-left vertex to the hypotenuse.
+Left image: x at the wedge between dotted BD and diagonal BC. Right image: x at the label beside the perpendicular from the lower-left vertex to the hypotenuse.
+
+## Binding
+
+Left image: The angle DBC. Right image: The altitude from the right-angle vertex to the hypotenuse.
+
+## Mathematical type
+
+Left image: angle Right image: length
 
 ## Mathematical meanings
 
-Left image: x gives an unknown angle measure (the wedge between dotted BD and diagonal BC). Right image: x gives an unknown length (the label beside the perpendicular from the lower-left vertex to the hypotenuse).
+Left image: x denotes the unknown measure of the angle DBC. Right image: x denotes the unknown length of the altitude from the right-angle vertex to the hypotenuse.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-On the left, x represents an unknown angle measure (the wedge between dotted BD and diagonal BC). On the right, x represents an unknown length (the label beside the perpendicular from the lower-left vertex to the hypotenuse).
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, x denotes the unknown measure of the angle DBC. On the right, x denotes the unknown length of the altitude from the right-angle vertex to the hypotenuse.

@@ -1,22 +1,27 @@
-# AVP1334 — Single visual target
-
-MathVista:217 / MV-MATH:1999_1 · same type · Numeric representation and conversion
+# AVP1334 — Numeric representation and conversion
 
 ![Left image](left.png)
-![Right image](right.jpg)
+![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notations 3.000000 (left) and 3 (right).
+The notation 3.000000 on the left and the numeral 3 without a minus sign on the right.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 3.000000 appears in the calculator display under the word Maximum.
-- Right image: The notation 3 appears at the x-axis tick to the right of the segment endpoint.
+Left image: The notation 3.000000 appears in the calculator display under the word Maximum. Right image: The number 3 is the first component of the marked peak label (3, 2).
+
+## Binding
+
+Left image: The marked maximum of the parabola on the calculator display. Right image: The right-hand peak of the piecewise-linear graph.
+
+## Mathematical type
+
+Left image: coordinate Right image: coordinate
 
 ## Mathematical meanings
 
-Left image: 3.000000 gives the x-coordinate where the calculator finds a maximum. Right image: 3 gives the horizontal-axis coordinate of that tick.
+Left image: 3.000000 gives the x-coordinate where the calculator finds a maximum. Right image: The x-coordinate of the right-hand peak is 3.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-3.000000 and 3 denote equal values, and both give a horizontal coordinate.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 3.000000 appears in the calculator display under the word Maximum. In the right image, the number 3 is the first component of the marked peak label (3, 2). 3.000000 and 3 denote equal values, and both give a horizontal coordinate.

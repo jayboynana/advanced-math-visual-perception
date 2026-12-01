@@ -283,9 +283,13 @@
       "pair_ids": [
         "AVP0128",
         "AVP1238",
+        "AVP1241",
         "AVP1262",
+        "AVP1272",
         "AVP1281",
+        "AVP1294",
         "AVP1309",
+        "AVP1318",
         "AVP1327",
         "AVP1629",
         "AVP1647"
@@ -654,19 +658,6 @@
       ],
       "pair_ids": [
         "AVP0029"
-      ]
-    },
-    {
-      "decoded_pixel_sha256": "1929ff4f5db36b7e861872b1e7b4401a9768b0c60d2bb20f289d58130c904054",
-      "source_keys": [
-        "DynaMath:318"
-      ],
-      "pair_ids": [
-        "AVP0520",
-        "AVP1241",
-        "AVP1272",
-        "AVP1294",
-        "AVP1318"
       ]
     },
     {
@@ -2898,6 +2889,19 @@
       ]
     },
     {
+      "decoded_pixel_sha256": "7b02d7c51e6bc2f3fa006d92a68fe2e61c410fd56a3e771f747d96d837f7c5f0",
+      "source_keys": [
+        "MathVista:117"
+      ],
+      "pair_ids": [
+        "AVP0520",
+        "AVP0557",
+        "AVP1256",
+        "AVP1272",
+        "AVP1334"
+      ]
+    },
+    {
       "decoded_pixel_sha256": "7b3f563d0570875a74d8a45574f72593389db9a2f281852f599f5f7368fc892a",
       "source_keys": [
         "MathVerse:512"
@@ -3786,18 +3790,6 @@
       ]
     },
     {
-      "decoded_pixel_sha256": "9d0a26b1037ee891d2930408e30bb9a04b9fc5961ec5265efae1561134911c41",
-      "source_keys": [
-        "MV-MATH:1999_1"
-      ],
-      "pair_ids": [
-        "AVP0557",
-        "AVP1256",
-        "AVP1272",
-        "AVP1334"
-      ]
-    },
-    {
       "decoded_pixel_sha256": "9de3a6820492315b8a77ee7e8a85ef8d6abf3481e1ae273d2ed2c503454a355e",
       "source_keys": [
         "MathVerse:4"
@@ -3805,6 +3797,7 @@
       "pair_ids": [
         "AVP0002",
         "AVP0024",
+        "AVP1248",
         "AVP1765",
         "AVP1813",
         "AVP1874"
@@ -4690,8 +4683,7 @@
         "MathVerse:527"
       ],
       "pair_ids": [
-        "AVP0002",
-        "AVP1248"
+        "AVP0002"
       ]
     },
     {

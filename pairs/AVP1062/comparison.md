@@ -1,18 +1,23 @@
-# AVP1062 — Single visual target
-
-MathVision:1434 / MathVerse:331 · same type · Geometric markers
+# AVP1062 — Geometric markers
 
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A circular arc.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The large semicircular outline above the baseline.
-- Right image: The arc edge of the red wedge at A.
+Left image: The large semicircular outline above the baseline. Right image: The arc edge of the red wedge at A.
+
+## Binding
+
+Left image: The semicircular region that encloses the rectangle. Right image: The angle at A between AP and the north ray.
+
+## Mathematical type
+
+Left image: boundary Right image: angle
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the arc forms a part of the boundary of a geometric figure. In the right image, the arc is drawn inside a vertex angle to show which angle is selected.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the large semicircular outline above the baseline, where the curve runs between the ends of the diameter and traces the semicircle’s outer boundary. The right image shows the arc edge of the red wedge at A, where the arc marks the vertex angle between its two enclosing rays or sides.

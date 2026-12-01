@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP1576",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP1576",
+  "authoring_id": "v10_AVP1576",
   "condition": "graphical_roles",
   "condition_name": "Mathematical roles of graphical elements",
   "subcondition": "hollow_circle",
@@ -11,13 +11,17 @@
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "An unfilled circular outline.",
+    "visual_information": "A circular outline with an unfilled interior.",
     "left_evidence": "The hollow circle at the right end of the curve at (3, 2).",
     "right_evidence": "The cyan circle centered where the two axes meet.",
     "left_meaning": "The open endpoint excludes (3, 2) from the function graph.",
     "right_meaning": "The outline is the circumference of the circle plotted around the origin.",
     "same_meaning": false,
-    "reason": "The feature marks an ordered pair excluded from the plotted trace in the left image and traces the circumference of a geometric circle in the right image. The hollow circle at the right end of the curve at (3, 2). The cyan circle centered where the two axes meet."
+    "reason": "In the left image, the feature marks a coordinate pair excluded from the graph, as shown by the hollow circle at the right end of the curve at (3, 2). In the right image, it traces the circumference of a geometric circle, as shown by the cyan circle centered where the two axes meet.",
+    "left_binding": "The right-hand endpoint (3, 2) of the blue trace.",
+    "right_binding": "The geometric circle with center at the origin.",
+    "left_type": "point",
+    "right_type": "circle"
   },
   "left": {
     "dataset": "MathVerse",
@@ -79,21 +83,23 @@
     "condition": "condition/graphical_roles/AVP1576"
   },
   "label": {
-    "mathematical_meanings": "Left image: The open endpoint excludes (3, 2) from the function graph. Right image: The outline is the circumference of the circle plotted around the origin.",
-    "same_mathematical_meanings": "no",
-    "Rationales": "The feature marks an ordered pair excluded from the plotted trace in the left image and traces the circumference of a geometric circle in the right image. The hollow circle at the right end of the curve at (3, 2). The cyan circle centered where the two axes meet."
+    "Binding": "Left image: The right-hand endpoint (3, 2) of the blue trace. Right image: The geometric circle with center at the origin.",
+    "Mathematical_type": "Left image: point Right image: circle",
+    "Mathematical_meanings": "Left image: The open endpoint excludes (3, 2) from the function graph. Right image: The outline is the circumference of the circle plotted around the origin.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "In the left image, the feature marks a coordinate pair excluded from the graph, as shown by the hollow circle at the right end of the curve at (3, 2). In the right image, it traces the circumference of a geometric circle, as shown by the cyan circle centered where the two axes meet."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: An unfilled circular outline.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A circular outline with an unfilled interior.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The hollow circle at the right end of the curve at (3, 2). The cyan circle centered where the two axes meet.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The hollow circle at the right end of the curve at (3, 2). Right image: The cyan circle centered where the two axes meet.",
     "eligible_for_strict_scoring": true
   }
 }

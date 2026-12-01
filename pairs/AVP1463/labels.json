@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The shading selects the central area left outside the four corner sectors. Right image: The shading designates the interior area of the square.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "In both images the feature selects a geometric area. The pale blue central patch between four quarter-circle arcs in the square. The green square with 4 m on its sides."
+  "Binding": "Left image: The central region of the square outside the four corner sectors. Right image: The square with side length 4 m.",
+  "Mathematical_type": "Left image: region Right image: region",
+  "Mathematical_meanings": "Left image: The shading selects the central area left outside the four corner sectors. Right image: The shading designates the interior area of the square.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left image shows the pale blue central patch between four quarter-circle arcs in the square. The right image shows the green square with 4 m on its sides. The left fill selects the remainder after unshaded pieces are removed. The right fill selects the full interior of the indicated polygon."
 }

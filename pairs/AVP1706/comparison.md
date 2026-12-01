@@ -1,22 +1,27 @@
-# AVP1706 — Single visual target
-
-MathVista:160 / DynaMath:346 · different type · Mathematical roles of symbols
+# AVP1706 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The lowercase letter x.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: x at the label beside the lower leg of the right triangle.
-- Right image: x at the input multiplied by b inside cos(b * x).
+Left image: x at the label beside the lower leg of the right triangle. Right image: x at the input multiplied by b inside cos(b * x).
+
+## Binding
+
+Left image: The lower leg of the right triangle. Right image: The cosine function shown above the plot.
+
+## Mathematical type
+
+Left image: length Right image: variable
 
 ## Mathematical meanings
 
-Left image: x gives an unknown length (the label beside the lower leg of the right triangle). Right image: x is the independent input variable in the trigonometric expression (the input multiplied by b inside cos(b * x)).
+Left image: x denotes the unknown length of the lower leg of the right triangle. Right image: x denotes the independent input of the cosine function shown above the plot.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-On the left, x represents an unknown length (the label beside the lower leg of the right triangle). On the right, x is the independent input variable in the trigonometric expression (the input multiplied by b inside cos(b * x)).
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, x denotes the unknown length of the lower leg of the right triangle. On the right, x denotes the independent input of the cosine function shown above the plot.

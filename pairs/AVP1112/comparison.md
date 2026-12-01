@@ -1,18 +1,23 @@
-# AVP1112 — Single visual target
-
-We-Math:244 / We-Math:180 · same type · Geometric markers
+# AVP1112 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 An unfilled square outline.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The four-sided outline to the right of the two octagons.
-- Right image: The square at B where AB meets the triangle base.
+Left image: The four-sided outline to the right of the two octagons. Right image: The square at B where AB meets the triangle base.
+
+## Binding
+
+Left image: The separate polygon at the far right of the row. Right image: Sides AB and BC at B.
+
+## Mathematical type
+
+Left image: boundary Right image: perpendicularity
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the outline itself bounds a square polygon. In the right image, a square placed in the angle between two segments marks those segments as perpendicular.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the four-sided outline to the right of the two octagons, where the four sides form the boundary of the square figure. The right image shows the square at B where AB meets the triangle base, where the square at the junction marks a 90° angle between the indicated lines or segments.

@@ -1,22 +1,27 @@
-# AVP1069 — Single visual target
-
-We-Math:366 / MathVista:700 · different type · Geometric markers
+# AVP1069 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A dashed curve.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The dashed back curve bordering the shaded bottom oval.
-- Right image: The dashed arc passing through B, D and A inside the larger circle.
+Left image: The dashed back curve bordering the shaded bottom oval. Right image: The dashed arc passing through B, D and A inside the larger circle.
+
+## Binding
+
+Left image: The rim of the shaded lower circular base of the cylinder. Right image: The curved path from B through D to A inside the larger circle.
+
+## Mathematical type
+
+Left image: boundary Right image: locus
 
 ## Mathematical meanings
 
-Left image: The arc traces the hidden rear part of the cylinder base rim. Right image: The arc joins B and A along an auxiliary curved path through D in the planar construction.
+Left image: The arc traces the hidden rear part of the cylinder base rim. Right image: The dashed arc is an auxiliary curved path through B, D, and A inside the larger circle.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the dashes trace an occluded portion of a circular rim in a solid diagram. In the right image, the dashes give an auxiliary curved locus in a planar geometric construction.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the dashed back curve bordering the shaded bottom oval, where the dashed arc depicts the far portion of a circular contour in a three-dimensional view. The right image shows the dashed arc passing through B, D and A inside the larger circle, where the dashed arc draws an auxiliary path through marked points of the planar figure.

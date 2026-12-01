@@ -1,18 +1,23 @@
-# AVP1529 — Single visual target
-
-DynaMath:213 / VisioMath:107_A · different type · Mathematical roles of graphical elements
+# AVP1529 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 [Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/107_A.jpg`
 
-## Shared or similar visual information
+## Visual feature
 
-The horizontal coordinate axis.
+The horizontal axis.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The numbered horizontal line through the middle of the grid.
-- Right image: The x-axis running through O and crossing the rising line.
+Left image: The numbered horizontal line through the middle of the grid. Right image: The x-axis running through O and crossing the rising line.
+
+## Binding
+
+Left image: The coordinate plane carrying the circle centered at the origin. Right image: The coordinate plane carrying the oblique line.
+
+## Mathematical type
+
+Left image: coordinate axis Right image: coordinate axis
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images the feature measures the horizontal Cartesian coordinate. The numbered horizontal line through the middle of the grid. The x-axis running through O and crossing the rising line.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the numbered horizontal line through the middle of the grid. The right image shows the x-axis running through O and crossing the rising line. Both axes give the first Cartesian coordinate of points in their respective plots.

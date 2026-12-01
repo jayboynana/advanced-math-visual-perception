@@ -1,18 +1,23 @@
-# AVP0506 — Single visual target
-
-MV-MATH:359_1 / MV-MATH:1874_2 · same type · Numeric representation and conversion
+# AVP0506 — Numeric representation and conversion
 
 ![Left image](left.jpg)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 30°.
+The number 30°.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 30° appears at the school point between the left horizontal ray and the ray toward the mall.
-- Right image: The notation 30° appears beside the arc at A.
+Left image: The number 30° is written in the arc between the westward ray from the school and the ray toward the mall. Right image: The number 30° is written next to the arc between AB and AH at A.
+
+## Binding
+
+Left image: The angle at the school between the westward horizontal ray and the ray from the school to the mall. Right image: The angle at A between AB and AH.
+
+## Mathematical type
+
+Left image: angle Right image: angle
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Each notation is placed next to the marked angle and specifies the same angle measure of 30°.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left 30° lies between the westward reference and the school-to-mall ray. The right 30° lies in the angle between AB and AH at A. Each number measures the opening of its marked angle as 30°.

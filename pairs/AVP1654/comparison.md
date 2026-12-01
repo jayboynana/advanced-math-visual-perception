@@ -1,18 +1,23 @@
-# AVP1654 — Single visual target
-
-VisioMath:1338_A / VisioMath:1655_A · different type · Mathematical roles of graphical elements
+# AVP1654 — Mathematical roles of graphical elements
 
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/1338_A.jpg`
 [Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/1655_A.jpg`
 
-## Shared or similar visual information
+## Visual feature
 
-A horizontal dashed line.
+A horizontal dashed or dotted line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The long horizontal dashed line at the rear of the cube’s bottom face.
-- Right image: The horizontal dashed segment from 78 to the graph’s left plateau corner.
+Left image: The long horizontal dashed line at the rear of the cube’s bottom face. Right image: The horizontal dashed segment from 78 to the graph’s left plateau corner.
+
+## Binding
+
+Left image: The rear horizontal edge of the cube’s bottom face. Right image: The trace’s plateau at height 78 cm² on the vertical scale.
+
+## Mathematical type
+
+Left image: boundary Right image: coordinate projection
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The feature shows an occluded horizontal edge of a solid in the left image and connects a feature of the graph to its vertical-axis value in the right image. The long horizontal dashed line at the rear of the cube’s bottom face. The horizontal dashed segment from 78 to the graph’s left plateau corner.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature shows an occluded straight edge of the solid, as shown by the long horizontal dashed line at the rear of the cube’s bottom face. In the right image, it projects a selected feature of the graph onto its vertical-axis value, as shown by the horizontal dashed segment from 78 to the graph’s left plateau corner.

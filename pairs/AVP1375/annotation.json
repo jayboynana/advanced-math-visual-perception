@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP1375",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP1375",
+  "authoring_id": "v10_AVP1375",
   "condition": "numeric_representation",
   "condition_name": "Numeric representation and conversion",
   "subcondition": "same_exponent",
@@ -11,13 +11,17 @@
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "The exponent 2 in the expressions x^2 and x².",
+    "visual_information": "The numeral 2 in the expressions x^2 and x².",
     "left_evidence": "The notation x^2 appears in the first branch formula with coefficient −2.",
     "right_evidence": "The notation x² appears in kx²/2 to the right of the curve.",
     "left_meaning": "The variable x is squared in the first branch expression.",
     "right_meaning": "The variable x is squared in the expression for the parabolic curve.",
     "same_meaning": true,
-    "reason": "The exponent 2 applies squaring to the base shown in each formula."
+    "reason": "In the left image, the notation x^2 appears in the first branch formula with coefficient −2. In the right image, the notation x² appears in kx²/2 to the right of the curve. The raised numeral applies the same operation, squaring, to the displayed base in each formula.",
+    "left_binding": "The base x in the term −2x² of the first formula.",
+    "right_binding": "The base x in the term kx²/2 that defines the parabola.",
+    "left_type": "exponent",
+    "right_type": "exponent"
   },
   "left": {
     "dataset": "DynaMath",
@@ -76,21 +80,23 @@
     "condition": "condition/numeric_representation/AVP1375"
   },
   "label": {
-    "mathematical_meanings": "Left image: The variable x is squared in the first branch expression. Right image: The variable x is squared in the expression for the parabolic curve.",
-    "same_mathematical_meanings": "yes",
-    "Rationales": "The exponent 2 applies squaring to the base shown in each formula."
+    "Binding": "Left image: The base x in the term −2x² of the first formula. Right image: The base x in the term kx²/2 that defines the parabola.",
+    "Mathematical_type": "Left image: exponent Right image: exponent",
+    "Mathematical_meanings": "Left image: The variable x is squared in the first branch expression. Right image: The variable x is squared in the expression for the parabolic curve.",
+    "Same_mathematical_meanings": "yes",
+    "Rationales": "In the left image, the notation x^2 appears in the first branch formula with coefficient −2. In the right image, the notation x² appears in kx²/2 to the right of the curve. The raised numeral applies the same operation, squaring, to the displayed base in each formula."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: The exponent 2 in the expressions x^2 and x².",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The numeral 2 in the expressions x^2 and x².",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The notation x^2 appears in the first branch formula with coefficient −2. The notation x² appears in kx²/2 to the right of the curve.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The notation x^2 appears in the first branch formula with coefficient −2. Right image: The notation x² appears in kx²/2 to the right of the curve.",
     "eligible_for_strict_scoring": true
   }
 }

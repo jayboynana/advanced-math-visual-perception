@@ -1,18 +1,23 @@
-# AVP1464 — Single visual target
-
-MathVista:56 / MathVista:235 · different type · Mathematical roles of graphical elements
+# AVP1464 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A shaded region.
+A region shaded with a single fill color.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The orange interior of the rectangle labeled 1 yd by 2 yd.
-- Right image: The gray region above the curve labeled f and marked epi f.
+Left image: The orange interior of the rectangle labeled 1 yd by 2 yd. Right image: The gray region above the curve labeled f and marked epi f.
+
+## Binding
+
+Left image: The rectangle with side lengths 1 yd and 2 yd. Right image: The points on or above the curve labeled f.
+
+## Mathematical type
+
+Left image: region Right image: region
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The feature selects a geometric area in the left image and selects the epigraph of a function in the right image. The orange interior of the rectangle labeled 1 yd by 2 yd. The gray region above the curve labeled f and marked epi f.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature identifies a bounded geometric region for an area calculation, as shown by the orange interior of the rectangle labeled 1 yd by 2 yd. In the right image, it identifies the coordinate pairs in the epigraph of a function, as shown by the gray region above the curve labeled f and marked epi f.

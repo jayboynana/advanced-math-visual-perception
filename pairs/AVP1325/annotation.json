@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP1325",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP1325",
+  "authoring_id": "v10_AVP1325",
   "condition": "numeric_representation",
   "condition_name": "Numeric representation and conversion",
   "subcondition": "numeral_role_difference",
@@ -11,13 +11,17 @@
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "The numerical notations 0.2 (left) and 1/5 cm (right).",
+    "visual_information": "The notations 0.2 (left) and 1/5 cm (right).",
     "left_evidence": "The notation 0.2 appears on the lower arrow from node B to node A.",
     "right_evidence": "The notation 1/5 cm appears next to the radial arrow.",
     "left_meaning": "0.2 is the transition probability from B to A.",
     "right_meaning": "1/5 cm gives the circle radius.",
     "same_meaning": false,
-    "reason": "The notation on the left represents a transition probability. The notation on the right represents a radius length in centimeters."
+    "reason": "In the left image, the notation 0.2 appears on the lower arrow from node B to node A. In the right image, the notation 1/5 cm appears next to the radial arrow. The left number represents a transition probability. The right number represents a length.",
+    "left_binding": "The directed transition from state B to state A.",
+    "right_binding": "The arrowed radius from the circle's center to its circumference.",
+    "left_type": "probability",
+    "right_type": "length"
   },
   "left": {
     "dataset": "DynaMath",
@@ -68,21 +72,23 @@
     "condition": "condition/numeric_representation/AVP1325"
   },
   "label": {
-    "mathematical_meanings": "Left image: 0.2 is the transition probability from B to A. Right image: 1/5 cm gives the circle radius.",
-    "same_mathematical_meanings": "no",
-    "Rationales": "The notation on the left represents a transition probability. The notation on the right represents a radius length in centimeters."
+    "Binding": "Left image: The directed transition from state B to state A. Right image: The arrowed radius from the circle's center to its circumference.",
+    "Mathematical_type": "Left image: probability Right image: length",
+    "Mathematical_meanings": "Left image: 0.2 is the transition probability from B to A. Right image: 1/5 cm gives the circle radius.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "In the left image, the notation 0.2 appears on the lower arrow from node B to node A. In the right image, the notation 1/5 cm appears next to the radial arrow. The left number represents a transition probability. The right number represents a length."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: The numerical notations 0.2 (left) and 1/5 cm (right).",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The notations 0.2 (left) and 1/5 cm (right).",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The notation 0.2 appears on the lower arrow from node B to node A. The notation 1/5 cm appears next to the radial arrow.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The notation 0.2 appears on the lower arrow from node B to node A. Right image: The notation 1/5 cm appears next to the radial arrow.",
     "eligible_for_strict_scoring": true
   }
 }

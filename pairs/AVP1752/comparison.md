@@ -1,22 +1,27 @@
-# AVP1752 — Single visual target
-
-MathVista:280 / MathVista:250 · same type · Mathematical roles of symbols
+# AVP1752 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The lowercase letter x.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: x at the x° label between BC and BO.
-- Right image: x at the label x cm beside the vertical diameter dimension arrow.
+Left image: x at the x° label between BC and BO. Right image: x at the label x cm beside the vertical diameter dimension arrow.
+
+## Binding
+
+Left image: The angle CBO. Right image: The circle with vertical diameter JL.
+
+## Mathematical type
+
+Left image: angle Right image: length
 
 ## Mathematical meanings
 
-Left image: x gives an unknown angle measure (the x° label between BC and BO). Right image: x gives an unknown length (the label x cm beside the vertical diameter dimension arrow).
+Left image: x denotes the unknown measure of the angle CBO. Right image: x denotes the unknown diameter of the circle with vertical diameter JL.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-On the left, x represents an unknown angle measure (the x° label between BC and BO). On the right, x represents an unknown length (the label x cm beside the vertical diameter dimension arrow).
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, x denotes the unknown measure of the angle CBO. On the right, x denotes the unknown diameter of the circle with vertical diameter JL.

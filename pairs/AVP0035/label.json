@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: It indicates that k is perpendicular to ℓ. Right image: It indicates that the vertical projection line from the point to the horizontal axis is perpendicular to that axis.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "Both squares explicitly mark a right angle between two lines, regardless of which side of the intersection contains the square."
+  "Binding": "Left image: Lines k and ℓ at their upper intersection. Right image: The vertical projection from the blue point and the horizontal x-axis at x = −4.",
+  "Mathematical_type": "Left image: perpendicularity Right image: perpendicularity",
+  "Mathematical_meanings": "Left image: It indicates that k is perpendicular to ℓ. Right image: The square marks the perpendicular meeting of the blue point’s vertical projection and the x-axis.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the small unfilled square at the upper intersection of lines ℓ and k, and the right image shows the unfilled square where the downward projection reaches the x-axis left of the origin. In both images, the square at the junction marks a 90° angle between the indicated lines or segments."
 }

@@ -1,18 +1,23 @@
-# AVP1399 — Single visual target
-
-MathVerse:375 / MathVista:866 · same type · Numeric representation and conversion
+# AVP1399 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 45°.
+The number 45°.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 45° appears at the upper-left corner inside the triangle.
-- Right image: The notation 45° appears beside the lower-right angle at R.
+Left image: The notation 45° appears at the upper-left corner inside the triangle. Right image: The notation 45° appears beside the lower-right angle at R.
+
+## Binding
+
+Left image: The upper-left angle between the triangle's vertical leg and hypotenuse. Right image: The interior angle at R between RQ and RS.
+
+## Mathematical type
+
+Left image: angle Right image: angle
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Each notation is placed next to the marked angle and specifies the same angle measure of 45°.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 45° appears at the upper-left corner inside the triangle. In the right image, the notation 45° appears beside the lower-right angle at R. Each number gives an angle measure of 45°.

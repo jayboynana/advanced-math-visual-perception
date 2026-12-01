@@ -1,18 +1,23 @@
-# AVP1029 — Single visual target
-
-DynaMath:204 / MathVision:2206 · different type · Geometric markers
+# AVP1029 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
 A vertical dashed line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The vertical dashed segment from the right endpoint down to b.
-- Right image: The vertical dashed segment from the rear top corner to the junction of the three dashed edges.
+Left image: The vertical dashed segment from the right endpoint down to b. Right image: The vertical dashed segment from the rear top corner to the junction of the three dashed edges.
+
+## Binding
+
+Left image: The curve's right endpoint and its projection on the horizontal axis at b. Right image: The vertical edge above the junction of three dashed edges in the cuboid.
+
+## Mathematical type
+
+Left image: coordinate projection Right image: boundary
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the vertical dashed segment projects a plotted position to its horizontal coordinate. In the right image, the dashed vertical segment depicts an occluded edge of a solid.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the vertical dashed segment from the right endpoint down to b, where the vertical dashes link a plotted location to its value on the horizontal axis. The right image shows the vertical dashed segment from the rear top corner to the junction of the three dashed edges, where the dashed segment joins corners along an edge that is hidden in the solid view.

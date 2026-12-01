@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The dashed segment projects the plateau height of 78 onto the vertical axis. Right image: The dashed line aligns the peak with its output value of 900.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "In both images the feature connects a feature of the graph to its vertical-axis value. The horizontal dashed segment from 78 to the graph’s left plateau corner. The dashed horizontal segment from 900 to the graph’s peak."
+  "Binding": "Left image: The trace’s plateau at height 78 cm² on the vertical scale. Right image: The peak of the piecewise-linear graph at output 900.",
+  "Mathematical_type": "Left image: coordinate projection Right image: coordinate projection",
+  "Mathematical_meanings": "Left image: The dashed segment projects the plateau height of 78 onto the vertical axis. Right image: The dashed line aligns the peak with its output value of 900.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left image shows the horizontal dashed segment from 78 to the graph’s left plateau corner. The right image shows the dashed horizontal segment from 900 to the graph’s peak. The left horizontal reference aligns with y = 78 cm², and the right horizontal reference aligns with y = 900. The two lines specify different vertical levels."
 }

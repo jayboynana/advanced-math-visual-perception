@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: O names the center of the circle (the center point where the three radii meet). Right image: O names the center of the circle (the center dot on the diameter AB).",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "In both images, O names the center of the circle. The relevant locations are the center point where the three radii meet on the left and the center dot on the diameter AB on the right."
+  "Binding": "Left image: The center point where the three radii meet. Right image: The center dot on the diameter AB.",
+  "Mathematical_type": "Left image: point Right image: point",
+  "Mathematical_meanings": "Left image: O names the center of the shown circle. Right image: O names the center of the shown circle.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "On the left, O names the center of the shown circle. On the right, O names the center of the shown circle. Both uses have the role of circle center name."
 }

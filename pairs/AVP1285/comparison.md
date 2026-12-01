@@ -1,18 +1,23 @@
-# AVP1285 — Single visual target
-
-MathVista:283 / DynaMath:74 · different type · Numeric representation and conversion
+# AVP1285 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notations 4 (left) and 4 ft (right).
+The notations 4 (left) and 4 ft (right).
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 4 appears in 4x by chord TY.
-- Right image: The notation 4 ft appears beside the upper-left slanted edge of the prism.
+Left image: The notation 4 appears in 4x by chord TY. Right image: The notation 4 ft appears beside the upper-left slanted edge of the prism.
+
+## Binding
+
+Left image: Variable x in the expression 4x for chord TY. Right image: The top edge running front to back on the rectangular prism.
+
+## Mathematical type
+
+Left image: coefficient Right image: length
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents a variable coefficient. The notation on the right represents a segment length.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 4 appears in 4x by chord TY. In the right image, the notation 4 ft appears beside the upper-left slanted edge of the prism. The left number represents a multiplicative coefficient. The right number represents a length.

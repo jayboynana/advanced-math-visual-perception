@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP0626",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP0626",
+  "authoring_id": "v10_AVP0626",
   "condition": "geometric_markers",
   "condition_name": "Geometric markers",
   "subcondition": "right_angle_square_same",
@@ -11,13 +11,17 @@
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "A small square placed where two segments meet.",
+    "visual_information": "A small square at the junction of two lines.",
     "left_evidence": "The small outlined square at F beside the vertical segment BF.",
     "right_evidence": "The tilted square between AB and AC inside the circle.",
     "left_meaning": "BF is perpendicular to the horizontal base at F.",
     "right_meaning": "AB and AC meet at a right angle at A.",
     "same_meaning": true,
-    "reason": "The corner box lies inside the angle between the selected segments on each side. That placement marks a perpendicular intersection in both diagrams."
+    "reason": "The left image shows the small outlined square at F beside the vertical segment BF, and the right image shows the tilted square between AB and AC inside the circle. In both images, the square at the junction marks a 90° angle between the indicated lines or segments.",
+    "left_binding": "Segment BF and base DC at F.",
+    "right_binding": "Sides AB and AC at A.",
+    "left_type": "perpendicularity",
+    "right_type": "perpendicularity"
   },
   "left": {
     "dataset": "We-Math",
@@ -66,21 +70,23 @@
     "condition": "condition/geometric_markers/AVP0626"
   },
   "label": {
-    "mathematical_meanings": "Left image: BF is perpendicular to the horizontal base at F. Right image: AB and AC meet at a right angle at A.",
-    "same_mathematical_meanings": "yes",
-    "Rationales": "The corner box lies inside the angle between the selected segments on each side. That placement marks a perpendicular intersection in both diagrams."
+    "Binding": "Left image: Segment BF and base DC at F. Right image: Sides AB and AC at A.",
+    "Mathematical_type": "Left image: perpendicularity Right image: perpendicularity",
+    "Mathematical_meanings": "Left image: BF is perpendicular to the horizontal base at F. Right image: AB and AC meet at a right angle at A.",
+    "Same_mathematical_meanings": "yes",
+    "Rationales": "The left image shows the small outlined square at F beside the vertical segment BF, and the right image shows the tilted square between AB and AC inside the circle. In both images, the square at the junction marks a 90° angle between the indicated lines or segments."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: A small square placed where two segments meet.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A small square at the junction of two lines.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The small outlined square at F beside the vertical segment BF. The tilted square between AB and AC inside the circle.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The small outlined square at F beside the vertical segment BF. Right image: The tilted square between AB and AC inside the circle.",
     "eligible_for_strict_scoring": true
   }
 }

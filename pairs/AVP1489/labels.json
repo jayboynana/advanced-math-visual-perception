@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The line plots a linear function with positive slope and negative vertical intercept. Right image: The line segment forms the sloping side of the triangle.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The feature plots a linear relationship between coordinates in the left image and forms the sloping boundary of a polygon in the right image. The rising diagonal that crosses the y-axis below the origin. The sloping side rising between the lower-left and upper-right vertices."
+  "Binding": "Left image: The coordinate relation with its vertical intercept below the origin. Right image: The lower-left and upper-right vertices of the right triangle.",
+  "Mathematical_type": "Left image: function Right image: segment",
+  "Mathematical_meanings": "Left image: The straight graph represents a function with a positive slope and a negative vertical intercept. Right image: The line segment forms the sloping side of the triangle.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the feature plots a positive-slope linear relationship, as shown by the rising diagonal that crosses the y-axis below the origin. In the right image, it forms a sloping side of a triangle, as shown by the sloping side rising between the lower-left and upper-right vertices."
 }

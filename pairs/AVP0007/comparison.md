@@ -1,22 +1,27 @@
-# AVP0007 — Single visual target
-
-MathVerse:398 / MathVerse:556 · same type · Numeric representation and conversion
+# AVP0007 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-Fractional and decimal notations for one real number: 1/5 and 0.2.
+The fraction 1/5 (left) and the decimal 0.2 (right).
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The numerical part 1/5 in the label 1/5 cm beside the radius arrow inside the circle.
-- Right image: The first component, 0.2, of the black point's coordinate label (0.2,0.98) on the circle.
+Left image: The numerical part 1/5 in the label 1/5 cm beside the radius arrow inside the circle. Right image: The first component, 0.2, of the black point's coordinate label (0.2,0.98) on the circle.
+
+## Binding
+
+Left image: The arrowed radius from the circle's center to its circumference. Right image: The marked point on the unit circle.
+
+## Mathematical type
+
+Left image: length Right image: coordinate
 
 ## Mathematical meanings
 
-Left image: The radius length has numerical value 1/5, in cm. Right image: The marked point has x-coordinate 0.2.
+Left image: The radius is 1/5 cm long. Right image: The marked point has x-coordinate 0.2.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The numerical values 1/5 and 0.2 are equal. The left notation represents the radius in centimeters. The right notation is the x-coordinate of the marked point.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left 1/5 is followed by cm and lies next to the arrow from the circle’s center to its rim. The right 0.2 is the first entry of the marked point’s coordinate pair. The digits express equal real numbers and refer to different quantities.

@@ -1,18 +1,23 @@
-# AVP1504 — Single visual target
-
-VisioMath:502_A / VisioMath:30_A · different type · Mathematical roles of graphical elements
+# AVP1504 — Mathematical roles of graphical elements
 
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/502_A.jpg`
 [Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/30_A.jpg`
 
-## Shared or similar visual information
+## Visual feature
 
-A solid horizontal segment distinct from any axis or gridline.
+A solid horizontal line segment other than an axis or gridline.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The long horizontal bottom edge of the outline.
-- Right image: The flat top of the plotted piecewise trace.
+Left image: The long horizontal bottom edge of the outline. Right image: The flat top of the plotted piecewise trace.
+
+## Binding
+
+Left image: The lower pair of vertices of the outlined triangle. Right image: The top interval of the piecewise y-versus-x trace.
+
+## Mathematical type
+
+Left image: segment Right image: function
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The feature forms a horizontal side of a polygon in the left image and plots a constant function output over an interval in the right image. The long horizontal bottom edge of the outline. The flat top of the plotted piecewise trace.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature forms the horizontal base of a triangle, as shown by the long horizontal bottom edge of the outline. In the right image, it shows that the plotted output stays constant over an interval, as shown by the flat top of the plotted piecewise trace.

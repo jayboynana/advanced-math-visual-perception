@@ -1,22 +1,27 @@
-# AVP1734 — Single visual target
-
-MathVista:630 / DynaMath:281 · same type · Mathematical roles of symbols
+# AVP1734 — Mathematical roles of symbols
 
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The uppercase letter A.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: A at the upper-left vertex of the crossing triangles.
-- Right image: A at the upper-left corner of the rectangle.
+Left image: A at the upper-left vertex of the crossing triangles. Right image: A at the upper-left corner of the rectangle.
+
+## Binding
+
+Left image: The upper-left vertex of the crossing triangles. Right image: The upper-left corner of the rectangle.
+
+## Mathematical type
+
+Left image: point Right image: point
 
 ## Mathematical meanings
 
-Left image: A names a specific point in the diagram (the upper-left vertex of the crossing triangles). Right image: A names a specific point in the diagram (the upper-left corner of the rectangle).
+Left image: A identifies the upper-left vertex of the crossing triangles. Right image: A identifies the upper-left corner of the rectangle.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images, A names a specific point in the diagram. The relevant locations are the upper-left vertex of the crossing triangles on the left and the upper-left corner of the rectangle on the right.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, A identifies the upper-left vertex of the crossing triangles. On the right, A identifies the upper-left corner of the rectangle. Both uses have the role of point name.

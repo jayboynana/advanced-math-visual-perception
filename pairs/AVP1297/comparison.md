@@ -1,18 +1,23 @@
-# AVP1297 — Single visual target
-
-MathVista:386 / MathVerse:407 · same type · Numeric representation and conversion
+# AVP1297 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notations 20 (left) and 20° (right).
+The notations 20 (left) and 20° (right).
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 20 appears beside the sloping side opposite the pink square.
-- Right image: The notation 20° appears next to the purple wedge at the sector vertex.
+Left image: The notation 20 appears beside the sloping side opposite the pink square. Right image: The notation 20° appears next to the purple wedge at the sector vertex.
+
+## Binding
+
+Left image: The hypotenuse opposite the red right-angle marker. Right image: The angle at the narrow end of the sector between its two radii.
+
+## Mathematical type
+
+Left image: length Right image: angle
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents a hypotenuse length. The notation on the right represents an angle measure.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 20 appears beside the sloping side opposite the pink square. In the right image, the notation 20° appears next to the purple wedge at the sector vertex. The left number represents a length. The right number represents an angle measure.

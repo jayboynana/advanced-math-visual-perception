@@ -1,18 +1,23 @@
-# AVP1007 — Single visual target
-
-VisioMath:577_A / MathVision:2958 · different type · Geometric markers
+# AVP1007 — Geometric markers
 
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/577_A.jpg`
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
-An upward arrow on a straight vertical line.
+An upward-pointing arrow on a vertical line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The upward arrow on the axis labeled h (cm).
-- Right image: The upward arrow above Q on the line labeled y.
+Left image: The upward arrow on the axis labeled h (cm). Right image: The upward arrow above Q on the line labeled y.
+
+## Binding
+
+Left image: The vertical height axis labeled h in centimeters. Right image: The vertical y-axis through Q.
+
+## Mathematical type
+
+Left image: direction Right image: direction
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Both images use the mark in the same way: the arrow indicates the increasing direction of the vertical coordinate.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the upward arrow on the axis labeled h (cm), and the right image shows the upward arrow above Q on the line labeled y. In both images, the arrowhead at the positive end of the vertical axis points toward increasing ordinate values.

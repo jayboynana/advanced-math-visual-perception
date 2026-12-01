@@ -1,18 +1,23 @@
-# AVP1469 — Single visual target
-
-MathVerse:524 / MathVista:686 · different type · Mathematical roles of graphical elements
+# AVP1469 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
-The horizontal coordinate axis.
+The horizontal axis.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The horizontal coordinate line through the origin above the point A.
-- Right image: The x-axis across the middle of the coordinate grid.
+Left image: The horizontal coordinate line through the origin above the point A. Right image: The x-axis across the middle of the coordinate grid.
+
+## Binding
+
+Left image: The coordinate plane carrying the unit circle and point A. Right image: The coordinate plane carrying the smooth plotted curve.
+
+## Mathematical type
+
+Left image: coordinate axis Right image: coordinate axis
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images the feature measures the horizontal Cartesian coordinate. The horizontal coordinate line through the origin above the point A. The x-axis across the middle of the coordinate grid.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the horizontal coordinate line through the origin above the point A. The right image shows the x-axis across the middle of the coordinate grid. Both axes give the first Cartesian coordinate of points in their respective plots.

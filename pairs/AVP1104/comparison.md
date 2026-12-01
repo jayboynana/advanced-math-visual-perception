@@ -1,18 +1,23 @@
-# AVP1104 — Single visual target
-
-We-Math:175 / MathVision:2231 · same type · Geometric markers
+# AVP1104 — Geometric markers
 
 ![Left image](left.jpg)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
 A circular arc.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The short arc at the triangle apex above 60 degrees.
-- Right image: The arc edge of the gray wedge at D.
+Left image: The short arc at the triangle apex above 60 degrees. Right image: The arc edge of the gray wedge at D.
+
+## Binding
+
+Left image: The angle at the triangle apex between the two sides labeled 6 cm. Right image: The angle CDE at D.
+
+## Mathematical type
+
+Left image: angle Right image: angle
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Both images use the mark in the same way: the arc is drawn inside a vertex angle to show which angle is selected.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the short arc at the triangle apex above 60 degrees, and the right image shows the arc edge of the gray wedge at D. In both images, the arc marks the vertex angle between its two enclosing rays or sides.

@@ -1,23 +1,27 @@
 {
   "pair_id": "AVP1444",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP1444",
+  "authoring_id": "v10_AVP1444",
   "condition": "graphical_roles",
   "condition_name": "Mathematical roles of graphical elements",
   "subcondition": "ascending_straight_line",
   "type_class": "same type",
-  "semantic_relation": "same_meaning",
+  "semantic_relation": "different_meaning",
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "A solid straight line rising from left to right.",
+    "visual_information": "A solid straight line sloping upward from left to right.",
     "left_evidence": "The rising line crossing the axes at the marks −1 and 1.",
     "right_evidence": "The black straight line crossing the axes and rising to the right.",
-    "left_meaning": "The line plots a positive-slope linear function with x-intercept −1 and y-intercept 1.",
-    "right_meaning": "The line is the graph of a positive-slope linear function.",
-    "same_meaning": true,
-    "reason": "In both images the feature plots a linear relationship between coordinates. The rising line crossing the axes at the marks −1 and 1. The black straight line crossing the axes and rising to the right."
+    "left_meaning": "The straight graph represents a function with a positive slope and crosses the vertical axis at y = 1.",
+    "right_meaning": "The straight graph represents a function with a positive slope and crosses the vertical axis at y = 3.",
+    "same_meaning": false,
+    "reason": "The left image shows the rising line crossing the axes at the marks −1 and 1. The right image shows the black straight line crossing the axes and rising to the right. The left graph meets the vertical axis at y = 1, while the right graph meets the vertical axis at y = 3. The straight traces share a function type and encode different intercepts.",
+    "left_binding": "The coordinate relation with intercepts (−1, 0) and (0, 1).",
+    "right_binding": "The input-output relation shown by the black line crossing the axes.",
+    "left_type": "function",
+    "right_type": "function"
   },
   "left": {
     "dataset": "VisioMath",
@@ -76,21 +80,23 @@
     "condition": "condition/graphical_roles/AVP1444"
   },
   "label": {
-    "mathematical_meanings": "Left image: The line plots a positive-slope linear function with x-intercept −1 and y-intercept 1. Right image: The line is the graph of a positive-slope linear function.",
-    "same_mathematical_meanings": "yes",
-    "Rationales": "In both images the feature plots a linear relationship between coordinates. The rising line crossing the axes at the marks −1 and 1. The black straight line crossing the axes and rising to the right."
+    "Binding": "Left image: The coordinate relation with intercepts (−1, 0) and (0, 1). Right image: The input-output relation shown by the black line crossing the axes.",
+    "Mathematical_type": "Left image: function Right image: function",
+    "Mathematical_meanings": "Left image: The straight graph represents a function with a positive slope and crosses the vertical axis at y = 1. Right image: The straight graph represents a function with a positive slope and crosses the vertical axis at y = 3.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "The left image shows the rising line crossing the axes at the marks −1 and 1. The right image shows the black straight line crossing the axes and rising to the right. The left graph meets the vertical axis at y = 1, while the right graph meets the vertical axis at y = 3. The straight traces share a function type and encode different intercepts."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: A solid straight line rising from left to right.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A solid straight line sloping upward from left to right.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The rising line crossing the axes at the marks −1 and 1. The black straight line crossing the axes and rising to the right.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The rising line crossing the axes at the marks −1 and 1. Right image: The black straight line crossing the axes and rising to the right.",
     "eligible_for_strict_scoring": true
   }
 }

@@ -1,18 +1,23 @@
-# AVP1393 — Single visual target
-
-DynaMath:485 / MathVista:951 · different type · Numeric representation and conversion
+# AVP1393 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 3.
+The number 3.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 3 appears bottom-right cell of matrix A.
-- Right image: The notation 3 appears in the angle expression 3x° beside E.
+Left image: The notation 3 appears in the bottom-right cell of matrix A. Right image: The notation 3 appears in the angle expression 3x° beside E.
+
+## Binding
+
+Left image: Row 2, column 2 of matrix A. Right image: The x term in the expression (3x)° for angle DEC.
+
+## Mathematical type
+
+Left image: matrix entry Right image: coefficient
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents a matrix entry. The notation on the right represents a variable coefficient.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 3 appears in the bottom-right cell of matrix A. In the right image, the notation 3 appears in the angle expression 3x° beside E. The left number represents a matrix entry. The right number represents a multiplicative coefficient.

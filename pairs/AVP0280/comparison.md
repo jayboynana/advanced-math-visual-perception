@@ -1,18 +1,23 @@
-# AVP0280 — Single visual target
-
-MathVista:33 / MathVerse:568 · different type · Geometric markers
+# AVP0280 — Geometric markers
 
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A dashed curve.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The dashed curved rear portion of the cone base.
-- Right image: The dashed magenta parabola labeled g.
+Left image: The dashed curved rear portion of the cone base. Right image: The dashed magenta parabola labeled g.
+
+## Binding
+
+Left image: The circular base rim of the cone in the right-hand drawing. Right image: The magenta parabola labeled g.
+
+## Mathematical type
+
+Left image: boundary Right image: function
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The dashed arc denotes occlusion in the solid drawing. The dashed parabola depicts a function and its style distinguishes it from f.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left curve continues the rear part of the cone’s base rim, so the dashes indicate an occluded boundary. The right curve is the plotted parabola g, with its dashes distinguishing it from the solid trace. The boundary of a solid and the graph of a function have different mathematical roles.

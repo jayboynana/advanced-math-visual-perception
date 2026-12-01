@@ -1,22 +1,27 @@
-# AVP1732 — Single visual target
-
-MathVerse:351 / MathVista:294 · same type · Mathematical roles of symbols
+# AVP1732 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The lowercase letter y.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: y at the label beside the lower dimension line from A to C.
-- Right image: y at the upper end of the vertical axis passing through points 1 and 3.
+Left image: y at the label beside the lower dimension line from A to C. Right image: y at the upper end of the vertical axis passing through points 1 and 3.
+
+## Binding
+
+Left image: The horizontal segment AC from the observer to the second pole. Right image: The vertical coordinate axis.
+
+## Mathematical type
+
+Left image: length Right image: coordinate axis
 
 ## Mathematical meanings
 
-Left image: y gives an unknown length (the label beside the lower dimension line from A to C). Right image: y names the vertical coordinate axis (the upper end of the vertical axis passing through points 1 and 3).
+Left image: y denotes the unknown length of the horizontal segment AC from the observer to the second pole. Right image: y names the vertical coordinate axis.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-On the left, y represents an unknown length (the label beside the lower dimension line from A to C). On the right, y names the vertical coordinate axis (the upper end of the vertical axis passing through points 1 and 3).
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, y denotes the unknown length of the horizontal segment AC from the observer to the second pole. On the right, y names the vertical coordinate axis.

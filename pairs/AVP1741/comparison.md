@@ -1,22 +1,27 @@
-# AVP1741 — Single visual target
-
-MV-MATH:448_1 / MV-MATH:526_1 · same type · Mathematical roles of symbols
+# AVP1741 — Mathematical roles of symbols
 
 ![Left image](left.jpg)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
 The uppercase letter A.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: A at the middle black point on the horizontal ray.
-- Right image: A at the upper vertex of the triangle with the 78° interior construction.
+Left image: A at the middle black point on the horizontal ray. Right image: A at the upper vertex of the triangle with the 78° interior construction.
+
+## Binding
+
+Left image: The middle black point on the horizontal ray. Right image: The upper vertex of the triangle with the 78° interior construction.
+
+## Mathematical type
+
+Left image: point Right image: point
 
 ## Mathematical meanings
 
-Left image: A names a specific point in the diagram (the middle black point on the horizontal ray). Right image: A names a specific point in the diagram (the upper vertex of the triangle with the 78° interior construction).
+Left image: A identifies the middle black point on the horizontal ray. Right image: A identifies the upper vertex of the triangle with the 78° interior construction.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images, A names a specific point in the diagram. The relevant locations are the middle black point on the horizontal ray on the left and the upper vertex of the triangle with the 78° interior construction on the right.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, A identifies the middle black point on the horizontal ray. On the right, A identifies the upper vertex of the triangle with the 78° interior construction. Both uses have the role of point name.

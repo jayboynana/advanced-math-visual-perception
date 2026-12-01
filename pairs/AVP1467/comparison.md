@@ -1,29 +1,32 @@
-# AVP1467 — Single visual target
-
-DynaMath:1 / MathVerse:540 · same type · Mathematical roles of graphical elements
+# AVP1467 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A smooth oscillating curve.
+A smoothly oscillating curve.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The blue oscillation of repeated peaks near y = 2.
-- Right image: The cyan wave with the labeled trough (4.75, −6.25).
+Left image: The blue oscillation of repeated peaks near y = 2. Right image: The cyan wave with the labeled trough (4.75, −6.25).
+
+## Binding
+
+Left image: The function traced by the blue wave across the coordinate axes. Right image: The function traced by the cyan wave through the labeled trough (4.75, −6.25).
+
+## Mathematical type
+
+Left image: function Right image: function
 
 ## Mathematical meanings
 
-Left image: The line is the graph of a periodic function repeating the same heights and depths across the x-axis. Right image: The line is a periodic graph, with the labeled coordinates fixing positions on its cycle.
+Left image: The trace graphs a periodic function with peaks at 2 and troughs at −2. Right image: The trace graphs a periodic function with a labeled trough at output −6.25.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-In both images the feature traces a repeating function graph. The blue oscillation of repeated peaks near y = 2. The cyan wave with the labeled trough (4.75, −6.25).
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the blue oscillation of repeated peaks near y = 2. The right image shows the cyan wave with the labeled trough (4.75, −6.25). The left trace has peaks at 2 and troughs at −2, and the right trace has a labeled trough at output −6.25. The periodic graphs have different output extrema.

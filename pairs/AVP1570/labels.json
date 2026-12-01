@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The horizontal segment is the base of the right-triangle outline. Right image: The horizontal graph piece plots constant position across a time interval.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The feature forms a horizontal side of a polygon in the left image and plots a constant function output over an interval in the right image. The lower horizontal edge of the three-sided outline. The horizontal graph segment between rising and falling pieces of the s-versus-time trace."
+  "Binding": "Left image: The bottom pair of vertices of the right triangle. Right image: The interval of the s-versus-time plot between the rising and falling portions.",
+  "Mathematical_type": "Left image: segment Right image: function",
+  "Mathematical_meanings": "Left image: The horizontal segment is the base of the right-triangle outline. Right image: The plotted horizontal segment shows that s, measured in meters, remains constant across the interval between the rising and falling pieces.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the feature forms the horizontal base of a triangle, as shown by the lower horizontal edge of the three-sided outline. In the right image, it shows that the plotted output stays constant over an interval, as shown by the horizontal graph segment between rising and falling pieces of the s-versus-time trace."
 }

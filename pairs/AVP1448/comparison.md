@@ -1,29 +1,32 @@
-# AVP1448 — Single visual target
-
-VisioMath:16_A / DynaMath:46 · same type · Mathematical roles of graphical elements
+# AVP1448 — Mathematical roles of graphical elements
 
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/16_A.jpg`
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A smooth U-shaped curve.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The U-shaped curve tangent to the horizontal axis at x = −1.
-- Right image: The blue U-shaped trace near the middle of the grid.
+Left image: The U-shaped trace with its lowest point where the curve touches the horizontal axis at x = −1. Right image: The U-shaped trace with its lowest point at the origin.
+
+## Binding
+
+Left image: The function traced by the curve touching the horizontal axis at x = −1. Right image: The function traced by the narrower blue U-shaped curve.
+
+## Mathematical type
+
+Left image: function Right image: function
 
 ## Mathematical meanings
 
-Left image: The curve plots a function with its minimum at (−1, 0). Right image: The curve plots a function whose lowest output is at the bottom of the U.
+Left image: The trace plots a function whose minimum is where the curve touches the horizontal axis at x = −1. Right image: The trace plots a function whose minimum is at the origin.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-In both images the feature traces a function that reaches its lowest output at the bottom of the U. The U-shaped curve tangent to the horizontal axis at x = −1. The blue U-shaped trace near the middle of the grid.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the U-shaped trace with its lowest point where the curve touches the horizontal axis at x = −1. The right image shows the U-shaped trace with its lowest point at the origin. Their lowest points occupy different coordinates, so the curves encode different input-to-output assignments.

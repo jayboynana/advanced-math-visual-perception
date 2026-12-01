@@ -1,18 +1,23 @@
-# AVP0026 — Single visual target
-
-MathVerse:439 / MathVerse:354 · same type · Geometric markers
+# AVP0026 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A right-angle square.
+A small square at the junction of two lines.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: A small magenta square is drawn directly below A, where the magenta vertical line meets the horizontal axis.
-- Right image: A small black square is drawn at C on the base, where the dashed segment BC meets the base.
+Left image: The small magenta square where the vertical segment below A meets the horizontal axis. Right image: The small black square where the dashed segment BC meets the base at C.
+
+## Binding
+
+Left image: The vertical segment down from A and the horizontal x-axis. Right image: Segment BC and base AD at C.
+
+## Mathematical type
+
+Left image: perpendicularity Right image: perpendicularity
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Both small squares are explicit right-angle symbols; their colors and the solid or dashed styles of the attached lines do not change this meaning.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, the small square is where the segment descending from A meets the x-axis. On the right, it is where BC meets AD. Each square asserts the same perpendicularity relation between its two bound segments.

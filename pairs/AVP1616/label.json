@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The hollow circle excludes that point on the otherwise continuous curve. Right image: The outline is the unit-circle circumference through the three marked points.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The feature marks an ordered pair excluded from the plotted trace in the left image and traces the circumference of a geometric circle in the right image. The hollow point on g below the separate filled point. The cyan circle with A, B and C marked on it."
+  "Binding": "Left image: The point on the curve g directly below the separate filled marker. Right image: The unit circle passing through A, B and C.",
+  "Mathematical_type": "Left image: point Right image: circle",
+  "Mathematical_meanings": "Left image: The hollow circle excludes that point on the otherwise continuous curve. Right image: The outline is the unit-circle circumference through the three marked points.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the feature marks a coordinate pair excluded from the graph, as shown by the hollow point on g below the separate filled point. In the right image, it traces the circumference of a geometric circle, as shown by the cyan circle with A, B and C marked on it."
 }

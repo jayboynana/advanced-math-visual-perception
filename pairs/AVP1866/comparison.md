@@ -1,22 +1,27 @@
-# AVP1866 — Single visual target
-
-MV-MATH:973_1 / DynaMath:203 · different type · Mathematical roles of symbols
+# AVP1866 — Mathematical roles of symbols
 
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The lowercase letter a.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: a at the label along the left side of the triangle.
-- Right image: a at the label beneath the left dashed projection.
+Left image: a at the label along the left side of the triangle. Right image: a at the label beneath the left dashed projection.
+
+## Binding
+
+Left image: The triangle’s left sloping side. Right image: The line segment’s left endpoint projected to the horizontal axis.
+
+## Mathematical type
+
+Left image: length Right image: coordinate
 
 ## Mathematical meanings
 
-Left image: a gives an unknown length (the label along the left side of the triangle). Right image: a denotes a specific value on the horizontal input axis (the label beneath the left dashed projection).
+Left image: a denotes the unknown length of the triangle’s left sloping side. Right image: a gives the x-coordinate of the left endpoint of the plotted trace.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-On the left, a represents an unknown length (the label along the left side of the triangle). On the right, a denotes a specific value on the horizontal input axis (the label beneath the left dashed projection).
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, a denotes the unknown length of the triangle’s left sloping side. On the right, a gives the x-coordinate of the left endpoint of the plotted trace.

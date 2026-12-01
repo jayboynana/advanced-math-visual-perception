@@ -1,22 +1,27 @@
-# AVP0035 — Single visual target
-
-MathVerse:772 / MathVerse:458 · same type · Geometric markers
+# AVP0035 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A small square at the intersection of a horizontal and a vertical line
+A small square where a vertical line meets a horizontal line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: A small unfilled square lies in the upper-right corner of the intersection of the upper horizontal line ℓ and the vertical line k.
-- Right image: To the left of the origin, a small unfilled square lies in the lower-right corner where the downward vertical projection line meets the horizontal axis.
+Left image: The small unfilled square at the upper intersection of lines ℓ and k. Right image: The unfilled square where the downward projection reaches the x-axis left of the origin.
+
+## Binding
+
+Left image: Lines k and ℓ at their upper intersection. Right image: The vertical projection from the blue point and the horizontal x-axis at x = −4.
+
+## Mathematical type
+
+Left image: perpendicularity Right image: perpendicularity
 
 ## Mathematical meanings
 
-Left image: It indicates that k is perpendicular to ℓ. Right image: It indicates that the vertical projection line from the point to the horizontal axis is perpendicular to that axis.
+Left image: It indicates that k is perpendicular to ℓ. Right image: The square marks the perpendicular meeting of the blue point’s vertical projection and the x-axis.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Both squares explicitly mark a right angle between two lines, regardless of which side of the intersection contains the square.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the small unfilled square at the upper intersection of lines ℓ and k, and the right image shows the unfilled square where the downward projection reaches the x-axis left of the origin. In both images, the square at the junction marks a 90° angle between the indicated lines or segments.

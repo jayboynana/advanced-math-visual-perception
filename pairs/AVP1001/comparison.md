@@ -1,29 +1,32 @@
-# AVP1001 — Single visual target
-
-MathVerse:365 / MathVerse:345 · same type · Geometric markers
+# AVP1001 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A vertical dashed line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The vertical dashed leg below the airplane.
-- Right image: The vertical dashed projection below the left portion of the horizontal line.
+Left image: The vertical dashed leg below the airplane. Right image: The vertical dashed projection below the left portion of the horizontal line.
+
+## Binding
+
+Left image: The airplane's position and its projection on the lower horizontal reference line. Right image: The end of the slanted route and its north–south projection to the east–west reference line.
+
+## Mathematical type
+
+Left image: length Right image: length
 
 ## Mathematical meanings
 
-Left image: The line represents the vertical separation from the airplane to the lower horizontal reference. Right image: The line represents the vertical component from the lower point up to the horizontal reference.
+Left image: The line represents the vertical separation from the airplane to the lower horizontal reference. Right image: The dashed line represents the southward distance component of the plotted route.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-Both images use the mark in the same way: a vertical auxiliary segment marks a perpendicular height relative to a geometric base.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left dashed segment drops from the airplane to the lower horizontal reference, giving its height. The right dashed segment is part of the north-oriented plan view and gives the southward component of the route. Both express lengths. One describes elevation and the other describes planar displacement.

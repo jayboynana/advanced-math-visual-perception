@@ -1,18 +1,23 @@
-# AVP0451 — Single visual target
-
-MathVista:33 / MathVerse:571 · different type · Mathematical roles of graphical elements
+# AVP0451 — Mathematical roles of graphical elements
 
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A curved dashed line
+A dashed curve.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The dashed curved arc at the back of the cone base.
-- Right image: The magenta dashed downward-opening curve labeled g.
+Left image: The dashed curved arc at the back of the cone base. Right image: The magenta dashed downward-opening curve labeled g.
+
+## Binding
+
+Left image: The rear portion of the circular base rim on the cone at the right. Right image: The downward-opening function g with the marked point (2, −4).
+
+## Mathematical type
+
+Left image: boundary Right image: function
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The rear arc of the cone base is dashed because it is hidden from view; the parabola is dashed to distinguish g from f. Occlusion and function identification are different conventions.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature shows the occluded part of a circular rim, as shown by the dashed curved arc at the back of the cone base. In the right image, it plots a function distinguishable from the solid trace, as shown by the magenta dashed downward-opening curve labeled g.

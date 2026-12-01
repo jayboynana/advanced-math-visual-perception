@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: A names the set represented by the circle (the label inside the larger green circle). Right image: A names the matrix printed after the equals sign (the label before the 4 × 4 decimal matrix).",
-  "same_mathematical_meanings": "no",
-  "Rationales": "On the left, A names the set represented by the circle (the label inside the larger green circle). On the right, A names the matrix printed after the equals sign (the label before the 4 × 4 decimal matrix)."
+  "Binding": "Left image: The set inside the larger green circle, including its overlap with B. Right image: The 4 × 4 decimal matrix.",
+  "Mathematical_type": "Left image: set Right image: matrix",
+  "Mathematical_meanings": "Left image: A names the set inside the larger green circle, including its overlap with B. Right image: A names the 4 × 4 decimal matrix.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "On the left, A names the set inside the larger green circle, including its overlap with B. On the right, A names the 4 × 4 decimal matrix."
 }

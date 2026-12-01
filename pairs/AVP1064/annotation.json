@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP1064",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP1064",
+  "authoring_id": "v10_AVP1064",
   "condition": "geometric_markers",
   "condition_name": "Geometric markers",
   "subcondition": "vertical_dashed_line_symmetry_reference_vs_hidden_edge",
@@ -14,10 +14,14 @@
     "visual_information": "A vertical dashed line.",
     "left_evidence": "The vertical dashed line through A and D.",
     "right_evidence": "The vertical dashed segment rising from B to the rear top corner.",
-    "left_meaning": "The line is the symmetry axis through the apex and the base of the triangle.",
+    "left_meaning": "The dashed line AD is the reflection axis of triangle ABC.",
     "right_meaning": "The line depicts the cuboid's hidden vertical edge.",
     "same_meaning": false,
-    "reason": "In the left image, the dashed line is the axis used to reflect a geometric figure. In the right image, the dashed vertical segment depicts an occluded edge of a solid."
+    "reason": "The left image shows the vertical dashed line through A and D, where the dashed line gives the line about which the figure is symmetric or is to be reflected. The right image shows the vertical dashed segment rising from B to the rear top corner, where the dashed segment joins corners along an edge that is hidden in the solid view.",
+    "left_binding": "Triangle ABC along the line through apex A and point D on the base.",
+    "right_binding": "The cuboid's vertical edge directly above the rear vertex B.",
+    "left_type": "reflection axis",
+    "right_type": "boundary"
   },
   "left": {
     "dataset": "We-Math",
@@ -66,21 +70,23 @@
     "condition": "condition/geometric_markers/AVP1064"
   },
   "label": {
-    "mathematical_meanings": "Left image: The line is the symmetry axis through the apex and the base of the triangle. Right image: The line depicts the cuboid's hidden vertical edge.",
-    "same_mathematical_meanings": "no",
-    "Rationales": "In the left image, the dashed line is the axis used to reflect a geometric figure. In the right image, the dashed vertical segment depicts an occluded edge of a solid."
+    "Binding": "Left image: Triangle ABC along the line through apex A and point D on the base. Right image: The cuboid's vertical edge directly above the rear vertex B.",
+    "Mathematical_type": "Left image: reflection axis Right image: boundary",
+    "Mathematical_meanings": "Left image: The dashed line AD is the reflection axis of triangle ABC. Right image: The line depicts the cuboid's hidden vertical edge.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "The left image shows the vertical dashed line through A and D, where the dashed line gives the line about which the figure is symmetric or is to be reflected. The right image shows the vertical dashed segment rising from B to the rear top corner, where the dashed segment joins corners along an edge that is hidden in the solid view."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: A vertical dashed line.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A vertical dashed line.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The vertical dashed line through A and D. The vertical dashed segment rising from B to the rear top corner.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The vertical dashed line through A and D. Right image: The vertical dashed segment rising from B to the rear top corner.",
     "eligible_for_strict_scoring": true
   }
 }

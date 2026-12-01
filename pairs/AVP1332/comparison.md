@@ -1,18 +1,23 @@
-# AVP1332 — Single visual target
-
-DynaMath:88 / MathVista:302 · same type · Numeric representation and conversion
+# AVP1332 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The exponent 2 in x^2.
+The numeral 2 in x^2.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation x^2 appears in the first branch formula with coefficient 2.
-- Right image: The notation x^2 appears in the graph title naming the blue trace.
+Left image: The notation x^2 appears in the first branch formula with coefficient 2. Right image: The notation x^2 appears in the graph title naming the blue trace.
+
+## Binding
+
+Left image: The base x in the term 2x² of the first formula. Right image: The base x in the expression x² identified above the blue curve.
+
+## Mathematical type
+
+Left image: exponent Right image: exponent
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-The exponent 2 applies squaring to the base shown in each formula.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation x^2 appears in the first branch formula with coefficient 2. In the right image, the notation x^2 appears in the graph title naming the blue trace. The raised numeral applies the same operation, squaring, to the displayed base in each formula.

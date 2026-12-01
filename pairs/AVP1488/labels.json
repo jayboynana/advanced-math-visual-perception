@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The curve graphs a function with its minimum near x = 10. Right image: The curve plots a function whose lowest output is at the bottom of the U.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "In both images the feature traces a function that reaches its lowest output at the bottom of the U. The smooth U-shaped dark blue curve labeled f. The blue U-shaped trace near the middle of the grid."
+  "Binding": "Left image: The function f traced by the dark-blue curve with its minimum near x = 10. Right image: The function traced by the narrower blue U-shaped curve.",
+  "Mathematical_type": "Left image: function Right image: function",
+  "Mathematical_meanings": "Left image: The trace plots a function whose minimum is near (10, −10). Right image: The trace plots a function whose minimum is at the origin.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left image shows the U-shaped trace with its lowest point near (10, −10). The right image shows the U-shaped trace with its lowest point at the origin. Their lowest points occupy different coordinates, so the curves encode different input-to-output assignments."
 }

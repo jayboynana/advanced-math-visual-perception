@@ -1,18 +1,23 @@
-# AVP1616 — Single visual target
-
-MathVista:37 / MathVerse:525 · different type · Mathematical roles of graphical elements
+# AVP1616 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-An unfilled circular outline.
+A circular outline with an unfilled interior.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The hollow point on g below the separate filled point.
-- Right image: The cyan circle with A, B and C marked on it.
+Left image: The hollow point on g below the separate filled point. Right image: The cyan circle with A, B and C marked on it.
+
+## Binding
+
+Left image: The point on the curve g directly below the separate filled marker. Right image: The unit circle passing through A, B and C.
+
+## Mathematical type
+
+Left image: point Right image: circle
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The feature marks an ordered pair excluded from the plotted trace in the left image and traces the circumference of a geometric circle in the right image. The hollow point on g below the separate filled point. The cyan circle with A, B and C marked on it.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature marks a coordinate pair excluded from the graph, as shown by the hollow point on g below the separate filled point. In the right image, it traces the circumference of a geometric circle, as shown by the cyan circle with A, B and C marked on it.

@@ -1,18 +1,23 @@
-# AVP1128 — Single visual target
-
-MathVerse:354 / MathVision:2206 · different type · Geometric markers
+# AVP1128 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
 A vertical dashed line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The dashed segment between B and C.
-- Right image: The vertical dashed segment from the rear top corner to the junction of the three dashed edges.
+Left image: The dashed segment between B and C. Right image: The vertical dashed segment from the rear top corner to the junction of the three dashed edges.
+
+## Binding
+
+Left image: Vertex B and its foot C on base AD. Right image: The vertical edge above the junction of three dashed edges in the cuboid.
+
+## Mathematical type
+
+Left image: length Right image: boundary
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, a vertical auxiliary segment marks a perpendicular height relative to a geometric base. In the right image, the dashed vertical segment depicts an occluded edge of a solid.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the dashed segment between B and C, where the vertical dashes trace a perpendicular separation from a point or side to the horizontal reference. The right image shows the vertical dashed segment from the rear top corner to the junction of the three dashed edges, where the dashed segment joins corners along an edge that is hidden in the solid view.

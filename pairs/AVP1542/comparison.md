@@ -1,22 +1,27 @@
-# AVP1542 — Single visual target
-
-MathVista:32 / DynaMath:106 · different type · Mathematical roles of graphical elements
+# AVP1542 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A solid straight line rising from left to right.
+A solid straight line sloping upward from left to right.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The rising straight segment from A to C inside ABCD.
-- Right image: The magenta diagonal through the origin.
+Left image: The rising straight segment from A to C inside ABCD. Right image: The magenta diagonal through the origin.
+
+## Binding
+
+Left image: Opposite vertices A and C of quadrilateral ABCD. Right image: The coordinate relation traced by the magenta line through the origin.
+
+## Mathematical type
+
+Left image: segment Right image: function
 
 ## Mathematical meanings
 
-Left image: The segment is a diagonal connecting opposite vertices of the quadrilateral. Right image: The trace plots a directly proportional relationship, a linear function through the origin.
+Left image: The segment is a diagonal connecting opposite vertices of the quadrilateral. Right image: The straight graph through the origin represents direct proportionality with a positive slope.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The feature connects opposite vertices of a quadrilateral in the left image and plots a linear relationship between coordinates in the right image. The rising straight segment from A to C inside ABCD. The magenta diagonal through the origin.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature connects opposite vertices as a quadrilateral diagonal, as shown by the rising straight segment from A to C inside ABCD. In the right image, it plots a positive-slope linear relationship, as shown by the magenta diagonal through the origin.

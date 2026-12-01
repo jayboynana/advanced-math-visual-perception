@@ -1,22 +1,27 @@
-# AVP1040 — Single visual target
-
-MathVision:2942 / MathVerse:571 · different type · Geometric markers
+# AVP1040 — Geometric markers
 
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A dashed curve.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The dashed back portion of the ellipse drawn across the sphere.
-- Right image: The dashed magenta downward-opening curve g.
+Left image: The dashed back portion of the ellipse drawn across the sphere. Right image: The dashed magenta downward-opening curve g.
+
+## Binding
+
+Left image: The circular cross-section shown on the sphere. Right image: The magenta parabola labeled g.
+
+## Mathematical type
+
+Left image: boundary Right image: function
 
 ## Mathematical meanings
 
-Left image: The arc represents the hidden half of the circular cross-section drawn on the sphere. Right image: The curve is the graph of the function g, distinguished from the solid graph f.
+Left image: The dashes represent the occluded far half of the circular section shown on the sphere. Right image: The curve is the graph of the function g, distinguished from the solid graph f.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the dashes trace an occluded portion of a circular rim in a solid diagram. In the right image, the dashed curve itself plots a function.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the dashed back portion of the ellipse drawn across the sphere, where the dashed arc depicts the far portion of a circular contour in a three-dimensional view. The right image shows the dashed magenta downward-opening curve g, where the dashed curve plots the function’s output against its input.

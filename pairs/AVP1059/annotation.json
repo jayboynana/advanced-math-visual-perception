@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP1059",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP1059",
+  "authoring_id": "v10_AVP1059",
   "condition": "geometric_markers",
   "condition_name": "Geometric markers",
   "subcondition": "vertical_dashed_line_perpendicular_height_vs_coordinate_guide",
@@ -14,10 +14,14 @@
     "visual_information": "A vertical dashed line.",
     "left_evidence": "The vertical dashed projection below the left portion of the horizontal line.",
     "right_evidence": "The vertical dashes descending from the bend to 4.",
-    "left_meaning": "The line represents the vertical component from the lower point up to the horizontal reference.",
+    "left_meaning": "The dashed line represents the southward distance component of the plotted route.",
     "right_meaning": "The line projects the change in slope to x = 4.",
     "same_meaning": false,
-    "reason": "In the left image, a vertical auxiliary segment marks a perpendicular height relative to a geometric base. In the right image, the vertical dashed segment projects a plotted position to its horizontal coordinate."
+    "reason": "The left image shows the vertical dashed projection below the left portion of the horizontal line. The dashed line represents the southward distance component of the plotted route. The right image shows the vertical dashes descending from the bend to 4. The line projects the change in slope to x = 4. The marked features serve different mathematical roles in their diagrams.",
+    "left_binding": "The end of the slanted route and its north–south projection to the east–west reference line.",
+    "right_binding": "The bend of the piecewise graph and its projection on the x-axis at 4.",
+    "left_type": "length",
+    "right_type": "coordinate projection"
   },
   "left": {
     "dataset": "MathVerse",
@@ -76,21 +80,23 @@
     "condition": "condition/geometric_markers/AVP1059"
   },
   "label": {
-    "mathematical_meanings": "Left image: The line represents the vertical component from the lower point up to the horizontal reference. Right image: The line projects the change in slope to x = 4.",
-    "same_mathematical_meanings": "no",
-    "Rationales": "In the left image, a vertical auxiliary segment marks a perpendicular height relative to a geometric base. In the right image, the vertical dashed segment projects a plotted position to its horizontal coordinate."
+    "Binding": "Left image: The end of the slanted route and its north–south projection to the east–west reference line. Right image: The bend of the piecewise graph and its projection on the x-axis at 4.",
+    "Mathematical_type": "Left image: length Right image: coordinate projection",
+    "Mathematical_meanings": "Left image: The dashed line represents the southward distance component of the plotted route. Right image: The line projects the change in slope to x = 4.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "The left image shows the vertical dashed projection below the left portion of the horizontal line. The dashed line represents the southward distance component of the plotted route. The right image shows the vertical dashes descending from the bend to 4. The line projects the change in slope to x = 4. The marked features serve different mathematical roles in their diagrams."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: A vertical dashed line.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A vertical dashed line.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The vertical dashed projection below the left portion of the horizontal line. The vertical dashes descending from the bend to 4.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The vertical dashed projection below the left portion of the horizontal line. Right image: The vertical dashes descending from the bend to 4.",
     "eligible_for_strict_scoring": true
   }
 }

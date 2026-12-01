@@ -1,18 +1,23 @@
-# AVP1339 — Single visual target
-
-MathVista:777 / MV-MATH:510_1 · different type · Numeric representation and conversion
+# AVP1339 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 10.
+The number 10.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 10 appears along segment MP.
-- Right image: The notation 10 appears inside the upper-left sector of the spinner.
+Left image: The notation 10 appears along segment MP. Right image: The notation 10 appears inside the upper-left sector of the spinner.
+
+## Binding
+
+Left image: Side MP of the parallelogram. Right image: The spinner sector with outcome 10.
+
+## Mathematical type
+
+Left image: length Right image: outcome identifier
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents a segment length. The notation on the right represents a possible spinner outcome.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 10 appears along segment MP. In the right image, the notation 10 appears inside the upper-left sector of the spinner. The left number represents a length. The right number represents a possible outcome on the spinner.

@@ -1,22 +1,27 @@
-# AVP1583 — Single visual target
-
-VisioMath:505_A / MathVista:738 · different type · Mathematical roles of graphical elements
+# AVP1583 — Mathematical roles of graphical elements
 
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/505_A.jpg`
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A horizontal dashed line.
+A horizontal dashed or dotted line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The horizontal dashed line at the bottom back of the rectangular box.
-- Right image: The red dotted horizontal line through the 0.2 tick.
+Left image: The horizontal dashed line at the bottom back of the rectangular box. Right image: The red dotted horizontal line through the 0.2 mark on the vertical scale.
+
+## Binding
+
+Left image: The rear horizontal edge of the rectangular solid’s bottom face. Right image: The level 1/N = 0.2 on the plotted coordinate plane.
+
+## Mathematical type
+
+Left image: boundary Right image: reference line
 
 ## Mathematical meanings
 
-Left image: The dashed horizontal line depicts the hidden back edge of the box base. Right image: The dotted line supplies a comparison level of 0.2 for the plotted points.
+Left image: The dashed horizontal line depicts the hidden back edge of the box base. Right image: The dotted line marks the comparison level 1/N = 0.2 across the plotted data.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The feature shows an occluded horizontal edge of a solid in the left image and marks a fixed output level for comparison in the right image. The horizontal dashed line at the bottom back of the rectangular box. The red dotted horizontal line through the 0.2 tick.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature shows an occluded straight edge of the solid, as shown by the horizontal dashed line at the bottom back of the rectangular box. In the right image, it marks a fixed output level for comparison, as shown by the red dotted horizontal line through the 0.2 mark on the vertical scale.

@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP0024",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP0024",
+  "authoring_id": "v10_AVP0024",
   "condition": "numeric_representation",
   "condition_name": "Numeric representation and conversion",
   "subcondition": "same_integer_angle_vs_constant",
@@ -11,13 +11,17 @@
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "The integer 36 in both images.",
+    "visual_information": "The notations 36° (left) and 36 (right).",
     "left_evidence": "The 36 in the angle label 36° at A in the lower-left part of the image.",
     "right_evidence": "The 36 in the equation y=36−x² beside the parabola.",
     "left_meaning": "The marked angle measures 36 degrees.",
     "right_meaning": "The quadratic function expression has constant term 36.",
     "same_meaning": false,
-    "reason": "The same integer specifies an angle's degree measure in one image and a function expression's constant term in the other."
+    "reason": "The left image shows the 36 in the angle label 36° at A in the lower-left part of the image. The right image shows the 36 in the equation y=36−x² beside the parabola. The left number represents an angle measure. The right number represents an additive constant.",
+    "left_binding": "The angle at A between the tangent ray AB and the secant ray AC.",
+    "right_binding": "The formula 36 − x² for the parabola.",
+    "left_type": "angle",
+    "right_type": "additive constant"
   },
   "left": {
     "dataset": "MathVerse",
@@ -70,21 +74,23 @@
     "condition": "condition/numeric_representation/AVP0024"
   },
   "label": {
-    "mathematical_meanings": "Left image: The marked angle measures 36 degrees. Right image: The quadratic function expression has constant term 36.",
-    "same_mathematical_meanings": "no",
-    "Rationales": "The same integer specifies an angle's degree measure in one image and a function expression's constant term in the other."
+    "Binding": "Left image: The angle at A between the tangent ray AB and the secant ray AC. Right image: The formula 36 − x² for the parabola.",
+    "Mathematical_type": "Left image: angle Right image: additive constant",
+    "Mathematical_meanings": "Left image: The marked angle measures 36 degrees. Right image: The quadratic function expression has constant term 36.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "The left image shows the 36 in the angle label 36° at A in the lower-left part of the image. The right image shows the 36 in the equation y=36−x² beside the parabola. The left number represents an angle measure. The right number represents an additive constant."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: The integer 36 in both images.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The notations 36° (left) and 36 (right).",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The 36 in the angle label 36° at A in the lower-left part of the image. The 36 in the equation y=36−x² beside the parabola.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The 36 in the angle label 36° at A in the lower-left part of the image. Right image: The 36 in the equation y=36−x² beside the parabola.",
     "eligible_for_strict_scoring": true
   }
 }

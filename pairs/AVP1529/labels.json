@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The axis gives the horizontal coordinate in the plane containing the circle. Right image: The axis measures the horizontal coordinate in the plotted relationship.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "In both images the feature measures the horizontal Cartesian coordinate. The numbered horizontal line through the middle of the grid. The x-axis running through O and crossing the rising line."
+  "Binding": "Left image: The coordinate plane carrying the circle centered at the origin. Right image: The coordinate plane carrying the oblique line.",
+  "Mathematical_type": "Left image: coordinate axis Right image: coordinate axis",
+  "Mathematical_meanings": "Left image: The axis gives the horizontal coordinate in the plane containing the circle. Right image: The axis measures the horizontal coordinate in the plotted relationship.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the numbered horizontal line through the middle of the grid. The right image shows the x-axis running through O and crossing the rising line. Both axes give the first Cartesian coordinate of points in their respective plots."
 }

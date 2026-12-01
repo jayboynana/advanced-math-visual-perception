@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP0776",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP0776",
+  "authoring_id": "v10_AVP0776",
   "condition": "symbolic_roles",
   "condition_name": "Mathematical roles of symbols",
   "subcondition": "output_element_same",
@@ -14,10 +14,14 @@
     "visual_information": "The uppercase letter A.",
     "left_evidence": "A at the top element in the f(x) oval receiving an arrow from 2.",
     "right_evidence": "A at the top element in the f(x) oval receiving arrows from 1 and 4.",
-    "left_meaning": "A names an element of the output set of the mapping (the top element in the f(x) oval receiving an arrow from 2).",
-    "right_meaning": "A names an element of the output set of the mapping (the top element in the f(x) oval receiving arrows from 1 and 4).",
+    "left_meaning": "A identifies the top output element reached by the arrow from 2.",
+    "right_meaning": "A identifies the top output element reached by the arrows from 1 and 4.",
     "same_meaning": true,
-    "reason": "In both images, A names an element of the output set of the mapping. The relevant locations are the top element in the f(x) oval receiving an arrow from 2 on the left and the top element in the f(x) oval receiving arrows from 1 and 4 on the right."
+    "reason": "On the left, A identifies the top output element reached by the arrow from 2. On the right, A identifies the top output element reached by the arrows from 1 and 4. Both uses have the role of output-set element name.",
+    "left_binding": "The top output element reached by the arrow from 2.",
+    "right_binding": "The top output element reached by the arrows from 1 and 4.",
+    "left_type": "set element",
+    "right_type": "set element"
   },
   "left": {
     "dataset": "DynaMath",
@@ -66,21 +70,23 @@
     "condition": "condition/symbolic_roles/AVP0776"
   },
   "label": {
-    "mathematical_meanings": "Left image: A names an element of the output set of the mapping (the top element in the f(x) oval receiving an arrow from 2). Right image: A names an element of the output set of the mapping (the top element in the f(x) oval receiving arrows from 1 and 4).",
-    "same_mathematical_meanings": "yes",
-    "Rationales": "In both images, A names an element of the output set of the mapping. The relevant locations are the top element in the f(x) oval receiving an arrow from 2 on the left and the top element in the f(x) oval receiving arrows from 1 and 4 on the right."
+    "Binding": "Left image: The top output element reached by the arrow from 2. Right image: The top output element reached by the arrows from 1 and 4.",
+    "Mathematical_type": "Left image: set element Right image: set element",
+    "Mathematical_meanings": "Left image: A identifies the top output element reached by the arrow from 2. Right image: A identifies the top output element reached by the arrows from 1 and 4.",
+    "Same_mathematical_meanings": "yes",
+    "Rationales": "On the left, A identifies the top output element reached by the arrow from 2. On the right, A identifies the top output element reached by the arrows from 1 and 4. Both uses have the role of output-set element name."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: The uppercase letter A.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The uppercase letter A.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "A at the top element in the f(x) oval receiving an arrow from 2. A at the top element in the f(x) oval receiving arrows from 1 and 4.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: A at the top element in the f(x) oval receiving an arrow from 2. Right image: A at the top element in the f(x) oval receiving arrows from 1 and 4.",
     "eligible_for_strict_scoring": true
   }
 }

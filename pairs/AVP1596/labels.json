@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The shading designates the area of the triangle attached to AB. Right image: The shading designates the interior area of the rectangle.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "In both images the feature selects a geometric area. The black triangle sharing the left vertical side of rectangle ABCD. The lavender rectangle with dimensions 3 cm and 2 cm."
+  "Binding": "Left image: The triangle attached to side AB of rectangle ABCD. Right image: The rectangle with side lengths 3 cm and 2 cm.",
+  "Mathematical_type": "Left image: region Right image: region",
+  "Mathematical_meanings": "Left image: The shading designates the area of the triangle attached to AB. Right image: The shading designates the interior area of the rectangle.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the black triangle sharing the left vertical side of rectangle ABCD, and the right image shows the lavender rectangle with dimensions 3 cm and 2 cm. In each context, the specified feature identifies a bounded geometric region for an area calculation."
 }

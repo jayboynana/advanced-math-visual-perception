@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP1056",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP1056",
+  "authoring_id": "v10_AVP1056",
   "condition": "geometric_markers",
   "condition_name": "Geometric markers",
   "subcondition": "right_angle_square_perpendicularity",
@@ -11,13 +11,17 @@
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "A right-angle square.",
+    "visual_information": "A small square at the junction of two lines.",
     "left_evidence": "The square at E beside the vertical segment BE.",
     "right_evidence": "The square at D where ED joins AB.",
     "left_meaning": "BE is perpendicular to DC.",
     "right_meaning": "ED is perpendicular to AB.",
     "same_meaning": true,
-    "reason": "Both images use the mark in the same way: a square placed in the angle between two segments marks those segments as perpendicular."
+    "reason": "The left image shows the square at E beside the vertical segment BE, and the right image shows the square at D where ED joins AB. In both images, the square at the junction marks a 90° angle between the indicated lines or segments.",
+    "left_binding": "Segment BE and base DC at E.",
+    "right_binding": "Segments ED and AB at D.",
+    "left_type": "perpendicularity",
+    "right_type": "perpendicularity"
   },
   "left": {
     "dataset": "We-Math",
@@ -76,21 +80,23 @@
     "condition": "condition/geometric_markers/AVP1056"
   },
   "label": {
-    "mathematical_meanings": "Left image: BE is perpendicular to DC. Right image: ED is perpendicular to AB.",
-    "same_mathematical_meanings": "yes",
-    "Rationales": "Both images use the mark in the same way: a square placed in the angle between two segments marks those segments as perpendicular."
+    "Binding": "Left image: Segment BE and base DC at E. Right image: Segments ED and AB at D.",
+    "Mathematical_type": "Left image: perpendicularity Right image: perpendicularity",
+    "Mathematical_meanings": "Left image: BE is perpendicular to DC. Right image: ED is perpendicular to AB.",
+    "Same_mathematical_meanings": "yes",
+    "Rationales": "The left image shows the square at E beside the vertical segment BE, and the right image shows the square at D where ED joins AB. In both images, the square at the junction marks a 90° angle between the indicated lines or segments."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: A right-angle square.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A small square at the junction of two lines.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The square at E beside the vertical segment BE. The square at D where ED joins AB.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The square at E beside the vertical segment BE. Right image: The square at D where ED joins AB.",
     "eligible_for_strict_scoring": true
   }
 }

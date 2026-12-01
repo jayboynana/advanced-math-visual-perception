@@ -1,18 +1,23 @@
-# AVP1304 — Single visual target
-
-DynaMath:113 / MathVerse:516 · different type · Numeric representation and conversion
+# AVP1304 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 4.
+The number 4.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 4 appears in r = 4 along the diameter line.
-- Right image: The notation 4 appears in the formula y = 4ˣ.
+Left image: The notation 4 appears in r = 4 along the diameter line. Right image: The notation 4 appears in the formula y = 4ˣ.
+
+## Binding
+
+Left image: The radius of the inner circle, marked r. Right image: The exponential term 4ˣ in the function rule.
+
+## Mathematical type
+
+Left image: length Right image: exponential base
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents a radius length. The notation on the right represents an exponential base.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 4 appears in r = 4 along the diameter line. In the right image, the notation 4 appears in the formula y = 4ˣ. The left number represents a length. The right number represents an exponential base.

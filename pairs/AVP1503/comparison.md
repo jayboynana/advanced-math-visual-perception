@@ -1,18 +1,23 @@
-# AVP1503 — Single visual target
-
-VisioMath:1567_A / VisioMath:1115_A · same type · Mathematical roles of graphical elements
+# AVP1503 — Mathematical roles of graphical elements
 
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/1567_A.jpg`
 [Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/1115_A.jpg`
 
-## Shared or similar visual information
+## Visual feature
 
-An unfilled circular outline.
+A circular outline with an unfilled interior.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The hollow circle at the origin where the rising trace starts.
-- Right image: The hollow circle at the lower right end of the short descending segment.
+Left image: The hollow circle at the origin where the rising trace starts. Right image: The hollow circle at the lower right end of the short descending segment.
+
+## Binding
+
+Left image: The origin O at the start of the rising trace. Right image: The lower-right endpoint of the short descending portion of the graph.
+
+## Mathematical type
+
+Left image: point Right image: point
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images the feature marks an ordered pair excluded from the plotted trace. The hollow circle at the origin where the rising trace starts. The hollow circle at the lower right end of the short descending segment.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the hollow circle at the origin where the rising trace starts. The right image shows the hollow circle at the lower right end of the short descending segment. Each hollow marker excludes its bound ordered pair from the plotted graph. The positions of the two excluded points belong to their respective bindings.

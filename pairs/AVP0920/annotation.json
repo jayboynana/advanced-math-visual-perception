@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP0920",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP0920",
+  "authoring_id": "v10_AVP0920",
   "condition": "graphical_roles",
   "condition_name": "Mathematical roles of graphical elements",
   "subcondition": "shaded_region",
@@ -11,13 +11,17 @@
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "A shaded region.",
+    "visual_information": "A region shaded with a single fill color.",
     "left_evidence": "The single dark polygonal patch sharing the right side of the outer figure.",
     "right_evidence": "The light-blue ring between the circles marked R = 7 and r = 5.",
     "left_meaning": "The shading selects the planar area left after removing the white triangular cutout.",
     "right_meaning": "The shading designates the annular area inside the outer circle and outside the inner circle.",
     "same_meaning": true,
-    "reason": "In both images the feature selects a geometric area. The single dark polygonal patch sharing the right side of the outer figure. The light-blue ring between the circles marked R = 7 and r = 5."
+    "reason": "The left image shows the single dark polygonal patch sharing the right side of the outer figure. The right image shows the light-blue ring between the circles marked R = 7 and r = 5. Each fill selects the part of an outer region remaining after the unshaded pieces inside it are removed.",
+    "left_binding": "The polygonal part of the outer figure outside the unshaded triangular cutout.",
+    "right_binding": "The annulus between the circles of radii 7 and 5.",
+    "left_type": "region",
+    "right_type": "region"
   },
   "left": {
     "dataset": "VisioMath",
@@ -74,21 +78,23 @@
     "condition": "condition/graphical_roles/AVP0920"
   },
   "label": {
-    "mathematical_meanings": "Left image: The shading selects the planar area left after removing the white triangular cutout. Right image: The shading designates the annular area inside the outer circle and outside the inner circle.",
-    "same_mathematical_meanings": "yes",
-    "Rationales": "In both images the feature selects a geometric area. The single dark polygonal patch sharing the right side of the outer figure. The light-blue ring between the circles marked R = 7 and r = 5."
+    "Binding": "Left image: The polygonal part of the outer figure outside the unshaded triangular cutout. Right image: The annulus between the circles of radii 7 and 5.",
+    "Mathematical_type": "Left image: region Right image: region",
+    "Mathematical_meanings": "Left image: The shading selects the planar area left after removing the white triangular cutout. Right image: The shading designates the annular area inside the outer circle and outside the inner circle.",
+    "Same_mathematical_meanings": "yes",
+    "Rationales": "The left image shows the single dark polygonal patch sharing the right side of the outer figure. The right image shows the light-blue ring between the circles marked R = 7 and r = 5. Each fill selects the part of an outer region remaining after the unshaded pieces inside it are removed."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: A shaded region.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A region shaded with a single fill color.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The single dark polygonal patch sharing the right side of the outer figure. The light-blue ring between the circles marked R = 7 and r = 5.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The single dark polygonal patch sharing the right side of the outer figure. Right image: The light-blue ring between the circles marked R = 7 and r = 5.",
     "eligible_for_strict_scoring": true
   }
 }

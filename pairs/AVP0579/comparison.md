@@ -1,18 +1,23 @@
-# AVP0579 — Single visual target
-
-MV-MATH:59_1 / MV-MATH:103_1 · different type · Numeric representation and conversion
+# AVP0579 — Numeric representation and conversion
 
 ![Left image](left.jpg)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 8.
+The number 8.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 8 appears by the right slanted edge.
-- Right image: The notation 8 appears beneath the vertical dashed projection.
+Left image: The notation 8 appears by the right slanted edge. Right image: The notation 8 appears beneath the vertical dashed projection.
+
+## Binding
+
+Left image: The triangle's right sloping side. Right image: The upper endpoint of the plotted line segment.
+
+## Mathematical type
+
+Left image: length Right image: coordinate
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents a segment length. The notation on the right represents a horizontal coordinate.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 8 appears by the right slanted edge. In the right image, the notation 8 appears beneath the vertical dashed projection. The left number represents a length. The right number represents a horizontal coordinate.

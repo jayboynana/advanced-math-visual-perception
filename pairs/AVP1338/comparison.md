@@ -1,18 +1,23 @@
-# AVP1338 — Single visual target
-
-DynaMath:320 / MathVista:238 · different type · Numeric representation and conversion
+# AVP1338 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 5.
+The number 5.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 5 appears first entry of the orange point label (5, 2, 1).
-- Right image: The notation 5 appears below SQ.
+Left image: The notation 5 appears as the first entry of the orange point label (5, 2, 1). Right image: The notation 5 appears below SQ.
+
+## Binding
+
+Left image: The orange point in the three-dimensional coordinate plot. Right image: Segment SQ on the lower horizontal side of triangle PRQ.
+
+## Mathematical type
+
+Left image: coordinate Right image: length
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents a horizontal coordinate. The notation on the right represents a segment length.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 5 appears as the first entry of the orange point label (5, 2, 1). In the right image, the notation 5 appears below SQ. The left number represents a horizontal coordinate. The right number represents a length.

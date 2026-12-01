@@ -1,29 +1,32 @@
-# AVP1552 — Single visual target
-
-DynaMath:52 / MathVista:346 · same type · Mathematical roles of graphical elements
+# AVP1552 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A smooth U-shaped curve.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The smooth purple U-shaped trace with vertex at the origin.
-- Right image: The red U-shaped trace with its lowest point on the y-axis.
+Left image: The U-shaped trace with its lowest point at the origin. Right image: The U-shaped trace with its lowest point at (0, 1).
+
+## Binding
+
+Left image: The function traced by the purple curve with its minimum at the origin. Right image: The function traced by the red curve with its minimum on the vertical axis.
+
+## Mathematical type
+
+Left image: function Right image: function
 
 ## Mathematical meanings
 
-Left image: The curve plots a function with minimum at the origin. Right image: The curve plots a function with its minimum on the y-axis.
+Left image: The trace plots a function whose minimum is at the origin. Right image: The trace plots a function whose minimum is at (0, 1).
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-In both images the feature traces a function that reaches its lowest output at the bottom of the U. The smooth purple U-shaped trace with vertex at the origin. The red U-shaped trace with its lowest point on the y-axis.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the U-shaped trace with its lowest point at the origin. The right image shows the U-shaped trace with its lowest point at (0, 1). Their lowest points occupy different coordinates, so the curves encode different input-to-output assignments.

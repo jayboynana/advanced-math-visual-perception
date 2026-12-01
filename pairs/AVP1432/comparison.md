@@ -1,22 +1,27 @@
-# AVP1432 — Single visual target
-
-DynaMath:143 / MathVerse:484 · same type · Mathematical roles of graphical elements
+# AVP1432 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A filled circular point marker.
+A filled circular dot.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The filled red point at x = 1, above the hollow point on the curve.
-- Right image: The filled cyan point at (−5, 2), where the curve ends on the left.
+Left image: The filled red point at x = 1, above the hollow point on the curve. Right image: The filled cyan point at (−5, 2), where the curve ends on the left.
+
+## Binding
+
+Left image: The separately defined function point (1, 5). Right image: The left endpoint (−5, 2) of the blue graph.
+
+## Mathematical type
+
+Left image: point Right image: point
 
 ## Mathematical meanings
 
-Left image: The dot supplies the function value at the x-coordinate where the smooth trace has a hole. Right image: The dot includes the left endpoint (−5, 2) in the function graph.
+Left image: The filled point assigns the function value 5 at x = 1, where the curve has an open point at y = −4. Right image: The dot includes the left endpoint (−5, 2) in the function graph.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The feature specifies an isolated included ordered pair off the nearby curve in the left image and marks an endpoint included in the plotted branch in the right image. The filled red point at x = 1, above the hollow point on the curve. The filled cyan point at (−5, 2), where the curve ends on the left.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature provides an included value separate from the nearby trace at the same input, as shown by the filled red point at x = 1, above the hollow point on the curve. In the right image, it marks an endpoint included in the plotted branch, as shown by the filled cyan point at (−5, 2), where the curve ends on the left.

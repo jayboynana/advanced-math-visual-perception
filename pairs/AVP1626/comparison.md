@@ -1,22 +1,27 @@
-# AVP1626 — Single visual target
-
-VisioMath:457_A / VisioMath:1336_A · different type · Mathematical roles of graphical elements
+# AVP1626 — Mathematical roles of graphical elements
 
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/457_A.jpg`
 [Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/1336_A.jpg`
 
-## Shared or similar visual information
+## Visual feature
 
-A solid straight line rising from left to right.
+A solid straight line sloping upward from left to right.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The rising line crossing the axes at the marks −1 and 1.
-- Right image: The rising straight line inside the rectangle.
+Left image: The rising line crossing the axes at the marks −1 and 1. Right image: The rising straight line inside the rectangle.
+
+## Binding
+
+Left image: The coordinate relation with intercepts (−1, 0) and (0, 1). Right image: The lower-left and upper-right vertices of the rectangle.
+
+## Mathematical type
+
+Left image: function Right image: segment
 
 ## Mathematical meanings
 
-Left image: The line plots a positive-slope linear function with x-intercept −1 and y-intercept 1. Right image: The straight segment is the diagonal connecting the lower-left and upper-right corners.
+Left image: The straight graph represents a function with a positive slope and crosses the vertical axis at y = 1. Right image: The straight segment is the diagonal connecting the lower-left and upper-right corners.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The feature plots a linear relationship between coordinates in the left image and connects opposite vertices of a quadrilateral in the right image. The rising line crossing the axes at the marks −1 and 1. The rising straight line inside the rectangle.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature plots a positive-slope linear relationship, as shown by the rising line crossing the axes at the marks −1 and 1. In the right image, it connects opposite vertices as a quadrilateral diagonal, as shown by the rising straight line inside the rectangle.

@@ -1,22 +1,27 @@
-# AVP1778 — Single visual target
-
-MV-MATH:448_1 / DynaMath:178 · same type · Mathematical roles of symbols
+# AVP1778 — Mathematical roles of symbols
 
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The uppercase letter A.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: A at the middle black point on the horizontal ray.
-- Right image: A at the top of the left vertical side.
+Left image: A at the middle black point on the horizontal ray. Right image: A at the top of the left vertical side.
+
+## Binding
+
+Left image: The middle black point on the horizontal ray. Right image: The top of the left vertical side.
+
+## Mathematical type
+
+Left image: point Right image: point
 
 ## Mathematical meanings
 
-Left image: A names a specific point in the diagram (the middle black point on the horizontal ray). Right image: A names a specific point in the diagram (the top of the left vertical side).
+Left image: A identifies the middle black point on the horizontal ray. Right image: A identifies the top of the left vertical side.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images, A names a specific point in the diagram. The relevant locations are the middle black point on the horizontal ray on the left and the top of the left vertical side on the right.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, A identifies the middle black point on the horizontal ray. On the right, A identifies the top of the left vertical side. Both uses have the role of point name.

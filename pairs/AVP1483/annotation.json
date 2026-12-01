@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP1483",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP1483",
+  "authoring_id": "v10_AVP1483",
   "condition": "graphical_roles",
   "condition_name": "Mathematical roles of graphical elements",
   "subcondition": "ascending_straight_line",
@@ -11,13 +11,17 @@
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "A solid straight line rising from left to right.",
+    "visual_information": "A solid straight line sloping upward from left to right.",
     "left_evidence": "The black straight line rising from the lower left to the upper right across the axes.",
     "right_evidence": "The rising straight segment from A to C inside ABCD.",
-    "left_meaning": "The line plots a linear relation between the two coordinates.",
+    "left_meaning": "The straight graph represents a function with a positive slope and a positive vertical intercept.",
     "right_meaning": "The segment is a diagonal connecting opposite vertices of the quadrilateral.",
     "same_meaning": false,
-    "reason": "The feature plots a linear relationship between coordinates in the left image and connects opposite vertices of a quadrilateral in the right image. The black straight line rising from the lower left to the upper right across the axes. The rising straight segment from A to C inside ABCD."
+    "reason": "In the left image, the feature plots a positive-slope linear relationship, as shown by the black straight line rising from the lower left to the upper right across the axes. In the right image, it connects opposite vertices as a quadrilateral diagonal, as shown by the rising straight segment from A to C inside ABCD.",
+    "left_binding": "The input-output relation traced by the oblique line across both axes.",
+    "right_binding": "Opposite vertices A and C of quadrilateral ABCD.",
+    "left_type": "function",
+    "right_type": "segment"
   },
   "left": {
     "dataset": "VisioMath",
@@ -85,21 +89,23 @@
     "condition": "condition/graphical_roles/AVP1483"
   },
   "label": {
-    "mathematical_meanings": "Left image: The line plots a linear relation between the two coordinates. Right image: The segment is a diagonal connecting opposite vertices of the quadrilateral.",
-    "same_mathematical_meanings": "no",
-    "Rationales": "The feature plots a linear relationship between coordinates in the left image and connects opposite vertices of a quadrilateral in the right image. The black straight line rising from the lower left to the upper right across the axes. The rising straight segment from A to C inside ABCD."
+    "Binding": "Left image: The input-output relation traced by the oblique line across both axes. Right image: Opposite vertices A and C of quadrilateral ABCD.",
+    "Mathematical_type": "Left image: function Right image: segment",
+    "Mathematical_meanings": "Left image: The straight graph represents a function with a positive slope and a positive vertical intercept. Right image: The segment is a diagonal connecting opposite vertices of the quadrilateral.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "In the left image, the feature plots a positive-slope linear relationship, as shown by the black straight line rising from the lower left to the upper right across the axes. In the right image, it connects opposite vertices as a quadrilateral diagonal, as shown by the rising straight segment from A to C inside ABCD."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: A solid straight line rising from left to right.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A solid straight line sloping upward from left to right.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The black straight line rising from the lower left to the upper right across the axes. The rising straight segment from A to C inside ABCD.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The black straight line rising from the lower left to the upper right across the axes. Right image: The rising straight segment from A to C inside ABCD.",
     "eligible_for_strict_scoring": true
   }
 }

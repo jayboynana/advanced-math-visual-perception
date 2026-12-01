@@ -1,18 +1,23 @@
-# AVP1519 — Single visual target
-
-VisioMath:349_A / VisioMath:616_A · same type · Mathematical roles of graphical elements
+# AVP1519 — Mathematical roles of graphical elements
 
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/349_A.jpg`
 [Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/616_A.jpg`
 
-## Shared or similar visual information
+## Visual feature
 
-A dashed curve.
+A dashed or dotted curve.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The dashed arc at the rear of the lower cylinder rim.
-- Right image: The dashed rear part of the lower ellipse of the upright cylinder.
+Left image: The dashed arc at the rear of the lower cylinder rim. Right image: The dashed rear part of the lower ellipse of the upright cylinder.
+
+## Binding
+
+Left image: The rear portion of the cylinder’s lower circular rim. Right image: The rear portion of the cylinder’s lower circular rim.
+
+## Mathematical type
+
+Left image: boundary Right image: boundary
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images the feature shows the occluded part of the circular rim of a solid. The dashed arc at the rear of the lower cylinder rim. The dashed rear part of the lower ellipse of the upright cylinder.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the dashed arc at the rear of the lower cylinder rim, and the right image shows the dashed rear part of the lower ellipse of the upright cylinder. In each context, the specified feature shows the occluded part of a circular rim.

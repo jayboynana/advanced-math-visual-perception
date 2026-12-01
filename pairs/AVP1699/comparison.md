@@ -1,22 +1,27 @@
-# AVP1699 — Single visual target
-
-MathVerse:453 / MathVista:34 · different type · Mathematical roles of symbols
+# AVP1699 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The lowercase letter x.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: x at the right end of the horizontal axis passing through a circle.
-- Right image: x at the right end of the horizontal axis on the red stair-step plot.
+Left image: x at the right end of the horizontal axis passing through a circle. Right image: x at the right end of the horizontal axis on the red stair-step plot.
+
+## Binding
+
+Left image: The horizontal coordinate axis. Right image: The horizontal coordinate axis.
+
+## Mathematical type
+
+Left image: coordinate axis Right image: coordinate axis
 
 ## Mathematical meanings
 
-Left image: x names the horizontal coordinate axis (the right end of the horizontal axis passing through a circle). Right image: x names the horizontal coordinate axis (the right end of the horizontal axis on the red stair-step plot).
+Left image: x names the horizontal coordinate axis. Right image: x names the horizontal coordinate axis.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images, x names the horizontal coordinate axis. The relevant locations are the right end of the horizontal axis passing through a circle on the left and the right end of the horizontal axis on the red stair-step plot on the right.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, x names the horizontal coordinate axis. On the right, x names the horizontal coordinate axis. Both uses have the role of horizontal coordinate axis name.

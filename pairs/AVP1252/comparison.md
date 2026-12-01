@@ -1,18 +1,23 @@
-# AVP1252 — Single visual target
-
-MathVista:991 / DynaMath:119 · same type · Numeric representation and conversion
+# AVP1252 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The exponent 3 in the expressions x³ and x^3.
+The numeral 3 in the expressions x³ and x^3.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation x³ appears in the formula h: y = x³ in the color legend.
-- Right image: The notation x^3 appears in the title formula for f1.
+Left image: The notation x³ appears in the formula h: y = x³ in the color legend. Right image: The notation x^3 appears in the title formula for f1.
+
+## Binding
+
+Left image: The base x in the formula for trace h. Right image: The base x in the term −2x³ of the first plotted function.
+
+## Mathematical type
+
+Left image: exponent Right image: exponent
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-The exponent 3 applies cubing to the base shown in each formula.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation x³ appears in the formula h: y = x³ in the color legend. In the right image, the notation x^3 appears in the title formula for f1. The raised numeral applies the same operation, cubing, to the displayed base in each formula.

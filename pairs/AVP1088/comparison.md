@@ -1,18 +1,23 @@
-# AVP1088 — Single visual target
-
-MathVista:33 / We-Math:366 · same type · Geometric markers
+# AVP1088 — Geometric markers
 
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A dashed curve.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The dashed rear arc of the cone base in the right-hand drawing.
-- Right image: The dashed back curve bordering the shaded bottom oval.
+Left image: The dashed rear arc of the cone base in the right-hand drawing. Right image: The dashed back curve bordering the shaded bottom oval.
+
+## Binding
+
+Left image: The circular base rim of the cone in the right-hand drawing. Right image: The rim of the shaded lower circular base of the cylinder.
+
+## Mathematical type
+
+Left image: boundary Right image: boundary
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Both images use the mark in the same way: the dashes trace an occluded portion of a circular rim in a solid diagram.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the dashed rear arc of the cone base in the right-hand drawing, and the right image shows the dashed back curve bordering the shaded bottom oval. In both images, the dashed arc depicts the far portion of a circular contour in a three-dimensional view.

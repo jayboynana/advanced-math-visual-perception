@@ -1,18 +1,23 @@
-# AVP1093 — Single visual target
-
-MathVerse:571 / We-Math:1261 · different type · Geometric markers
+# AVP1093 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A dashed curve.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The dashed magenta downward-opening curve g.
-- Right image: The dashed curved arc near the cone base.
+Left image: The dashed magenta downward-opening curve g. Right image: The dashed curved arc near the cone base.
+
+## Binding
+
+Left image: The magenta parabola labeled g. Right image: The circular base rim of the cone.
+
+## Mathematical type
+
+Left image: function Right image: boundary
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the dashed curve itself plots a function. In the right image, the dashes trace an occluded portion of a circular rim in a solid diagram.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the dashed magenta downward-opening curve g, where the dashed curve plots the function’s output against its input. The right image shows the dashed curved arc near the cone base, where the dashed arc depicts the far portion of a circular contour in a three-dimensional view.

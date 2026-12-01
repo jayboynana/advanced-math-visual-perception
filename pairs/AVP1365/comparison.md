@@ -1,18 +1,23 @@
-# AVP1365 — Single visual target
-
-DynaMath:108 / MV-MATH:1203_2 · different type · Numeric representation and conversion
+# AVP1365 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notations 2 (left) and 2 m (right).
+The notations 2 (left) and 2 m (right).
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 2 appears the third data row of the x column.
-- Right image: The notation 2 m appears below the horizontal dimension arrow.
+Left image: The notation 2 appears in the third data row of the x column. Right image: The notation 2 m appears below the horizontal dimension arrow.
+
+## Binding
+
+Left image: The input column of the table in the same row as f(x) = 83. Right image: The bottom span between the two vertical sides of the arched outline.
+
+## Mathematical type
+
+Left image: function input Right image: length
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents a tabulated input value. The notation on the right represents a segment length.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 2 appears in the third data row of the x column. In the right image, the notation 2 m appears below the horizontal dimension arrow. The left number represents a tabulated input. The right number represents a length.

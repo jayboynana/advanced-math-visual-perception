@@ -1,18 +1,23 @@
-# AVP1511 — Single visual target
-
-MathVista:120 / MathVerse:524 · different type · Mathematical roles of graphical elements
+# AVP1511 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The horizontal coordinate axis.
+The horizontal axis.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The x-axis at height zero across the black S-shaped graph.
-- Right image: The horizontal coordinate line through the origin above the point A.
+Left image: The x-axis at height zero across the black S-shaped graph. Right image: The horizontal coordinate line through the origin above the point A.
+
+## Binding
+
+Left image: The coordinate plane carrying the black S-shaped graph. Right image: The coordinate plane carrying the unit circle and point A.
+
+## Mathematical type
+
+Left image: coordinate axis Right image: coordinate axis
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images the feature measures the horizontal Cartesian coordinate. The x-axis at height zero across the black S-shaped graph. The horizontal coordinate line through the origin above the point A.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the x-axis at height zero across the black S-shaped graph. The right image shows the horizontal coordinate line through the origin above the point A. Both axes give the first Cartesian coordinate of points in their respective plots.

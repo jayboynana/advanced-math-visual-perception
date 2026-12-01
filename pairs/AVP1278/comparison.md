@@ -1,18 +1,23 @@
-# AVP1278 — Single visual target
-
-MV-MATH:624_1 / MathVerse:393 · different type · Numeric representation and conversion
+# AVP1278 — Numeric representation and conversion
 
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notations 6 (left) and 6 cm (right).
+The notations 6 (left) and 6 cm (right).
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 6 appears below the right intercept.
-- Right image: The notation 6 cm appears near the radial arrow.
+Left image: The notation 6 appears below the right intercept. Right image: The notation 6 cm appears near the radial arrow.
+
+## Binding
+
+Left image: The positive time at which the plotted height returns to zero. Right image: The arrowed radius from the circle's center to its circumference.
+
+## Mathematical type
+
+Left image: time Right image: length
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents a time coordinate. The notation on the right represents a radius length in centimeters.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 6 appears below the right intercept. In the right image, the notation 6 cm appears near the radial arrow. The left number represents a time. The right number represents a length.

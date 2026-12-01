@@ -1,22 +1,27 @@
-# AVP1852 — Single visual target
-
-MV-MATH:973_1 / DynaMath:345 · different type · Mathematical roles of symbols
+# AVP1852 — Mathematical roles of symbols
 
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The lowercase letter a.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: a at the label along the left side of the triangle.
-- Right image: a at the factor before sin in the formula above the graph.
+Left image: a at the label along the left side of the triangle. Right image: a at the factor before sin in the formula above the graph.
+
+## Binding
+
+Left image: The triangle’s left sloping side. Right image: The sine function shown above the plot.
+
+## Mathematical type
+
+Left image: length Right image: parameter
 
 ## Mathematical meanings
 
-Left image: a gives an unknown length (the label along the left side of the triangle). Right image: a scales the trigonometric output and gives the amplitude through its absolute value (the factor before sin in the formula above the graph).
+Left image: a denotes the unknown length of the triangle’s left sloping side. Right image: a sets the vertical scale of the sine function shown above the plot, with amplitude |a|.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-On the left, a represents an unknown length (the label along the left side of the triangle). On the right, a scales the trigonometric output and gives the amplitude through its absolute value (the factor before sin in the formula above the graph).
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, a denotes the unknown length of the triangle’s left sloping side. On the right, a sets the vertical scale of the sine function shown above the plot, with amplitude |a|.

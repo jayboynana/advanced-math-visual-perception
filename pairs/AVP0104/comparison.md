@@ -1,18 +1,23 @@
-# AVP0104 — Single visual target
-
-MathVista:698 / MathVista:815 · same type · Numeric representation and conversion
+# AVP0104 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 60°.
+The number 60°.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 60° appears at the upper-right vertex of the printed triangle.
-- Right image: The notation 60° appears between radii CM and CN.
+Left image: The notation 60° appears at the upper-right vertex of the printed triangle. Right image: The notation 60° appears between radii CM and CN.
+
+## Binding
+
+Left image: The upper-right angle between the vertical leg labeled x and the hypotenuse. Right image: The central angle at C between radii CM and CN.
+
+## Mathematical type
+
+Left image: angle Right image: angle
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Each notation is placed next to the marked angle and specifies the same angle measure of 60°.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 60° appears at the upper-right vertex of the printed triangle. In the right image, the notation 60° appears between radii CM and CN. Each number gives an angle measure of 60°.

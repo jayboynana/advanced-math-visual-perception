@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: A names a specific point in the diagram (the top of the left vertical side). Right image: A names the matrix printed after the equals sign (the label before the leftmost of three matrices).",
-  "same_mathematical_meanings": "no",
-  "Rationales": "On the left, A names a specific point in the diagram (the top of the left vertical side). On the right, A names the matrix printed after the equals sign (the label before the leftmost of three matrices)."
+  "Binding": "Left image: The top of the left vertical side. Right image: The leftmost of three matrices.",
+  "Mathematical_type": "Left image: point Right image: matrix",
+  "Mathematical_meanings": "Left image: A identifies the top of the left vertical side. Right image: A names the leftmost of three matrices.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "On the left, A identifies the top of the left vertical side. On the right, A names the leftmost of three matrices."
 }

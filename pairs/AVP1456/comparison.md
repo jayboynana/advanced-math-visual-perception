@@ -1,18 +1,23 @@
-# AVP1456 — Single visual target
-
-VisioMath:1275_A / MathVerse:512 · different type · Mathematical roles of graphical elements
+# AVP1456 — Mathematical roles of graphical elements
 
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/1275_A.jpg`
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A shaded region.
+A region shaded with a single fill color.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The black triangle sharing the left vertical side of rectangle ABCD.
-- Right image: The gray half-plane to the right of the falling dashed boundary.
+Left image: The black triangle sharing the left vertical side of rectangle ABCD. Right image: The gray half-plane to the right of the falling dashed boundary.
+
+## Binding
+
+Left image: The triangle attached to side AB of rectangle ABCD. Right image: The half-plane on the shaded side of the descending dashed boundary line.
+
+## Mathematical type
+
+Left image: region Right image: region
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The feature selects a geometric area in the left image and selects the solution half-plane of a linear inequality in the right image. The black triangle sharing the left vertical side of rectangle ABCD. The gray half-plane to the right of the falling dashed boundary.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature identifies a bounded geometric region for an area calculation, as shown by the black triangle sharing the left vertical side of rectangle ABCD. In the right image, it identifies the solution half-plane of a linear inequality, as shown by the gray half-plane to the right of the falling dashed boundary.

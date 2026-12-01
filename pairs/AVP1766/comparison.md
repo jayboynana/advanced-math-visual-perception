@@ -1,22 +1,27 @@
-# AVP1766 — Single visual target
-
-MathVerse:558 / MathVista:409 · different type · Mathematical roles of symbols
+# AVP1766 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The lowercase letter x.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: x at the right tip of the horizontal axis under graph h.
-- Right image: x at the right tip of the horizontal axis through the blue circle.
+Left image: x at the right tip of the horizontal axis under graph h. Right image: x at the right tip of the horizontal axis through the blue circle.
+
+## Binding
+
+Left image: The horizontal coordinate axis. Right image: The horizontal coordinate axis.
+
+## Mathematical type
+
+Left image: coordinate axis Right image: coordinate axis
 
 ## Mathematical meanings
 
-Left image: x names the horizontal coordinate axis (the right tip of the horizontal axis under graph h). Right image: x names the horizontal coordinate axis (the right tip of the horizontal axis through the blue circle).
+Left image: x names the horizontal coordinate axis. Right image: x names the horizontal coordinate axis.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images, x names the horizontal coordinate axis. The relevant locations are the right tip of the horizontal axis under graph h on the left and the right tip of the horizontal axis through the blue circle on the right.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, x names the horizontal coordinate axis. On the right, x names the horizontal coordinate axis. Both uses have the role of horizontal coordinate axis name.

@@ -1,18 +1,23 @@
-# AVP1066 — Single visual target
-
-We-Math:240 / We-Math:1385 · same type · Geometric markers
+# AVP1066 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A circular arc.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The arc just below the top vertex of the pentagon.
-- Right image: The curved boundary above the dashed segment labeled 10 m.
+Left image: The arc just below the top vertex of the pentagon. Right image: The curved boundary above the dashed segment labeled 10 m.
+
+## Binding
+
+Left image: Interior angle 2 at the top vertex of the pentagon. Right image: Semicircular region 1 above diameter AB.
+
+## Mathematical type
+
+Left image: angle Right image: boundary
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the arc is drawn inside a vertex angle to show which angle is selected. In the right image, the arc forms a part of the boundary of a geometric figure.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the arc just below the top vertex of the pentagon, where the arc marks the vertex angle between its two enclosing rays or sides. The right image shows the curved boundary above the dashed segment labeled 10 m, where the curve runs between the ends of the diameter and traces the semicircle’s outer boundary.

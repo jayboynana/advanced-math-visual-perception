@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The label gives the marked angle's measure in radians at the origin. Right image: The label gives the marked point's x-coordinate on the function graph.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The expressions π/4 and (1/4)π have equal numerical values. The left expression represents an angle measure in radians. The right expression is the x-coordinate of the marked point."
+  "Binding": "Left image: The angle at the origin between the positive x-axis and ray OA. Right image: The upper orange peak on the oscillating curve.",
+  "Mathematical_type": "Left image: angle Right image: coordinate",
+  "Mathematical_meanings": "Left image: π/4 radians measures the angle from the positive x-axis to ray OA. Right image: π/4 is the x-coordinate of the upper orange peak.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left notation is next to an angle arc, while the right notation is the first component of a plotted coordinate pair. The fractional layouts represent the same number, but the arc denotes angular magnitude and the coordinate pair gives a horizontal position."
 }

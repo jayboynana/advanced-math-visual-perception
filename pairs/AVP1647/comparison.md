@@ -1,18 +1,23 @@
-# AVP1647 — Single visual target
-
-MathVista:767 / VisioMath:1187_A · different type · Mathematical roles of graphical elements
+# AVP1647 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 [Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/1187_A.jpg`
 
-## Shared or similar visual information
+## Visual feature
 
-The horizontal coordinate axis.
+The horizontal axis.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The x-axis through the circle’s center and across the tangent drawing.
-- Right image: The x-axis labeled with −π and π.
+Left image: The horizontal axis through the center of the circle labeled x² + y² = 25. Right image: The x-axis labeled with −π and π.
+
+## Binding
+
+Left image: The coordinate plane carrying the circle x² + y² = 25 and its tangent. Right image: The coordinate plane carrying the curve shown between −π and π.
+
+## Mathematical type
+
+Left image: coordinate axis Right image: coordinate axis
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images the feature measures the horizontal Cartesian coordinate. The x-axis through the circle’s center and across the tangent drawing. The x-axis labeled with −π and π.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the horizontal axis through the center of the circle labeled x² + y² = 25. The right image shows the x-axis labeled with −π and π. Both axes give the first Cartesian coordinate of points in their respective plots.

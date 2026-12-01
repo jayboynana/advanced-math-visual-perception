@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The line represents the perpendicular altitude to the triangle base. Right image: The line represents the perpendicular height of triangle GAB.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "Both images use the mark in the same way: a vertical auxiliary segment marks a perpendicular height relative to a geometric base."
+  "Binding": "Left image: The apex of the triangle and its projection on the lower side labeled 8 dm. Right image: Vertex G and foot H on segment AB.",
+  "Mathematical_type": "Left image: length Right image: length",
+  "Mathematical_meanings": "Left image: The line represents the perpendicular altitude to the triangle base. Right image: The line represents the perpendicular height of triangle GAB.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the dashed line through the height label 5 dm, and the right image shows the vertical dashed segment GH labeled 8 cm. In both images, the vertical dashes trace a perpendicular separation from a point or side to the horizontal reference."
 }

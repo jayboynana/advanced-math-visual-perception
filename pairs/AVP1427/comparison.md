@@ -1,29 +1,32 @@
-# AVP1427 — Single visual target
-
-MathVerse:500 / DynaMath:61 · same type · Mathematical roles of graphical elements
+# AVP1427 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A smooth U-shaped curve.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The U-shaped blue trace with its low point at x = 2.
-- Right image: The narrow blue U-shaped graph with its vertex just left of the y-axis.
+Left image: The U-shaped trace with its lowest point near (2, −2). Right image: The U-shaped trace with its lowest point just left of the vertical axis at about y = 1.
+
+## Binding
+
+Left image: The function traced by the blue curve with its minimum near (2, −2). Right image: The function traced by the blue U-shaped curve with its vertex left of the vertical axis.
+
+## Mathematical type
+
+Left image: function Right image: function
 
 ## Mathematical meanings
 
-Left image: The curve plots a function with a minimum near (2, −2). Right image: The curve plots a function whose output is lowest at the bottom of the U.
+Left image: The trace plots a function whose minimum is near (2, −2). Right image: The trace plots a function whose minimum is just left of the vertical axis at about y = 1.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-In both images the feature traces a function that reaches its lowest output at the bottom of the U. The U-shaped blue trace with its low point at x = 2. The narrow blue U-shaped graph with its vertex just left of the y-axis.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the U-shaped trace with its lowest point near (2, −2). The right image shows the U-shaped trace with its lowest point just left of the vertical axis at about y = 1. Their lowest points occupy different coordinates, so the curves encode different input-to-output assignments.

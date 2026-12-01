@@ -1,29 +1,32 @@
-# AVP1063 — Single visual target
-
-We-Math:123 / We-Math:1377 · same type · Geometric markers
+# AVP1063 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A horizontal double-headed arrow separate from the coordinate axes.
+A horizontal double-headed arrow.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The horizontal double-headed arrow at the bottom.
-- Right image: The horizontal arrow labeled 3 cm above the four-vertex figure.
+Left image: The horizontal double-headed arrow at the bottom. Right image: The horizontal arrow labeled 3 cm above the four-vertex figure.
+
+## Binding
+
+Left image: Segment AB joining the outer extremities of the two circles. Right image: Horizontal diagonal BD.
+
+## Mathematical type
+
+Left image: length Right image: length
 
 ## Mathematical meanings
 
-Left image: The arrow gives the full distance AB of 12 cm. Right image: The arrow gives the distance between B and D.
+Left image: The double-headed arrow marks the combined horizontal extent of the two circles. Right image: The double-headed arrow marks the length of diagonal BD.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-Both images use the mark in the same way: the endpoints of the arrow delimit a spatial length on the construction.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the horizontal double-headed arrow at the bottom. The double-headed arrow marks the combined horizontal extent of the two circles. The right image shows the horizontal arrow labeled 3 cm above the four-vertex figure. The double-headed arrow marks the length of diagonal BD. The endpoints of the two arrows select different mathematical dimensions.

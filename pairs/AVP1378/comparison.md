@@ -1,18 +1,23 @@
-# AVP1378 — Single visual target
-
-MathVista:671 / MathVerse:600 · same type · Numeric representation and conversion
+# AVP1378 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The exponent 2 in the expressions (x − 3)² and x².
+The raised numeral 2 in the expressions (x − 3)² and x².
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation (x − 3)² appears within the radical in the formula above the semicircle.
-- Right image: The notation x² appears in the formula y = 36 − x².
+Left image: The notation (x − 3)² appears within the radical in the formula above the semicircle. Right image: The notation x² appears in the formula y = 36 − x².
+
+## Binding
+
+Left image: The base x − 3 in the power under the square root. Right image: The base x in the term x² subtracted from 36.
+
+## Mathematical type
+
+Left image: exponent Right image: exponent
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-The exponent 2 applies squaring to the base shown in each formula.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation (x − 3)² appears within the radical in the formula above the semicircle. In the right image, the notation x² appears in the formula y = 36 − x². The raised numeral applies the same operation, squaring, to the displayed base in each formula.

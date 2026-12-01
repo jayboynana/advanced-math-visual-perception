@@ -1,18 +1,23 @@
-# AVP1403 — Single visual target
-
-MathVerse:516 / MathVista:375 · different type · Numeric representation and conversion
+# AVP1403 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 4.
+The number 4.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 4 appears in the formula y = 4ˣ.
-- Right image: The notation 4 appears in 4x + 1 on the left side of the triangle.
+Left image: The notation 4 appears in the formula y = 4ˣ. Right image: The notation 4 appears in 4x + 1 on the left side of the triangle.
+
+## Binding
+
+Left image: The exponential term 4ˣ in the function rule. Right image: The x term in the expression 4x + 1 for side AC.
+
+## Mathematical type
+
+Left image: exponential base Right image: coefficient
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents an exponential base. The notation on the right represents a variable coefficient.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 4 appears in the formula y = 4ˣ. In the right image, the notation 4 appears in 4x + 1 on the left side of the triangle. The left number represents an exponential base. The right number represents a multiplicative coefficient.

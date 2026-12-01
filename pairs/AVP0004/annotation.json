@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP0004",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP0004",
+  "authoring_id": "v10_AVP0004",
   "condition": "numeric_representation",
   "condition_name": "Numeric representation and conversion",
   "subcondition": "radical_length_vs_scaled_radical_length",
@@ -11,13 +11,17 @@
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "The radical length labels √3 and 4√3.",
+    "visual_information": "The radical expressions √3 (left) and 4√3 (right).",
     "left_evidence": "√3 beside vertical leg AB.",
     "right_evidence": "4√3 beside the vertical leg.",
     "left_meaning": "√3 is the length of leg AB.",
     "right_meaning": "4√3 is the length of the vertical leg.",
     "same_meaning": false,
-    "reason": "Both labels give a right-triangle leg length, and the right value is four times the left value."
+    "reason": "The left label √3 and the right label 4√3 each measure the vertical leg of a right triangle. The right length is four times the left length.",
+    "left_binding": "Segment AB, the vertical leg of triangle ABC.",
+    "right_binding": "The vertical leg of the right triangle.",
+    "left_type": "length",
+    "right_type": "length"
   },
   "left": {
     "dataset": "MathVerse",
@@ -70,21 +74,23 @@
     "condition": "condition/numeric_representation/AVP0004"
   },
   "label": {
-    "mathematical_meanings": "Left image: √3 is the length of leg AB. Right image: 4√3 is the length of the vertical leg.",
-    "same_mathematical_meanings": "no",
-    "Rationales": "Both labels give a right-triangle leg length, and the right value is four times the left value."
+    "Binding": "Left image: Segment AB, the vertical leg of triangle ABC. Right image: The vertical leg of the right triangle.",
+    "Mathematical_type": "Left image: length Right image: length",
+    "Mathematical_meanings": "Left image: √3 is the length of leg AB. Right image: 4√3 is the length of the vertical leg.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "The left label √3 and the right label 4√3 each measure the vertical leg of a right triangle. The right length is four times the left length."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: The radical length labels √3 and 4√3.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The radical expressions √3 (left) and 4√3 (right).",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "√3 beside vertical leg AB. 4√3 beside the vertical leg.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: √3 beside vertical leg AB. Right image: 4√3 beside the vertical leg.",
     "eligible_for_strict_scoring": true
   }
 }

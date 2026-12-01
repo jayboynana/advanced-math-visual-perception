@@ -1,29 +1,32 @@
-# AVP1426 — Single visual target
-
-DynaMath:47 / MathVista:82 · same type · Mathematical roles of graphical elements
+# AVP1426 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-An unfilled circular outline.
+A circular outline with an unfilled interior.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The blue circle crossing the axes at unit distance from the origin.
-- Right image: The single outer circle passing through all four corners of the tilted square.
+Left image: The blue circle crossing the axes at unit distance from the origin. Right image: The single outer circle passing through all four corners of the tilted square.
+
+## Binding
+
+Left image: The circle centered at the origin with radius 1. Right image: The circle through the four vertices of the inscribed square.
+
+## Mathematical type
+
+Left image: circle Right image: circle
 
 ## Mathematical meanings
 
-Left image: The outline is the unit circle in the coordinate plane. Right image: The outline is the circumcircle of the inscribed square.
+Left image: The outline represents a unit-circle locus defined by distance one from the coordinate origin. Right image: The outline represents the circumcircle of an inscribed square.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-In both images the feature traces the circumference of a geometric circle. The blue circle crossing the axes at unit distance from the origin. The single outer circle passing through all four corners of the tilted square.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the blue circle crossing the axes at unit distance from the origin. The right image shows the single outer circle passing through all four corners of the tilted square. The left outline represents a unit-circle locus defined by distance one from the coordinate origin, and the right outline represents the circumcircle of an inscribed square.

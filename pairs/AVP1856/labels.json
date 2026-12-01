@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: x names the horizontal coordinate axis (the right end of the horizontal axis on the red stair-step plot). Right image: x names the horizontal coordinate axis (the right arrow on the axis passing through A and B).",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "In both images, x names the horizontal coordinate axis. The relevant locations are the right end of the horizontal axis on the red stair-step plot on the left and the right arrow on the axis passing through A and B on the right."
+  "Binding": "Left image: The horizontal coordinate axis. Right image: The horizontal coordinate axis.",
+  "Mathematical_type": "Left image: coordinate axis Right image: coordinate axis",
+  "Mathematical_meanings": "Left image: x names the horizontal coordinate axis. Right image: x names the horizontal coordinate axis.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "On the left, x names the horizontal coordinate axis. On the right, x names the horizontal coordinate axis. Both uses have the role of horizontal coordinate axis name."
 }

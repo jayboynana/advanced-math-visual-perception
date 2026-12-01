@@ -1,18 +1,23 @@
-# AVP1299 — Single visual target
-
-MathVerse:9 / MathVista:329 · different type · Numeric representation and conversion
+# AVP1299 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notations 6.0 (left) and 6 (right).
+The notations 6.0 (left) and 6 (right).
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 6.0 appears under the brace spanning AB.
-- Right image: The notation 6 appears below the horizontal axis between labels 4 and 8.
+Left image: The notation 6.0 appears under the brace spanning AB. Right image: The notation 6 appears below the horizontal axis between labels 4 and 8.
+
+## Binding
+
+Left image: Segment AB, the hypotenuse of triangle ABC. Right image: The tick between 4 and 8 on the horizontal axis of the logarithm graph.
+
+## Mathematical type
+
+Left image: length Right image: coordinate
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents a hypotenuse length. The notation on the right represents a horizontal coordinate.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 6.0 appears under the brace spanning AB. In the right image, the notation 6 appears below the horizontal axis between labels 4 and 8. The left number represents a length. The right number represents a horizontal coordinate.

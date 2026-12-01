@@ -1,22 +1,27 @@
-# AVP1028 — Single visual target
-
-DynaMath:8 / MathVerse:599 · different type · Geometric markers
+# AVP1028 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A dashed curve.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The dashed arc between the sides near the bottom of the cone.
-- Right image: The dashed red S-shaped curve to the right of the solid blue curve.
+Left image: The dashed arc between the sides near the bottom of the cone. Right image: The dashed red S-shaped curve to the right of the solid blue curve.
+
+## Binding
+
+Left image: The base rim of cone AOB. Right image: The red cubic graph labeled y₁ = x³.
+
+## Mathematical type
+
+Left image: boundary Right image: function
 
 ## Mathematical meanings
 
-Left image: The arc depicts the hidden rear part of the cone base rim. Right image: The curve is the second plotted function trace.
+Left image: The arc depicts the hidden rear part of the cone base rim. Right image: The dashed red curve plots the cubic function y₁ = x³.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the dashes trace an occluded portion of a circular rim in a solid diagram. In the right image, the dashed curve itself plots a function.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the dashed arc between the sides near the bottom of the cone, where the dashed arc depicts the far portion of a circular contour in a three-dimensional view. The right image shows the dashed red S-shaped curve to the right of the solid blue curve, where the dashed curve plots the function’s output against its input.

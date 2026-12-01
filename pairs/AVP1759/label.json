@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: x gives an unknown length (the label below the right triangle’s base). Right image: x gives an unknown length (the label beside the lower leg of the right triangle).",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "In both images, x represents an unknown length. The relevant locations are the label below the right triangle’s base on the left and the label beside the lower leg of the right triangle on the right."
+  "Binding": "Left image: The horizontal leg of the right triangle. Right image: The lower leg of the right triangle.",
+  "Mathematical_type": "Left image: length Right image: length",
+  "Mathematical_meanings": "Left image: x denotes the unknown length of the horizontal leg of the right triangle. Right image: x denotes the unknown length of the lower leg of the right triangle.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "On the left, x denotes the unknown length of the horizontal leg of the right triangle. On the right, x denotes the unknown length of the lower leg of the right triangle. Both uses have the role of right-triangle leg length."
 }

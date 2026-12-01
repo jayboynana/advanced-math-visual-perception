@@ -1,23 +1,27 @@
 {
   "pair_id": "AVP1215",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP1215",
+  "authoring_id": "v10_AVP1215",
   "condition": "geometric_markers",
   "condition_name": "Geometric markers",
   "subcondition": "horizontal_span_arrow_spatial_dimension",
   "type_class": "same type",
-  "semantic_relation": "same_meaning",
+  "semantic_relation": "different_meaning",
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "A horizontal double-headed arrow separate from the coordinate axes.",
+    "visual_information": "A horizontal double-headed arrow.",
     "left_evidence": "The horizontal arrow labeled 3 cm above the four-vertex figure.",
     "right_evidence": "The double-headed horizontal arrow labeled y above the geometry.",
-    "left_meaning": "The arrow gives the distance between B and D.",
-    "right_meaning": "The arrow gives the full horizontal span y of the construction.",
-    "same_meaning": true,
-    "reason": "Both images use the mark in the same way: the endpoints of the arrow delimit a spatial length on the construction."
+    "left_meaning": "The double-headed arrow marks the length of diagonal BD.",
+    "right_meaning": "The double-headed arrow marks the full horizontal extent of the construction.",
+    "same_meaning": false,
+    "reason": "The left image shows the horizontal arrow labeled 3 cm above the four-vertex figure. The double-headed arrow marks the length of diagonal BD. The right image shows the double-headed horizontal arrow labeled y above the geometry. The double-headed arrow marks the full horizontal extent of the construction. The endpoints of the two arrows select different mathematical dimensions.",
+    "left_binding": "Horizontal diagonal BD.",
+    "right_binding": "The full horizontal span y from the left upright edge to the far right of the construction.",
+    "left_type": "length",
+    "right_type": "length"
   },
   "left": {
     "dataset": "We-Math",
@@ -68,21 +72,23 @@
     "condition": "condition/geometric_markers/AVP1215"
   },
   "label": {
-    "mathematical_meanings": "Left image: The arrow gives the distance between B and D. Right image: The arrow gives the full horizontal span y of the construction.",
-    "same_mathematical_meanings": "yes",
-    "Rationales": "Both images use the mark in the same way: the endpoints of the arrow delimit a spatial length on the construction."
+    "Binding": "Left image: Horizontal diagonal BD. Right image: The full horizontal span y from the left upright edge to the far right of the construction.",
+    "Mathematical_type": "Left image: length Right image: length",
+    "Mathematical_meanings": "Left image: The double-headed arrow marks the length of diagonal BD. Right image: The double-headed arrow marks the full horizontal extent of the construction.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "The left image shows the horizontal arrow labeled 3 cm above the four-vertex figure. The double-headed arrow marks the length of diagonal BD. The right image shows the double-headed horizontal arrow labeled y above the geometry. The double-headed arrow marks the full horizontal extent of the construction. The endpoints of the two arrows select different mathematical dimensions."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: A horizontal double-headed arrow separate from the coordinate axes.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A horizontal double-headed arrow.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The horizontal arrow labeled 3 cm above the four-vertex figure. The double-headed horizontal arrow labeled y above the geometry.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The horizontal arrow labeled 3 cm above the four-vertex figure. Right image: The double-headed horizontal arrow labeled y above the geometry.",
     "eligible_for_strict_scoring": true
   }
 }

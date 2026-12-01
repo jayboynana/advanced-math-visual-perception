@@ -1,22 +1,27 @@
-# AVP1792 — Single visual target
-
-MathVista:310 / MV-MATH:1080_1 · different type · Mathematical roles of symbols
+# AVP1792 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
 The lowercase letter y.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: y at the label beside the left vertical leg.
-- Right image: y at the upper arrow between the two function branches.
+Left image: y at the label beside the left vertical leg. Right image: y at the upper arrow between the two function branches.
+
+## Binding
+
+Left image: The left vertical leg of the right triangle. Right image: The vertical coordinate axis.
+
+## Mathematical type
+
+Left image: length Right image: coordinate axis
 
 ## Mathematical meanings
 
-Left image: y gives an unknown length (the label beside the left vertical leg). Right image: y names the vertical coordinate axis (the upper arrow between the two function branches).
+Left image: y denotes the unknown length of the left vertical leg of the right triangle. Right image: y names the vertical coordinate axis.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-On the left, y represents an unknown length (the label beside the left vertical leg). On the right, y names the vertical coordinate axis (the upper arrow between the two function branches).
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, y denotes the unknown length of the left vertical leg of the right triangle. On the right, y names the vertical coordinate axis.

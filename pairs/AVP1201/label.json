@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The line projects the right endpoint of the curve onto horizontal coordinate b. Right image: The line is the symmetry axis of the trapezoid.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "In the left image, the vertical dashed segment projects a plotted position to its horizontal coordinate. In the right image, the dashed line is the axis used to reflect a geometric figure."
+  "Binding": "Left image: The curve's right endpoint and its projection on the horizontal axis at b. Right image: Trapezoid ABCD and the central line through H and G on its parallel bases.",
+  "Mathematical_type": "Left image: coordinate projection Right image: reflection axis",
+  "Mathematical_meanings": "Left image: The line projects the right endpoint of the curve onto horizontal coordinate b. Right image: The line is the symmetry axis of the trapezoid.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left image shows the vertical dashed segment from the right endpoint down to b. The line projects the right endpoint of the curve onto horizontal coordinate b. The right image shows the vertical dashed line HG through the center of the trapezoid. The line is the symmetry axis of the trapezoid. The marked features serve different mathematical roles in their diagrams."
 }

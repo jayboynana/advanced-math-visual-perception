@@ -1,18 +1,23 @@
-# AVP1347 — Single visual target
-
-MathVista:329 / MathVista:671 · same type · Numeric representation and conversion
+# AVP1347 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 6.
+The number 6.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 6 appears below the horizontal axis between labels 4 and 8.
-- Right image: The notation 6 appears at the right intercept of the semicircle.
+Left image: The notation 6 appears below the horizontal axis between labels 4 and 8. Right image: The notation 6 appears at the right intercept of the semicircle.
+
+## Binding
+
+Left image: The tick between 4 and 8 on the horizontal axis of the logarithm graph. Right image: The right endpoint at which the semicircle meets the x-axis.
+
+## Mathematical type
+
+Left image: coordinate Right image: coordinate
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-The numeral gives the same horizontal coordinate in both images.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 6 appears below the horizontal axis between labels 4 and 8. In the right image, the notation 6 appears at the right intercept of the semicircle. The notation sets the same horizontal coordinate value in both.

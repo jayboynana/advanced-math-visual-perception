@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP1543",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP1543",
+  "authoring_id": "v10_AVP1543",
   "condition": "graphical_roles",
   "condition_name": "Mathematical roles of graphical elements",
   "subcondition": "hollow_circle",
@@ -11,13 +11,17 @@
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "An unfilled circular outline.",
+    "visual_information": "A circular outline with an unfilled interior.",
     "left_evidence": "The blue circle centered at I through W and N.",
     "right_evidence": "The blue circle through A, C, E and F.",
     "left_meaning": "The outline is the circle with radii IW and IN.",
     "right_meaning": "The outline is the circumference centered at B.",
     "same_meaning": true,
-    "reason": "In both images the feature traces the circumference of a geometric circle. The blue circle centered at I through W and N. The blue circle through A, C, E and F."
+    "reason": "The left image shows the blue circle centered at I through W and N, and the right image shows the blue circle through A, C, E and F. In each context, the specified feature traces the circumference of a geometric circle.",
+    "left_binding": "The circle centered at I and passing through W and N.",
+    "right_binding": "The circle centered at B and passing through A, C, E and F.",
+    "left_type": "circle",
+    "right_type": "circle"
   },
   "left": {
     "dataset": "MathVista",
@@ -88,21 +92,23 @@
     "condition": "condition/graphical_roles/AVP1543"
   },
   "label": {
-    "mathematical_meanings": "Left image: The outline is the circle with radii IW and IN. Right image: The outline is the circumference centered at B.",
-    "same_mathematical_meanings": "yes",
-    "Rationales": "In both images the feature traces the circumference of a geometric circle. The blue circle centered at I through W and N. The blue circle through A, C, E and F."
+    "Binding": "Left image: The circle centered at I and passing through W and N. Right image: The circle centered at B and passing through A, C, E and F.",
+    "Mathematical_type": "Left image: circle Right image: circle",
+    "Mathematical_meanings": "Left image: The outline is the circle with radii IW and IN. Right image: The outline is the circumference centered at B.",
+    "Same_mathematical_meanings": "yes",
+    "Rationales": "The left image shows the blue circle centered at I through W and N, and the right image shows the blue circle through A, C, E and F. In each context, the specified feature traces the circumference of a geometric circle."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: An unfilled circular outline.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A circular outline with an unfilled interior.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The blue circle centered at I through W and N. The blue circle through A, C, E and F.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The blue circle centered at I through W and N. Right image: The blue circle through A, C, E and F.",
     "eligible_for_strict_scoring": true
   }
 }

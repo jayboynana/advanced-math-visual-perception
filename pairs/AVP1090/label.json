@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The arrow sets compass north upward on the diagram. Right image: The arrow establishes the north direction for the two-angle diagram.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "Both images use the mark in the same way: the arrow sets the compass-north reference for the geometry."
+  "Binding": "Left image: The orientation of the segment diagram containing A, B, C, D, and E. Right image: The orientation of the diagram with the 45° and 50° angles at C.",
+  "Mathematical_type": "Left image: direction Right image: direction",
+  "Mathematical_meanings": "Left image: The arrow sets compass north upward on the diagram. Right image: The arrow establishes the north direction for the two-angle diagram.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the arrow under North beside the segment layout, and the right image shows the upward arrow next to the label North to the right of C. In both images, the upward arrow under the north label gives the compass reference for interpreting bearings."
 }

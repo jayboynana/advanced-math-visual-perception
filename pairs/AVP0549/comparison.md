@@ -1,18 +1,23 @@
-# AVP0549 — Single visual target
-
-DynaMath:72 / MathVerse:556 · different type · Numeric representation and conversion
+# AVP0549 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 0.2.
+The number 0.2.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 0.2 appears on the lower arrow from node B to node A.
-- Right image: The notation 0.2 appears first coordinate of the marked point (0.2, 0.98).
+Left image: The notation 0.2 appears on the lower arrow from node B to node A. Right image: The notation 0.2 appears as the first coordinate of the marked point (0.2, 0.98).
+
+## Binding
+
+Left image: The directed transition from state B to state A. Right image: The marked point on the unit circle.
+
+## Mathematical type
+
+Left image: probability Right image: coordinate
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents a transition probability. The notation on the right represents a horizontal coordinate.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 0.2 appears on the lower arrow from node B to node A. In the right image, the notation 0.2 appears as the first coordinate of the marked point (0.2, 0.98). The left number represents a transition probability. The right number represents a horizontal coordinate.

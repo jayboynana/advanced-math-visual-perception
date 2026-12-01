@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The line represents the perpendicular altitude to the triangle base. Right image: The line projects the right endpoint of the curve onto horizontal coordinate b.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "In the left image, a vertical auxiliary segment marks a perpendicular height relative to a geometric base. In the right image, the vertical dashed segment projects a plotted position to its horizontal coordinate."
+  "Binding": "Left image: The apex of the triangle and its projection on the lower side labeled 8 dm. Right image: The curve's right endpoint and its projection on the horizontal axis at b.",
+  "Mathematical_type": "Left image: length Right image: coordinate projection",
+  "Mathematical_meanings": "Left image: The line represents the perpendicular altitude to the triangle base. Right image: The line projects the right endpoint of the curve onto horizontal coordinate b.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left image shows the dashed line through the height label 5 dm, where the vertical dashes trace a perpendicular separation from a point or side to the horizontal reference. The right image shows the vertical dashed segment from the right endpoint down to b, where the vertical dashes link a plotted location to its value on the horizontal axis."
 }

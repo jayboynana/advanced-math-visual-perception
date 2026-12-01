@@ -1,18 +1,23 @@
-# AVP1237 — Single visual target
-
-MathVista:386 / MathVista:360 · same type · Numeric representation and conversion
+# AVP1237 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notations 20 (left) and 20° (right).
+The notations 20 (left) and 20° (right).
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 20 appears beside the sloping side opposite the pink square.
-- Right image: The notation 20° appears at the tip of the curved annotation near Z.
+Left image: The notation 20 appears beside the sloping side opposite the pink square. Right image: The notation 20° appears at the tip of the curved annotation near Z.
+
+## Binding
+
+Left image: The hypotenuse opposite the red right-angle marker. Right image: The angle at Z between the leftward horizontal ray and the sloping ray toward G.
+
+## Mathematical type
+
+Left image: length Right image: angle
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents a hypotenuse length. The notation on the right represents an angle measure.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 20 appears beside the sloping side opposite the pink square. In the right image, the notation 20° appears at the tip of the curved annotation near Z. The left number represents a length. The right number represents an angle measure.

@@ -1,22 +1,27 @@
-# AVP1165 — Single visual target
-
-We-Math:1261 / MathVision:2088 · same type · Geometric markers
+# AVP1165 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
 A dashed curve.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The dashed curved arc near the cone base.
-- Right image: The curved dashed portion of the upper opening of the cylinder.
+Left image: The dashed curved arc near the cone base. Right image: The curved dashed portion of the upper opening of the cylinder.
+
+## Binding
+
+Left image: The circular base rim of the cone. Right image: The rim of the upper circular opening of the cylinder.
+
+## Mathematical type
+
+Left image: boundary Right image: boundary
 
 ## Mathematical meanings
 
-Left image: The arc depicts the hidden rear half of the cone's base rim. Right image: The arc shows the rear part of the cylinder rim in the composite solid drawing.
+Left image: The arc depicts the hidden rear half of the cone's base rim. Right image: The dashes trace the occluded rear portion of the circular opening of the cylinder.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Both images use the mark in the same way: the dashes trace an occluded portion of a circular rim in a solid diagram.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the dashed curved arc near the cone base, and the right image shows the curved dashed portion of the upper opening of the cylinder. In both images, the dashed arc depicts the far portion of a circular contour in a three-dimensional view.

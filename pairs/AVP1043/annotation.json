@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP1043",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP1043",
+  "authoring_id": "v10_AVP1043",
   "condition": "geometric_markers",
   "condition_name": "Geometric markers",
   "subcondition": "vertical_dashed_line_perpendicular_height",
@@ -17,7 +17,11 @@
     "left_meaning": "The line represents the perpendicular height between the trapezoid bases.",
     "right_meaning": "The line represents the triangle altitude from B to AD.",
     "same_meaning": true,
-    "reason": "Both images use the mark in the same way: a vertical auxiliary segment marks a perpendicular height relative to a geometric base."
+    "reason": "The left image shows the vertical dashed segment EF in the trapezoid, and the right image shows the dashed segment between B and C. In both images, the vertical dashes trace a perpendicular separation from a point or side to the horizontal reference.",
+    "left_binding": "Points E and F on opposite bases of the trapezoid.",
+    "right_binding": "Vertex B and its foot C on base AD.",
+    "left_type": "length",
+    "right_type": "length"
   },
   "left": {
     "dataset": "We-Math",
@@ -68,21 +72,23 @@
     "condition": "condition/geometric_markers/AVP1043"
   },
   "label": {
-    "mathematical_meanings": "Left image: The line represents the perpendicular height between the trapezoid bases. Right image: The line represents the triangle altitude from B to AD.",
-    "same_mathematical_meanings": "yes",
-    "Rationales": "Both images use the mark in the same way: a vertical auxiliary segment marks a perpendicular height relative to a geometric base."
+    "Binding": "Left image: Points E and F on opposite bases of the trapezoid. Right image: Vertex B and its foot C on base AD.",
+    "Mathematical_type": "Left image: length Right image: length",
+    "Mathematical_meanings": "Left image: The line represents the perpendicular height between the trapezoid bases. Right image: The line represents the triangle altitude from B to AD.",
+    "Same_mathematical_meanings": "yes",
+    "Rationales": "The left image shows the vertical dashed segment EF in the trapezoid, and the right image shows the dashed segment between B and C. In both images, the vertical dashes trace a perpendicular separation from a point or side to the horizontal reference."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: A vertical dashed line.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A vertical dashed line.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The vertical dashed segment EF in the trapezoid. The dashed segment between B and C.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The vertical dashed segment EF in the trapezoid. Right image: The dashed segment between B and C.",
     "eligible_for_strict_scoring": true
   }
 }

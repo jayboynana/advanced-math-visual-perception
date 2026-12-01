@@ -1,22 +1,27 @@
-# AVP1839 — Single visual target
-
-DynaMath:178 / DynaMath:481 · different type · Mathematical roles of symbols
+# AVP1839 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The uppercase letter A.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: A at the top of the left vertical side.
-- Right image: A at the label before the 2 × 2 decimal matrix.
+Left image: A at the top of the left vertical side. Right image: A at the label before the 2 × 2 decimal matrix.
+
+## Binding
+
+Left image: The top of the left vertical side. Right image: The 2 × 2 decimal matrix.
+
+## Mathematical type
+
+Left image: point Right image: matrix
 
 ## Mathematical meanings
 
-Left image: A names a specific point in the diagram (the top of the left vertical side). Right image: A names the matrix printed after the equals sign (the label before the 2 × 2 decimal matrix).
+Left image: A identifies the top of the left vertical side. Right image: A names the 2 × 2 decimal matrix.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-On the left, A names a specific point in the diagram (the top of the left vertical side). On the right, A names the matrix printed after the equals sign (the label before the 2 × 2 decimal matrix).
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, A identifies the top of the left vertical side. On the right, A names the 2 × 2 decimal matrix.

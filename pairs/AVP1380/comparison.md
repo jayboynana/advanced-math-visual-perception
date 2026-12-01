@@ -1,18 +1,23 @@
-# AVP1380 — Single visual target
-
-MV-MATH:1874_2 / MathVista:523 · same type · Numeric representation and conversion
+# AVP1380 — Numeric representation and conversion
 
 ![Left image](left.jpg)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 30°.
+The number 30°.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 30° appears beside the arc at A.
-- Right image: The notation 30° appears beside the wedge at A.
+Left image: The number 30° is written next to the arc between AB and AH at A. Right image: The notation 30° appears beside the wedge at A.
+
+## Binding
+
+Left image: The angle at A between AB and AH. Right image: The angle of elevation at A between the horizontal baseline and the line of sight to treetop C.
+
+## Mathematical type
+
+Left image: angle Right image: angle
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Each notation is placed next to the marked angle and specifies the same angle measure of 30°.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the number 30° is written next to the arc between AB and AH at A. In the right image, the notation 30° appears beside the wedge at A. Each number gives an angle measure of 30°.

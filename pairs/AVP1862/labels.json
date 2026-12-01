@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: A names the set represented by the circle (the label under the left circle containing 5 and 10 in its exclusive region). Right image: A names a state in the transition diagram (the label inside the blue node with a loop).",
-  "same_mathematical_meanings": "no",
-  "Rationales": "On the left, A names the set represented by the circle (the label under the left circle containing 5 and 10 in its exclusive region). On the right, A names a state in the transition diagram (the label inside the blue node with a loop)."
+  "Binding": "Left image: The set inside the left red circle, including its overlap with B. Right image: The blue state node with a self-loop.",
+  "Mathematical_type": "Left image: set Right image: state",
+  "Mathematical_meanings": "Left image: A names the set inside the left red circle, including its overlap with B. Right image: A names the blue state node with a self-loop.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "On the left, A names the set inside the left red circle, including its overlap with B. On the right, A names the blue state node with a self-loop."
 }

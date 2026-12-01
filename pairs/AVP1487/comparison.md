@@ -1,22 +1,27 @@
-# AVP1487 — Single visual target
-
-MathVerse:484 / DynaMath:102 · same type · Mathematical roles of graphical elements
+# AVP1487 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A filled circular point marker.
+A filled circular dot.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The filled cyan point at (−5, 2), where the curve ends on the left.
-- Right image: The solid red point below the open point at x = 1.
+Left image: The filled cyan point at (−5, 2), where the curve ends on the left. Right image: The solid red point below the open point at x = 1.
+
+## Binding
+
+Left image: The left endpoint (−5, 2) of the blue graph. Right image: The separately defined function point (1, −1).
+
+## Mathematical type
+
+Left image: point Right image: point
 
 ## Mathematical meanings
 
-Left image: The dot includes the left endpoint (−5, 2) in the function graph. Right image: The dot specifies the actual red-graph function value at x = 1.
+Left image: The dot includes the left endpoint (−5, 2) in the function graph. Right image: The filled point assigns the function value −1 at x = 1, where the continuous-looking trace has an open point at y = 4.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The feature marks an endpoint included in the plotted branch in the left image and specifies an isolated included ordered pair off the nearby curve in the right image. The filled cyan point at (−5, 2), where the curve ends on the left. The solid red point below the open point at x = 1.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature marks an endpoint included in the plotted branch, as shown by the filled cyan point at (−5, 2), where the curve ends on the left. In the right image, it provides an included value separate from the nearby trace at the same input, as shown by the solid red point below the open point at x = 1.

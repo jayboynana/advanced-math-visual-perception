@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: 100 sets the 100 percent point on the cumulative scale. Right image: 100 gives the numerical area of the left shaded region.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The notation on the left represents a cumulative percentage. The notation on the right represents an area."
+  "Binding": "Left image: The endpoint of the cumulative percentage scale of the Pareto chart. Right image: The shaded region to the left of the vertical line at x = 1.",
+  "Mathematical_type": "Left image: percentage Right image: area",
+  "Mathematical_meanings": "Left image: 100 sets the 100 percent point on the cumulative scale. Right image: 100 gives the numerical area of the left shaded region.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the notation 100 appears at the top of the right vertical axis. In the right image, the notation 100 appears in the annotation area = 100 next to the left shaded region. The left number represents a cumulative percentage. The right number represents an area."
 }

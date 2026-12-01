@@ -1,18 +1,23 @@
-# AVP1648 — Single visual target
-
-DynaMath:122 / MathVerse:511 · different type · Mathematical roles of graphical elements
+# AVP1648 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A shaded region.
+A region shaded with a single fill color.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The pale blue patch inside the large semicircle and above the two smaller ones.
-- Right image: The gray half-plane to the right of the rising dashed boundary.
+Left image: The pale blue patch inside the large semicircle and above the two smaller ones. Right image: The gray half-plane to the right of the rising dashed boundary.
+
+## Binding
+
+Left image: The region inside the large semicircle and outside both smaller semicircles. Right image: The half-plane on the shaded side of the rising dashed boundary line.
+
+## Mathematical type
+
+Left image: region Right image: region
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The feature selects a geometric area in the left image and selects the solution half-plane of a linear inequality in the right image. The pale blue patch inside the large semicircle and above the two smaller ones. The gray half-plane to the right of the rising dashed boundary.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature identifies a bounded geometric region for an area calculation, as shown by the pale blue patch inside the large semicircle and above the two smaller ones. In the right image, it identifies the solution half-plane of a linear inequality, as shown by the gray half-plane to the right of the rising dashed boundary.

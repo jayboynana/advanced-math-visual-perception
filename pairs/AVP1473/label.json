@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The curve plots a function with its minimum on the y-axis. Right image: The curve plots a function whose output is lowest at the bottom of the U.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "In both images the feature traces a function that reaches its lowest output at the bottom of the U. The red U-shaped trace with its lowest point on the y-axis. The narrow blue U-shaped graph with its vertex just left of the y-axis."
+  "Binding": "Left image: The function traced by the red curve with its minimum on the vertical axis. Right image: The function traced by the blue U-shaped curve with its vertex left of the vertical axis.",
+  "Mathematical_type": "Left image: function Right image: function",
+  "Mathematical_meanings": "Left image: The trace plots a function whose minimum is at (0, 1). Right image: The trace plots a function whose minimum is just left of the vertical axis at about y = 1.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left image shows the U-shaped trace with its lowest point at (0, 1). The right image shows the U-shaped trace with its lowest point just left of the vertical axis at about y = 1. Their lowest points occupy different coordinates, so the curves encode different input-to-output assignments."
 }

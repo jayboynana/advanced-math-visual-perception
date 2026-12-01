@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP1453",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP1453",
+  "authoring_id": "v10_AVP1453",
   "condition": "graphical_roles",
   "condition_name": "Mathematical roles of graphical elements",
   "subcondition": "hollow_circle",
@@ -11,13 +11,17 @@
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "An unfilled circular outline.",
+    "visual_information": "A circular outline with an unfilled interior.",
     "left_evidence": "The circular outline touching the three sides of the triangle.",
     "right_evidence": "The hollow circle at the origin where the rising trace starts.",
     "left_meaning": "The outline is the incircle of the triangle.",
     "right_meaning": "The hollow circle excludes the origin from the displayed graph.",
     "same_meaning": false,
-    "reason": "The feature traces the circumference of a geometric circle in the left image and marks an ordered pair excluded from the plotted trace in the right image. The circular outline touching the three sides of the triangle. The hollow circle at the origin where the rising trace starts."
+    "reason": "In the left image, the feature traces the circumference of a geometric circle, as shown by the circular outline touching the three sides of the triangle. In the right image, it marks a coordinate pair excluded from the graph, as shown by the hollow circle at the origin where the rising trace starts.",
+    "left_binding": "The circle inscribed in the triangle and tangent to all three sides.",
+    "right_binding": "The origin O at the start of the rising trace.",
+    "left_type": "circle",
+    "right_type": "point"
   },
   "left": {
     "dataset": "VisioMath",
@@ -82,21 +86,23 @@
     "condition": "condition/graphical_roles/AVP1453"
   },
   "label": {
-    "mathematical_meanings": "Left image: The outline is the incircle of the triangle. Right image: The hollow circle excludes the origin from the displayed graph.",
-    "same_mathematical_meanings": "no",
-    "Rationales": "The feature traces the circumference of a geometric circle in the left image and marks an ordered pair excluded from the plotted trace in the right image. The circular outline touching the three sides of the triangle. The hollow circle at the origin where the rising trace starts."
+    "Binding": "Left image: The circle inscribed in the triangle and tangent to all three sides. Right image: The origin O at the start of the rising trace.",
+    "Mathematical_type": "Left image: circle Right image: point",
+    "Mathematical_meanings": "Left image: The outline is the incircle of the triangle. Right image: The hollow circle excludes the origin from the displayed graph.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "In the left image, the feature traces the circumference of a geometric circle, as shown by the circular outline touching the three sides of the triangle. In the right image, it marks a coordinate pair excluded from the graph, as shown by the hollow circle at the origin where the rising trace starts."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: An unfilled circular outline.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A circular outline with an unfilled interior.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The circular outline touching the three sides of the triangle. The hollow circle at the origin where the rising trace starts.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The circular outline touching the three sides of the triangle. Right image: The hollow circle at the origin where the rising trace starts.",
     "eligible_for_strict_scoring": true
   }
 }

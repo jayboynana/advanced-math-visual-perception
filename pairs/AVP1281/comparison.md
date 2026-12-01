@@ -1,18 +1,23 @@
-# AVP1281 — Single visual target
-
-MathVista:156 / MathVista:767 · different type · Numeric representation and conversion
+# AVP1281 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The exponent 2 in the expressions (x − 2)² and x².
+The raised numeral 2 in the expressions (x − 2)² and x².
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation (x − 2)² appears next to the upper-right branch formula.
-- Right image: The notation x² appears in the first term of the circle equation.
+Left image: The notation (x − 2)² appears next to the upper-right branch formula. Right image: The notation x² appears in the first term of the circle equation.
+
+## Binding
+
+Left image: The base x − 2 in the formula of the right-hand branch. Right image: The base x in the first term of the circle equation x² + y² = 25.
+
+## Mathematical type
+
+Left image: exponent Right image: exponent
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-The exponent 2 applies squaring to the base shown in each formula.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation (x − 2)² appears next to the upper-right branch formula. In the right image, the notation x² appears in the first term of the circle equation. The raised numeral applies the same operation, squaring, to the displayed base in each formula.

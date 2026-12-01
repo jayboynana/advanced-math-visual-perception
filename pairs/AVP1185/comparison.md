@@ -1,18 +1,23 @@
-# AVP1185 — Single visual target
-
-We-Math:1259 / MathVision:2078 · same type · Geometric markers
+# AVP1185 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
 A horizontal dashed line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The dashed horizontal line joining B and C.
-- Right image: The dashed horizontal edge from D to C.
+Left image: The dashed horizontal line joining B and C. Right image: The dashed horizontal edge from D to C.
+
+## Binding
+
+Left image: The cuboid edge BC between the rear bottom vertices. Right image: The cube edge joining rear vertices D and C.
+
+## Mathematical type
+
+Left image: boundary Right image: boundary
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Both images use the mark in the same way: the dashes indicate a hidden horizontal edge of a solid.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the dashed horizontal line joining B and C, and the right image shows the dashed horizontal edge from D to C. In both images, the dashed segment joins corners along an edge that is hidden in the solid view.

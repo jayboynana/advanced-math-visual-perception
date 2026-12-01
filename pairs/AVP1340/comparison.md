@@ -1,18 +1,23 @@
-# AVP1340 — Single visual target
-
-MathVerse:521 / DynaMath:119 · same type · Numeric representation and conversion
+# AVP1340 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The exponent 3 in the expressions x³ and x^3.
+The numeral 3 in the expressions x³ and x^3.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation x³ appears in the leading term of y = x³ − x² − x.
-- Right image: The notation x^3 appears in the title formula for f1.
+Left image: The notation x³ appears in the leading term of y = x³ − x² − x. Right image: The notation x^3 appears in the title formula for f1.
+
+## Binding
+
+Left image: The base x in the leading term x³ of the cubic function. Right image: The base x in the term −2x³ of the first plotted function.
+
+## Mathematical type
+
+Left image: exponent Right image: exponent
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-The exponent 3 applies cubing to the base shown in each formula.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation x³ appears in the leading term of y = x³ − x² − x. In the right image, the notation x^3 appears in the title formula for f1. The raised numeral applies the same operation, cubing, to the displayed base in each formula.

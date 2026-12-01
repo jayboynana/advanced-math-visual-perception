@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP0020",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP0020",
+  "authoring_id": "v10_AVP0020",
   "condition": "numeric_representation",
   "condition_name": "Numeric representation and conversion",
   "subcondition": "sign_change_arc_length_vs_abscissa",
@@ -11,13 +11,17 @@
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "Multiples of π differing only by a minus sign: 2π and −2π.",
+    "visual_information": "The expressions 2π (left) and −2π (right).",
     "left_evidence": "The 2π in the label 2π cm above arc JK.",
     "right_evidence": "The first component, −2π, of the upper-left peak point's coordinate label (−2π,9.8).",
-    "left_meaning": "Arc JK has numerical arc-length value 2π, in cm.",
+    "left_meaning": "Arc JK is 2π cm long.",
     "right_meaning": "The peak point has x-coordinate −2π.",
     "same_meaning": false,
-    "reason": "The left notation 2π cm represents the length of arc JK. The right notation −2π is the x-coordinate of the peak. The two values have opposite signs and describe different quantities."
+    "reason": "The positive 2π beside arc JK is part of the length label 2π cm. The right label’s first entry gives x = −2π at the marked peak. The types and signed values both differ.",
+    "left_binding": "Arc JK of the sector.",
+    "right_binding": "The orange point marked at the peak on the left side of the graph.",
+    "left_type": "length",
+    "right_type": "coordinate"
   },
   "left": {
     "dataset": "MathVerse",
@@ -70,21 +74,23 @@
     "condition": "condition/numeric_representation/AVP0020"
   },
   "label": {
-    "mathematical_meanings": "Left image: Arc JK has numerical arc-length value 2π, in cm. Right image: The peak point has x-coordinate −2π.",
-    "same_mathematical_meanings": "no",
-    "Rationales": "The left notation 2π cm represents the length of arc JK. The right notation −2π is the x-coordinate of the peak. The two values have opposite signs and describe different quantities."
+    "Binding": "Left image: Arc JK of the sector. Right image: The orange point marked at the peak on the left side of the graph.",
+    "Mathematical_type": "Left image: length Right image: coordinate",
+    "Mathematical_meanings": "Left image: Arc JK is 2π cm long. Right image: The peak point has x-coordinate −2π.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "The positive 2π beside arc JK is part of the length label 2π cm. The right label’s first entry gives x = −2π at the marked peak. The types and signed values both differ."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: Multiples of π differing only by a minus sign: 2π and −2π.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The expressions 2π (left) and −2π (right).",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The 2π in the label 2π cm above arc JK. The first component, −2π, of the upper-left peak point's coordinate label (−2π,9.8).",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The 2π in the label 2π cm above arc JK. Right image: The first component, −2π, of the upper-left peak point's coordinate label (−2π,9.8).",
     "eligible_for_strict_scoring": true
   }
 }

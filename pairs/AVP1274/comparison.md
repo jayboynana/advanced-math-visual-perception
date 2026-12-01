@@ -1,18 +1,23 @@
-# AVP1274 — Single visual target
-
-MathVerse:369 / MathVerse:372 · same type · Numeric representation and conversion
+# AVP1274 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notations √3 (left) and 8√3 (right).
+The notations √3 (left) and 8√3 (right).
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation √3 appears left of AB.
-- Right image: The notation 8√3 appears beside the upper slanted edge.
+Left image: The notation √3 appears left of AB. Right image: The notation 8√3 appears beside the upper slanted edge.
+
+## Binding
+
+Left image: Segment AB, the vertical leg of triangle ABC. Right image: The hypotenuse of the right triangle.
+
+## Mathematical type
+
+Left image: length Right image: length
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The left notation √3 and the right notation 8√3 represent lengths expressed using √3. Their different multipliers give different lengths.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation √3 appears left of AB. In the right image, the notation 8√3 appears beside the upper slanted edge. Both numbers specify a length. The radical multiplier changes the length value.

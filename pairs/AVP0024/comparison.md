@@ -1,18 +1,23 @@
-# AVP0024 — Single visual target
-
-MathVerse:4 / MathVerse:600 · different type · Numeric representation and conversion
+# AVP0024 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The integer 36 in both images.
+The notations 36° (left) and 36 (right).
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The 36 in the angle label 36° at A in the lower-left part of the image.
-- Right image: The 36 in the equation y=36−x² beside the parabola.
+Left image: The 36 in the angle label 36° at A in the lower-left part of the image. Right image: The 36 in the equation y=36−x² beside the parabola.
+
+## Binding
+
+Left image: The angle at A between the tangent ray AB and the secant ray AC. Right image: The formula 36 − x² for the parabola.
+
+## Mathematical type
+
+Left image: angle Right image: additive constant
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The same integer specifies an angle's degree measure in one image and a function expression's constant term in the other.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the 36 in the angle label 36° at A in the lower-left part of the image. The right image shows the 36 in the equation y=36−x² beside the parabola. The left number represents an angle measure. The right number represents an additive constant.

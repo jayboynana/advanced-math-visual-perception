@@ -1,18 +1,23 @@
-# AVP0264 — Single visual target
-
-MathVision:2958 / MathVerse:449 · same type · Geometric markers
+# AVP0264 — Geometric markers
 
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-An upward arrow on a straight vertical line.
+An upward-pointing arrow on a vertical line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The upward arrow above Q on the line labeled y.
-- Right image: The upward arrow at the top of the thin vertical axis through the circle center.
+Left image: The upward arrow above Q on the line labeled y. Right image: The upward arrow at the top of the thin vertical axis through the circle center.
+
+## Binding
+
+Left image: The vertical y-axis through Q. Right image: The vertical coordinate axis through the circle center.
+
+## Mathematical type
+
+Left image: direction Right image: direction
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Both images use the mark in the same way: the arrow indicates the increasing direction of the vertical coordinate.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the upward arrow above Q on the line labeled y, and the right image shows the upward arrow at the top of the thin vertical axis through the circle center. In both images, the arrowhead at the positive end of the vertical axis points toward increasing ordinate values.

@@ -1,22 +1,27 @@
-# AVP1794 — Single visual target
-
-MathVerse:366 / MathVerse:438 · same type · Mathematical roles of symbols
+# AVP1794 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The lowercase letter y.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: y at the label beside the longest vertical dimension arrow at the lighthouse.
-- Right image: y at the top of the vertical axis on the hyperbola diagram.
+Left image: y at the label beside the longest vertical dimension arrow at the lighthouse. Right image: y at the top of the vertical axis on the hyperbola diagram.
+
+## Binding
+
+Left image: The full vertical span from ground level to the top of the lighthouse. Right image: The vertical coordinate axis.
+
+## Mathematical type
+
+Left image: length Right image: coordinate axis
 
 ## Mathematical meanings
 
-Left image: y gives an unknown length (the label beside the longest vertical dimension arrow at the lighthouse). Right image: y names the vertical coordinate axis (the top of the vertical axis on the hyperbola diagram).
+Left image: y denotes the unknown length of the full vertical span from ground level to the top of the lighthouse. Right image: y names the vertical coordinate axis.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-On the left, y represents an unknown length (the label beside the longest vertical dimension arrow at the lighthouse). On the right, y names the vertical coordinate axis (the top of the vertical axis on the hyperbola diagram).
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, y denotes the unknown length of the full vertical span from ground level to the top of the lighthouse. On the right, y names the vertical coordinate axis.

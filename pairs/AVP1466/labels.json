@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The dot highlights a particular local minimum on the continuing function curve. Right image: The dot includes the terminal x-intercept (1, 0) in the function graph.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The feature identifies a specific point on the interior of the continuing graph in the left image and marks an endpoint included in the plotted branch in the right image. The orange point labeled (1, 1.5) near the bottom of a wave. The filled blue dot at (1, 0), where the trace ends on the right."
+  "Binding": "Left image: The trough labeled (1, 1.5) on the cyan function graph. Right image: The right endpoint (1, 0) of the blue graph.",
+  "Mathematical_type": "Left image: point Right image: point",
+  "Mathematical_meanings": "Left image: The dot highlights a particular local minimum on the continuing function curve. Right image: The dot includes the terminal x-intercept (1, 0) in the function graph.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the feature highlights a particular point along a continuing function graph, as shown by the orange point labeled (1, 1.5) near the bottom of a wave. In the right image, it marks an endpoint included in the plotted branch, as shown by the filled blue dot at (1, 0), where the trace ends on the right."
 }

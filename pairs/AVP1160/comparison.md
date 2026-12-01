@@ -1,18 +1,23 @@
-# AVP1160 — Single visual target
-
-We-Math:497 / MathVerse:365 · same type · Geometric markers
+# AVP1160 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A vertical dashed line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The vertical dashed segment EF in the parallelogram.
-- Right image: The vertical dashed leg below the airplane.
+Left image: The vertical dashed segment EF in the parallelogram. Right image: The vertical dashed leg below the airplane.
+
+## Binding
+
+Left image: Points E and F on opposite bases of the parallelogram. Right image: The airplane's position and its projection on the lower horizontal reference line.
+
+## Mathematical type
+
+Left image: length Right image: length
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Both images use the mark in the same way: a vertical auxiliary segment marks a perpendicular height relative to a geometric base.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the vertical dashed segment EF in the parallelogram, and the right image shows the vertical dashed leg below the airplane. In both images, the vertical dashes trace a perpendicular separation from a point or side to the horizontal reference.

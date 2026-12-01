@@ -1,22 +1,27 @@
-# AVP1895 — Single visual target
-
-DynaMath:488 / DynaMath:145 · different type · Mathematical roles of symbols
+# AVP1895 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The uppercase letter B.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: B at the letter before the right bracketed array.
-- Right image: B at the lower-left vertex of the square.
+Left image: B at the letter before the right bracketed array. Right image: B at the lower-left vertex of the square.
+
+## Binding
+
+Left image: The right bracketed array. Right image: The lower-left vertex of the square.
+
+## Mathematical type
+
+Left image: matrix Right image: point
 
 ## Mathematical meanings
 
-Left image: B names the matrix printed after the equals sign (the letter before the right bracketed array). Right image: B names a specific point in the diagram (the lower-left vertex of the square).
+Left image: B names the right bracketed array. Right image: B identifies the lower-left vertex of the square.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-On the left, B names the matrix printed after the equals sign (the letter before the right bracketed array). On the right, B names a specific point in the diagram (the lower-left vertex of the square).
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, B names the right bracketed array. On the right, B identifies the lower-left vertex of the square.

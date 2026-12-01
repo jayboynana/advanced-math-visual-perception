@@ -1,18 +1,23 @@
-# AVP0610 — Single visual target
-
-DynaMath:190 / MV-MATH:103_1 · different type · Numeric representation and conversion
+# AVP0610 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 8.
+The number 8.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 8 appears at the left in D = 8.
-- Right image: The notation 8 appears beneath the vertical dashed projection.
+Left image: The notation 8 appears at the left in D = 8. Right image: The notation 8 appears beneath the vertical dashed projection.
+
+## Binding
+
+Left image: The diameter of the large left semicircle marked D. Right image: The upper endpoint of the plotted line segment.
+
+## Mathematical type
+
+Left image: length Right image: coordinate
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents a diameter length. The notation on the right represents a horizontal coordinate.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 8 appears at the left in D = 8. In the right image, the notation 8 appears beneath the vertical dashed projection. The left number represents a length. The right number represents a horizontal coordinate.

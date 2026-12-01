@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The arc depicts the hidden rear portion of the cone base rim. Right image: The arc represents the hidden half of the circular cross-section drawn on the sphere.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "Both images use the mark in the same way: the dashes trace an occluded portion of a circular rim in a solid diagram."
+  "Binding": "Left image: The cone's circular base rim. Right image: The circular cross-section shown on the sphere.",
+  "Mathematical_type": "Left image: boundary Right image: boundary",
+  "Mathematical_meanings": "Left image: The arc depicts the hidden rear portion of the cone base rim. Right image: The dashes represent the occluded far half of the circular section shown on the sphere.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the dashed curved part of the cone's basal ellipse, and the right image shows the dashed back portion of the ellipse drawn across the sphere. In both images, the dashed arc depicts the far portion of a circular contour in a three-dimensional view."
 }

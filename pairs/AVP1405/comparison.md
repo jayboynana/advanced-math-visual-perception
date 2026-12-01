@@ -1,18 +1,23 @@
-# AVP1405 — Single visual target
-
-MV-MATH:969_1 / MathVista:408 · different type · Numeric representation and conversion
+# AVP1405 — Numeric representation and conversion
 
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 3.
+The number 3.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 3 appears below the right x-intercept.
-- Right image: The notation 3 appears above the shorter upper-left part of the sloping edge.
+Left image: The notation 3 appears below the right x-intercept. Right image: The notation 3 appears above the shorter upper-left part of the sloping edge.
+
+## Binding
+
+Left image: The right zero of the plotted parabola. Right image: The short upper-left portion of the hypotenuse, ending at the foot of the altitude.
+
+## Mathematical type
+
+Left image: coordinate Right image: length
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents a horizontal coordinate. The notation on the right represents a segment length.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 3 appears below the right x-intercept. In the right image, the notation 3 appears above the shorter upper-left part of the sloping edge. The left number represents a horizontal coordinate. The right number represents a length.

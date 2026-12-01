@@ -1,18 +1,23 @@
-# AVP1635 — Single visual target
-
-VisioMath:59_A / MathVerse:571 · different type · Mathematical roles of graphical elements
+# AVP1635 — Mathematical roles of graphical elements
 
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/59_A.jpg`
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A dashed curve.
+A dashed or dotted curve.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The dashed arc on the back half of the right cylinder end.
-- Right image: The dashed magenta downward-opening parabola labeled g.
+Left image: The dashed arc on the back half of the right cylinder end. Right image: The dashed magenta downward-opening parabola labeled g.
+
+## Binding
+
+Left image: The hidden portion of the circular rim at the cylinder’s right end. Right image: The downward-opening function g with the marked point (2, −4).
+
+## Mathematical type
+
+Left image: boundary Right image: function
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The feature shows the occluded part of the circular rim of a solid in the left image and plots the values of a function in the right image. The dashed arc on the back half of the right cylinder end. The dashed magenta downward-opening parabola labeled g.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature shows the occluded part of a circular rim, as shown by the dashed arc on the back half of the right cylinder end. In the right image, it plots a function distinguishable from the solid trace, as shown by the dashed magenta downward-opening parabola labeled g.

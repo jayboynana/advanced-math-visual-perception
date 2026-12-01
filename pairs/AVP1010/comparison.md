@@ -1,18 +1,23 @@
-# AVP1010 — Single visual target
-
-MathVerse:449 / We-Math:1562 · same type · Geometric markers
+# AVP1010 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
-An upward arrow on a straight vertical line.
+An upward-pointing arrow on a vertical line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The upward arrow at the top of the thin vertical axis through the circle center.
-- Right image: The upward arrow under North at the upper left of the diagram.
+Left image: The upward arrow at the top of the thin vertical axis through the circle center. Right image: The upward arrow under North at the upper left of the diagram.
+
+## Binding
+
+Left image: The vertical coordinate axis through the circle center. Right image: The orientation of the bearing diagram centered at A.
+
+## Mathematical type
+
+Left image: direction Right image: direction
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the arrow indicates the increasing direction of the vertical coordinate. In the right image, the arrow sets the compass-north reference for the geometry.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the upward arrow at the top of the thin vertical axis through the circle center, where the arrowhead at the positive end of the vertical axis points toward increasing ordinate values. The right image shows the upward arrow under North at the upper left of the diagram, where the upward arrow under the north label gives the compass reference for interpreting bearings.

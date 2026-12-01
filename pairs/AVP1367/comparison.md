@@ -1,18 +1,23 @@
-# AVP1367 — Single visual target
-
-DynaMath:469 / MathVista:678 · different type · Numeric representation and conversion
+# AVP1367 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 10.
+The number 10.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 10 appears at the bottom of the B-only region.
-- Right image: The notation 10 appears beside the shorter leg of the triangle.
+Left image: The notation 10 appears at the bottom of the B-only region. Right image: The notation 10 appears beside the shorter leg of the triangle.
+
+## Binding
+
+Left image: The part of set B outside set A. Right image: The shorter leg adjacent to the right-angle marker.
+
+## Mathematical type
+
+Left image: set element Right image: length
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents an element of one set. The notation on the right represents a segment length.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 10 appears at the bottom of the B-only region. In the right image, the notation 10 appears beside the shorter leg of the triangle. The left number represents a member of a set. The right number represents a length.

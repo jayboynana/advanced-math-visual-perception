@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP1297",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP1297",
+  "authoring_id": "v10_AVP1297",
   "condition": "numeric_representation",
   "condition_name": "Numeric representation and conversion",
   "subcondition": "numeral_role_difference",
@@ -11,13 +11,17 @@
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "The numerical notations 20 (left) and 20° (right).",
+    "visual_information": "The notations 20 (left) and 20° (right).",
     "left_evidence": "The notation 20 appears beside the sloping side opposite the pink square.",
     "right_evidence": "The notation 20° appears next to the purple wedge at the sector vertex.",
     "left_meaning": "20 gives the hypotenuse length.",
     "right_meaning": "20° measures the angle between the two radii.",
     "same_meaning": false,
-    "reason": "The notation on the left represents a hypotenuse length. The notation on the right represents an angle measure."
+    "reason": "In the left image, the notation 20 appears beside the sloping side opposite the pink square. In the right image, the notation 20° appears next to the purple wedge at the sector vertex. The left number represents a length. The right number represents an angle measure.",
+    "left_binding": "The hypotenuse opposite the red right-angle marker.",
+    "right_binding": "The angle at the narrow end of the sector between its two radii.",
+    "left_type": "length",
+    "right_type": "angle"
   },
   "left": {
     "dataset": "MathVista",
@@ -79,21 +83,23 @@
     "condition": "condition/numeric_representation/AVP1297"
   },
   "label": {
-    "mathematical_meanings": "Left image: 20 gives the hypotenuse length. Right image: 20° measures the angle between the two radii.",
-    "same_mathematical_meanings": "no",
-    "Rationales": "The notation on the left represents a hypotenuse length. The notation on the right represents an angle measure."
+    "Binding": "Left image: The hypotenuse opposite the red right-angle marker. Right image: The angle at the narrow end of the sector between its two radii.",
+    "Mathematical_type": "Left image: length Right image: angle",
+    "Mathematical_meanings": "Left image: 20 gives the hypotenuse length. Right image: 20° measures the angle between the two radii.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "In the left image, the notation 20 appears beside the sloping side opposite the pink square. In the right image, the notation 20° appears next to the purple wedge at the sector vertex. The left number represents a length. The right number represents an angle measure."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: The numerical notations 20 (left) and 20° (right).",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The notations 20 (left) and 20° (right).",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The notation 20 appears beside the sloping side opposite the pink square. The notation 20° appears next to the purple wedge at the sector vertex.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The notation 20 appears beside the sloping side opposite the pink square. Right image: The notation 20° appears next to the purple wedge at the sector vertex.",
     "eligible_for_strict_scoring": true
   }
 }

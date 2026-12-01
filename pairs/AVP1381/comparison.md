@@ -1,18 +1,23 @@
-# AVP1381 — Single visual target
-
-MathVerse:516 / MV-MATH:552_1 · different type · Numeric representation and conversion
+# AVP1381 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 4.
+The number 4.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 4 appears in the formula y = 4ˣ.
-- Right image: The notation 4 appears to the right of the rectangle in the cylinder net.
+Left image: The notation 4 appears in the formula y = 4ˣ. Right image: The notation 4 appears to the right of the rectangle in the cylinder net.
+
+## Binding
+
+Left image: The exponential term 4ˣ in the function rule. Right image: The short vertical edge of the rectangle in the cylinder net.
+
+## Mathematical type
+
+Left image: exponential base Right image: length
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents an exponential base. The notation on the right represents a segment length.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 4 appears in the formula y = 4ˣ. In the right image, the notation 4 appears to the right of the rectangle in the cylinder net. The left number represents an exponential base. The right number represents a length.

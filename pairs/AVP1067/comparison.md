@@ -1,22 +1,27 @@
-# AVP1067 — Single visual target
-
-VisioMath:1291_A / MathVision:2163 · different type · Geometric markers
+# AVP1067 — Geometric markers
 
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/1291_A.jpg`
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
 A horizontal dashed line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The short horizontal dashed segment at level 2.
-- Right image: The dashed horizontal segment at the bottom rear of the box.
+Left image: The short horizontal dashed segment at level 2. Right image: The dashed horizontal segment at the bottom rear of the box.
+
+## Binding
+
+Left image: The graph's peak at (2, 2) and its projection on the S-axis. Right image: The rear bottom edge of the box.
+
+## Mathematical type
+
+Left image: coordinate projection Right image: boundary
 
 ## Mathematical meanings
 
-Left image: It gives the vertical coordinate 2 of the graph's maximum. Right image: The line depicts the hidden rear bottom edge of the solid.
+Left image: The dashed line projects the peak to its vertical coordinate S = 2. Right image: The line depicts the hidden rear bottom edge of the solid.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the horizontal dashed segment projects a plotted point or plateau to its ordinate. In the right image, the dashes indicate a hidden horizontal edge of a solid.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the short horizontal dashed segment at level 2, where the horizontal dashes run from the graph to the vertical axis to read its ordinate. The right image shows the dashed horizontal segment at the bottom rear of the box, where the dashed segment joins corners along an edge that is hidden in the solid view.

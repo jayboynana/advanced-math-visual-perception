@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The open endpoint excludes (3, 2) from the function graph. Right image: The outline is the circumference of the circle plotted around the origin.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The feature marks an ordered pair excluded from the plotted trace in the left image and traces the circumference of a geometric circle in the right image. The hollow circle at the right end of the curve at (3, 2). The cyan circle centered where the two axes meet."
+  "Binding": "Left image: The right-hand endpoint (3, 2) of the blue trace. Right image: The geometric circle with center at the origin.",
+  "Mathematical_type": "Left image: point Right image: circle",
+  "Mathematical_meanings": "Left image: The open endpoint excludes (3, 2) from the function graph. Right image: The outline is the circumference of the circle plotted around the origin.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the feature marks a coordinate pair excluded from the graph, as shown by the hollow circle at the right end of the curve at (3, 2). In the right image, it traces the circumference of a geometric circle, as shown by the cyan circle centered where the two axes meet."
 }

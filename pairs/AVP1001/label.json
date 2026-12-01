@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The line represents the vertical separation from the airplane to the lower horizontal reference. Right image: The line represents the vertical component from the lower point up to the horizontal reference.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "Both images use the mark in the same way: a vertical auxiliary segment marks a perpendicular height relative to a geometric base."
+  "Binding": "Left image: The airplane's position and its projection on the lower horizontal reference line. Right image: The end of the slanted route and its north–south projection to the east–west reference line.",
+  "Mathematical_type": "Left image: length Right image: length",
+  "Mathematical_meanings": "Left image: The line represents the vertical separation from the airplane to the lower horizontal reference. Right image: The dashed line represents the southward distance component of the plotted route.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left dashed segment drops from the airplane to the lower horizontal reference, giving its height. The right dashed segment is part of the north-oriented plan view and gives the southward component of the route. Both express lengths. One describes elevation and the other describes planar displacement."
 }

@@ -1,22 +1,27 @@
-# AVP1439 — Single visual target
-
-DynaMath:80 / MathVerse:591 · different type · Mathematical roles of graphical elements
+# AVP1439 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A solid straight line descending from left to right.
+A solid straight line sloping downward from left to right.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The descending segment joining A to B within the square.
-- Right image: The cyan falling line crossing the y-axis at 2 and x-axis at 1.
+Left image: The descending segment joining A to B within the square. Right image: The cyan falling line crossing the y-axis at 2 and x-axis at 1.
+
+## Binding
+
+Left image: Opposite vertices A and B of the square. Right image: The input-output relation with intercepts (1, 0) and (0, 2).
+
+## Mathematical type
+
+Left image: segment Right image: function
 
 ## Mathematical meanings
 
-Left image: The segment is the diagonal joining opposite square vertices. Right image: The straight trace plots a decreasing linear function.
+Left image: The segment is the diagonal joining opposite square vertices. Right image: The straight graph represents a function with a negative slope and crosses the vertical axis at y = 2.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The feature connects opposite vertices of a quadrilateral in the left image and plots a linear relationship between coordinates in the right image. The descending segment joining A to B within the square. The cyan falling line crossing the y-axis at 2 and x-axis at 1.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature connects opposite vertices as a quadrilateral diagonal, as shown by the descending segment joining A to B within the square. In the right image, it plots a negative-slope linear relationship, as shown by the cyan falling line crossing the y-axis at 2 and x-axis at 1.

@@ -1,29 +1,32 @@
-# AVP1638 — Single visual target
-
-MathVerse:569 / MathVerse:599 · same type · Mathematical roles of graphical elements
+# AVP1638 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A dashed curve.
+A dashed or dotted curve.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The dashed magenta parabola labeled g, with its vertex below the origin.
-- Right image: The red dashed increasing cubic-shaped curve to the right of the blue trace.
+Left image: The dashed magenta parabola labeled g, with its vertex below the origin. Right image: The red dashed increasing cubic-shaped curve to the right of the blue trace.
+
+## Binding
+
+Left image: The function g with the vertex below the origin. Right image: The function labeled y₁ = x³.
+
+## Mathematical type
+
+Left image: function Right image: function
 
 ## Mathematical meanings
 
-Left image: The dashed trace is the graph of g. Right image: The dashed trace is a cubic-shaped function graph used for comparison with the solid trace.
+Left image: The dashed graph is the upward-opening quadratic g, with its vertex below the origin. Right image: The dashed graph is the increasing cubic y₁ = x³.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-In both images the feature plots the values of a function. The dashed magenta parabola labeled g, with its vertex below the origin. The red dashed increasing cubic-shaped curve to the right of the blue trace.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the dashed magenta parabola labeled g, with its vertex below the origin. The right image shows the red dashed increasing cubic-shaped curve to the right of the blue trace. The left trace is an upward-opening parabola. The right trace is an increasing cubic with its rule printed beside it.

@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The outline is the circumference centered at B. Right image: The open endpoint excludes the origin from the plotted relation.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The feature traces the circumference of a geometric circle in the left image and marks an ordered pair excluded from the plotted trace in the right image. The blue circle through A, C, E and F. The hollow circle at O at the start of the piecewise straight trace."
+  "Binding": "Left image: The circle centered at B and passing through A, C, E and F. Right image: The origin O at the start of the piecewise trace.",
+  "Mathematical_type": "Left image: circle Right image: point",
+  "Mathematical_meanings": "Left image: The outline is the circumference centered at B. Right image: The open endpoint excludes the origin from the plotted relation.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the feature traces the circumference of a geometric circle, as shown by the blue circle through A, C, E and F. In the right image, it marks a coordinate pair excluded from the graph, as shown by the hollow circle at O at the start of the piecewise trace."
 }

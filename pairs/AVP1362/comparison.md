@@ -1,18 +1,23 @@
-# AVP1362 — Single visual target
-
-DynaMath:70 / DynaMath:470 · different type · Numeric representation and conversion
+# AVP1362 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notations 5 ft (left) and 5 (right).
+The notations 5 ft (left) and 5 (right).
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 5 ft appears beside the left slanted side.
-- Right image: The notation 5 appears inside the overlap of circles A and B.
+Left image: The notation 5 ft appears beside the left slanted side. Right image: The notation 5 appears inside the overlap of circles A and B.
+
+## Binding
+
+Left image: The left sloping side of the triangle. Right image: The intersection of sets A and B.
+
+## Mathematical type
+
+Left image: length Right image: set element
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents a segment length. The notation on the right represents an element of both sets.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 5 ft appears beside the left slanted side. In the right image, the notation 5 appears inside the overlap of circles A and B. The left number represents a length. The right number represents a member of a set.

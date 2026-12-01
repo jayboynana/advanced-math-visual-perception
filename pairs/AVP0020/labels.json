@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: Arc JK has numerical arc-length value 2π, in cm. Right image: The peak point has x-coordinate −2π.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The left notation 2π cm represents the length of arc JK. The right notation −2π is the x-coordinate of the peak. The two values have opposite signs and describe different quantities."
+  "Binding": "Left image: Arc JK of the sector. Right image: The orange point marked at the peak on the left side of the graph.",
+  "Mathematical_type": "Left image: length Right image: coordinate",
+  "Mathematical_meanings": "Left image: Arc JK is 2π cm long. Right image: The peak point has x-coordinate −2π.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The positive 2π beside arc JK is part of the length label 2π cm. The right label’s first entry gives x = −2π at the marked peak. The types and signed values both differ."
 }

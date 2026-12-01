@@ -1,18 +1,23 @@
-# AVP1559 — Single visual target
-
-VisioMath:478_A / DynaMath:206 · different type · Mathematical roles of graphical elements
+# AVP1559 — Mathematical roles of graphical elements
 
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/478_A.jpg`
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A solid horizontal segment distinct from any axis or gridline.
+A solid horizontal line segment other than an axis or gridline.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The horizontal piece between the rising and falling parts of the plotted trace.
-- Right image: The side from C to B labeled 18.
+Left image: The horizontal piece between the rising and falling parts of the plotted trace. Right image: The side from C to B labeled 18.
+
+## Binding
+
+Left image: The interval of the S-versus-time trace between the rising and falling pieces. Right image: Vertices C and B at the bottom of triangle ABC.
+
+## Mathematical type
+
+Left image: function Right image: segment
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The feature plots a constant function output over an interval in the left image and forms a horizontal side of a polygon in the right image. The horizontal piece between the rising and falling parts of the plotted trace. The side from C to B labeled 18.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature shows that the plotted output stays constant over an interval, as shown by the horizontal piece between the rising and falling parts of the plotted trace. In the right image, it forms the horizontal base of a triangle, as shown by the side from C to B labeled 18.

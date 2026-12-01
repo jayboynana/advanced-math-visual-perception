@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The dot supplies the function value at the x-coordinate where the smooth trace has a hole. Right image: The dot highlights a particular local minimum on the continuing function curve.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The feature specifies an isolated included ordered pair off the nearby curve in the left image and identifies a specific point on the interior of the continuing graph in the right image. The filled red point at x = 1, above the hollow point on the curve. The orange point labeled (1, 1.5) near the bottom of a wave."
+  "Binding": "Left image: The separately defined function point (1, 5). Right image: The trough labeled (1, 1.5) on the cyan function graph.",
+  "Mathematical_type": "Left image: point Right image: point",
+  "Mathematical_meanings": "Left image: The filled point assigns the function value 5 at x = 1, where the curve has an open point at y = −4. Right image: The dot highlights a particular local minimum on the continuing function curve.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the feature provides an included value separate from the nearby trace at the same input, as shown by the filled red point at x = 1, above the hollow point on the curve. In the right image, it highlights a particular point along a continuing function graph, as shown by the orange point labeled (1, 1.5) near the bottom of a wave."
 }

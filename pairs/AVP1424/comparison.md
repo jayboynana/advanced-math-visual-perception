@@ -1,18 +1,23 @@
-# AVP1424 — Single visual target
-
-MathVerse:525 / DynaMath:52 · different type · Mathematical roles of graphical elements
+# AVP1424 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The horizontal coordinate axis.
+The horizontal axis.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The horizontal coordinate line through the center of the unit circle.
-- Right image: The numbered horizontal line touching the purple graph at its minimum.
+Left image: The horizontal coordinate line through the center of the unit circle. Right image: The numbered horizontal line touching the purple graph at its minimum.
+
+## Binding
+
+Left image: The coordinate plane carrying the unit circle through A, B and C. Right image: The coordinate plane carrying the purple U-shaped graph.
+
+## Mathematical type
+
+Left image: coordinate axis Right image: coordinate axis
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images the feature measures the horizontal Cartesian coordinate. The horizontal coordinate line through the center of the unit circle. The numbered horizontal line touching the purple graph at its minimum.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the horizontal coordinate line through the center of the unit circle. The right image shows the numbered horizontal line touching the purple graph at its minimum. Both axes give the first Cartesian coordinate of points in their respective plots.

@@ -1,18 +1,23 @@
-# AVP1189 — Single visual target
-
-We-Math:1097 / VisioMath:1291_A · different type · Geometric markers
+# AVP1189 — Geometric markers
 
 ![Left image](left.png)
 [Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/1291_A.jpg`
 
-## Shared or similar visual information
+## Visual feature
 
 A vertical dashed line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The vertical dashed segment AD inside the triangle.
-- Right image: The dashed line from the peak to the t-axis at 2.
+Left image: The vertical dashed segment AD inside the triangle. Right image: The dashed line from the peak to the t-axis at 2.
+
+## Binding
+
+Left image: Vertex A and its foot D on side BC. Right image: The graph's peak and its projection on the t-axis at 2.
+
+## Mathematical type
+
+Left image: length Right image: coordinate projection
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, a vertical auxiliary segment marks a perpendicular height relative to a geometric base. In the right image, the vertical dashed segment projects a plotted position to its horizontal coordinate.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the vertical dashed segment AD inside the triangle, where the vertical dashes trace a perpendicular separation from a point or side to the horizontal reference. The right image shows the dashed line from the peak to the t-axis at 2, where the vertical dashes link a plotted location to its value on the horizontal axis.

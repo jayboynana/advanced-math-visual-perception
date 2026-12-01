@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The arrow gives the cylinder's 9 dm axial length. Right image: The arrow gives the horizontal run of 65.9 m between the tower and cable attachment.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "Both images use the mark in the same way: the endpoints of the arrow delimit a spatial length on the construction."
+  "Binding": "Left image: The axial span between the two circular ends of the cylinder. Right image: The horizontal separation from the bridge tower to the right cable attachment.",
+  "Mathematical_type": "Left image: length Right image: length",
+  "Mathematical_meanings": "Left image: The double-headed arrow marks the cylinder’s full length along its axis. Right image: The double-headed arrow marks the horizontal separation from the tower to the cable attachment.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left image shows the long horizontal double-headed arrow above the cylinder. The double-headed arrow marks the cylinder’s full length along its axis. The right image shows the double-headed horizontal arrow to the right of the bridge tower. The double-headed arrow marks the horizontal separation from the tower to the cable attachment. The endpoints of the two arrows select different mathematical dimensions."
 }

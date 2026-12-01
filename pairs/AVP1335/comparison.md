@@ -1,18 +1,23 @@
-# AVP1335 — Single visual target
-
-MV-MATH:103_1 / MathVerse:351 · different type · Numeric representation and conversion
+# AVP1335 — Numeric representation and conversion
 
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notations 8 (left) and 8 m (right).
+The notations 8 (left) and 8 m (right).
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 8 appears beneath the vertical dashed projection.
-- Right image: The notation 8 m appears beside the nearer pole at B.
+Left image: The notation 8 appears beneath the vertical dashed projection. Right image: The notation 8 m appears beside the nearer pole at B.
+
+## Binding
+
+Left image: The upper endpoint of the plotted line segment. Right image: The vertical segment labeled Pole 1.
+
+## Mathematical type
+
+Left image: coordinate Right image: length
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents a horizontal coordinate. The notation on the right represents a height.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 8 appears beneath the vertical dashed projection. In the right image, the notation 8 m appears beside the nearer pole at B. The left number represents a horizontal coordinate. The right number represents a length.

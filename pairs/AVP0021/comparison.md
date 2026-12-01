@@ -1,18 +1,23 @@
-# AVP0021 — Single visual target
-
-MathVerse:437 / MathVerse:543 · different type · Numeric representation and conversion
+# AVP0021 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The value −3 inside parentheses
+The number −3 as a complete entry inside parentheses in each image.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The second component, −3, of the lower hyperbola vertex's label (−1,−3).
-- Right image: The second component, −3, of the upper orange point's label (−2,−3).
+Left image: The second component, −3, of the lower hyperbola vertex's label (−1,−3). Right image: The second component, −3, of the upper orange point's label (−2,−3).
+
+## Binding
+
+Left image: The lower vertex of the hyperbola. Right image: The upper orange point marked at a local maximum of the oscillating curve.
+
+## Mathematical type
+
+Left image: coordinate Right image: coordinate
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-The complete signed values and their y-coordinate roles match; x-coordinates and object identities are outside the selected target.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the second component, −3, of the lower hyperbola vertex's label (−1,−3). The right image shows the second component, −3, of the upper orange point's label (−2,−3). The notation sets the same vertical coordinate value in both.

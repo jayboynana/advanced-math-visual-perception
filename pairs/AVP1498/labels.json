@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The oval depicts the upper circular rim in the drawing of the cylinder. Right image: The oval is the perspective drawing of the top circular rim.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "In both images the feature shows a circular rim of a solid in perspective. The fully drawn oval where the two side edges of the cylinder meet the top face. The continuous oval at the top of the squat cylinder."
+  "Binding": "Left image: The rim of the cylinder’s top circular face. Right image: The rim of the squat cylinder’s top circular face.",
+  "Mathematical_type": "Left image: circle Right image: circle",
+  "Mathematical_meanings": "Left image: The oval depicts the upper circular rim in the drawing of the cylinder. Right image: The oval is the perspective drawing of the top circular rim.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the fully drawn oval where the two side edges of the cylinder meet the top face, and the right image shows the continuous oval at the top of the squat cylinder. In each context, the specified feature shows a circular rim of a solid in perspective."
 }

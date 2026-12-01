@@ -1,18 +1,23 @@
-# AVP1207 — Single visual target
-
-MathVerse:334 / We-Math:1146 · same type · Geometric markers
+# AVP1207 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A circular arc.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The arc at O along the curved edge of the blue wedge.
-- Right image: The short curved mark just inside the orange apex.
+Left image: The arc at O along the curved edge of the blue wedge. Right image: The short curved mark just inside the orange apex.
+
+## Binding
+
+Left image: The angle at O between the east ray and ray OA. Right image: The apex angle of the outer triangle, labeled 1.
+
+## Mathematical type
+
+Left image: angle Right image: angle
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Both images use the mark in the same way: the arc is drawn inside a vertex angle to show which angle is selected.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the arc at O along the curved edge of the blue wedge, and the right image shows the short curved mark just inside the orange apex. In both images, the arc marks the vertex angle between its two enclosing rays or sides.

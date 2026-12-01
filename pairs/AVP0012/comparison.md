@@ -1,18 +1,23 @@
-# AVP0012 — Single visual target
-
-MathVista:137 / MathVerse:521 · same type · Numeric representation and conversion
+# AVP0012 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The exponent 2 on x in x².
+The raised numeral 2 on x in x².
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The exponent in f(x) = x².
-- Right image: The exponent in the term −x² in the cubic formula.
+Left image: The exponent in f(x) = x². Right image: The exponent in the term −x² in the cubic formula.
+
+## Binding
+
+Left image: The base x in the plotted function f(x) = x². Right image: The base x in the cubic function's term −x².
+
+## Mathematical type
+
+Left image: exponent Right image: exponent
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-The exponent is 2 on the same base x in both formulas and denotes squaring.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the exponent in f(x) = x². The right image shows the exponent in the term −x² in the cubic formula. The raised numeral applies the same operation, squaring, to the displayed base in each formula.

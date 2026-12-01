@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: A names a specific point in the diagram (the lower-left corner of the rectangle). Right image: A names an element of the output set of the mapping (the top element in the f(x) oval receiving arrows from 1 and 4).",
-  "same_mathematical_meanings": "no",
-  "Rationales": "On the left, A names a specific point in the diagram (the lower-left corner of the rectangle). On the right, A names an element of the output set of the mapping (the top element in the f(x) oval receiving arrows from 1 and 4)."
+  "Binding": "Left image: The lower-left corner of the rectangle. Right image: The top output element reached by the arrows from 1 and 4.",
+  "Mathematical_type": "Left image: point Right image: set element",
+  "Mathematical_meanings": "Left image: A identifies the lower-left corner of the rectangle. Right image: A identifies the top output element reached by the arrows from 1 and 4.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "On the left, A identifies the lower-left corner of the rectangle. On the right, A identifies the top output element reached by the arrows from 1 and 4."
 }

@@ -1,18 +1,23 @@
-# AVP1594 — Single visual target
-
-MathVerse:556 / DynaMath:1 · different type · Mathematical roles of graphical elements
+# AVP1594 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The horizontal coordinate axis.
+The horizontal axis.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The x-axis crossing the middle of the unit circle.
-- Right image: The horizontal coordinate line crossed repeatedly by the blue wave.
+Left image: The x-axis crossing the middle of the unit circle. Right image: The horizontal coordinate line crossed repeatedly by the blue wave.
+
+## Binding
+
+Left image: The coordinate plane carrying the unit circle with the labeled point (0.2, 0.98). Right image: The plotted coordinate plane carrying the blue periodic function.
+
+## Mathematical type
+
+Left image: coordinate axis Right image: coordinate axis
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images the feature measures the horizontal Cartesian coordinate. The x-axis crossing the middle of the unit circle. The horizontal coordinate line crossed repeatedly by the blue wave.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the x-axis crossing the middle of the unit circle. The right image shows the horizontal coordinate line crossed repeatedly by the blue wave. Both axes give the first Cartesian coordinate of points in their respective plots.

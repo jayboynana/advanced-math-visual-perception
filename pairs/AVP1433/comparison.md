@@ -1,18 +1,23 @@
-# AVP1433 — Single visual target
-
-VisioMath:1115_A / MathVista:28 · different type · Mathematical roles of graphical elements
+# AVP1433 — Mathematical roles of graphical elements
 
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/1115_A.jpg`
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-An unfilled circular outline.
+A circular outline with an unfilled interior.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The hollow circle at the lower right end of the short descending segment.
-- Right image: The circular outline through A, B and C.
+Left image: The hollow circle at the lower right end of the short descending segment. Right image: The circular outline through A, B and C.
+
+## Binding
+
+Left image: The lower-right endpoint of the short descending portion of the graph. Right image: The geometric circle with diameter AB and point C on its circumference.
+
+## Mathematical type
+
+Left image: point Right image: circle
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The feature marks an ordered pair excluded from the plotted trace in the left image and traces the circumference of a geometric circle in the right image. The hollow circle at the lower right end of the short descending segment. The circular outline through A, B and C.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature marks a coordinate pair excluded from the graph, as shown by the hollow circle at the lower right end of the short descending segment. In the right image, it traces the circumference of a geometric circle, as shown by the circular outline through A, B and C.

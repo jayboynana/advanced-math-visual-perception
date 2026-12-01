@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The curve is the second plotted function trace. Right image: The arc represents the hidden half of the circular cross-section drawn on the sphere.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "In the left image, the dashed curve itself plots a function. In the right image, the dashes trace an occluded portion of a circular rim in a solid diagram."
+  "Binding": "Left image: The red cubic graph labeled y₁ = x³. Right image: The circular cross-section shown on the sphere.",
+  "Mathematical_type": "Left image: function Right image: boundary",
+  "Mathematical_meanings": "Left image: The dashed red curve plots the cubic function y₁ = x³. Right image: The dashes represent the occluded far half of the circular section shown on the sphere.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left image shows the dashed red S-shaped curve to the right of the solid blue curve, where the dashed curve plots the function’s output against its input. The right image shows the dashed back portion of the ellipse drawn across the sphere, where the dashed arc depicts the far portion of a circular contour in a three-dimensional view."
 }

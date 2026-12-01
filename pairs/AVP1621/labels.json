@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The dashed horizontal line represents the hidden rear edge of the cube base. Right image: The dashed line shows the central output level H = 35.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The feature shows an occluded horizontal edge of a solid in the left image and marks a fixed output level for comparison in the right image. The long horizontal dashed line at the rear of the cube’s bottom face. The magenta dashed horizontal line at 35."
+  "Binding": "Left image: The rear horizontal edge of the cube’s bottom face. Right image: The midline at H = 35 halfway between the peaks and troughs of the wave.",
+  "Mathematical_type": "Left image: boundary Right image: midline",
+  "Mathematical_meanings": "Left image: The dashed horizontal line represents the hidden rear edge of the cube base. Right image: The horizontal guide indicates that the oscillation is centered on H = 35.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the feature shows an occluded straight edge of the solid, as shown by the long horizontal dashed line at the rear of the cube’s bottom face. In the right image, it marks a fixed output level for comparison, as shown by the magenta dashed horizontal line at 35."
 }

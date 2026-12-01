@@ -1,22 +1,27 @@
-# AVP1623 — Single visual target
-
-VisioMath:639_A / VisioMath:435_A · different type · Mathematical roles of graphical elements
+# AVP1623 — Mathematical roles of graphical elements
 
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/639_A.jpg`
 [Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/435_A.jpg`
 
-## Shared or similar visual information
+## Visual feature
 
-A solid horizontal segment distinct from any axis or gridline.
+A solid horizontal line segment other than an axis or gridline.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The flat part of the trace at y = 3 before the rising portion.
-- Right image: The bottom side marked a.
+Left image: The flat part of the trace at y = 3 before the rising portion. Right image: The bottom side marked a.
+
+## Binding
+
+Left image: The segment of the graph at y = 3 up to x = 4. Right image: The two endpoints of the side labeled a.
+
+## Mathematical type
+
+Left image: function Right image: segment
 
 ## Mathematical meanings
 
-Left image: The horizontal piece plots a constant output before the rising portion of the graph. Right image: The horizontal segment is the designated base of the triangle.
+Left image: The horizontal piece gives a constant output of 3 up to the corner at x = 4. Right image: The horizontal segment is the designated base of the triangle.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The feature plots a constant function output over an interval in the left image and forms a horizontal side of a polygon in the right image. The flat part of the trace at y = 3 before the rising portion. The bottom side marked a.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature shows that the plotted output stays constant over an interval, as shown by the flat part of the trace at y = 3 before the rising portion. In the right image, it forms the horizontal base of a triangle, as shown by the bottom side marked a.

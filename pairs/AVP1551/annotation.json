@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP1551",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP1551",
+  "authoring_id": "v10_AVP1551",
   "condition": "graphical_roles",
   "condition_name": "Mathematical roles of graphical elements",
   "subcondition": "horizontal_solid_segment",
@@ -11,13 +11,17 @@
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "A solid horizontal segment distinct from any axis or gridline.",
+    "visual_information": "A solid horizontal line segment other than an axis or gridline.",
     "left_evidence": "The unlabelled horizontal side of the triangular outline.",
     "right_evidence": "The flat top joining the rising curve to the descending line.",
     "left_meaning": "The horizontal segment is the base of a triangle.",
     "right_meaning": "The graph segment gives a time interval of constant S.",
     "same_meaning": false,
-    "reason": "The feature forms a horizontal side of a polygon in the left image and plots a constant function output over an interval in the right image. The unlabelled horizontal side of the triangular outline. The flat top joining the rising curve to the descending line."
+    "reason": "In the left image, the feature forms the horizontal base of a triangle, as shown by the unlabelled horizontal side of the triangular outline. In the right image, it shows that the plotted output stays constant over an interval, as shown by the flat top joining the rising curve to the descending line.",
+    "left_binding": "The bottom pair of vertices of the triangle with sloping sides labeled 7 and 12.",
+    "right_binding": "The S-versus-time trace between the rising curve and descending segment.",
+    "left_type": "segment",
+    "right_type": "function"
   },
   "left": {
     "dataset": "MathVista",
@@ -85,21 +89,23 @@
     "condition": "condition/graphical_roles/AVP1551"
   },
   "label": {
-    "mathematical_meanings": "Left image: The horizontal segment is the base of a triangle. Right image: The graph segment gives a time interval of constant S.",
-    "same_mathematical_meanings": "no",
-    "Rationales": "The feature forms a horizontal side of a polygon in the left image and plots a constant function output over an interval in the right image. The unlabelled horizontal side of the triangular outline. The flat top joining the rising curve to the descending line."
+    "Binding": "Left image: The bottom pair of vertices of the triangle with sloping sides labeled 7 and 12. Right image: The S-versus-time trace between the rising curve and descending segment.",
+    "Mathematical_type": "Left image: segment Right image: function",
+    "Mathematical_meanings": "Left image: The horizontal segment is the base of a triangle. Right image: The graph segment gives a time interval of constant S.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "In the left image, the feature forms the horizontal base of a triangle, as shown by the unlabelled horizontal side of the triangular outline. In the right image, it shows that the plotted output stays constant over an interval, as shown by the flat top joining the rising curve to the descending line."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: A solid horizontal segment distinct from any axis or gridline.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A solid horizontal line segment other than an axis or gridline.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The unlabelled horizontal side of the triangular outline. The flat top joining the rising curve to the descending line.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The unlabelled horizontal side of the triangular outline. Right image: The flat top joining the rising curve to the descending line.",
     "eligible_for_strict_scoring": true
   }
 }

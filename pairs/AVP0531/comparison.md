@@ -1,18 +1,23 @@
-# AVP0531 — Single visual target
-
-DynaMath:86 / DynaMath:87 · same type · Numeric representation and conversion
+# AVP0531 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The exponent 2 in x^2.
+The numeral 2 in x^2.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation x^2 appears in the formula for the branch with x < 1.
-- Right image: The notation x^2 appears in the first branch formula with coefficient −2.
+Left image: The notation x^2 appears in the formula for the branch with x < 1. Right image: The notation x^2 appears in the first branch formula with coefficient −2.
+
+## Binding
+
+Left image: The base x in the first formula y = −x². Right image: The base x in the term −2x² of the first formula.
+
+## Mathematical type
+
+Left image: exponent Right image: exponent
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-The exponent 2 applies squaring to the base shown in each formula.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation x^2 appears in the formula for the branch with x < 1. In the right image, the notation x^2 appears in the first branch formula with coefficient −2. The raised numeral applies the same operation, squaring, to the displayed base in each formula.

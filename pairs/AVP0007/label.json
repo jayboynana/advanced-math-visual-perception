@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The radius length has numerical value 1/5, in cm. Right image: The marked point has x-coordinate 0.2.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The numerical values 1/5 and 0.2 are equal. The left notation represents the radius in centimeters. The right notation is the x-coordinate of the marked point."
+  "Binding": "Left image: The arrowed radius from the circle's center to its circumference. Right image: The marked point on the unit circle.",
+  "Mathematical_type": "Left image: length Right image: coordinate",
+  "Mathematical_meanings": "Left image: The radius is 1/5 cm long. Right image: The marked point has x-coordinate 0.2.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left 1/5 is followed by cm and lies next to the arrow from the circle’s center to its rim. The right 0.2 is the first entry of the marked point’s coordinate pair. The digits express equal real numbers and refer to different quantities."
 }

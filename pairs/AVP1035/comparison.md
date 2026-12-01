@@ -1,18 +1,23 @@
-# AVP1035 — Single visual target
-
-We-Math:1364 / We-Math:175 · same type · Geometric markers
+# AVP1035 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
 A circular arc.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The short arc at C beside the 30-degree annotation.
-- Right image: The short arc at the triangle apex above 60 degrees.
+Left image: The short arc at C beside the 30-degree annotation. Right image: The short arc at the triangle apex above 60 degrees.
+
+## Binding
+
+Left image: The angle FCG between CF and CG. Right image: The angle at the triangle apex between the two sides labeled 6 cm.
+
+## Mathematical type
+
+Left image: angle Right image: angle
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Both images use the mark in the same way: the arc is drawn inside a vertex angle to show which angle is selected.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the short arc at C beside the 30-degree annotation, and the right image shows the short arc at the triangle apex above 60 degrees. In both images, the arc marks the vertex angle between its two enclosing rays or sides.

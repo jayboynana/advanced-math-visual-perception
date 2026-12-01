@@ -1,18 +1,23 @@
-# AVP0920 — Single visual target
-
-VisioMath:246_A / DynaMath:53 · same type · Mathematical roles of graphical elements
+# AVP0920 — Mathematical roles of graphical elements
 
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/246_A.jpg`
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A shaded region.
+A region shaded with a single fill color.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The single dark polygonal patch sharing the right side of the outer figure.
-- Right image: The light-blue ring between the circles marked R = 7 and r = 5.
+Left image: The single dark polygonal patch sharing the right side of the outer figure. Right image: The light-blue ring between the circles marked R = 7 and r = 5.
+
+## Binding
+
+Left image: The polygonal part of the outer figure outside the unshaded triangular cutout. Right image: The annulus between the circles of radii 7 and 5.
+
+## Mathematical type
+
+Left image: region Right image: region
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images the feature selects a geometric area. The single dark polygonal patch sharing the right side of the outer figure. The light-blue ring between the circles marked R = 7 and r = 5.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the single dark polygonal patch sharing the right side of the outer figure. The right image shows the light-blue ring between the circles marked R = 7 and r = 5. Each fill selects the part of an outer region remaining after the unshaded pieces inside it are removed.

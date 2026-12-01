@@ -1,22 +1,27 @@
-# AVP1668 — Single visual target
-
-MV-MATH:563_1 / DynaMath:468 · different type · Mathematical roles of symbols
+# AVP1668 — Mathematical roles of symbols
 
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The uppercase letter A.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: A at the corner on the slanted ray of the angle at O.
-- Right image: A at the label under the left circle containing 5 and 10 in its exclusive region.
+Left image: A at the corner on the slanted ray of the angle at O. Right image: A at the label under the left circle containing 5 and 10 in its exclusive region.
+
+## Binding
+
+Left image: The corner on the slanted ray of the angle at O. Right image: The set inside the left red circle, including its overlap with B.
+
+## Mathematical type
+
+Left image: point Right image: set
 
 ## Mathematical meanings
 
-Left image: A names a specific point in the diagram (the corner on the slanted ray of the angle at O). Right image: A names the set represented by the circle (the label under the left circle containing 5 and 10 in its exclusive region).
+Left image: A identifies the corner on the slanted ray of the angle at O. Right image: A names the set inside the left red circle, including its overlap with B.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-On the left, A names a specific point in the diagram (the corner on the slanted ray of the angle at O). On the right, A names the set represented by the circle (the label under the left circle containing 5 and 10 in its exclusive region).
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, A identifies the corner on the slanted ray of the angle at O. On the right, A names the set inside the left red circle, including its overlap with B.

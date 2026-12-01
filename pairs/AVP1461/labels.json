@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The graph segment gives a time interval of constant S. Right image: The horizontal piece plots an interval of constant output.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "In both images the feature plots a constant function output over an interval. The flat top joining the rising curve to the descending line. The small flat part between the rising pieces, above the t-axis."
+  "Binding": "Left image: The S-versus-time trace between the rising curve and descending segment. Right image: The time interval between the two rising portions of the graph.",
+  "Mathematical_type": "Left image: function Right image: function",
+  "Mathematical_meanings": "Left image: The graph segment gives a time interval of constant S. Right image: The horizontal piece plots an interval of constant output.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the flat top joining the rising curve to the descending line, and the right image shows the small flat part between the rising pieces, above the t-axis. In each context, the specified feature shows that the plotted output stays constant over an interval."
 }

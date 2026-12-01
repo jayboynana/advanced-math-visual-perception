@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The orange peak point has x-coordinate 1.2. Right image: The corresponding orange point has y-coordinate 1.2.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The decimal 1.2 is the x-coordinate of the marked point on the left and the y-coordinate of the marked point on the right."
+  "Binding": "Left image: The marked orange peak of the curve. Right image: The orange point on the dashed horizontal guide.",
+  "Mathematical_type": "Left image: coordinate Right image: coordinate",
+  "Mathematical_meanings": "Left image: The orange peak point has x-coordinate 1.2. Right image: The corresponding orange point has y-coordinate 1.2.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left 1.2 is the first entry of the orange peak’s coordinate pair. The right 1.2 is the second entry of the indicated point’s pair. The two entries are coordinates with equal numbers but along different axes."
 }

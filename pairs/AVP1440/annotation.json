@@ -1,23 +1,27 @@
 {
   "pair_id": "AVP1440",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP1440",
+  "authoring_id": "v10_AVP1440",
   "condition": "graphical_roles",
   "condition_name": "Mathematical roles of graphical elements",
   "subcondition": "u_shaped_curve",
   "type_class": "same type",
-  "semantic_relation": "same_meaning",
+  "semantic_relation": "different_meaning",
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
     "visual_information": "A smooth U-shaped curve.",
-    "left_evidence": "The wide blue U-shaped graph with marked points near its minimum.",
-    "right_evidence": "The smooth U-shaped dark blue curve labeled f.",
-    "left_meaning": "The curve plots a function with its minimum at the bottom of the U.",
-    "right_meaning": "The curve graphs a function with its minimum near x = 10.",
-    "same_meaning": true,
-    "reason": "In both images the feature traces a function that reaches its lowest output at the bottom of the U. The wide blue U-shaped graph with marked points near its minimum. The smooth U-shaped dark blue curve labeled f."
+    "left_evidence": "The U-shaped trace with its lowest point on the vertical axis at about y = 2.",
+    "right_evidence": "The U-shaped trace with its lowest point near (10, −10).",
+    "left_meaning": "The trace plots a function whose minimum is on the vertical axis at about y = 2.",
+    "right_meaning": "The trace plots a function whose minimum is near (10, −10).",
+    "same_meaning": false,
+    "reason": "The left image shows the U-shaped trace with its lowest point on the vertical axis at about y = 2. The right image shows the U-shaped trace with its lowest point near (10, −10). Their lowest points occupy different coordinates, so the curves encode different input-to-output assignments.",
+    "left_binding": "The function traced by the blue U-shaped graph with its lowest point on the vertical axis.",
+    "right_binding": "The function f traced by the dark-blue curve with its minimum near x = 10.",
+    "left_type": "function",
+    "right_type": "function"
   },
   "left": {
     "dataset": "DynaMath",
@@ -68,21 +72,23 @@
     "condition": "condition/graphical_roles/AVP1440"
   },
   "label": {
-    "mathematical_meanings": "Left image: The curve plots a function with its minimum at the bottom of the U. Right image: The curve graphs a function with its minimum near x = 10.",
-    "same_mathematical_meanings": "yes",
-    "Rationales": "In both images the feature traces a function that reaches its lowest output at the bottom of the U. The wide blue U-shaped graph with marked points near its minimum. The smooth U-shaped dark blue curve labeled f."
+    "Binding": "Left image: The function traced by the blue U-shaped graph with its lowest point on the vertical axis. Right image: The function f traced by the dark-blue curve with its minimum near x = 10.",
+    "Mathematical_type": "Left image: function Right image: function",
+    "Mathematical_meanings": "Left image: The trace plots a function whose minimum is on the vertical axis at about y = 2. Right image: The trace plots a function whose minimum is near (10, −10).",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "The left image shows the U-shaped trace with its lowest point on the vertical axis at about y = 2. The right image shows the U-shaped trace with its lowest point near (10, −10). Their lowest points occupy different coordinates, so the curves encode different input-to-output assignments."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: A smooth U-shaped curve.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A smooth U-shaped curve.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The wide blue U-shaped graph with marked points near its minimum. The smooth U-shaped dark blue curve labeled f.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The U-shaped trace with its lowest point on the vertical axis at about y = 2. Right image: The U-shaped trace with its lowest point near (10, −10).",
     "eligible_for_strict_scoring": true
   }
 }

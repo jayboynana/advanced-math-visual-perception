@@ -1,18 +1,23 @@
-# AVP1078 — Single visual target
-
-MathVision:2206 / MathVista:737 · different type · Geometric markers
+# AVP1078 — Geometric markers
 
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A vertical dashed line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The vertical dashed segment from the rear top corner to the junction of the three dashed edges.
-- Right image: The magenta dashed vertical segment from the upper-left vertex.
+Left image: The vertical dashed segment from the rear top corner to the junction of the three dashed edges. Right image: The magenta dashed vertical segment from the upper-left vertex.
+
+## Binding
+
+Left image: The vertical edge above the junction of three dashed edges in the cuboid. Right image: The upper-left vertex and its projection on the lower base of the parallelogram.
+
+## Mathematical type
+
+Left image: boundary Right image: length
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the dashed vertical segment depicts an occluded edge of a solid. In the right image, a vertical auxiliary segment marks a perpendicular height relative to a geometric base.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the vertical dashed segment from the rear top corner to the junction of the three dashed edges, where the dashed segment joins corners along an edge that is hidden in the solid view. The right image shows the magenta dashed vertical segment from the upper-left vertex, where the vertical dashes trace a perpendicular separation from a point or side to the horizontal reference.

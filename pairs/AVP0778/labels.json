@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: A names the set represented by the circle (the label under the left circle containing 5 and 10 in its exclusive region). Right image: A names the set represented by the circle (the label under the left circle containing 4, 7 and 13 in its exclusive region).",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "In both images, A names the set represented by the circle. The relevant locations are the label under the left circle containing 5 and 10 in its exclusive region on the left and the label under the left circle containing 4, 7 and 13 in its exclusive region on the right."
+  "Binding": "Left image: The set inside the left red circle, including its overlap with B. Right image: The set inside the left red circle, including its overlap with B.",
+  "Mathematical_type": "Left image: set Right image: set",
+  "Mathematical_meanings": "Left image: A names the set inside the left red circle, including its overlap with B. Right image: A names the set inside the left red circle, including its overlap with B.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "On the left, A names the set inside the left red circle, including its overlap with B. On the right, A names the set inside the left red circle, including its overlap with B. Both uses have the role of set name."
 }

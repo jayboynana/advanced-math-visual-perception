@@ -1,18 +1,23 @@
-# AVP1534 — Single visual target
-
-VisioMath:246_A / DynaMath:154 · same type · Mathematical roles of graphical elements
+# AVP1534 — Mathematical roles of graphical elements
 
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/246_A.jpg`
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A shaded region.
+A region shaded with a single fill color.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The single dark polygonal patch sharing the right side of the outer figure.
-- Right image: The pale blue central patch between four quarter-circle arcs in the square.
+Left image: The single dark polygonal patch sharing the right side of the outer figure. Right image: The pale blue central patch between four quarter-circle arcs in the square.
+
+## Binding
+
+Left image: The polygonal part of the outer figure outside the unshaded triangular cutout. Right image: The central region of the square outside the four corner sectors.
+
+## Mathematical type
+
+Left image: region Right image: region
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images the feature selects a geometric area. The single dark polygonal patch sharing the right side of the outer figure. The pale blue central patch between four quarter-circle arcs in the square.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the single dark polygonal patch sharing the right side of the outer figure. The right image shows the pale blue central patch between four quarter-circle arcs in the square. Each fill selects the part of an outer region remaining after the unshaded pieces inside it are removed.

@@ -1,18 +1,23 @@
-# AVP1265 — Single visual target
-
-MathVista:757 / MathVista:951 · same type · Numeric representation and conversion
+# AVP1265 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 12.
+The number 12.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 12 appears beside the interior portion of the lower secant.
-- Right image: The notation 12 appears in the angle expression (5x − 12)° beside C.
+Left image: The notation 12 appears beside the interior portion of the lower secant. Right image: The notation 12 appears in the angle expression (5x − 12)° beside C.
+
+## Binding
+
+Left image: The portion of the lower secant between its two intersections with the circle. Right image: The expression (5x − 12)° for angle DCE.
+
+## Mathematical type
+
+Left image: length Right image: additive constant
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents a segment length. The notation on the right represents a constant term.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 12 appears beside the interior portion of the lower secant. In the right image, the notation 12 appears in the angle expression (5x − 12)° beside C. The left number represents a length. The right number represents an additive constant.

@@ -1,22 +1,27 @@
-# AVP1864 — Single visual target
-
-MathVista:386 / MathVerse:438 · same type · Mathematical roles of symbols
+# AVP1864 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The lowercase letter y.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: y at the y° label at the upper vertex of the right triangle.
-- Right image: y at the top of the vertical axis on the hyperbola diagram.
+Left image: y at the y° label at the upper vertex of the right triangle. Right image: y at the top of the vertical axis on the hyperbola diagram.
+
+## Binding
+
+Left image: The upper acute angle of the right triangle. Right image: The vertical coordinate axis.
+
+## Mathematical type
+
+Left image: angle Right image: coordinate axis
 
 ## Mathematical meanings
 
-Left image: y gives an unknown angle measure (the y° label at the upper vertex of the right triangle). Right image: y names the vertical coordinate axis (the top of the vertical axis on the hyperbola diagram).
+Left image: y denotes the unknown measure of the upper acute angle of the right triangle. Right image: y names the vertical coordinate axis.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-On the left, y represents an unknown angle measure (the y° label at the upper vertex of the right triangle). On the right, y names the vertical coordinate axis (the top of the vertical axis on the hyperbola diagram).
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, y denotes the unknown measure of the upper acute angle of the right triangle. On the right, y names the vertical coordinate axis.

@@ -1,22 +1,27 @@
-# AVP1815 — Single visual target
-
-MathVerse:343 / DynaMath:346 · different type · Mathematical roles of symbols
+# AVP1815 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The lowercase letter a.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: a at the a° label on the wedge at O.
-- Right image: a at the factor before cos in the formula above the graph.
+Left image: a at the a° label on the wedge at O. Right image: a at the factor before cos in the formula above the graph.
+
+## Binding
+
+Left image: The angle between due north and the route from the town to the clearing. Right image: The cosine function shown above the plot.
+
+## Mathematical type
+
+Left image: angle Right image: parameter
 
 ## Mathematical meanings
 
-Left image: a gives an unknown angle measure (the a° label on the wedge at O). Right image: a scales the trigonometric output and gives the amplitude through its absolute value (the factor before cos in the formula above the graph).
+Left image: a denotes the unknown measure of the angle between due north and the route from the town to the clearing. Right image: a sets the vertical scale of the cosine function shown above the plot, with amplitude |a|.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-On the left, a represents an unknown angle measure (the a° label on the wedge at O). On the right, a scales the trigonometric output and gives the amplitude through its absolute value (the factor before cos in the formula above the graph).
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, a denotes the unknown measure of the angle between due north and the route from the town to the clearing. On the right, a sets the vertical scale of the cosine function shown above the plot, with amplitude |a|.

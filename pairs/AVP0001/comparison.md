@@ -1,18 +1,23 @@
-# AVP0001 — Single visual target
-
-MathVerse:439 / MathVerse:331 · same type · Numeric representation and conversion
+# AVP0001 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-Numerical notations π/4 and 45°
+The notations π/4 and 45°.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The angle label π/4 at the origin in the lower-left corner.
-- Right image: The label 45° inside the red sector, above vertex A.
+Left image: The angle label π/4 at the origin in the lower-left corner. Right image: The label 45° inside the red sector, above vertex A.
+
+## Binding
+
+Left image: The angle at the origin between the positive x-axis and ray OA. Right image: The angle at A between the northward ray and ray AP.
+
+## Mathematical type
+
+Left image: angle Right image: angle
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-π/4 radians equals 45 degrees; both labels specify an angle measure.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The marked arcs at the origin and at A both carry a measurement. Multiplying π/4 radians by 180°/π gives 45°, so the two angle measures agree.

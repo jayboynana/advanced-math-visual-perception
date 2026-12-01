@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP1564",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP1564",
+  "authoring_id": "v10_AVP1564",
   "condition": "graphical_roles",
   "condition_name": "Mathematical roles of graphical elements",
   "subcondition": "dashed_curve",
@@ -11,13 +11,17 @@
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "A dashed curve.",
+    "visual_information": "A dashed or dotted curve.",
     "left_evidence": "The dashed rear part of the lower ellipse of the upright cylinder.",
     "right_evidence": "The dashed arc from B through D to A inside the circle.",
     "left_meaning": "The dashed arc draws the occluded part of the cylinder’s lower circular rim.",
     "right_meaning": "The dashed trace is an auxiliary arc connecting points of the circle construction.",
     "same_meaning": false,
-    "reason": "The feature shows the occluded part of the circular rim of a solid in the left image and represents an auxiliary arc in a plane construction in the right image. The dashed rear part of the lower ellipse of the upright cylinder. The dashed arc from B through D to A inside the circle."
+    "reason": "In the left image, the feature shows the occluded part of a circular rim, as shown by the dashed rear part of the lower ellipse of the upright cylinder. In the right image, it draws an auxiliary arc through geometric construction points, as shown by the dashed arc from B through D to A inside the circle.",
+    "left_binding": "The rear portion of the cylinder’s lower circular rim.",
+    "right_binding": "The construction points A, D and B inside or on the outer circle.",
+    "left_type": "boundary",
+    "right_type": "locus"
   },
   "left": {
     "dataset": "VisioMath",
@@ -85,21 +89,23 @@
     "condition": "condition/graphical_roles/AVP1564"
   },
   "label": {
-    "mathematical_meanings": "Left image: The dashed arc draws the occluded part of the cylinder’s lower circular rim. Right image: The dashed trace is an auxiliary arc connecting points of the circle construction.",
-    "same_mathematical_meanings": "no",
-    "Rationales": "The feature shows the occluded part of the circular rim of a solid in the left image and represents an auxiliary arc in a plane construction in the right image. The dashed rear part of the lower ellipse of the upright cylinder. The dashed arc from B through D to A inside the circle."
+    "Binding": "Left image: The rear portion of the cylinder’s lower circular rim. Right image: The construction points A, D and B inside or on the outer circle.",
+    "Mathematical_type": "Left image: boundary Right image: locus",
+    "Mathematical_meanings": "Left image: The dashed arc draws the occluded part of the cylinder’s lower circular rim. Right image: The dashed trace is an auxiliary arc connecting points of the circle construction.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "In the left image, the feature shows the occluded part of a circular rim, as shown by the dashed rear part of the lower ellipse of the upright cylinder. In the right image, it draws an auxiliary arc through geometric construction points, as shown by the dashed arc from B through D to A inside the circle."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: A dashed curve.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A dashed or dotted curve.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The dashed rear part of the lower ellipse of the upright cylinder. The dashed arc from B through D to A inside the circle.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The dashed rear part of the lower ellipse of the upright cylinder. Right image: The dashed arc from B through D to A inside the circle.",
     "eligible_for_strict_scoring": true
   }
 }

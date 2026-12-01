@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The arrow gives the cylinder's 20 cm base diameter. Right image: The arrow gives the 10 m horizontal distance AB between the two observation points.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "Both images use the mark in the same way: the endpoints of the arrow delimit a spatial length on the construction."
+  "Binding": "Left image: The diameter of the cylinder's lower circular base. Right image: The horizontal segment AB between the two observation points.",
+  "Mathematical_type": "Left image: length Right image: length",
+  "Mathematical_meanings": "Left image: The double-headed arrow marks the diameter across the cylinder’s lower circular base. Right image: The double-headed arrow marks the horizontal separation of observation points A and B.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left image shows the lower horizontal double-headed arrow. The double-headed arrow marks the diameter across the cylinder’s lower circular base. The right image shows the horizontal arrow beneath the pair of sight lines. The double-headed arrow marks the horizontal separation of observation points A and B. The endpoints of the two arrows select different mathematical dimensions."
 }

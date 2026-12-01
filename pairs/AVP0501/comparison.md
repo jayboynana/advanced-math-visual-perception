@@ -1,18 +1,23 @@
-# AVP0501 — Single visual target
-
-MV-MATH:1854_2 / MathVerse:439 · same type · Numeric representation and conversion
+# AVP0501 — Numeric representation and conversion
 
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notations 45° (left) and π/4 (right).
+The notations 45° (left) and π/4 (right).
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 45° appears beside the angle arc at B.
-- Right image: The notation π/4 appears beside the arc at the origin.
+Left image: The notation 45° appears beside the angle arc at B. Right image: The notation π/4 appears beside the arc at the origin.
+
+## Binding
+
+Left image: The angle at B between BA and BH. Right image: The angle at the origin between the positive x-axis and ray OA.
+
+## Mathematical type
+
+Left image: angle Right image: angle
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-π/4 radians equals 45°, and both notations measure the marked angle in their respective diagrams.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left 45° is placed next to the arc at B. The right π/4 is next to the arc at the origin. They are equal angle measures after converting radians to degrees.

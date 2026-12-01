@@ -1,18 +1,23 @@
-# AVP0521 — Single visual target
-
-MV-MATH:96_1 / DynaMath:320 · different type · Numeric representation and conversion
+# AVP0521 — Numeric representation and conversion
 
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 5.
+The number 5.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 5 appears on the x-axis beneath the second vertical guide.
-- Right image: The notation 5 appears first entry of the orange point label (5, 2, 1).
+Left image: The notation 5 appears on the x-axis beneath the second vertical guide. Right image: The notation 5 appears as the first entry of the orange point label (5, 2, 1).
+
+## Binding
+
+Left image: The right endpoint of the plotted segment. Right image: The orange point in the three-dimensional coordinate plot.
+
+## Mathematical type
+
+Left image: coordinate Right image: coordinate
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-The numeral gives the same horizontal coordinate in both images.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 5 appears on the x-axis beneath the second vertical guide. In the right image, the notation 5 appears as the first entry of the orange point label (5, 2, 1). The notation sets the same horizontal coordinate value in both.

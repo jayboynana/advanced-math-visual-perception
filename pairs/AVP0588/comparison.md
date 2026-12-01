@@ -1,18 +1,23 @@
-# AVP0588 — Single visual target
-
-MV-MATH:1015_1 / MV-MATH:761_1 · same type · Numeric representation and conversion
+# AVP0588 — Numeric representation and conversion
 
 ![Left image](left.jpg)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
-The bare numeral 2.
+The standalone number 2.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 2 appears above the arc to the right of the ray.
-- Right image: The notation 2 appears next to the lower intersection arc.
+Left image: The notation 2 appears above the arc to the right of the ray. Right image: The notation 2 appears next to the lower intersection arc.
+
+## Binding
+
+Left image: The right marked angle between the sloped ray and rightward horizontal ray at their common vertex. Right image: The marked angle just above the lower of the two near-horizontal lines.
+
+## Mathematical type
+
+Left image: angle identifier Right image: angle identifier
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-The bare numeral 2 is associated with an angle in both drawings and identifies which angle is referenced.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 2 appears above the arc to the right of the ray. In the right image, the notation 2 appears next to the lower intersection arc. The unadorned number 2 serves as the local index of the marked angle in each diagram.

@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The outline represents a separate square polygon in the row of figures. Right image: UC and VM are perpendicular.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "In the left image, the outline itself bounds a square polygon. In the right image, a square placed in the angle between two segments marks those segments as perpendicular."
+  "Binding": "Left image: The separate polygon at the far right of the row. Right image: Segments UC and VM at their crossing.",
+  "Mathematical_type": "Left image: boundary Right image: perpendicularity",
+  "Mathematical_meanings": "Left image: The outline represents a separate square polygon in the row of figures. Right image: UC and VM are perpendicular.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left image shows the four-sided outline to the right of the two octagons, where the four sides form the boundary of the square figure. The right image shows the tilted square at the crossing of the two inner diagonals, where the square at the junction marks a 90° angle between the indicated lines or segments."
 }

@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: It is an endpoint marker on a dimension line, defining the right boundary of the indicated length y. Right image: It indicates the positive t direction and the axis continuing to the right.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The left arrowhead is the right endpoint marker of the dimension line for y. The right arrowhead indicates the positive direction of the t-axis."
+  "Binding": "Left image: The right-hand end of the upper horizontal dimension line y. Right image: The positive end of the horizontal t-axis.",
+  "Mathematical_type": "Left image: endpoint Right image: direction",
+  "Mathematical_meanings": "Left image: The right-pointing arrowhead marks the right endpoint of the horizontal span y. Right image: The arrowhead on the horizontal axis indicates the direction of increasing t.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left image shows the right-pointing arrowhead at the end of the uppermost horizontal dimension line y, where the arrowhead sets one endpoint of the horizontal span measured by the dimension line. The right image shows the right-pointing arrowhead on the t-axis beyond the tick labeled 90, where the arrowhead on the labeled coordinate axis shows the direction of increasing values."
 }

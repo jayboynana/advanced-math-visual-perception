@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP1549",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP1549",
+  "authoring_id": "v10_AVP1549",
   "condition": "graphical_roles",
   "condition_name": "Mathematical roles of graphical elements",
   "subcondition": "shaded_region",
@@ -11,13 +11,17 @@
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "A shaded region.",
+    "visual_information": "A region shaded with a single fill color.",
     "left_evidence": "The lavender wedge at the right-hand junction of the two radii.",
     "right_evidence": "The pale green quadrilateral with bases labeled 41 ft and 53 ft.",
     "left_meaning": "The shading highlights the 27° central angle between the radii.",
     "right_meaning": "The shading designates the interior area of the trapezoid.",
     "same_meaning": false,
-    "reason": "The feature highlights the angle between two rays in the left image and selects a geometric area in the right image. The lavender wedge at the right-hand junction of the two radii. The pale green quadrilateral with bases labeled 41 ft and 53 ft."
+    "reason": "In the left image, the feature highlights the angle between the two rays, as shown by the lavender wedge at the right-hand junction of the two radii. In the right image, it identifies a bounded geometric region for an area calculation, as shown by the pale green quadrilateral with bases labeled 41 ft and 53 ft.",
+    "left_binding": "The 27° angle formed by the two radii at the right-hand vertex.",
+    "right_binding": "The trapezoid with bases labeled 41 ft and 53 ft.",
+    "left_type": "angle",
+    "right_type": "region"
   },
   "left": {
     "dataset": "MathVerse",
@@ -79,21 +83,23 @@
     "condition": "condition/graphical_roles/AVP1549"
   },
   "label": {
-    "mathematical_meanings": "Left image: The shading highlights the 27° central angle between the radii. Right image: The shading designates the interior area of the trapezoid.",
-    "same_mathematical_meanings": "no",
-    "Rationales": "The feature highlights the angle between two rays in the left image and selects a geometric area in the right image. The lavender wedge at the right-hand junction of the two radii. The pale green quadrilateral with bases labeled 41 ft and 53 ft."
+    "Binding": "Left image: The 27° angle formed by the two radii at the right-hand vertex. Right image: The trapezoid with bases labeled 41 ft and 53 ft.",
+    "Mathematical_type": "Left image: angle Right image: region",
+    "Mathematical_meanings": "Left image: The shading highlights the 27° central angle between the radii. Right image: The shading designates the interior area of the trapezoid.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "In the left image, the feature highlights the angle between the two rays, as shown by the lavender wedge at the right-hand junction of the two radii. In the right image, it identifies a bounded geometric region for an area calculation, as shown by the pale green quadrilateral with bases labeled 41 ft and 53 ft."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: A shaded region.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A region shaded with a single fill color.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The lavender wedge at the right-hand junction of the two radii. The pale green quadrilateral with bases labeled 41 ft and 53 ft.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The lavender wedge at the right-hand junction of the two radii. Right image: The pale green quadrilateral with bases labeled 41 ft and 53 ft.",
     "eligible_for_strict_scoring": true
   }
 }

@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: 10° measures the angle of elevation from the left observation point. Right image: 10 labels one possible spinner outcome.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The notation on the left represents an angle measure. The notation on the right represents a possible spinner outcome."
+  "Binding": "Left image: The angle of elevation from the left observer between the horizontal and the nearer dashed sight line. Right image: The spinner sector with outcome 10.",
+  "Mathematical_type": "Left image: angle Right image: outcome identifier",
+  "Mathematical_meanings": "Left image: 10° measures the angle of elevation from the left observation point. Right image: 10 labels one possible spinner outcome.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the notation 10° appears beside the dashed arc near the left observer. In the right image, the notation 10 appears inside the upper-left sector of the spinner. The left number represents an angle measure. The right number represents a possible outcome on the spinner."
 }

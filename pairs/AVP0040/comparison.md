@@ -1,22 +1,27 @@
-# AVP0040 — Single visual target
-
-MathVerse:433 / MathVerse:511 · different type · Geometric markers
+# AVP0040 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 An upward-sloping dashed straight line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: A red dashed line inside the rectangle runs from the lower-left vertex (-6,-1) to the upper-right vertex (10,5).
-- Right image: The left boundary of the gray region is a black dashed line extending from the lower left toward the upper right, with two filled points on it.
+Left image: The rising red dashed diagonal from (−6, −1) to (10, 5). Right image: The rising black dashed line separating the shaded and unshaded half-planes.
+
+## Binding
+
+Left image: The pair of opposite rectangle vertices (−6, −1) and (10, 5). Right image: The slanted edge of the shaded solution region.
+
+## Mathematical type
+
+Left image: segment Right image: boundary
 
 ## Mathematical meanings
 
-Left image: It is an auxiliary diagonal connecting a pair of opposite vertices of the rectangle. Right image: It is the boundary line of the gray solution region.
+Left image: It is an auxiliary diagonal connecting a pair of opposite vertices of the rectangle. Right image: The dashed line is the boundary that separates the shaded solution half-plane from the unshaded half-plane.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The same diagonal dashed style represents an auxiliary connection inside a rectangle and a region boundary, respectively.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the rising red dashed diagonal from (−6, −1) to (10, 5), where the dashes join opposite vertices and trace a diagonal inside the rectangle. The right image shows the rising black dashed line separating the shaded and unshaded half-planes, where the dashed line separates the shaded solution half-plane from the unshaded side.

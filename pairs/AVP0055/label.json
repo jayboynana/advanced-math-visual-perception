@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: x gives an unknown angle measure (the wedge between the base and slanted side at C). Right image: x gives an unknown length (the label below the right triangle’s base).",
-  "same_mathematical_meanings": "no",
-  "Rationales": "On the left, x represents an unknown angle measure (the wedge between the base and slanted side at C). On the right, x represents an unknown length (the label below the right triangle’s base)."
+  "Binding": "Left image: The angle between the horizontal base and slanted side at C. Right image: The horizontal leg of the right triangle.",
+  "Mathematical_type": "Left image: angle Right image: length",
+  "Mathematical_meanings": "Left image: x denotes the unknown measure of the angle between the horizontal base and slanted side at C. Right image: x denotes the unknown length of the horizontal leg of the right triangle.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "On the left, x denotes the unknown measure of the angle between the horizontal base and slanted side at C. On the right, x denotes the unknown length of the horizontal leg of the right triangle."
 }

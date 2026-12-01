@@ -1,18 +1,23 @@
-# AVP1624 — Single visual target
-
-MathVerse:541 / MathVerse:482 · same type · Mathematical roles of graphical elements
+# AVP1624 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A filled circular point marker.
+A filled circular dot.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The orange point labeled (1, 1.5) near the bottom of a wave.
-- Right image: The filled cyan point at (8, 6), at the right end of the trace.
+Left image: The orange point labeled (1, 1.5) near the bottom of a wave. Right image: The filled cyan point at (8, 6), at the right end of the trace.
+
+## Binding
+
+Left image: The trough labeled (1, 1.5) on the cyan function graph. Right image: The right endpoint (8, 6) of the blue line segment.
+
+## Mathematical type
+
+Left image: point Right image: point
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The feature identifies a specific point on the interior of the continuing graph in the left image and marks an endpoint included in the plotted branch in the right image. The orange point labeled (1, 1.5) near the bottom of a wave. The filled cyan point at (8, 6), at the right end of the trace.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature highlights a particular point along a continuing function graph, as shown by the orange point labeled (1, 1.5) near the bottom of a wave. In the right image, it marks an endpoint included in the plotted branch, as shown by the filled cyan point at (8, 6), at the right end of the trace.

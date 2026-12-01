@@ -1,29 +1,32 @@
-# AVP1513 — Single visual target
-
-MathVerse:592 / VisioMath:107_A · same type · Mathematical roles of graphical elements
+# AVP1513 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 [Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/107_A.jpg`
 
-## Shared or similar visual information
+## Visual feature
 
-A solid straight line rising from left to right.
+A solid straight line sloping upward from left to right.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The cyan rising straight trace with y-intercept −1.
-- Right image: The oblique straight trace rising across both coordinate axes.
+Left image: The cyan rising straight trace with y-intercept −1. Right image: The oblique straight trace rising across both coordinate axes.
+
+## Binding
+
+Left image: The input-output relation shown by the cyan line crossing the vertical axis at −1. Right image: The input-output relation shown by the oblique line crossing both axes.
+
+## Mathematical type
+
+Left image: function Right image: function
 
 ## Mathematical meanings
 
-Left image: The diagonal plots a linear function with positive slope. Right image: The straight trace gives a linear input-to-output relationship with positive slope.
+Left image: The straight graph represents a function with a positive slope and crosses the vertical axis at y = −1. Right image: The straight graph represents a function with a positive slope and a positive vertical intercept.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-In both images the feature plots a linear relationship between coordinates. The cyan rising straight trace with y-intercept −1. The oblique straight trace rising across both coordinate axes.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the cyan rising straight trace with y-intercept −1. The right image shows the oblique straight trace rising across both coordinate axes. The left graph meets the vertical axis at y = −1, while the right graph meets the vertical axis above the origin. The straight traces share a function type and encode different intercepts.

@@ -1,18 +1,23 @@
-# AVP1121 — Single visual target
-
-We-Math:1251 / MathVision:2176 · same type · Geometric markers
+# AVP1121 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
-A right-angle square.
+A small square at the junction of two lines.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The square at the upper-left triangle vertex B.
-- Right image: The tiny tilted square at the junction of the two interior segments.
+Left image: The square at the upper-left triangle vertex B. Right image: The tiny tilted square at the junction of the two interior segments.
+
+## Binding
+
+Left image: Sides AB and BC at B. Right image: The two interior segments, one descending to the lower-right corner and the other running from M to the upper-right corner.
+
+## Mathematical type
+
+Left image: perpendicularity Right image: perpendicularity
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Both images use the mark in the same way: a square placed in the angle between two segments marks those segments as perpendicular.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the square at the upper-left triangle vertex B, and the right image shows the tiny tilted square at the junction of the two interior segments. In both images, the square at the junction marks a 90° angle between the indicated lines or segments.

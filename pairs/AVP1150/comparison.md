@@ -1,18 +1,23 @@
-# AVP1150 — Single visual target
-
-VisioMath:1571_A / We-Math:117 · different type · Geometric markers
+# AVP1150 — Geometric markers
 
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/1571_A.jpg`
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A vertical dashed line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The vertical dashed segment descending from the right endpoint to 4.
-- Right image: The vertical dashed line HG through the center of the trapezoid.
+Left image: The vertical dashed segment descending from the right endpoint to 4. Right image: The vertical dashed line HG through the center of the trapezoid.
+
+## Binding
+
+Left image: The curve's right endpoint and its projection onto the x-axis at 4. Right image: Trapezoid ABCD and the central line through H and G on its parallel bases.
+
+## Mathematical type
+
+Left image: coordinate projection Right image: reflection axis
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the vertical dashed segment projects a plotted position to its horizontal coordinate. In the right image, the dashed line is the axis used to reflect a geometric figure.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the vertical dashed segment descending from the right endpoint to 4. The line projects the rightmost endpoint to x = 4. The right image shows the vertical dashed line HG through the center of the trapezoid. The line is the symmetry axis of the trapezoid. The marked features serve different mathematical roles in their diagrams.

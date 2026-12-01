@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: 6 gives the length of the right part of chord PR. Right image: 6 s is the time at which the height returns to zero.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The notation on the left represents a segment length. The notation on the right represents a time coordinate."
+  "Binding": "Left image: Segment TR, the right-hand part of chord PR. Right image: The positive time at which the plotted height returns to zero.",
+  "Mathematical_type": "Left image: length Right image: time",
+  "Mathematical_meanings": "Left image: 6 gives the length of the right part of chord PR. Right image: 6 s is the time at which the height returns to zero.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the notation 6 appears below TR in the circle. In the right image, the notation 6 appears below the right intercept. The left number represents a length. The right number represents a time."
 }

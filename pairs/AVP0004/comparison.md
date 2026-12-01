@@ -1,18 +1,23 @@
-# AVP0004 — Single visual target
-
-MathVerse:369 / MathVerse:375 · same type · Numeric representation and conversion
+# AVP0004 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The radical length labels √3 and 4√3.
+The radical expressions √3 (left) and 4√3 (right).
 
-## Evidence locations
+## Visible evidence
 
-- Left image: √3 beside vertical leg AB.
-- Right image: 4√3 beside the vertical leg.
+Left image: √3 beside vertical leg AB. Right image: 4√3 beside the vertical leg.
+
+## Binding
+
+Left image: Segment AB, the vertical leg of triangle ABC. Right image: The vertical leg of the right triangle.
+
+## Mathematical type
+
+Left image: length Right image: length
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-Both labels give a right-triangle leg length, and the right value is four times the left value.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left label √3 and the right label 4√3 each measure the vertical leg of a right triangle. The right length is four times the left length.

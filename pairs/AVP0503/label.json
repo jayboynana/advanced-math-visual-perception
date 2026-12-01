@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: 53° measures the marked angle between CA and CB. Right image: 53° measures the angle between the westward ray and BC.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "Each notation is placed next to the marked angle and specifies the same angle measure of 53°."
+  "Binding": "Left image: The angle at C between CA and CB. Right image: The angle at B between the westward ray and ray BC.",
+  "Mathematical_type": "Left image: angle Right image: angle",
+  "Mathematical_meanings": "Left image: 53° measures the marked angle between CA and CB. Right image: 53° measures the angle between the westward ray and BC.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "In the left image, the notation 53° appears beside the arc at C. In the right image, the notation 53° appears beside the purple wedge at B. Each number gives an angle measure of 53°."
 }

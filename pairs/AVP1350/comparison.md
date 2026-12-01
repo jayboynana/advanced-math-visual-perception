@@ -1,18 +1,23 @@
-# AVP1350 — Single visual target
-
-DynaMath:74 / MathVista:855 · different type · Numeric representation and conversion
+# AVP1350 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notations 4 ft (left) and 4 (right).
+The notations 4 ft (left) and 4 (right).
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 4 ft appears beside the upper-left slanted edge of the prism.
-- Right image: The notation 4 appears in the angle expression (4x + 11)°.
+Left image: The notation 4 ft appears beside the upper-left slanted edge of the prism. Right image: The notation 4 appears in the angle expression (4x + 11)°.
+
+## Binding
+
+Left image: The top edge running front to back on the rectangular prism. Right image: The x term in the formula (4x + 1)° for the angle at the left crossing.
+
+## Mathematical type
+
+Left image: length Right image: coefficient
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents a segment length. The notation on the right represents a variable coefficient.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 4 ft appears beside the upper-left slanted edge of the prism. In the right image, the notation 4 appears in the angle expression (4x + 11)°. The left number represents a length. The right number represents a multiplicative coefficient.

@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: 38° measures the angle at Y between YW and YX. Right image: 38° measures the angle between the eastward ray and AC.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "Each notation is placed next to the marked angle and specifies the same angle measure of 38°."
+  "Binding": "Left image: The angle at Y between YW and YX. Right image: The angle at A between the eastward ray and ray AC.",
+  "Mathematical_type": "Left image: angle Right image: angle",
+  "Mathematical_meanings": "Left image: 38° measures the angle at Y between YW and YX. Right image: 38° measures the angle between the eastward ray and AC.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "In the left image, the notation 38° appears beside the diagonal near the bottom-left vertex. In the right image, the notation 38° appears beside the cyan wedge at A. Each number gives an angle measure of 38°."
 }

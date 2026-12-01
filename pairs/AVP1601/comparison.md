@@ -1,18 +1,23 @@
-# AVP1601 — Single visual target
-
-MathVerse:334 / VisioMath:311_A · same type · Mathematical roles of graphical elements
+# AVP1601 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 [Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/311_A.jpg`
 
-## Shared or similar visual information
+## Visual feature
 
-A shaded region.
+A region shaded with a single fill color.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The cyan wedge next to 28° at O.
-- Right image: The gray parallelogram interior surrounding the white circular cutout.
+Left image: The cyan wedge next to 28° at O. Right image: The gray parallelogram interior surrounding the white circular cutout.
+
+## Binding
+
+Left image: The angle at O from the rightward horizontal ray down to OA. Right image: The part of the parallelogram outside the circular cutout.
+
+## Mathematical type
+
+Left image: angle Right image: region
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The feature highlights the angle between two rays in the left image and selects a geometric area in the right image. The cyan wedge next to 28° at O. The gray parallelogram interior surrounding the white circular cutout.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature highlights the angle between the two rays, as shown by the cyan wedge next to 28° at O. In the right image, it identifies a bounded geometric region for an area calculation, as shown by the gray parallelogram interior surrounding the white circular cutout.

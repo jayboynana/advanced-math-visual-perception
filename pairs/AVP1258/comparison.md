@@ -1,18 +1,23 @@
-# AVP1258 — Single visual target
-
-MathVista:997 / DynaMath:88 · same type · Numeric representation and conversion
+# AVP1258 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The exponent 2 in the expressions x² and x^2.
+The numeral 2 in the expressions x² and x^2.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation x² appears in kx²/2 to the right of the curve.
-- Right image: The notation x^2 appears in the first branch formula with coefficient 2.
+Left image: The notation x² appears in kx²/2 to the right of the curve. Right image: The notation x^2 appears in the first branch formula with coefficient 2.
+
+## Binding
+
+Left image: The base x in the term kx²/2 that defines the parabola. Right image: The base x in the term 2x² of the first formula.
+
+## Mathematical type
+
+Left image: exponent Right image: exponent
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-The exponent 2 applies squaring to the base shown in each formula.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation x² appears in kx²/2 to the right of the curve. In the right image, the notation x^2 appears in the first branch formula with coefficient 2. The raised numeral applies the same operation, squaring, to the displayed base in each formula.

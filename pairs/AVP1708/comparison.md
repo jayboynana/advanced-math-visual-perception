@@ -1,22 +1,27 @@
-# AVP1708 — Single visual target
-
-DynaMath:182 / DynaMath:468 · different type · Mathematical roles of symbols
+# AVP1708 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The uppercase letter B.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: B at the arc above the lower horizontal line.
-- Right image: B at the label under the green circle containing 3 and 7.
+Left image: B at the arc above the lower horizontal line. Right image: B at the label under the green circle containing 3 and 7.
+
+## Binding
+
+Left image: The angle above the lower horizontal line, to the right of the transversal. Right image: The set inside the right green circle, including its overlap with A.
+
+## Mathematical type
+
+Left image: angle identifier Right image: set
 
 ## Mathematical meanings
 
-Left image: B identifies the marked angle (the arc above the lower horizontal line). Right image: B names the set represented by the circle (the label under the green circle containing 3 and 7).
+Left image: B identifies the angle above the lower horizontal line, to the right of the transversal. Right image: B names the set inside the right green circle, including its overlap with A.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-On the left, B identifies the marked angle (the arc above the lower horizontal line). On the right, B names the set represented by the circle (the label under the green circle containing 3 and 7).
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, B identifies the angle above the lower horizontal line, to the right of the transversal. On the right, B names the set inside the right green circle, including its overlap with A.

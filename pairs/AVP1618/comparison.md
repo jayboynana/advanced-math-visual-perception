@@ -1,18 +1,23 @@
-# AVP1618 — Single visual target
-
-VisioMath:56_A / VisioMath:1414_A · same type · Mathematical roles of graphical elements
+# AVP1618 — Mathematical roles of graphical elements
 
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/56_A.jpg`
 [Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/1414_A.jpg`
 
-## Shared or similar visual information
+## Visual feature
 
-An oval drawn with an unbroken outline.
+A closed oval with a solid outline.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The continuous oval at the upper end of the cylinder.
-- Right image: The solid upper oval of the truncated cone.
+Left image: The continuous oval at the upper end of the cylinder. Right image: The solid upper oval of the truncated cone.
+
+## Binding
+
+Left image: The rim of the cylinder’s top circular face. Right image: The smaller upper rim of the truncated cone.
+
+## Mathematical type
+
+Left image: circle Right image: circle
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images the feature shows a circular rim of a solid in perspective. The continuous oval at the upper end of the cylinder. The solid upper oval of the truncated cone.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the continuous oval at the upper end of the cylinder, and the right image shows the solid upper oval of the truncated cone. In each context, the specified feature shows a circular rim of a solid in perspective.

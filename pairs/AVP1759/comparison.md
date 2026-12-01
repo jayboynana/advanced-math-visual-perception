@@ -1,22 +1,27 @@
-# AVP1759 — Single visual target
-
-MathVerse:374 / MathVista:160 · same type · Mathematical roles of symbols
+# AVP1759 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The lowercase letter x.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: x at the label below the right triangle’s base.
-- Right image: x at the label beside the lower leg of the right triangle.
+Left image: x at the label below the right triangle’s base. Right image: x at the label beside the lower leg of the right triangle.
+
+## Binding
+
+Left image: The horizontal leg of the right triangle. Right image: The lower leg of the right triangle.
+
+## Mathematical type
+
+Left image: length Right image: length
 
 ## Mathematical meanings
 
-Left image: x gives an unknown length (the label below the right triangle’s base). Right image: x gives an unknown length (the label beside the lower leg of the right triangle).
+Left image: x denotes the unknown length of the horizontal leg of the right triangle. Right image: x denotes the unknown length of the lower leg of the right triangle.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images, x represents an unknown length. The relevant locations are the label below the right triangle’s base on the left and the label beside the lower leg of the right triangle on the right.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, x denotes the unknown length of the horizontal leg of the right triangle. On the right, x denotes the unknown length of the lower leg of the right triangle. Both uses have the role of right-triangle leg length.

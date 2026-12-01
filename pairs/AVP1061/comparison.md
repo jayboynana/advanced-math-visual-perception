@@ -1,22 +1,27 @@
-# AVP1061 — Single visual target
-
-VisioMath:349_A / VisioMath:380_A · different type · Geometric markers
+# AVP1061 — Geometric markers
 
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/349_A.jpg`
 [Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/380_A.jpg`
 
-## Shared or similar visual information
+## Visual feature
 
-A dashed curve.
+A dashed curve on the left and a dotted curve on the right.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The dashed part of the bottom rim, behind the solid front arc.
-- Right image: The dashed arc crossing the triangle side near A and the base at P.
+Left image: The dashed part of the bottom rim, behind the solid front arc. Right image: The dotted arc crossing the triangle side near A and the base at P.
+
+## Binding
+
+Left image: The lower circular rim of the cylinder. Right image: The construction curve through vertex A and point P on side BC.
+
+## Mathematical type
+
+Left image: boundary Right image: locus
 
 ## Mathematical meanings
 
-Left image: The arc depicts the hidden rear part of the cylinder's lower rim. Right image: The arc marks the auxiliary locus used to locate P on BC.
+Left image: The arc depicts the hidden rear part of the cylinder's lower rim. Right image: The dotted arc is an auxiliary locus through A that meets side BC at P.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the dashes trace an occluded portion of a circular rim in a solid diagram. In the right image, the dashes give an auxiliary curved locus in a planar geometric construction.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the dashed part of the bottom rim, behind the solid front arc. The arc depicts the hidden rear part of the cylinder's lower rim. The right image shows the dotted arc crossing the triangle side near A and the base at P. The dotted arc is an auxiliary locus through A that meets side BC at P. The marked features serve different mathematical roles in their diagrams.

@@ -1,18 +1,23 @@
-# AVP1372 — Single visual target
-
-MV-MATH:1086_1 / MathVista:355 · same type · Numeric representation and conversion
+# AVP1372 — Numeric representation and conversion
 
 ![Left image](left.jpg)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
-The bare numeral 2.
+The standalone number 2.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 2 appears right of the lower crossing.
-- Right image: The notation 2 appears beside the arc above line b.
+Left image: The notation 2 appears right of the lower crossing. Right image: The notation 2 appears beside the arc above line b.
+
+## Binding
+
+Left image: The marked angle just above the lower parallel line at the crossing. Right image: The angle above line b and to the left of the transversal c.
+
+## Mathematical type
+
+Left image: angle identifier Right image: angle identifier
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-The bare numeral 2 is associated with an angle in both drawings and identifies which angle is referenced.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 2 appears right of the lower crossing. In the right image, the notation 2 appears beside the arc above line b. The unadorned number 2 serves as the local index of the marked angle in each diagram.

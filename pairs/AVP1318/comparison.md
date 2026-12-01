@@ -1,22 +1,27 @@
-# AVP1318 — Single visual target
-
-MV-MATH:94_1 / DynaMath:318 · different type · Numeric representation and conversion
+# AVP1318 — Numeric representation and conversion
 
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 3.
+The number 3.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 3 appears beside the vertical dashed guide on the horizontal axis.
-- Right image: The notation 3 appears first entry of the blue point label (3, 10, 7).
+Left image: The notation 3 appears beside the vertical dashed guide on the horizontal axis. Right image: The number 3 is the first component of the blue tangency point label (3, −4).
+
+## Binding
+
+Left image: The vertical dashed guide for the jump in the plotted function. Right image: The blue point of tangency between the circle and the blue line.
+
+## Mathematical type
+
+Left image: coordinate Right image: coordinate
 
 ## Mathematical meanings
 
-Left image: 3 sets the horizontal coordinate of the guide. Right image: 3 gives the first coordinate of the blue point.
+Left image: 3 sets the horizontal coordinate of the guide. Right image: The x-coordinate of the blue tangency point is 3.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-The numeral gives the same horizontal coordinate in both images.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 3 appears beside the vertical dashed guide on the horizontal axis. In the right image, the number 3 is the first component of the blue tangency point label (3, −4). The notation sets the same horizontal coordinate value in both.

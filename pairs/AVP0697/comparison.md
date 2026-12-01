@@ -1,22 +1,27 @@
-# AVP0697 — Single visual target
-
-We-Math:653 / MathVerse:546 · different type · Geometric markers
+# AVP0697 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A horizontal double-headed arrow separate from the coordinate axes.
+A horizontal double-headed arrow.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The lower horizontal double-headed arrow.
-- Right image: The magenta arrow joining the first two peaks near y = 50.
+Left image: The lower horizontal double-headed arrow. Right image: The magenta arrow joining the first two peaks near y = 50.
+
+## Binding
+
+Left image: The diameter of the cylinder's lower circular base. Right image: The interval from the first crest at t = 1 to the second at t = 5.
+
+## Mathematical type
+
+Left image: length Right image: period
 
 ## Mathematical meanings
 
-Left image: The arrow gives the cylinder's 20 cm base diameter. Right image: The arrow gives one period of the graph, from t = 1 to t = 5.
+Left image: The double-headed arrow marks the diameter across the cylinder’s lower circular base. Right image: The arrow gives one period of the graph, from t = 1 to t = 5.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the endpoints of the arrow delimit a spatial length on the construction. In the right image, the arrow spans the horizontal distance between successive peaks of a periodic graph.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the lower horizontal double-headed arrow. The double-headed arrow marks the diameter across the cylinder’s lower circular base. The right image shows the magenta arrow joining the first two peaks near y = 50. The arrow gives one period of the graph, from t = 1 to t = 5. The physical dimension and the interval for one repetition are different quantities.

@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: 6.0 gives the length of AB opposite the right angle at C. Right image: 6 gives the horizontal-axis input at that tick.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The notation on the left represents a hypotenuse length. The notation on the right represents a horizontal coordinate."
+  "Binding": "Left image: Segment AB, the hypotenuse of triangle ABC. Right image: The tick between 4 and 8 on the horizontal axis of the logarithm graph.",
+  "Mathematical_type": "Left image: length Right image: coordinate",
+  "Mathematical_meanings": "Left image: 6.0 gives the length of AB opposite the right angle at C. Right image: 6 gives the horizontal-axis input at that tick.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the notation 6.0 appears under the brace spanning AB. In the right image, the notation 6 appears below the horizontal axis between labels 4 and 8. The left number represents a length. The right number represents a horizontal coordinate."
 }

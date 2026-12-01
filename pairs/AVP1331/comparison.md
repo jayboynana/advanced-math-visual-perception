@@ -1,18 +1,23 @@
-# AVP1331 — Single visual target
-
-MathVista:897 / DynaMath:469 · different type · Numeric representation and conversion
+# AVP1331 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 14.
+The number 14.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 14 appears beside JK.
-- Right image: The notation 14 appears inside circle A outside the overlap.
+Left image: The notation 14 appears beside JK. Right image: The notation 14 appears inside circle A outside the overlap.
+
+## Binding
+
+Left image: Segment JK, the triangle's hypotenuse. Right image: The part of set A outside set B.
+
+## Mathematical type
+
+Left image: length Right image: set element
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents a hypotenuse length. The notation on the right represents an element of one set.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 14 appears beside JK. In the right image, the notation 14 appears inside circle A outside the overlap. The left number represents a length. The right number represents a member of a set.

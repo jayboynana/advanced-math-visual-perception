@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The horizontal piece plots constant y during that interval. Right image: The horizontal edge is one leg and the base of the right triangle.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The feature plots a constant function output over an interval in the left image and forms a horizontal side of a polygon in the right image. The flat top of the piecewise graph above the horizontal axis. The horizontal blue edge meeting the leg labeled 4 at the square marker."
+  "Binding": "Left image: The top interval of the piecewise graph. Right image: The bottom pair of vertices of the right triangle, including the right-angle vertex.",
+  "Mathematical_type": "Left image: function Right image: segment",
+  "Mathematical_meanings": "Left image: The horizontal piece plots constant y during that interval. Right image: The horizontal edge is one leg and the base of the right triangle.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the feature shows that the plotted output stays constant over an interval, as shown by the flat top of the piecewise graph above the horizontal axis. In the right image, it forms the horizontal base of a triangle, as shown by the horizontal blue edge meeting the leg labeled 4 at the square marker."
 }

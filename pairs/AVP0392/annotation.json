@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP0392",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP0392",
+  "authoring_id": "v10_AVP0392",
   "condition": "symbolic_roles",
   "condition_name": "Mathematical roles of symbols",
   "subcondition": "angle_vs_horizontal_coordinate",
@@ -14,10 +14,14 @@
     "visual_information": "The lowercase letter b.",
     "left_evidence": "b at the b° label at O beside the dashed flight segment.",
     "right_evidence": "b at the label under the middle marked horizontal position.",
-    "left_meaning": "b gives an unknown angle measure (the b° label at O beside the dashed flight segment).",
-    "right_meaning": "b denotes a specific value on the horizontal input axis (the label under the middle marked horizontal position).",
+    "left_meaning": "b denotes the unknown measure of the angle between due south from Sydney and the route to the plane.",
+    "right_meaning": "b marks a reference input on the horizontal axis.",
     "same_meaning": false,
-    "reason": "On the left, b represents an unknown angle measure (the b° label at O beside the dashed flight segment). On the right, b denotes a specific value on the horizontal input axis (the label under the middle marked horizontal position)."
+    "reason": "On the left, b denotes the unknown measure of the angle between due south from Sydney and the route to the plane. On the right, b marks a reference input on the horizontal axis.",
+    "left_binding": "The angle between due south from Sydney and the route to the plane.",
+    "right_binding": "The middle marked position on the horizontal axis.",
+    "left_type": "angle",
+    "right_type": "coordinate"
   },
   "left": {
     "dataset": "MathVerse",
@@ -78,21 +82,23 @@
     "condition": "condition/symbolic_roles/AVP0392"
   },
   "label": {
-    "mathematical_meanings": "Left image: b gives an unknown angle measure (the b° label at O beside the dashed flight segment). Right image: b denotes a specific value on the horizontal input axis (the label under the middle marked horizontal position).",
-    "same_mathematical_meanings": "no",
-    "Rationales": "On the left, b represents an unknown angle measure (the b° label at O beside the dashed flight segment). On the right, b denotes a specific value on the horizontal input axis (the label under the middle marked horizontal position)."
+    "Binding": "Left image: The angle between due south from Sydney and the route to the plane. Right image: The middle marked position on the horizontal axis.",
+    "Mathematical_type": "Left image: angle Right image: coordinate",
+    "Mathematical_meanings": "Left image: b denotes the unknown measure of the angle between due south from Sydney and the route to the plane. Right image: b marks a reference input on the horizontal axis.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "On the left, b denotes the unknown measure of the angle between due south from Sydney and the route to the plane. On the right, b marks a reference input on the horizontal axis."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: The lowercase letter b.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The lowercase letter b.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "b at the b° label at O beside the dashed flight segment. b at the label under the middle marked horizontal position.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: b at the b° label at O beside the dashed flight segment. Right image: b at the label under the middle marked horizontal position.",
     "eligible_for_strict_scoring": true
   }
 }

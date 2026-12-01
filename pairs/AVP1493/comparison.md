@@ -1,22 +1,27 @@
-# AVP1493 — Single visual target
-
-DynaMath:143 / MathVerse:541 · same type · Mathematical roles of graphical elements
+# AVP1493 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A filled circular point marker.
+A filled circular dot.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The filled red point at x = 1, above the hollow point on the curve.
-- Right image: The orange point labeled (1, 1.5) near the bottom of a wave.
+Left image: The filled red point at x = 1, above the hollow point on the curve. Right image: The orange point labeled (1, 1.5) near the bottom of a wave.
+
+## Binding
+
+Left image: The separately defined function point (1, 5). Right image: The trough labeled (1, 1.5) on the cyan function graph.
+
+## Mathematical type
+
+Left image: point Right image: point
 
 ## Mathematical meanings
 
-Left image: The dot supplies the function value at the x-coordinate where the smooth trace has a hole. Right image: The dot highlights a particular local minimum on the continuing function curve.
+Left image: The filled point assigns the function value 5 at x = 1, where the curve has an open point at y = −4. Right image: The dot highlights a particular local minimum on the continuing function curve.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The feature specifies an isolated included ordered pair off the nearby curve in the left image and identifies a specific point on the interior of the continuing graph in the right image. The filled red point at x = 1, above the hollow point on the curve. The orange point labeled (1, 1.5) near the bottom of a wave.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature provides an included value separate from the nearby trace at the same input, as shown by the filled red point at x = 1, above the hollow point on the curve. In the right image, it highlights a particular point along a continuing function graph, as shown by the orange point labeled (1, 1.5) near the bottom of a wave.

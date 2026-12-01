@@ -1,18 +1,23 @@
-# AVP1244 — Single visual target
-
-DynaMath:492 / MathVerse:758 · different type · Numeric representation and conversion
+# AVP1244 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 3.
+The number 3.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 3 appears in the term 3x on the second line.
-- Right image: The notation 3 appears next to the brace joining B and D.
+Left image: The notation 3 appears in the term 3x on the second line. Right image: The notation 3 appears next to the brace joining B and D.
+
+## Binding
+
+Left image: The x term in the second linear equation. Right image: The upper vertical segment BD.
+
+## Mathematical type
+
+Left image: coefficient Right image: length
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents a variable coefficient. The notation on the right represents a segment length.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 3 appears in the term 3x on the second line. In the right image, the notation 3 appears next to the brace joining B and D. The left number represents a multiplicative coefficient. The right number represents a length.

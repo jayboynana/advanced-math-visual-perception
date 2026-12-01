@@ -1,22 +1,27 @@
-# AVP0011 — Single visual target
-
-MathVerse:516 / MathVerse:626 · same type · Numeric representation and conversion
+# AVP0011 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
 The number 4 in both images.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The 4 in the equation y=4^x beside the curve.
-- Right image: The 4 in the equation y=4−x beside the straight line.
+Left image: The 4 in the equation y=4^x beside the curve. Right image: The 4 in the equation y=4−x beside the straight line.
+
+## Binding
+
+Left image: The exponential term 4ˣ in the function rule. Right image: The linear equation y = 4 − x.
+
+## Mathematical type
+
+Left image: exponential base Right image: additive constant
 
 ## Mathematical meanings
 
-Left image: The exponential function has base 4. Right image: The linear function expression has constant term 4.
+Left image: 4 is the base raised to the power x in the exponential function. Right image: The linear function expression has constant term 4.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The same number serves as an exponential base in one expression and an additive constant in the other.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the 4 in the equation y=4^x beside the curve. The right image shows the 4 in the equation y=4−x beside the straight line. The left number represents an exponential base. The right number represents an additive constant.

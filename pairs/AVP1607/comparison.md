@@ -1,18 +1,23 @@
-# AVP1607 — Single visual target
-
-MathVista:56 / VisioMath:612_A · same type · Mathematical roles of graphical elements
+# AVP1607 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 [Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/612_A.jpg`
 
-## Shared or similar visual information
+## Visual feature
 
-A shaded region.
+A region shaded with a single fill color.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The orange interior of the rectangle labeled 1 yd by 2 yd.
-- Right image: The dark triangular patch crossing the lines of the square assembly.
+Left image: The orange interior of the rectangle labeled 1 yd by 2 yd. Right image: The dark triangular patch crossing the lines of the square assembly.
+
+## Binding
+
+Left image: The rectangle with side lengths 1 yd and 2 yd. Right image: The triangular subregion spanning the square assembly.
+
+## Mathematical type
+
+Left image: region Right image: region
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images the feature selects a geometric area. The orange interior of the rectangle labeled 1 yd by 2 yd. The dark triangular patch crossing the lines of the square assembly.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the orange interior of the rectangle labeled 1 yd by 2 yd, and the right image shows the dark triangular patch crossing the lines of the square assembly. In each context, the specified feature identifies a bounded geometric region for an area calculation.

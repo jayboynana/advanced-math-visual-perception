@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The shaded points constitute the solution region on one side of the linear boundary. Right image: The shading designates the entire area inside the equilateral triangle.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The feature selects the solution half-plane of a linear inequality in the left image and selects a geometric area in the right image. The gray half-plane on the right side of the solid oblique boundary. The lavender triangle with three 2 in side labels."
+  "Binding": "Left image: The half-plane on the shaded side of the solid descending boundary line. Right image: The equilateral triangle with sides labeled 2 in.",
+  "Mathematical_type": "Left image: region Right image: region",
+  "Mathematical_meanings": "Left image: The shading shows the solution half-plane of a linear inequality. The solid boundary indicates inclusion of equality. Right image: The shading designates the entire area inside the equilateral triangle.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the feature identifies the solution half-plane of a linear inequality, as shown by the gray half-plane on the right side of the solid oblique boundary. In the right image, it identifies a bounded geometric region for an area calculation, as shown by the lavender triangle with three 2 in side labels."
 }

@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP1120",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP1120",
+  "authoring_id": "v10_AVP1120",
   "condition": "geometric_markers",
   "condition_name": "Geometric markers",
   "subcondition": "square_outline_standalone_polygon_vs_perpendicularity",
@@ -17,7 +17,11 @@
     "left_meaning": "The outline represents the square ABCD as the geometric object.",
     "right_meaning": "ED is perpendicular to AB.",
     "same_meaning": false,
-    "reason": "In the left image, the outline itself bounds a square polygon. In the right image, a square placed in the angle between two segments marks those segments as perpendicular."
+    "reason": "The left image shows the four-sided outline labeled A, B, C and D, where the four sides form the boundary of the square figure. The right image shows the square at D beside the segment ED, where the square at the junction marks a 90° angle between the indicated lines or segments.",
+    "left_binding": "The four sides joining vertices A, B, C, and D.",
+    "right_binding": "Segments ED and AB at D.",
+    "left_type": "boundary",
+    "right_type": "perpendicularity"
   },
   "left": {
     "dataset": "We-Math",
@@ -76,21 +80,23 @@
     "condition": "condition/geometric_markers/AVP1120"
   },
   "label": {
-    "mathematical_meanings": "Left image: The outline represents the square ABCD as the geometric object. Right image: ED is perpendicular to AB.",
-    "same_mathematical_meanings": "no",
-    "Rationales": "In the left image, the outline itself bounds a square polygon. In the right image, a square placed in the angle between two segments marks those segments as perpendicular."
+    "Binding": "Left image: The four sides joining vertices A, B, C, and D. Right image: Segments ED and AB at D.",
+    "Mathematical_type": "Left image: boundary Right image: perpendicularity",
+    "Mathematical_meanings": "Left image: The outline represents the square ABCD as the geometric object. Right image: ED is perpendicular to AB.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "The left image shows the four-sided outline labeled A, B, C and D, where the four sides form the boundary of the square figure. The right image shows the square at D beside the segment ED, where the square at the junction marks a 90° angle between the indicated lines or segments."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: An unfilled square outline.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: An unfilled square outline.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The four-sided outline labeled A, B, C and D. The square at D beside the segment ED.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The four-sided outline labeled A, B, C and D. Right image: The square at D beside the segment ED.",
     "eligible_for_strict_scoring": true
   }
 }

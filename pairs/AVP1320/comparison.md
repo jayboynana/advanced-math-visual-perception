@@ -1,18 +1,23 @@
-# AVP1320 — Single visual target
-
-MathVista:360 / MathVerse:347 · same type · Numeric representation and conversion
+# AVP1320 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notations 20° (left) and 20 m (right).
+The notations 20° (left) and 20 m (right).
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 20° appears at the tip of the curved annotation near Z.
-- Right image: The notation 20 m appears under the right triangle base.
+Left image: The notation 20° appears at the tip of the curved annotation near Z. Right image: The notation 20 m appears under the right triangle base.
+
+## Binding
+
+Left image: The angle at Z between the leftward horizontal ray and the sloping ray toward G. Right image: The horizontal leg of the right triangle next to the tree.
+
+## Mathematical type
+
+Left image: angle Right image: length
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents an angle measure. The notation on the right represents a segment length.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 20° appears at the tip of the curved annotation near Z. In the right image, the notation 20 m appears under the right triangle base. The left number represents an angle measure. The right number represents a length.

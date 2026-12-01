@@ -1,18 +1,23 @@
-# AVP1305 — Single visual target
-
-DynaMath:12 / MathVerse:532 · same type · Numeric representation and conversion
+# AVP1305 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notations −π/2 (left) and −(1/2)π (right).
+The notations −π/2 (left) and −(1/2)π (right).
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation −π/2 appears the first labeled tick to the left of the origin.
-- Right image: The notation −(1/2)π appears inside the label by the lower orange point.
+Left image: The notation −π/2 appears at the first labeled tick to the left of the origin. Right image: The notation −(1/2)π appears inside the label by the lower orange point.
+
+## Binding
+
+Left image: The indicated tick on the horizontal axis of the graph. Right image: The lower orange point at the trough of the curve.
+
+## Mathematical type
+
+Left image: coordinate Right image: coordinate
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-−π/2 and −(1/2)π denote equal values, and both give a horizontal coordinate.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation −π/2 appears at the first labeled tick to the left of the origin. In the right image, the notation −(1/2)π appears inside the label by the lower orange point. −π/2 and −(1/2)π denote equal values, and both give a horizontal coordinate.

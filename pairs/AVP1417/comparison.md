@@ -1,18 +1,23 @@
-# AVP1417 — Single visual target
-
-MathVista:333 / DynaMath:469 · different type · Numeric representation and conversion
+# AVP1417 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 13.
+The number 13.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 13 appears next to the sloping edge.
-- Right image: The notation 13 appears inside the overlap of circles A and B.
+Left image: The notation 13 appears next to the sloping edge. Right image: The notation 13 appears inside the overlap of circles A and B.
+
+## Binding
+
+Left image: The hypotenuse opposite the right-angle marker. Right image: The intersection of sets A and B.
+
+## Mathematical type
+
+Left image: length Right image: set element
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents a hypotenuse length. The notation on the right represents an element of both sets.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 13 appears next to the sloping edge. In the right image, the notation 13 appears inside the overlap of circles A and B. The left number represents a length. The right number represents a member of a set.

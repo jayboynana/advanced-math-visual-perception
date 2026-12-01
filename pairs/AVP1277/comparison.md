@@ -1,18 +1,23 @@
-# AVP1277 — Single visual target
-
-MV-MATH:1854_2 / MathVista:587 · same type · Numeric representation and conversion
+# AVP1277 — Numeric representation and conversion
 
 ![Left image](left.jpg)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 45°.
+The number 45°.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 45° appears beside the angle arc at B.
-- Right image: The notation 45° appears between the north direction and the line from A to M.
+Left image: The notation 45° appears beside the angle arc at B. Right image: The notation 45° appears between the north direction and the line from A to M.
+
+## Binding
+
+Left image: The angle at B between BA and BH. Right image: The angle at A between the northward ray and ray AM.
+
+## Mathematical type
+
+Left image: angle Right image: angle
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Each notation is placed next to the marked angle and specifies the same angle measure of 45°.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 45° appears beside the angle arc at B. In the right image, the notation 45° appears between the north direction and the line from A to M. Each number gives an angle measure of 45°.

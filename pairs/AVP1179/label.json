@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The line marks the vertical asymptote at x = 3. Right image: The line is the axis of reflection for triangle ABC.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "In the left image, the dashed line marks a vertical asymptote approached by the curve. In the right image, the dashed line is the axis used to reflect a geometric figure."
+  "Binding": "Left image: The unbounded branches of the blue graph near x = 3. Right image: Triangle ABC and the external vertical line ℓ on the grid.",
+  "Mathematical_type": "Left image: graph asymptote Right image: reflection axis",
+  "Mathematical_meanings": "Left image: The line marks the vertical asymptote at x = 3. Right image: The external line ℓ provides the mirror line for reflecting triangle ABC.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left image shows the orange dashed vertical line at x = 3. The line marks the vertical asymptote at x = 3. The right image shows the vertical dashed line marked l on the grid. The external line ℓ provides the mirror line for reflecting triangle ABC. The marked features serve different mathematical roles in their diagrams."
 }

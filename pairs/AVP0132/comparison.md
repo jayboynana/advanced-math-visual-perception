@@ -1,18 +1,23 @@
-# AVP0132 — Single visual target
-
-MathVista:302 / MathVista:671 · same type · Numeric representation and conversion
+# AVP0132 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The exponent 2 in the expressions x^2 and (x − 3)².
+The numeral 2 in the expressions x^2 and (x − 3)².
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation x^2 appears in the graph title naming the blue trace.
-- Right image: The notation (x − 3)² appears within the radical in the formula above the semicircle.
+Left image: The notation x^2 appears in the graph title naming the blue trace. Right image: The notation (x − 3)² appears within the radical in the formula above the semicircle.
+
+## Binding
+
+Left image: The base x in the expression x² identified above the blue curve. Right image: The base x − 3 in the power under the square root.
+
+## Mathematical type
+
+Left image: exponent Right image: exponent
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-The exponent 2 applies squaring to the base shown in each formula.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation x^2 appears in the graph title naming the blue trace. In the right image, the notation (x − 3)² appears within the radical in the formula above the semicircle. The raised numeral applies the same operation, squaring, to the displayed base in each formula.

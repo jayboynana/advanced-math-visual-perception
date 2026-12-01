@@ -1,18 +1,23 @@
-# AVP1325 — Single visual target
-
-DynaMath:72 / MathVerse:398 · different type · Numeric representation and conversion
+# AVP1325 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notations 0.2 (left) and 1/5 cm (right).
+The notations 0.2 (left) and 1/5 cm (right).
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 0.2 appears on the lower arrow from node B to node A.
-- Right image: The notation 1/5 cm appears next to the radial arrow.
+Left image: The notation 0.2 appears on the lower arrow from node B to node A. Right image: The notation 1/5 cm appears next to the radial arrow.
+
+## Binding
+
+Left image: The directed transition from state B to state A. Right image: The arrowed radius from the circle's center to its circumference.
+
+## Mathematical type
+
+Left image: probability Right image: length
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents a transition probability. The notation on the right represents a radius length in centimeters.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 0.2 appears on the lower arrow from node B to node A. In the right image, the notation 1/5 cm appears next to the radial arrow. The left number represents a transition probability. The right number represents a length.

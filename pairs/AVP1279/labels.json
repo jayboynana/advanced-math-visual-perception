@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: 1 names the angle marked at B. Right image: 1 names the left marked angle.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "The bare numeral 1 is associated with an angle in both drawings and identifies which angle is referenced."
+  "Binding": "Left image: The angle between BA and the leftward ray of line b at B. Right image: The left marked angle between the leftward horizontal ray and the ray that slopes upward to the left.",
+  "Mathematical_type": "Left image: angle identifier Right image: angle identifier",
+  "Mathematical_meanings": "Left image: 1 names the angle marked at B. Right image: 1 names the left marked angle.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "In the left image, the notation 1 appears at B beside the arc above line b. In the right image, the notation 1 appears beside the left wedge at the common vertex. The unadorned number 1 serves as the local index of the marked angle in each diagram."
 }

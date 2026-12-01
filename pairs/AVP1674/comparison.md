@@ -1,22 +1,27 @@
-# AVP1674 — Single visual target
-
-MathVerse:346 / MathVista:294 · same type · Mathematical roles of symbols
+# AVP1674 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The lowercase letter y.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: y at the wedge between the vertical dotted segment and the slanted side.
-- Right image: y at the upper end of the vertical axis passing through points 1 and 3.
+Left image: y at the wedge between the vertical dotted segment and the slanted side. Right image: y at the upper end of the vertical axis passing through points 1 and 3.
+
+## Binding
+
+Left image: The angle between the dashed vertical ray and the slanted side at C. Right image: The vertical coordinate axis.
+
+## Mathematical type
+
+Left image: angle Right image: coordinate axis
 
 ## Mathematical meanings
 
-Left image: y gives an unknown angle measure (the wedge between the vertical dotted segment and the slanted side). Right image: y names the vertical coordinate axis (the upper end of the vertical axis passing through points 1 and 3).
+Left image: y denotes the unknown measure of the angle between the dashed vertical ray and the slanted side at C. Right image: y names the vertical coordinate axis.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-On the left, y represents an unknown angle measure (the wedge between the vertical dotted segment and the slanted side). On the right, y names the vertical coordinate axis (the upper end of the vertical axis passing through points 1 and 3).
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, y denotes the unknown measure of the angle between the dashed vertical ray and the slanted side at C. On the right, y names the vertical coordinate axis.

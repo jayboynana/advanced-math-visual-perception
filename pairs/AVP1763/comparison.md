@@ -1,22 +1,27 @@
-# AVP1763 — Single visual target
-
-MV-MATH:1047_1 / MathVista:512 · different type · Mathematical roles of symbols
+# AVP1763 — Mathematical roles of symbols
 
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The lowercase letter y.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: y at the upper arrowhead of the vertical axis beside the ray.
-- Right image: y at the top of the axis through the triangular region.
+Left image: y at the upper arrowhead of the vertical axis beside the ray. Right image: y at the top of the axis through the triangular region.
+
+## Binding
+
+Left image: The vertical coordinate axis. Right image: The vertical coordinate axis.
+
+## Mathematical type
+
+Left image: coordinate axis Right image: coordinate axis
 
 ## Mathematical meanings
 
-Left image: y names the vertical coordinate axis (the upper arrowhead of the vertical axis beside the ray). Right image: y names the vertical coordinate axis (the top of the axis through the triangular region).
+Left image: y names the vertical coordinate axis. Right image: y names the vertical coordinate axis.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images, y names the vertical coordinate axis. The relevant locations are the upper arrowhead of the vertical axis beside the ray on the left and the top of the axis through the triangular region on the right.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, y names the vertical coordinate axis. On the right, y names the vertical coordinate axis. Both uses have the role of vertical coordinate axis name.

@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: 8 labels the indicated segment length. Right image: 8 is the top-right entry of A.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The notation on the left represents a segment length. The notation on the right represents a matrix entry."
+  "Binding": "Left image: The portion of diagonal WZ from W to the intersection of the diagonals. Right image: Row 1, column 2 of matrix A.",
+  "Mathematical_type": "Left image: length Right image: matrix entry",
+  "Mathematical_meanings": "Left image: 8 gives the length of the portion of diagonal WZ from W to the diagonal intersection. Right image: 8 is the top-right entry of A.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the notation 8 appears on the upper-left piece of diagonal WZ. In the right image, the notation 8 appears in the top-right cell of matrix A. The left number represents a length. The right number represents a matrix entry."
 }

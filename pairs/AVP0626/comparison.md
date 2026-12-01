@@ -1,18 +1,23 @@
-# AVP0626 — Single visual target
-
-We-Math:1415 / We-Math:365 · same type · Geometric markers
+# AVP0626 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A small square placed where two segments meet.
+A small square at the junction of two lines.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The small outlined square at F beside the vertical segment BF.
-- Right image: The tilted square between AB and AC inside the circle.
+Left image: The small outlined square at F beside the vertical segment BF. Right image: The tilted square between AB and AC inside the circle.
+
+## Binding
+
+Left image: Segment BF and base DC at F. Right image: Sides AB and AC at A.
+
+## Mathematical type
+
+Left image: perpendicularity Right image: perpendicularity
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-The corner box lies inside the angle between the selected segments on each side. That placement marks a perpendicular intersection in both diagrams.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the small outlined square at F beside the vertical segment BF, and the right image shows the tilted square between AB and AC inside the circle. In both images, the square at the junction marks a 90° angle between the indicated lines or segments.

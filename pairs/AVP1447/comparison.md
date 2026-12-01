@@ -1,18 +1,23 @@
-# AVP1447 — Single visual target
-
-VisioMath:1706_A / VisioMath:210_A · different type · Mathematical roles of graphical elements
+# AVP1447 — Mathematical roles of graphical elements
 
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/1706_A.jpg`
 [Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/210_A.jpg`
 
-## Shared or similar visual information
+## Visual feature
 
-An unfilled circular outline.
+A circular outline with an unfilled interior.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The large circular outline through E, F and G.
-- Right image: The hollow circle on the vertical axis between the two curved branches.
+Left image: The large circular outline through E, F and G. Right image: The hollow circle on the vertical axis between the two curved branches.
+
+## Binding
+
+Left image: The circle through E, F and G. Right image: The meeting point of the two curved branches on the vertical axis.
+
+## Mathematical type
+
+Left image: circle Right image: point
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The feature traces the circumference of a geometric circle in the left image and marks an ordered pair excluded from the plotted trace in the right image. The large circular outline through E, F and G. The hollow circle on the vertical axis between the two curved branches.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature traces the circumference of a geometric circle, as shown by the large circular outline through E, F and G. In the right image, it marks a coordinate pair excluded from the graph, as shown by the hollow circle on the vertical axis between the two curved branches.

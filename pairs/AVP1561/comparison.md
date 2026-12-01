@@ -1,18 +1,23 @@
-# AVP1561 — Single visual target
-
-DynaMath:97 / MathVerse:512 · different type · Mathematical roles of graphical elements
+# AVP1561 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A shaded region.
+A region shaded with a single fill color.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The dark segment enclosed by the chord and arc in the upper-right of the circle.
-- Right image: The gray half-plane to the right of the falling dashed boundary.
+Left image: The dark segment enclosed by the chord and arc in the upper-right of the circle. Right image: The gray half-plane to the right of the falling dashed boundary.
+
+## Binding
+
+Left image: The circular segment between the upper-right chord and its subtended arc. Right image: The half-plane on the shaded side of the descending dashed boundary line.
+
+## Mathematical type
+
+Left image: region Right image: region
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The feature selects a geometric area in the left image and selects the solution half-plane of a linear inequality in the right image. The dark segment enclosed by the chord and arc in the upper-right of the circle. The gray half-plane to the right of the falling dashed boundary.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature identifies a bounded geometric region for an area calculation, as shown by the dark segment enclosed by the chord and arc in the upper-right of the circle. In the right image, it identifies the solution half-plane of a linear inequality, as shown by the gray half-plane to the right of the falling dashed boundary.

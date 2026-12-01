@@ -1,22 +1,27 @@
-# AVP1812 — Single visual target
-
-DynaMath:135 / DynaMath:72 · different type · Mathematical roles of symbols
+# AVP1812 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The uppercase letter A.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: A at the lower-left endpoint of the blue segment on the grid.
-- Right image: A at the label inside the blue node with a loop.
+Left image: A at the lower-left endpoint of the blue segment on the grid. Right image: A at the label inside the blue node with a loop.
+
+## Binding
+
+Left image: The lower-left endpoint of the blue segment on the grid. Right image: The blue state node with a self-loop.
+
+## Mathematical type
+
+Left image: point Right image: state
 
 ## Mathematical meanings
 
-Left image: A names a specific point in the diagram (the lower-left endpoint of the blue segment on the grid). Right image: A names a state in the transition diagram (the label inside the blue node with a loop).
+Left image: A identifies the lower-left endpoint of the blue segment on the grid. Right image: A names the blue state node with a self-loop.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-On the left, A names a specific point in the diagram (the lower-left endpoint of the blue segment on the grid). On the right, A names a state in the transition diagram (the label inside the blue node with a loop).
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, A identifies the lower-left endpoint of the blue segment on the grid. On the right, A names the blue state node with a self-loop.

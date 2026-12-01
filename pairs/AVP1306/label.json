@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: 8 is the top-left entry of A. Right image: 8 is the altitude to the hypotenuse.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The notation on the left represents a matrix entry. The notation on the right represents a height."
+  "Binding": "Left image: Row 1, column 1 of matrix A. Right image: The altitude from the lower-left vertex to the hypotenuse.",
+  "Mathematical_type": "Left image: matrix entry Right image: length",
+  "Mathematical_meanings": "Left image: 8 is the top-left entry of A. Right image: 8 is the altitude to the hypotenuse.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the notation 8 appears in the top-left cell of matrix A. In the right image, the notation 8 appears next to the interior segment with the pink square at the upper end. The left number represents a matrix entry. The right number represents a length."
 }

@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: 13 gives the hypotenuse length. Right image: 13 is an element common to sets A and B.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The notation on the left represents a hypotenuse length. The notation on the right represents an element of both sets."
+  "Binding": "Left image: The hypotenuse opposite the right-angle marker. Right image: The intersection of sets A and B.",
+  "Mathematical_type": "Left image: length Right image: set element",
+  "Mathematical_meanings": "Left image: 13 gives the hypotenuse length. Right image: 13 is an element common to sets A and B.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the notation 13 appears next to the sloping edge. In the right image, the notation 13 appears inside the overlap of circles A and B. The left number represents a length. The right number represents a member of a set."
 }

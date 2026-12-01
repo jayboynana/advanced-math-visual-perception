@@ -1,22 +1,27 @@
-# AVP1155 — Single visual target
-
-VisioMath:1655_A / We-Math:666 · different type · Geometric markers
+# AVP1155 — Geometric markers
 
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/1655_A.jpg`
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A horizontal dashed line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The short horizontal dashed segment at level 78.
-- Right image: The horizontal dashed line at the bottom back of the cube.
+Left image: The short horizontal dashed segment at level 78. Right image: The horizontal dashed line at the bottom back of the cube.
+
+## Binding
+
+Left image: The start of the plateau at t = 13 and its projection on the y-axis. Right image: The rear bottom edge of the cube.
+
+## Mathematical type
+
+Left image: coordinate projection Right image: boundary
 
 ## Mathematical meanings
 
-Left image: It gives the ordinate of the plateau at 78 square centimeters. Right image: The line depicts the hidden rear bottom edge of the cube.
+Left image: The dashed line projects the beginning of the plateau to the ordinate y = 78 square centimeters. Right image: The line depicts the hidden rear bottom edge of the cube.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the horizontal dashed segment projects a plotted point or plateau to its ordinate. In the right image, the dashes indicate a hidden horizontal edge of a solid.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the short horizontal dashed segment at level 78, where the horizontal dashes run from the graph to the vertical axis to read its ordinate. The right image shows the horizontal dashed line at the bottom back of the cube, where the dashed segment joins corners along an edge that is hidden in the solid view.

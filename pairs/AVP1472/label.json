@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The segment is a diagonal between opposite vertices A and C. Right image: The straight trace graphs a negative-slope linear function.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The feature connects opposite vertices of a quadrilateral in the left image and plots a linear relationship between coordinates in the right image. The downward sloping segment AC inside the parallelogram. The falling line crossing each axis at its mark labeled 1."
+  "Binding": "Left image: Opposite vertices A and C of the parallelogram. Right image: The input-output relation with intercepts (1, 0) and (0, 1).",
+  "Mathematical_type": "Left image: segment Right image: function",
+  "Mathematical_meanings": "Left image: The segment is a diagonal between opposite vertices A and C. Right image: The straight graph represents a function with a negative slope and crosses the vertical axis at y = 1.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the feature connects opposite vertices as a quadrilateral diagonal, as shown by the downward sloping segment AC inside the parallelogram. In the right image, it plots a negative-slope linear relationship, as shown by the falling line crossing each axis at its mark labeled 1."
 }

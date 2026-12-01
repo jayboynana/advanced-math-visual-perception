@@ -1,18 +1,23 @@
-# AVP1543 — Single visual target
-
-MathVista:640 / MathVista:804 · same type · Mathematical roles of graphical elements
+# AVP1543 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-An unfilled circular outline.
+A circular outline with an unfilled interior.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The blue circle centered at I through W and N.
-- Right image: The blue circle through A, C, E and F.
+Left image: The blue circle centered at I through W and N. Right image: The blue circle through A, C, E and F.
+
+## Binding
+
+Left image: The circle centered at I and passing through W and N. Right image: The circle centered at B and passing through A, C, E and F.
+
+## Mathematical type
+
+Left image: circle Right image: circle
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images the feature traces the circumference of a geometric circle. The blue circle centered at I through W and N. The blue circle through A, C, E and F.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the blue circle centered at I through W and N, and the right image shows the blue circle through A, C, E and F. In each context, the specified feature traces the circumference of a geometric circle.

@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: x gives an unknown angle measure (the x° label between BC and BO). Right image: x names the horizontal coordinate axis (the right tip of the horizontal axis under graph h).",
-  "same_mathematical_meanings": "no",
-  "Rationales": "On the left, x represents an unknown angle measure (the x° label between BC and BO). On the right, x names the horizontal coordinate axis (the right tip of the horizontal axis under graph h)."
+  "Binding": "Left image: The angle CBO. Right image: The horizontal coordinate axis.",
+  "Mathematical_type": "Left image: angle Right image: coordinate axis",
+  "Mathematical_meanings": "Left image: x denotes the unknown measure of the angle CBO. Right image: x names the horizontal coordinate axis.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "On the left, x denotes the unknown measure of the angle CBO. On the right, x names the horizontal coordinate axis."
 }

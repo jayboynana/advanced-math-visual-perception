@@ -1,18 +1,23 @@
-# AVP1495 — Single visual target
-
-MathVista:37 / MathVerse:485 · same type · Mathematical roles of graphical elements
+# AVP1495 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A filled circular point marker.
+A filled circular dot.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The filled blue point above the open point along the smooth trace.
-- Right image: The filled blue dot at (1, 0), where the trace ends on the right.
+Left image: The filled blue point above the open point along the smooth trace. Right image: The filled blue dot at (1, 0), where the trace ends on the right.
+
+## Binding
+
+Left image: The separately defined function point vertically above the open point on g. Right image: The right endpoint (1, 0) of the blue graph.
+
+## Mathematical type
+
+Left image: point Right image: point
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The feature specifies an isolated included ordered pair off the nearby curve in the left image and marks an endpoint included in the plotted branch in the right image. The filled blue point above the open point along the smooth trace. The filled blue dot at (1, 0), where the trace ends on the right.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature provides an included value separate from the nearby trace at the same input, as shown by the filled blue point above the open point along the smooth trace. In the right image, it marks an endpoint included in the plotted branch, as shown by the filled blue dot at (1, 0), where the trace ends on the right.

@@ -1,18 +1,23 @@
-# AVP1419 — Single visual target
-
-MathVista:615 / DynaMath:499 · different type · Numeric representation and conversion
+# AVP1419 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 7.
+The number 7.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 7 appears beside the left side of the triangle.
-- Right image: The notation 7 appears on the right of a + b = 7.
+Left image: The notation 7 appears beside the left side of the triangle. Right image: The notation 7 appears on the right of a + b = 7.
+
+## Binding
+
+Left image: The left sloping side of the triangle. Right image: The sum a + b.
+
+## Mathematical type
+
+Left image: length Right image: expression value
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents a segment length. The notation on the right represents a value on the right of an equation.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 7 appears beside the left side of the triangle. In the right image, the notation 7 appears on the right of a + b = 7. The left number represents a length. The right number represents the value of an expression.

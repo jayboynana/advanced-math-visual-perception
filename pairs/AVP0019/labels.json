@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The corresponding triangle side has positive length value 8.5. Right image: The function's trough point has negative y-coordinate −8.5.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The minus sign changes the complete numerical value; a side length and a y-coordinate also serve different roles."
+  "Binding": "Left image: The left sloping leg leading to the right-angle marker of triangle P. Right image: The lower orange point at the trough of the oscillating curve.",
+  "Mathematical_type": "Left image: length Right image: coordinate",
+  "Mathematical_meanings": "Left image: 8.5 gives the length of the left leg of the right triangle. Right image: The function's trough point has negative y-coordinate −8.5.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The label beside the left triangle side gives its positive length, 8.5. The second component of the right trough’s coordinate pair is −8.5. Their signed values and their mathematical types differ."
 }

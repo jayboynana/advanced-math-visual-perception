@@ -1,18 +1,23 @@
-# AVP1549 — Single visual target
-
-MathVerse:413 / MathVista:318 · same type · Mathematical roles of graphical elements
+# AVP1549 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A shaded region.
+A region shaded with a single fill color.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The lavender wedge at the right-hand junction of the two radii.
-- Right image: The pale green quadrilateral with bases labeled 41 ft and 53 ft.
+Left image: The lavender wedge at the right-hand junction of the two radii. Right image: The pale green quadrilateral with bases labeled 41 ft and 53 ft.
+
+## Binding
+
+Left image: The 27° angle formed by the two radii at the right-hand vertex. Right image: The trapezoid with bases labeled 41 ft and 53 ft.
+
+## Mathematical type
+
+Left image: angle Right image: region
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The feature highlights the angle between two rays in the left image and selects a geometric area in the right image. The lavender wedge at the right-hand junction of the two radii. The pale green quadrilateral with bases labeled 41 ft and 53 ft.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature highlights the angle between the two rays, as shown by the lavender wedge at the right-hand junction of the two radii. In the right image, it identifies a bounded geometric region for an area calculation, as shown by the pale green quadrilateral with bases labeled 41 ft and 53 ft.

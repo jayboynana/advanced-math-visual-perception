@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: 10 labels one possible spinner outcome. Right image: 10 gives the length of the exterior secant segment.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The notation on the left represents a possible spinner outcome. The notation on the right represents a segment length."
+  "Binding": "Left image: The spinner sector with outcome 10. Right image: The part of secant LM from L to the closer intersection with the circle.",
+  "Mathematical_type": "Left image: outcome identifier Right image: length",
+  "Mathematical_meanings": "Left image: 10 labels one possible spinner outcome. Right image: 10 gives the length of the exterior secant segment.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the notation 10 appears inside the upper-left sector of the spinner. In the right image, the notation 10 appears next to the external part of the lower slanted segment. The left number represents a possible outcome on the spinner. The right number represents a length."
 }

@@ -1,18 +1,23 @@
-# AVP1356 — Single visual target
-
-MathVerse:387 / DynaMath:487 · different type · Numeric representation and conversion
+# AVP1356 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notations 8 cm (left) and 8 (right).
+The notations 8 cm (left) and 8 (right).
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 8 cm appears near the radial arrow.
-- Right image: The notation 8 appears top-left cell of matrix A.
+Left image: The notation 8 cm appears near the radial arrow. Right image: The notation 8 appears in the top-left cell of matrix A.
+
+## Binding
+
+Left image: The arrowed radius from the circle's center to its circumference. Right image: Row 1, column 1 of matrix A.
+
+## Mathematical type
+
+Left image: length Right image: matrix entry
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents a radius length in centimeters. The notation on the right represents a matrix entry.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 8 cm appears near the radial arrow. In the right image, the notation 8 appears in the top-left cell of matrix A. The left number represents a length. The right number represents a matrix entry.

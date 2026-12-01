@@ -1,22 +1,27 @@
-# AVP1173 — Single visual target
-
-MathVerse:546 / MathVerse:364 · different type · Geometric markers
+# AVP1173 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A horizontal double-headed arrow separate from the coordinate axes.
+A horizontal double-headed arrow.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The magenta arrow joining the first two peaks near y = 50.
-- Right image: The double-headed horizontal arrow to the right of the bridge tower.
+Left image: The magenta arrow joining the first two peaks near y = 50. Right image: The double-headed horizontal arrow to the right of the bridge tower.
+
+## Binding
+
+Left image: The interval from the first crest at t = 1 to the second at t = 5. Right image: The horizontal separation from the bridge tower to the right cable attachment.
+
+## Mathematical type
+
+Left image: period Right image: length
 
 ## Mathematical meanings
 
-Left image: The arrow gives one period of the graph, from t = 1 to t = 5. Right image: The arrow gives the horizontal run of 65.9 m between the tower and cable attachment.
+Left image: The arrow gives one period of the graph, from t = 1 to t = 5. Right image: The double-headed arrow marks the horizontal separation from the tower to the cable attachment.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the arrow spans the horizontal distance between successive peaks of a periodic graph. In the right image, the endpoints of the arrow delimit a spatial length on the construction.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the magenta arrow joining the first two peaks near y = 50. The arrow gives one period of the graph, from t = 1 to t = 5. The right image shows the double-headed horizontal arrow to the right of the bridge tower. The double-headed arrow marks the horizontal separation from the tower to the cable attachment. The physical dimension and the interval for one repetition are different quantities.

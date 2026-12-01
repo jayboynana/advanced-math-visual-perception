@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: 150° measures the marked angle at A. Right image: 150 m gives the height of horizontal segment CD above the base.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The notation on the left represents an angle measure. The notation on the right represents a height."
+  "Binding": "Left image: The angle at A between AB and AC. Right image: The vertical segment from the base to horizontal chord CD of the arch.",
+  "Mathematical_type": "Left image: angle Right image: length",
+  "Mathematical_meanings": "Left image: 150° measures angle BAC. Right image: 150 m gives the height of horizontal segment CD above the base.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left image shows the number 150° accompanies the full arc at A extending from AC to AB. In the right image, the notation 150 m appears inside the parabola beside the shorter vertical dimension arrow. The left number represents an angle measure. The right number represents a length."
 }

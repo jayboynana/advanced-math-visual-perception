@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The line depicts the hidden vertical rear edge of the cuboid. Right image: The line marks the vertical asymptote at x = 3.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "In the left image, the dashed vertical segment depicts an occluded edge of a solid. In the right image, the dashed line marks a vertical asymptote approached by the curve."
+  "Binding": "Left image: The rear vertical edge at the left of the cuboid. Right image: The unbounded branches of the blue graph near x = 3.",
+  "Mathematical_type": "Left image: boundary Right image: graph asymptote",
+  "Mathematical_meanings": "Left image: The line depicts the hidden vertical rear edge of the cuboid. Right image: The line marks the vertical asymptote at x = 3.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left image shows the vertical dashed segment at the rear-left corner of the cuboid, where the dashed segment joins corners along an edge that is hidden in the solid view. The right image shows the orange dashed vertical line at x = 3, where the dashed vertical line marks the input value that the graph’s nearby unbounded branches approach."
 }

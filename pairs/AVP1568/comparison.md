@@ -1,18 +1,23 @@
-# AVP1568 — Single visual target
-
-VisioMath:612_A / MathVerse:334 · same type · Mathematical roles of graphical elements
+# AVP1568 — Mathematical roles of graphical elements
 
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/612_A.jpg`
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A shaded region.
+A region shaded with a single fill color.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The dark triangular patch crossing the lines of the square assembly.
-- Right image: The cyan wedge next to 28° at O.
+Left image: The dark triangular patch crossing the lines of the square assembly. Right image: The cyan wedge next to 28° at O.
+
+## Binding
+
+Left image: The triangular subregion spanning the square assembly. Right image: The angle at O from the rightward horizontal ray down to OA.
+
+## Mathematical type
+
+Left image: region Right image: angle
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The feature selects a geometric area in the left image and highlights the angle between two rays in the right image. The dark triangular patch crossing the lines of the square assembly. The cyan wedge next to 28° at O.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature identifies a bounded geometric region for an area calculation, as shown by the dark triangular patch crossing the lines of the square assembly. In the right image, it highlights the angle between the two rays, as shown by the cyan wedge next to 28° at O.

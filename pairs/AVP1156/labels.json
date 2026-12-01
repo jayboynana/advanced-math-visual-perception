@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The arc identifies the triangle apex angle labeled 1. Right image: The arc marks the 110-degree angle CDE.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "Both images use the mark in the same way: the arc is drawn inside a vertex angle to show which angle is selected."
+  "Binding": "Left image: The apex angle of the outer triangle, labeled 1. Right image: The angle CDE at D.",
+  "Mathematical_type": "Left image: angle Right image: angle",
+  "Mathematical_meanings": "Left image: The arc identifies the triangle apex angle labeled 1. Right image: The arc marks the 110-degree angle CDE.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the short curved mark just inside the orange apex, and the right image shows the arc edge of the gray wedge at D. In both images, the arc marks the vertex angle between its two enclosing rays or sides."
 }

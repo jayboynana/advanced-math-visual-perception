@@ -1,18 +1,23 @@
-# AVP0597 — Single visual target
-
-DynaMath:489 / MathVista:713 · different type · Numeric representation and conversion
+# AVP0597 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 8.
+The number 8.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 8 appears top-right cell of matrix A.
-- Right image: The notation 8 appears above the shorter right part of the top edge.
+Left image: The notation 8 appears in the top-right cell of matrix A. Right image: The notation 8 appears above the shorter right part of the top edge.
+
+## Binding
+
+Left image: Row 1, column 2 of matrix A. Right image: The right-hand portion of the triangle's top side.
+
+## Mathematical type
+
+Left image: matrix entry Right image: length
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents a matrix entry. The notation on the right represents a segment length.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 8 appears in the top-right cell of matrix A. In the right image, the notation 8 appears above the shorter right part of the top edge. The left number represents a matrix entry. The right number represents a length.

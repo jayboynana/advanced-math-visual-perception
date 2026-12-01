@@ -1,18 +1,23 @@
-# AVP1250 — Single visual target
-
-DynaMath:488 / DynaMath:489 · same type · Numeric representation and conversion
+# AVP1250 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notations −2 (left) and 2 (right).
+The notations −2 (left) and 2 (right).
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation −2 appears top-right cell of matrix A.
-- Right image: The notation 2 appears bottom-right cell of matrix A.
+Left image: The notation −2 appears in the top-right cell of matrix A. Right image: The notation 2 appears in the bottom-right cell of matrix A.
+
+## Binding
+
+Left image: Row 1, column 2 of matrix A. Right image: Row 2, column 2 of matrix A.
+
+## Mathematical type
+
+Left image: matrix entry Right image: matrix entry
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The numeric forms have opposite signs (−2 and 2), so they denote different values in the same mathematical role.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation −2 appears in the top-right cell of matrix A. In the right image, the notation 2 appears in the bottom-right cell of matrix A. Each number is a matrix entry, and the entries have opposite signs.

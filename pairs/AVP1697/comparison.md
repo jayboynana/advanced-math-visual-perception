@@ -1,22 +1,27 @@
-# AVP1697 — Single visual target
-
-DynaMath:32 / DynaMath:49 · same type · Mathematical roles of symbols
+# AVP1697 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The uppercase letter A.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: A at the upper vertex of the inscribed quadrilateral.
-- Right image: A at the upper-left vertex of the parallelogram.
+Left image: A at the upper vertex of the inscribed quadrilateral. Right image: A at the upper-left vertex of the parallelogram.
+
+## Binding
+
+Left image: The upper vertex of the inscribed quadrilateral. Right image: The upper-left vertex of the parallelogram.
+
+## Mathematical type
+
+Left image: point Right image: point
 
 ## Mathematical meanings
 
-Left image: A names a specific point in the diagram (the upper vertex of the inscribed quadrilateral). Right image: A names a specific point in the diagram (the upper-left vertex of the parallelogram).
+Left image: A identifies the upper vertex of the inscribed quadrilateral. Right image: A identifies the upper-left vertex of the parallelogram.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images, A names a specific point in the diagram. The relevant locations are the upper vertex of the inscribed quadrilateral on the left and the upper-left vertex of the parallelogram on the right.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, A identifies the upper vertex of the inscribed quadrilateral. On the right, A identifies the upper-left vertex of the parallelogram. Both uses have the role of point name.

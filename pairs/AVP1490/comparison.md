@@ -1,18 +1,23 @@
-# AVP1490 — Single visual target
-
-DynaMath:47 / MathVerse:477 · different type · Mathematical roles of graphical elements
+# AVP1490 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The horizontal coordinate axis.
+The horizontal axis.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The horizontal axis running through the blue unit circle.
-- Right image: The x-axis through the flat section of the blue cubic-shaped curve.
+Left image: The horizontal axis running through the blue unit circle. Right image: The x-axis through the flat section of the blue cubic-shaped curve.
+
+## Binding
+
+Left image: The coordinate plane carrying the blue unit circle. Right image: The coordinate plane carrying the blue cubic-shaped curve.
+
+## Mathematical type
+
+Left image: coordinate axis Right image: coordinate axis
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images the feature measures the horizontal Cartesian coordinate. The horizontal axis running through the blue unit circle. The x-axis through the flat section of the blue cubic-shaped curve.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the horizontal axis running through the blue unit circle. The right image shows the x-axis through the flat section of the blue cubic-shaped curve. Both axes give the first Cartesian coordinate of points in their respective plots.

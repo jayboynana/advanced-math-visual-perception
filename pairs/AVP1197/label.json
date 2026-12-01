@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The horizontal chord AB is perpendicular to the vertical line through C and D. Right image: ED is perpendicular to AB.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "Both images use the mark in the same way: a square placed in the angle between two segments marks those segments as perpendicular."
+  "Binding": "Left image: Chord AB and line CD at C. Right image: Segments ED and AB at D.",
+  "Mathematical_type": "Left image: perpendicularity Right image: perpendicularity",
+  "Mathematical_meanings": "Left image: The horizontal chord AB is perpendicular to the vertical line through C and D. Right image: ED is perpendicular to AB.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the square at C where the horizontal chord meets the vertical segment, and the right image shows the square at D beside the segment ED. In both images, the square at the junction marks a 90° angle between the indicated lines or segments."
 }

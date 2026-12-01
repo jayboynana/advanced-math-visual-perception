@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The arc traces the hidden portion of the circular base rim. Right image: The curve traces the graph of function g.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The dashed arc denotes occlusion in the solid drawing. The dashed parabola depicts a function and its style distinguishes it from f."
+  "Binding": "Left image: The circular base rim of the cone in the right-hand drawing. Right image: The magenta parabola labeled g.",
+  "Mathematical_type": "Left image: boundary Right image: function",
+  "Mathematical_meanings": "Left image: The arc traces the hidden portion of the circular base rim. Right image: The curve traces the graph of function g.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left curve continues the rear part of the cone’s base rim, so the dashes indicate an occluded boundary. The right curve is the plotted parabola g, with its dashes distinguishing it from the solid trace. The boundary of a solid and the graph of a function have different mathematical roles."
 }

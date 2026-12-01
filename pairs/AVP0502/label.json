@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: 48° measures the bearing offset between the westward horizontal ray and BC. Right image: 48° measures the interior angle at the top vertex.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "Each notation is placed next to the marked angle and specifies the same angle measure of 48°."
+  "Binding": "Left image: The angle at B between the westward ray and ray BC. Right image: The triangle's interior angle at its top vertex between the sides labeled a and c.",
+  "Mathematical_type": "Left image: angle Right image: angle",
+  "Mathematical_meanings": "Left image: 48° measures the bearing offset between the westward horizontal ray and BC. Right image: 48° measures the interior angle at the top vertex.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "In the left image, the notation 48° appears next to the purple wedge at B. In the right image, the notation 48° appears next to the arc at the top of the triangle. Each number gives an angle measure of 48°."
 }

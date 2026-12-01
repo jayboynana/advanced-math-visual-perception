@@ -1,18 +1,23 @@
-# AVP1400 — Single visual target
-
-DynaMath:475 / MathVista:816 · different type · Numeric representation and conversion
+# AVP1400 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 2.
+The number 2.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 2 appears top-right cell of matrix B.
-- Right image: The notation 2 appears in 2x beside the upper-right end of the secant.
+Left image: The notation 2 appears in the top-right cell of matrix B. Right image: The notation 2 appears in 2x beside the upper-right end of the secant.
+
+## Binding
+
+Left image: Row 1, column 2 of matrix B. Right image: The x term in the expression 2x for the short sloping segment at the right.
+
+## Mathematical type
+
+Left image: matrix entry Right image: coefficient
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents a matrix entry. The notation on the right represents a variable coefficient.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 2 appears in the top-right cell of matrix B. In the right image, the notation 2 appears in 2x beside the upper-right end of the secant. The left number represents a matrix entry. The right number represents a multiplicative coefficient.

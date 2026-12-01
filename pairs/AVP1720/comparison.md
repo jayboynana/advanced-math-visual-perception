@@ -1,29 +1,32 @@
-# AVP1720 — Single visual target
-
-MathVerse:374 / MathVerse:351 · same type · Mathematical roles of symbols
+# AVP1720 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The lowercase letter x.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: x at the label below the right triangle’s base.
-- Right image: x at the label along the horizontal distance AB to the first pole.
+Left image: x at the label below the right triangle’s base. Right image: x at the label along the horizontal distance AB to the first pole.
+
+## Binding
+
+Left image: The horizontal leg of the right triangle. Right image: The horizontal segment AB from the observer to the first pole.
+
+## Mathematical type
+
+Left image: length Right image: length
 
 ## Mathematical meanings
 
-Left image: x gives an unknown length (the label below the right triangle’s base). Right image: x gives an unknown length (the label along the horizontal distance AB to the first pole).
+Left image: x denotes the unknown length of the horizontal leg of the right triangle. Right image: x denotes the unknown length of the horizontal segment AB from the observer to the first pole.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-In both images, x represents an unknown length. The relevant locations are the label below the right triangle’s base on the left and the label along the horizontal distance AB to the first pole on the right.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, x denotes the unknown length of the horizontal leg of the right triangle. On the right, x denotes the unknown length of the horizontal segment AB from the observer to the first pole. Both are in the length category, with different roles as right-triangle leg length and horizontal sightline distance.

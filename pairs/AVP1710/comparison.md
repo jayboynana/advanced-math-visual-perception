@@ -1,22 +1,27 @@
-# AVP1710 — Single visual target
-
-MathVista:310 / DynaMath:64 · different type · Mathematical roles of symbols
+# AVP1710 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The lowercase letter y.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: y at the label beside the left vertical leg.
-- Right image: y at the left-hand side of y = −(x + 5)(x − 5).
+Left image: y at the label beside the left vertical leg. Right image: y at the left-hand side of y = −(x + 5)(x − 5).
+
+## Binding
+
+Left image: The left vertical leg of the right triangle. Right image: The quadratic function written above the plot.
+
+## Mathematical type
+
+Left image: length Right image: variable
 
 ## Mathematical meanings
 
-Left image: y gives an unknown length (the label beside the left vertical leg). Right image: y is the dependent output variable in the formula defining the graph (the left-hand side of y = −(x + 5)(x − 5)).
+Left image: y denotes the unknown length of the left vertical leg of the right triangle. Right image: y denotes the dependent output of the quadratic function written above the plot.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-On the left, y represents an unknown length (the label beside the left vertical leg). On the right, y is the dependent output variable in the formula defining the graph (the left-hand side of y = −(x + 5)(x − 5)).
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, y denotes the unknown length of the left vertical leg of the right triangle. On the right, y denotes the dependent output of the quadratic function written above the plot.

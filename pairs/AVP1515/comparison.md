@@ -1,18 +1,23 @@
-# AVP1515 — Single visual target
-
-MathVerse:477 / MathVista:409 · different type · Mathematical roles of graphical elements
+# AVP1515 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The horizontal coordinate axis.
+The horizontal axis.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The x-axis through the flat section of the blue cubic-shaped curve.
-- Right image: The x-axis near the horizontal middle of the square grid.
+Left image: The x-axis through the flat section of the blue cubic-shaped curve. Right image: The x-axis near the horizontal middle of the square grid.
+
+## Binding
+
+Left image: The coordinate plane carrying the blue cubic-shaped curve. Right image: The coordinate plane carrying the cyan circle.
+
+## Mathematical type
+
+Left image: coordinate axis Right image: coordinate axis
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images the feature measures the horizontal Cartesian coordinate. The x-axis through the flat section of the blue cubic-shaped curve. The x-axis near the horizontal middle of the square grid.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the x-axis through the flat section of the blue cubic-shaped curve. The right image shows the x-axis near the horizontal middle of the square grid. Both axes give the first Cartesian coordinate of points in their respective plots.

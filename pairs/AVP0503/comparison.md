@@ -1,18 +1,23 @@
-# AVP0503 — Single visual target
-
-MV-MATH:1905_2 / MathVerse:341 · same type · Numeric representation and conversion
+# AVP0503 — Numeric representation and conversion
 
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 53°.
+The number 53°.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 53° appears beside the arc at C.
-- Right image: The notation 53° appears beside the purple wedge at B.
+Left image: The notation 53° appears beside the arc at C. Right image: The notation 53° appears beside the purple wedge at B.
+
+## Binding
+
+Left image: The angle at C between CA and CB. Right image: The angle at B between the westward ray and ray BC.
+
+## Mathematical type
+
+Left image: angle Right image: angle
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Each notation is placed next to the marked angle and specifies the same angle measure of 53°.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 53° appears beside the arc at C. In the right image, the notation 53° appears beside the purple wedge at B. Each number gives an angle measure of 53°.

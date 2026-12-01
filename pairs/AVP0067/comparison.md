@@ -1,22 +1,27 @@
-# AVP0067 — Single visual target
-
-MathVerse:358 / MV-MATH:1047_1 · different type · Mathematical roles of symbols
+# AVP0067 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
 The lowercase letter y.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: y on the longest horizontal dimension line below the geometric construction
-- Right image: The single y label beside the arrowhead at the top of the vertical axis.
+Left image: y on the longest horizontal dimension line below the geometric construction Right image: The single y label beside the arrowhead at the top of the vertical axis.
+
+## Binding
+
+Left image: The full horizontal span between the outer projections. Right image: The vertical coordinate axis.
+
+## Mathematical type
+
+Left image: length Right image: coordinate axis
 
 ## Mathematical meanings
 
-Left image: y denotes the unknown total horizontal width of the construction. Right image: y names the vertical coordinate axis.
+Left image: y denotes the unknown length of the full horizontal span between the outer projections. Right image: y names the vertical coordinate axis.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, y represents the unknown total horizontal width of the construction. In the right image, y is the name of the vertical coordinate axis.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, y denotes the unknown length of the full horizontal span between the outer projections. On the right, y names the vertical coordinate axis.

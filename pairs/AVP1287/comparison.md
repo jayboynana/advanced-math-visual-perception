@@ -1,18 +1,23 @@
-# AVP1287 — Single visual target
-
-MathVista:308 / MathVista:118 · same type · Numeric representation and conversion
+# AVP1287 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 0.5.
+The number 0.5.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 0.5 appears at the vertical-axis tick midway above the x-axis.
-- Right image: The notation 0.5 appears at the vertical-axis tick midway between 0.0 and 1.0.
+Left image: The notation 0.5 appears at the vertical-axis tick midway above the x-axis. Right image: The notation 0.5 appears at the vertical-axis tick midway between 0.0 and 1.0.
+
+## Binding
+
+Left image: The vertical-axis tick between the horizontal axis and the top labeled tick. Right image: The vertical-axis tick between 0.0 and 1.0.
+
+## Mathematical type
+
+Left image: coordinate Right image: coordinate
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-The numeral gives the same vertical coordinate in both images.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 0.5 appears at the vertical-axis tick midway above the x-axis. In the right image, the notation 0.5 appears at the vertical-axis tick midway between 0.0 and 1.0. The notation sets the same vertical coordinate value in both.

@@ -1,18 +1,23 @@
-# AVP1336 — Single visual target
-
-MV-MATH:1889_2 / DynaMath:60 · different type · Numeric representation and conversion
+# AVP1336 — Numeric representation and conversion
 
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notations 9° (left) and 9 ft (right).
+The notations 9° (left) and 9 ft (right).
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 9° appears beside the small arc at D next to the baseline.
-- Right image: The notation 9 ft appears beside the front bottom edge.
+Left image: The notation 9° appears beside the small arc at D next to the baseline. Right image: The notation 9 ft appears beside the front bottom edge.
+
+## Binding
+
+Left image: The lower marked angle at D between DA and DB. Right image: The lower front edge of the rectangular prism.
+
+## Mathematical type
+
+Left image: angle Right image: length
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents an angle measure. The notation on the right represents a segment length.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 9° appears beside the small arc at D next to the baseline. In the right image, the notation 9 ft appears beside the front bottom edge. The left number represents an angle measure. The right number represents a length.

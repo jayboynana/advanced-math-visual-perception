@@ -1,18 +1,23 @@
-# AVP0555 — Single visual target
-
-MV-MATH:510_1 / DynaMath:473 · different type · Numeric representation and conversion
+# AVP0555 — Numeric representation and conversion
 
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 3.
+The number 3.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 3 appears inside the right-hand sector of the spinner.
-- Right image: The notation 3 appears at the top of the B-only region.
+Left image: The notation 3 appears inside the right-hand sector of the spinner. Right image: The notation 3 appears at the top of the B-only region.
+
+## Binding
+
+Left image: The spinner sector with outcome 3. Right image: The part of set B outside set A.
+
+## Mathematical type
+
+Left image: outcome identifier Right image: set element
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents a possible spinner outcome. The notation on the right represents an element of one set.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 3 appears inside the right-hand sector of the spinner. In the right image, the notation 3 appears at the top of the B-only region. The left number represents a possible outcome on the spinner. The right number represents a member of a set.

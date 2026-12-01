@@ -1,22 +1,27 @@
-# AVP1665 — Single visual target
-
-DynaMath:81 / MV-MATH:448_1 · same type · Mathematical roles of symbols
+# AVP1665 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
 The uppercase letter A.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: A at the upper endpoint of chord AC.
-- Right image: A at the middle black point on the horizontal ray.
+Left image: A at the upper endpoint of chord AC. Right image: A at the middle black point on the horizontal ray.
+
+## Binding
+
+Left image: The upper endpoint of chord AC. Right image: The middle black point on the horizontal ray.
+
+## Mathematical type
+
+Left image: point Right image: point
 
 ## Mathematical meanings
 
-Left image: A names a specific point in the diagram (the upper endpoint of chord AC). Right image: A names a specific point in the diagram (the middle black point on the horizontal ray).
+Left image: A identifies the upper endpoint of chord AC. Right image: A identifies the middle black point on the horizontal ray.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images, A names a specific point in the diagram. The relevant locations are the upper endpoint of chord AC on the left and the middle black point on the horizontal ray on the right.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, A identifies the upper endpoint of chord AC. On the right, A identifies the middle black point on the horizontal ray. Both uses have the role of point name.

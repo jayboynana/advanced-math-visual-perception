@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: B names the matrix printed after the equals sign (the letter before the right bracketed array). Right image: B names a specific point in the diagram (the right endpoint of the horizontal leg).",
-  "same_mathematical_meanings": "no",
-  "Rationales": "On the left, B names the matrix printed after the equals sign (the letter before the right bracketed array). On the right, B names a specific point in the diagram (the right endpoint of the horizontal leg)."
+  "Binding": "Left image: The right bracketed array. Right image: The right endpoint of the horizontal leg.",
+  "Mathematical_type": "Left image: matrix Right image: point",
+  "Mathematical_meanings": "Left image: B names the right bracketed array. Right image: B identifies the right endpoint of the horizontal leg.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "On the left, B names the right bracketed array. On the right, B identifies the right endpoint of the horizontal leg."
 }

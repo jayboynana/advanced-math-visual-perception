@@ -1,18 +1,23 @@
-# AVP0603 — Single visual target
-
-MV-MATH:1855_2 / DynaMath:380 · different type · Numeric representation and conversion
+# AVP0603 — Numeric representation and conversion
 
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notations 40° (left) and 40 (right).
+The notations 40° (left) and 40 (right).
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 40° appears beside the arc at A.
-- Right image: The notation 40 appears at the top of the vertical scale.
+Left image: The notation 40° appears beside the arc at A. Right image: The notation 40 appears at the top of the vertical scale.
+
+## Binding
+
+Left image: The angle at A between AB and AH. Right image: The highest labeled tick on the temperature axis of the monthly plot.
+
+## Mathematical type
+
+Left image: angle Right image: temperature
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents an angle measure. The notation on the right represents a temperature scale value.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 40° appears beside the arc at A. In the right image, the notation 40 appears at the top of the vertical scale. The left number represents an angle measure. The right number represents a temperature.

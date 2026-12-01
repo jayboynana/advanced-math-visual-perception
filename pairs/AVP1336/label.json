@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: 9° measures the lower marked angle at D. Right image: 9 ft gives the front width of the rectangular prism.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The notation on the left represents an angle measure. The notation on the right represents a segment length."
+  "Binding": "Left image: The lower marked angle at D between DA and DB. Right image: The lower front edge of the rectangular prism.",
+  "Mathematical_type": "Left image: angle Right image: length",
+  "Mathematical_meanings": "Left image: 9° measures the lower marked angle at D. Right image: 9 ft gives the front width of the rectangular prism.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the notation 9° appears beside the small arc at D next to the baseline. In the right image, the notation 9 ft appears beside the front bottom edge. The left number represents an angle measure. The right number represents a length."
 }

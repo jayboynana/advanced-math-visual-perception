@@ -1,18 +1,23 @@
-# AVP1301 — Single visual target
-
-MV-MATH:221_1 / MV-MATH:79_1 · different type · Numeric representation and conversion
+# AVP1301 — Numeric representation and conversion
 
 ![Left image](left.jpg)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 1.
+The number 1.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 1 appears beside the lower-left arc at the chord intersection.
-- Right image: The notation 1 appears at the foot of the dashed guide on the horizontal axis labeled l/m.
+Left image: The notation 1 appears beside the lower-left arc at the chord intersection. Right image: The notation 1 appears at the foot of the dashed guide on the horizontal axis labeled l/m.
+
+## Binding
+
+Left image: The left-hand marked angle where chords AD and BC intersect. Right image: The input length l associated with the guide to the force value 2400 N.
+
+## Mathematical type
+
+Left image: angle identifier Right image: length
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents an angle identifier. The notation on the right represents a length input in meters.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 1 appears beside the lower-left arc at the chord intersection. In the right image, the notation 1 appears at the foot of the dashed guide on the horizontal axis labeled l/m. The left number represents an angle identifier. The right number represents a length.

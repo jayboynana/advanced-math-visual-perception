@@ -1,18 +1,23 @@
-# AVP1458 — Single visual target
-
-MathVista:804 / VisioMath:131_A · different type · Mathematical roles of graphical elements
+# AVP1458 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 [Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/131_A.jpg`
 
-## Shared or similar visual information
+## Visual feature
 
-An unfilled circular outline.
+A circular outline with an unfilled interior.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The blue circle through A, C, E and F.
-- Right image: The hollow circle at O at the start of the piecewise straight trace.
+Left image: The blue circle through A, C, E and F. Right image: The hollow circle at O at the start of the piecewise trace.
+
+## Binding
+
+Left image: The circle centered at B and passing through A, C, E and F. Right image: The origin O at the start of the piecewise trace.
+
+## Mathematical type
+
+Left image: circle Right image: point
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The feature traces the circumference of a geometric circle in the left image and marks an ordered pair excluded from the plotted trace in the right image. The blue circle through A, C, E and F. The hollow circle at O at the start of the piecewise straight trace.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature traces the circumference of a geometric circle, as shown by the blue circle through A, C, E and F. In the right image, it marks a coordinate pair excluded from the graph, as shown by the hollow circle at O at the start of the piecewise trace.

@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP1240",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP1240",
+  "authoring_id": "v10_AVP1240",
   "condition": "numeric_representation",
   "condition_name": "Numeric representation and conversion",
   "subcondition": "same_angle_measure",
@@ -11,13 +11,17 @@
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "The numerical notation 30°.",
-    "left_evidence": "The notation 30° appears at the school point between the left horizontal ray and the ray toward the mall.",
+    "visual_information": "The number 30°.",
+    "left_evidence": "The number 30° is written in the arc between the westward ray from the school and the ray toward the mall.",
     "right_evidence": "The notation 30° appears beside the upper-right corner.",
     "left_meaning": "30° measures the indicated angle south of west.",
     "right_meaning": "30° measures the acute angle at that corner.",
     "same_meaning": true,
-    "reason": "Each notation is placed next to the marked angle and specifies the same angle measure of 30°."
+    "reason": "In the left image, the number 30° is written in the arc between the westward ray from the school and the ray toward the mall. In the right image, the notation 30° appears beside the upper-right corner. Each number gives an angle measure of 30°.",
+    "left_binding": "The angle at the school between the westward horizontal ray and the ray from the school to the mall.",
+    "right_binding": "The acute angle between the two sides meeting at the right tip of triangle P.",
+    "left_type": "angle",
+    "right_type": "angle"
   },
   "left": {
     "dataset": "MV-MATH",
@@ -73,21 +77,23 @@
     "condition": "condition/numeric_representation/AVP1240"
   },
   "label": {
-    "mathematical_meanings": "Left image: 30° measures the indicated angle south of west. Right image: 30° measures the acute angle at that corner.",
-    "same_mathematical_meanings": "yes",
-    "Rationales": "Each notation is placed next to the marked angle and specifies the same angle measure of 30°."
+    "Binding": "Left image: The angle at the school between the westward horizontal ray and the ray from the school to the mall. Right image: The acute angle between the two sides meeting at the right tip of triangle P.",
+    "Mathematical_type": "Left image: angle Right image: angle",
+    "Mathematical_meanings": "Left image: 30° measures the indicated angle south of west. Right image: 30° measures the acute angle at that corner.",
+    "Same_mathematical_meanings": "yes",
+    "Rationales": "In the left image, the number 30° is written in the arc between the westward ray from the school and the ray toward the mall. In the right image, the notation 30° appears beside the upper-right corner. Each number gives an angle measure of 30°."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: The numerical notation 30°.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The number 30°.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The notation 30° appears at the school point between the left horizontal ray and the ray toward the mall. The notation 30° appears beside the upper-right corner.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The number 30° is written in the arc between the westward ray from the school and the ray toward the mall. Right image: The notation 30° appears beside the upper-right corner.",
     "eligible_for_strict_scoring": true
   }
 }

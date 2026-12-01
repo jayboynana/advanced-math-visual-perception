@@ -1,22 +1,27 @@
-# AVP1441 — Single visual target
-
-MathVerse:485 / DynaMath:102 · same type · Mathematical roles of graphical elements
+# AVP1441 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A filled circular point marker.
+A filled circular dot.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The filled blue dot at (1, 0), where the trace ends on the right.
-- Right image: The solid red point below the open point at x = 1.
+Left image: The filled blue dot at (1, 0), where the trace ends on the right. Right image: The solid red point below the open point at x = 1.
+
+## Binding
+
+Left image: The right endpoint (1, 0) of the blue graph. Right image: The separately defined function point (1, −1).
+
+## Mathematical type
+
+Left image: point Right image: point
 
 ## Mathematical meanings
 
-Left image: The dot includes the terminal x-intercept (1, 0) in the function graph. Right image: The dot specifies the actual red-graph function value at x = 1.
+Left image: The dot includes the terminal x-intercept (1, 0) in the function graph. Right image: The filled point assigns the function value −1 at x = 1, where the continuous-looking trace has an open point at y = 4.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The feature marks an endpoint included in the plotted branch in the left image and specifies an isolated included ordered pair off the nearby curve in the right image. The filled blue dot at (1, 0), where the trace ends on the right. The solid red point below the open point at x = 1.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature marks an endpoint included in the plotted branch, as shown by the filled blue dot at (1, 0), where the trace ends on the right. In the right image, it provides an included value separate from the nearby trace at the same input, as shown by the solid red point below the open point at x = 1.

@@ -1,22 +1,27 @@
-# AVP0055 — Single visual target
-
-MathVerse:346 / MathVerse:374 · same type · Mathematical roles of symbols
+# AVP0055 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The lowercase letter x.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: x at the wedge between the base and slanted side at C.
-- Right image: x at the label below the right triangle’s base.
+Left image: x at the wedge between the base and slanted side at C. Right image: x at the label below the right triangle’s base.
+
+## Binding
+
+Left image: The angle between the horizontal base and slanted side at C. Right image: The horizontal leg of the right triangle.
+
+## Mathematical type
+
+Left image: angle Right image: length
 
 ## Mathematical meanings
 
-Left image: x gives an unknown angle measure (the wedge between the base and slanted side at C). Right image: x gives an unknown length (the label below the right triangle’s base).
+Left image: x denotes the unknown measure of the angle between the horizontal base and slanted side at C. Right image: x denotes the unknown length of the horizontal leg of the right triangle.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-On the left, x represents an unknown angle measure (the wedge between the base and slanted side at C). On the right, x represents an unknown length (the label below the right triangle’s base).
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, x denotes the unknown measure of the angle between the horizontal base and slanted side at C. On the right, x denotes the unknown length of the horizontal leg of the right triangle.

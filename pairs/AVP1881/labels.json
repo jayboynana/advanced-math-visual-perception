@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: y gives an unknown length (the label beside the upper arrow for the full horizontal span). Right image: y names the vertical coordinate axis (the upper arrow between the two function branches).",
-  "same_mathematical_meanings": "no",
-  "Rationales": "On the left, y represents an unknown length (the label beside the upper arrow for the full horizontal span). On the right, y names the vertical coordinate axis (the upper arrow between the two function branches)."
+  "Binding": "Left image: The full horizontal width of the construction. Right image: The vertical coordinate axis.",
+  "Mathematical_type": "Left image: length Right image: coordinate axis",
+  "Mathematical_meanings": "Left image: y denotes the unknown length of the full horizontal width of the construction. Right image: y names the vertical coordinate axis.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "On the left, y denotes the unknown length of the full horizontal width of the construction. On the right, y names the vertical coordinate axis."
 }

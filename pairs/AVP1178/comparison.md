@@ -1,22 +1,27 @@
-# AVP1178 — Single visual target
-
-MathVision:2206 / We-Math:115 · different type · Geometric markers
+# AVP1178 — Geometric markers
 
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A vertical dashed line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The vertical dashed segment from the rear top corner to the junction of the three dashed edges.
-- Right image: The vertical dashed line through A and D.
+Left image: The vertical dashed segment from the rear top corner to the junction of the three dashed edges. Right image: The vertical dashed line through A and D.
+
+## Binding
+
+Left image: The vertical edge above the junction of three dashed edges in the cuboid. Right image: Triangle ABC along the line through apex A and point D on the base.
+
+## Mathematical type
+
+Left image: boundary Right image: reflection axis
 
 ## Mathematical meanings
 
-Left image: The line depicts the cuboid's hidden rear vertical edge. Right image: The line is the symmetry axis through the apex and the base of the triangle.
+Left image: The line depicts the cuboid's hidden rear vertical edge. Right image: The dashed line AD is the reflection axis of triangle ABC.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the dashed vertical segment depicts an occluded edge of a solid. In the right image, the dashed line is the axis used to reflect a geometric figure.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the vertical dashed segment from the rear top corner to the junction of the three dashed edges, where the dashed segment joins corners along an edge that is hidden in the solid view. The right image shows the vertical dashed line through A and D, where the dashed line gives the line about which the figure is symmetric or is to be reflected.

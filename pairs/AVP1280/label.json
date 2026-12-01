@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: 4 multiplies x to give the length of RQ. Right image: 4 gives the height of the lateral rectangle.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The notation on the left represents a variable coefficient. The notation on the right represents a segment length."
+  "Binding": "Left image: The x term in the expression 4x for side RQ. Right image: The short vertical edge of the rectangle in the cylinder net.",
+  "Mathematical_type": "Left image: coefficient Right image: length",
+  "Mathematical_meanings": "Left image: 4 multiplies x to give the length of RQ. Right image: 4 gives the height of the lateral rectangle.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the notation 4 appears in 4x next to RQ. In the right image, the notation 4 appears to the right of the rectangle in the cylinder net. The left number represents a multiplicative coefficient. The right number represents a length."
 }

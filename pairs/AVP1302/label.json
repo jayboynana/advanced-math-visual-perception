@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: 1 is the horizontal coordinate of the point indicated by the guide. Right image: 1 gives the horizontal coordinate shared by A and B.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "The numeral gives the same horizontal coordinate in both images."
+  "Binding": "Left image: The point on the curve aligned with both dashed guides. Right image: Points A and B on the same vertical guide.",
+  "Mathematical_type": "Left image: coordinate Right image: coordinate",
+  "Mathematical_meanings": "Left image: 1 is the horizontal coordinate of the point indicated by the guide. Right image: 1 gives the horizontal coordinate shared by A and B.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "In the left image, the notation 1 appears below the vertical projection of a point on the right branch. In the right image, the notation 1 appears below A near the guide from B. The notation sets the same horizontal coordinate value in both."
 }

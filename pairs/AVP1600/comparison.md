@@ -1,18 +1,23 @@
-# AVP1600 — Single visual target
-
-DynaMath:122 / MathVista:399 · same type · Mathematical roles of graphical elements
+# AVP1600 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A shaded region.
+A region shaded with a single fill color.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The pale blue patch inside the large semicircle and above the two smaller ones.
-- Right image: The lavender triangle with three 2 in side labels.
+Left image: The pale blue patch inside the large semicircle and above the two smaller ones. Right image: The lavender triangle with three 2 in side labels.
+
+## Binding
+
+Left image: The region inside the large semicircle and outside both smaller semicircles. Right image: The equilateral triangle with sides labeled 2 in.
+
+## Mathematical type
+
+Left image: region Right image: region
 
 ## Mathematical meanings
 
@@ -20,10 +25,8 @@ Left image: The shading selects the area bounded by the three semicircular arcs.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-In both images the feature selects a geometric area. The pale blue patch inside the large semicircle and above the two smaller ones. The lavender triangle with three 2 in side labels.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the pale blue patch inside the large semicircle and above the two smaller ones. The right image shows the lavender triangle with three 2 in side labels. The left fill selects the remainder after unshaded pieces are removed. The right fill selects the full interior of the indicated polygon.

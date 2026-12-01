@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The quadrilateral's left side has numerical length value 13, in m. Right image: The function point has y-coordinate 13.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The numeral 13 represents the length of the marked side in meters on the left. On the right, it is the y-coordinate of the marked point."
+  "Binding": "Left image: The left edge of the quadrilateral. Right image: The higher orange point marked at the peak.",
+  "Mathematical_type": "Left image: length Right image: coordinate",
+  "Mathematical_meanings": "Left image: The quadrilateral’s left side is 13 m long. Right image: The function point has y-coordinate 13.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The 13 m label on the left borders a side of the quadrilateral. The right 13 is the second entry next to the orange peak. One measures a side length and the other specifies a y-coordinate."
 }

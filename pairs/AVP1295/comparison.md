@@ -1,18 +1,23 @@
-# AVP1295 — Single visual target
-
-MathVista:786 / MV-MATH:628_2 · same type · Numeric representation and conversion
+# AVP1295 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notations 80° (left) and 80 m (right).
+The notations 80° (left) and 80 m (right).
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 80° appears beside the lower-left vertex M.
-- Right image: The notation 80 m appears beneath the horizontal dimension arrow.
+Left image: The notation 80° appears beside the lower-left vertex M. Right image: The notation 80 m appears beneath the horizontal dimension arrow.
+
+## Binding
+
+Left image: The interior angle at M between MJ and ML. Right image: The full horizontal span between the two points where the arch meets its base.
+
+## Mathematical type
+
+Left image: angle Right image: length
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents an angle measure. The notation on the right represents a segment length.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 80° appears beside the lower-left vertex M. In the right image, the notation 80 m appears beneath the horizontal dimension arrow. The left number represents an angle measure. The right number represents a length.

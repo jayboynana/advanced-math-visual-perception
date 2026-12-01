@@ -1,22 +1,27 @@
-# AVP1879 — Single visual target
-
-MathVerse:343 / MV-MATH:505_1 · same type · Mathematical roles of symbols
+# AVP1879 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
 The lowercase letter a.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: a at the a° label on the wedge at O.
-- Right image: a at the label under the left portion of the triangle base.
+Left image: a at the a° label on the wedge at O. Right image: a at the label under the left portion of the triangle base.
+
+## Binding
+
+Left image: The angle between due north and the route from the town to the clearing. Right image: The left segment of the triangle’s base.
+
+## Mathematical type
+
+Left image: angle Right image: length
 
 ## Mathematical meanings
 
-Left image: a gives an unknown angle measure (the a° label on the wedge at O). Right image: a gives an unknown length (the label under the left portion of the triangle base).
+Left image: a denotes the unknown measure of the angle between due north and the route from the town to the clearing. Right image: a denotes the unknown length of the left segment of the triangle’s base.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-On the left, a represents an unknown angle measure (the a° label on the wedge at O). On the right, a represents an unknown length (the label under the left portion of the triangle base).
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, a denotes the unknown measure of the angle between due north and the route from the town to the clearing. On the right, a denotes the unknown length of the left segment of the triangle’s base.

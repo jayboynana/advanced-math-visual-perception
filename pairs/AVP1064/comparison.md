@@ -1,22 +1,27 @@
-# AVP1064 — Single visual target
-
-We-Math:115 / We-Math:1259 · different type · Geometric markers
+# AVP1064 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A vertical dashed line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The vertical dashed line through A and D.
-- Right image: The vertical dashed segment rising from B to the rear top corner.
+Left image: The vertical dashed line through A and D. Right image: The vertical dashed segment rising from B to the rear top corner.
+
+## Binding
+
+Left image: Triangle ABC along the line through apex A and point D on the base. Right image: The cuboid's vertical edge directly above the rear vertex B.
+
+## Mathematical type
+
+Left image: reflection axis Right image: boundary
 
 ## Mathematical meanings
 
-Left image: The line is the symmetry axis through the apex and the base of the triangle. Right image: The line depicts the cuboid's hidden vertical edge.
+Left image: The dashed line AD is the reflection axis of triangle ABC. Right image: The line depicts the cuboid's hidden vertical edge.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the dashed line is the axis used to reflect a geometric figure. In the right image, the dashed vertical segment depicts an occluded edge of a solid.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the vertical dashed line through A and D, where the dashed line gives the line about which the figure is symmetric or is to be reflected. The right image shows the vertical dashed segment rising from B to the rear top corner, where the dashed segment joins corners along an edge that is hidden in the solid view.

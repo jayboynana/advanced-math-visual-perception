@@ -1,22 +1,27 @@
-# AVP0520 — Single visual target
-
-DynaMath:318 / MV-MATH:96_1 · different type · Numeric representation and conversion
+# AVP0520 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 3.
+The numeral 3 written without a minus sign.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 3 appears first entry of the blue point label (3, 10, 7).
-- Right image: The notation 3 appears on the x-axis beneath the first vertical guide.
+Left image: The number 3 is the first component of the marked peak label (3, 2). Right image: The notation 3 appears on the x-axis beneath the first vertical guide.
+
+## Binding
+
+Left image: The right-hand peak of the piecewise-linear graph. Right image: The left endpoint of the plotted segment.
+
+## Mathematical type
+
+Left image: coordinate Right image: coordinate
 
 ## Mathematical meanings
 
-Left image: 3 gives the first coordinate of the blue point. Right image: 3 is the horizontal coordinate of the segment's left endpoint.
+Left image: The x-coordinate of the right-hand peak is 3. Right image: 3 is the horizontal coordinate of the segment's left endpoint.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-The numeral gives the same horizontal coordinate in both images.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the number 3 is the first component of the marked peak label (3, 2). In the right image, the notation 3 appears on the x-axis beneath the first vertical guide. The notation sets the same horizontal coordinate value in both.

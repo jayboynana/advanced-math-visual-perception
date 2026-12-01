@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP1295",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP1295",
+  "authoring_id": "v10_AVP1295",
   "condition": "numeric_representation",
   "condition_name": "Numeric representation and conversion",
   "subcondition": "numeral_role_difference",
@@ -11,13 +11,17 @@
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "The numerical notations 80° (left) and 80 m (right).",
+    "visual_information": "The notations 80° (left) and 80 m (right).",
     "left_evidence": "The notation 80° appears beside the lower-left vertex M.",
     "right_evidence": "The notation 80 m appears beneath the horizontal dimension arrow.",
     "left_meaning": "80° measures the angle between MJ and ML.",
     "right_meaning": "80 m gives the span between the parabola's two base points.",
     "same_meaning": false,
-    "reason": "The notation on the left represents an angle measure. The notation on the right represents a segment length."
+    "reason": "In the left image, the notation 80° appears beside the lower-left vertex M. In the right image, the notation 80 m appears beneath the horizontal dimension arrow. The left number represents an angle measure. The right number represents a length.",
+    "left_binding": "The interior angle at M between MJ and ML.",
+    "right_binding": "The full horizontal span between the two points where the arch meets its base.",
+    "left_type": "angle",
+    "right_type": "length"
   },
   "left": {
     "dataset": "MathVista",
@@ -82,21 +86,23 @@
     "condition": "condition/numeric_representation/AVP1295"
   },
   "label": {
-    "mathematical_meanings": "Left image: 80° measures the angle between MJ and ML. Right image: 80 m gives the span between the parabola's two base points.",
-    "same_mathematical_meanings": "no",
-    "Rationales": "The notation on the left represents an angle measure. The notation on the right represents a segment length."
+    "Binding": "Left image: The interior angle at M between MJ and ML. Right image: The full horizontal span between the two points where the arch meets its base.",
+    "Mathematical_type": "Left image: angle Right image: length",
+    "Mathematical_meanings": "Left image: 80° measures the angle between MJ and ML. Right image: 80 m gives the span between the parabola's two base points.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "In the left image, the notation 80° appears beside the lower-left vertex M. In the right image, the notation 80 m appears beneath the horizontal dimension arrow. The left number represents an angle measure. The right number represents a length."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: The numerical notations 80° (left) and 80 m (right).",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The notations 80° (left) and 80 m (right).",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The notation 80° appears beside the lower-left vertex M. The notation 80 m appears beneath the horizontal dimension arrow.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The notation 80° appears beside the lower-left vertex M. Right image: The notation 80 m appears beneath the horizontal dimension arrow.",
     "eligible_for_strict_scoring": true
   }
 }

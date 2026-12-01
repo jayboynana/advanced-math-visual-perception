@@ -1,18 +1,23 @@
-# AVP1407 — Single visual target
-
-MV-MATH:79_1 / MV-MATH:1027_1 · different type · Numeric representation and conversion
+# AVP1407 — Numeric representation and conversion
 
 ![Left image](left.jpg)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 1.
+The number 1.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 1 appears at the foot of the dashed guide on the horizontal axis labeled l/m.
-- Right image: The notation 1 appears beside the upper-left arc of the parallelogram.
+Left image: The notation 1 appears at the foot of the dashed guide on the horizontal axis labeled l/m. Right image: The notation 1 appears beside the upper-left arc of the parallelogram.
+
+## Binding
+
+Left image: The input length l associated with the guide to the force value 2400 N. Right image: The interior angle at the upper-left vertex of the parallelogram.
+
+## Mathematical type
+
+Left image: length Right image: angle identifier
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents a length input in meters. The notation on the right represents an angle identifier.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 1 appears at the foot of the dashed guide on the horizontal axis labeled l/m. In the right image, the notation 1 appears beside the upper-left arc of the parallelogram. The left number represents a length. The right number represents an angle identifier.

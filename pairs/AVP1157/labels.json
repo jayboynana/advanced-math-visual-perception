@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The arrow gives the increasing vertical-coordinate direction. Right image: The arrow sets compass north upward on the diagram.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "In the left image, the arrow indicates the increasing direction of the vertical coordinate. In the right image, the arrow sets the compass-north reference for the geometry."
+  "Binding": "Left image: The vertical y-axis. Right image: The orientation of the segment diagram containing A, B, C, D, and E.",
+  "Mathematical_type": "Left image: direction Right image: direction",
+  "Mathematical_meanings": "Left image: The arrow gives the increasing vertical-coordinate direction. Right image: The arrow sets compass north upward on the diagram.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left image shows the upward arrow at the top of the axis labeled y, where the arrowhead at the positive end of the vertical axis points toward increasing ordinate values. The right image shows the arrow under North beside the segment layout, where the upward arrow under the north label gives the compass reference for interpreting bearings."
 }

@@ -1,18 +1,23 @@
-# AVP1042 — Single visual target
-
-VisioMath:1571_A / We-Math:225 · different type · Geometric markers
+# AVP1042 — Geometric markers
 
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/1571_A.jpg`
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A vertical dashed line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The vertical dashed segment descending from the right endpoint to 4.
-- Right image: The dashed line through the height label 5 dm.
+Left image: The vertical dashed segment descending from the right endpoint to 4. Right image: The dashed line through the height label 5 dm.
+
+## Binding
+
+Left image: The curve's right endpoint and its projection onto the x-axis at 4. Right image: The apex of the triangle and its projection on the lower side labeled 8 dm.
+
+## Mathematical type
+
+Left image: coordinate projection Right image: length
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the vertical dashed segment projects a plotted position to its horizontal coordinate. In the right image, a vertical auxiliary segment marks a perpendicular height relative to a geometric base.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the vertical dashed segment descending from the right endpoint to 4, where the vertical dashes link a plotted location to its value on the horizontal axis. The right image shows the dashed line through the height label 5 dm, where the vertical dashes trace a perpendicular separation from a point or side to the horizontal reference.

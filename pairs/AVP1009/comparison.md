@@ -1,18 +1,23 @@
-# AVP1009 — Single visual target
-
-MathVerse:343 / MathVerse:331 · same type · Geometric markers
+# AVP1009 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A circular arc.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The arc edge of the shaded wedge at the town O.
-- Right image: The arc edge of the red wedge at A.
+Left image: The arc edge of the shaded wedge at the town O. Right image: The arc edge of the red wedge at A.
+
+## Binding
+
+Left image: The angle at the town O between north and the route to the clearing. Right image: The angle at A between AP and the north ray.
+
+## Mathematical type
+
+Left image: angle Right image: angle
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Both images use the mark in the same way: the arc is drawn inside a vertex angle to show which angle is selected.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the arc edge of the shaded wedge at the town O, and the right image shows the arc edge of the red wedge at A. In both images, the arc marks the vertex angle between its two enclosing rays or sides.

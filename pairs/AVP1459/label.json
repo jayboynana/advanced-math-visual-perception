@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The trace plots a directly proportional relationship, a linear function through the origin. Right image: The line plots a proportional relationship between the coordinates.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "In both images the feature plots a linear relationship between coordinates. The magenta diagonal through the origin. The steep rising straight line through O."
+  "Binding": "Left image: The coordinate relation traced by the magenta line through the origin. Right image: The proportional coordinate relation traced through the origin O.",
+  "Mathematical_type": "Left image: function Right image: function",
+  "Mathematical_meanings": "Left image: The straight graph through the origin represents direct proportionality with a positive slope. Right image: The straight graph through the origin represents direct proportionality with a positive slope.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the magenta diagonal through the origin. The right image shows the steep rising straight line through O. Both straight graphs pass through their origins and express direct proportionality."
 }

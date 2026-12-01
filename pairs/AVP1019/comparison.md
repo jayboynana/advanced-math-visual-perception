@@ -1,18 +1,23 @@
-# AVP1019 — Single visual target
-
-We-Math:1385 / We-Math:1304 · same type · Geometric markers
+# AVP1019 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A circular arc.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The curved boundary above the dashed segment labeled 10 m.
-- Right image: The arc near B beside the 42-degree annotation.
+Left image: The curved boundary above the dashed segment labeled 10 m. Right image: The arc near B beside the 42-degree annotation.
+
+## Binding
+
+Left image: Semicircular region 1 above diameter AB. Right image: The angle ABC between BA and BC.
+
+## Mathematical type
+
+Left image: boundary Right image: angle
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the arc forms a part of the boundary of a geometric figure. In the right image, the arc is drawn inside a vertex angle to show which angle is selected.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the curved boundary above the dashed segment labeled 10 m, where the curve runs between the ends of the diameter and traces the semicircle’s outer boundary. The right image shows the arc near B beside the 42-degree annotation, where the arc marks the vertex angle between its two enclosing rays or sides.

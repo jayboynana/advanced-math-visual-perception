@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP1188",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP1188",
+  "authoring_id": "v10_AVP1188",
   "condition": "geometric_markers",
   "condition_name": "Geometric markers",
   "subcondition": "circular_arc_angle_selection_vs_shape_boundary",
@@ -17,7 +17,11 @@
     "left_meaning": "The arc marks the angle between the northerly direction and the direction toward the clearing.",
     "right_meaning": "The arc is the outer semicircular boundary of region 1.",
     "same_meaning": false,
-    "reason": "In the left image, the arc is drawn inside a vertex angle to show which angle is selected. In the right image, the arc forms a part of the boundary of a geometric figure."
+    "reason": "The left image shows the arc edge of the shaded wedge at the town O, where the arc marks the vertex angle between its two enclosing rays or sides. The right image shows the curved boundary above the dashed segment labeled 10 m, where the curve runs between the ends of the diameter and traces the semicircle’s outer boundary.",
+    "left_binding": "The angle at the town O between north and the route to the clearing.",
+    "right_binding": "Semicircular region 1 above diameter AB.",
+    "left_type": "angle",
+    "right_type": "boundary"
   },
   "left": {
     "dataset": "MathVerse",
@@ -68,21 +72,23 @@
     "condition": "condition/geometric_markers/AVP1188"
   },
   "label": {
-    "mathematical_meanings": "Left image: The arc marks the angle between the northerly direction and the direction toward the clearing. Right image: The arc is the outer semicircular boundary of region 1.",
-    "same_mathematical_meanings": "no",
-    "Rationales": "In the left image, the arc is drawn inside a vertex angle to show which angle is selected. In the right image, the arc forms a part of the boundary of a geometric figure."
+    "Binding": "Left image: The angle at the town O between north and the route to the clearing. Right image: Semicircular region 1 above diameter AB.",
+    "Mathematical_type": "Left image: angle Right image: boundary",
+    "Mathematical_meanings": "Left image: The arc marks the angle between the northerly direction and the direction toward the clearing. Right image: The arc is the outer semicircular boundary of region 1.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "The left image shows the arc edge of the shaded wedge at the town O, where the arc marks the vertex angle between its two enclosing rays or sides. The right image shows the curved boundary above the dashed segment labeled 10 m, where the curve runs between the ends of the diameter and traces the semicircle’s outer boundary."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: A circular arc.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A circular arc.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The arc edge of the shaded wedge at the town O. The curved boundary above the dashed segment labeled 10 m.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The arc edge of the shaded wedge at the town O. Right image: The curved boundary above the dashed segment labeled 10 m.",
     "eligible_for_strict_scoring": true
   }
 }

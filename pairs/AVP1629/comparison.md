@@ -1,18 +1,23 @@
-# AVP1629 — Single visual target
-
-MathVista:767 / DynaMath:198 · different type · Mathematical roles of graphical elements
+# AVP1629 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The horizontal coordinate axis.
+The horizontal axis.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The x-axis through the circle’s center and across the tangent drawing.
-- Right image: The numbered line below the red increasing curve.
+Left image: The horizontal axis through the center of the circle labeled x² + y² = 25. Right image: The numbered line below the red increasing curve.
+
+## Binding
+
+Left image: The coordinate plane carrying the circle x² + y² = 25 and its tangent. Right image: The coordinate plane carrying the red increasing function.
+
+## Mathematical type
+
+Left image: coordinate axis Right image: coordinate axis
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images the feature measures the horizontal Cartesian coordinate. The x-axis through the circle’s center and across the tangent drawing. The numbered line below the red increasing curve.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the horizontal axis through the center of the circle labeled x² + y² = 25. The right image shows the numbered line below the red increasing curve. Both axes give the first Cartesian coordinate of points in their respective plots.

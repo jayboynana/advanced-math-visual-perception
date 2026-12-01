@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: CF is perpendicular to DE. Right image: CA is perpendicular to CB.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "Both images use the mark in the same way: a square placed in the angle between two segments marks those segments as perpendicular."
+  "Binding": "Left image: Segment CF and side DE at F. Right image: Sides CA and CB at C.",
+  "Mathematical_type": "Left image: perpendicularity Right image: perpendicularity",
+  "Mathematical_meanings": "Left image: CF is perpendicular to DE. Right image: CA is perpendicular to CB.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the tilted square at F where CF meets the side DE, and the right image shows the square at C where the vertical side meets the horizontal base. In both images, the square at the junction marks a 90° angle between the indicated lines or segments."
 }

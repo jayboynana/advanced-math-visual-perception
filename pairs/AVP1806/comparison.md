@@ -1,22 +1,27 @@
-# AVP1806 — Single visual target
-
-MathVerse:344 / DynaMath:203 · different type · Mathematical roles of symbols
+# AVP1806 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The lowercase letter b.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: b at the b° label at O beside the dashed flight segment.
-- Right image: b at the label beneath the right dashed projection.
+Left image: b at the b° label at O beside the dashed flight segment. Right image: b at the label beneath the right dashed projection.
+
+## Binding
+
+Left image: The angle between due south from Sydney and the route to the plane. Right image: The line segment’s right endpoint projected to the horizontal axis.
+
+## Mathematical type
+
+Left image: angle Right image: coordinate
 
 ## Mathematical meanings
 
-Left image: b gives an unknown angle measure (the b° label at O beside the dashed flight segment). Right image: b denotes a specific value on the horizontal input axis (the label beneath the right dashed projection).
+Left image: b denotes the unknown measure of the angle between due south from Sydney and the route to the plane. Right image: b gives the x-coordinate of the right endpoint of the plotted trace.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-On the left, b represents an unknown angle measure (the b° label at O beside the dashed flight segment). On the right, b denotes a specific value on the horizontal input axis (the label beneath the right dashed projection).
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, b denotes the unknown measure of the angle between due south from Sydney and the route to the plane. On the right, b gives the x-coordinate of the right endpoint of the plotted trace.

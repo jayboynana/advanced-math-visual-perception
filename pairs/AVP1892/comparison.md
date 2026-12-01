@@ -1,22 +1,27 @@
-# AVP1892 — Single visual target
-
-DynaMath:8 / MathVista:30 · different type · Mathematical roles of symbols
+# AVP1892 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
 The uppercase letter B.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: B at the marked point on the right of the base rim.
-- Right image: B at the left-hand point on the circle.
+Left image: B at the marked point on the right of the base rim. Right image: B at the left-hand point on the circle.
+
+## Binding
+
+Left image: The marked point on the right of the base rim. Right image: The left-hand point on the circle.
+
+## Mathematical type
+
+Left image: point Right image: point
 
 ## Mathematical meanings
 
-Left image: B names a specific point in the diagram (the marked point on the right of the base rim). Right image: B names a specific point in the diagram (the left-hand point on the circle).
+Left image: B identifies the marked point on the right of the base rim. Right image: B identifies the left-hand point on the circle.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images, B names a specific point in the diagram. The relevant locations are the marked point on the right of the base rim on the left and the left-hand point on the circle on the right.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, B identifies the marked point on the right of the base rim. On the right, B identifies the left-hand point on the circle. Both uses have the role of point name.

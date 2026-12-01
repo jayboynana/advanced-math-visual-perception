@@ -1,22 +1,27 @@
-# AVP1113 — Single visual target
-
-We-Math:1422 / MathVision:2965 · same type · Geometric markers
+# AVP1113 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
 A dashed curve.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The dashed back arc of the gray lower oval.
-- Right image: The curved dashed portion of the lower outline.
+Left image: The dashed back arc of the gray lower oval. Right image: The curved dashed portion of the lower outline.
+
+## Binding
+
+Left image: The rim of the shaded lower circular base of the cylinder. Right image: The lower semicircular rim of the half-cylinder.
+
+## Mathematical type
+
+Left image: boundary Right image: boundary
 
 ## Mathematical meanings
 
-Left image: The arc depicts the hidden rear part of the cylinder's base rim. Right image: The arc shows the hidden portion of the lower curved rim.
+Left image: The arc depicts the hidden rear part of the cylinder's base rim. Right image: The dashed curve traces the hidden semicircular rim at the bottom of the half-cylinder.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Both images use the mark in the same way: the dashes trace an occluded portion of a circular rim in a solid diagram.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the dashed back arc of the gray lower oval. The arc depicts the hidden rear part of the cylinder's base rim. The right image shows the curved dashed portion of the lower outline. The dashed curve traces the hidden semicircular rim at the bottom of the half-cylinder. In both images, the curve shows a hidden portion of a curved rim or section.

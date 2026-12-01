@@ -1,29 +1,32 @@
-# AVP1662 — Single visual target
-
-MathVista:592 / MathVerse:535 · same type · Mathematical roles of graphical elements
+# AVP1662 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A horizontal dashed line.
+A horizontal dashed or dotted line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The orange dashed horizontal line through the tick at 1.
-- Right image: The magenta dashed horizontal line through the upper marked point.
+Left image: The orange dashed horizontal line through the tick at 1. Right image: The magenta dashed horizontal line through the upper marked point.
+
+## Binding
+
+Left image: The midline at y = 1 halfway between the peaks and troughs of the wave. Right image: The midline at y = 1.2 halfway between the peaks and troughs of the wave.
+
+## Mathematical type
+
+Left image: midline Right image: midline
 
 ## Mathematical meanings
 
-Left image: The dashed line marks the fixed output level y = 1. Right image: The dashed line shows the fixed output level y = 1.2.
+Left image: The horizontal guide indicates that the oscillation is centered on y = 1. Right image: The horizontal guide indicates that the oscillation is centered on y = 1.2.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-In both images the feature marks a fixed output level for comparison. The orange dashed horizontal line through the tick at 1. The magenta dashed horizontal line through the upper marked point.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the orange dashed horizontal line through the tick at 1. The right image shows the magenta dashed horizontal line through the upper marked point. The left horizontal reference aligns with y = 1, and the right horizontal reference aligns with y = 1.2. The two lines specify different vertical levels.

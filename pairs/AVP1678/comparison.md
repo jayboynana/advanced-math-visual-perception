@@ -1,22 +1,27 @@
-# AVP1678 — Single visual target
-
-DynaMath:203 / DynaMath:346 · same type · Mathematical roles of symbols
+# AVP1678 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The lowercase letter a.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: a at the label beneath the left dashed projection.
-- Right image: a at the factor before cos in the formula above the graph.
+Left image: a at the label beneath the left dashed projection. Right image: a at the factor before cos in the formula above the graph.
+
+## Binding
+
+Left image: The line segment’s left endpoint projected to the horizontal axis. Right image: The cosine function shown above the plot.
+
+## Mathematical type
+
+Left image: coordinate Right image: parameter
 
 ## Mathematical meanings
 
-Left image: a denotes a specific value on the horizontal input axis (the label beneath the left dashed projection). Right image: a scales the trigonometric output and gives the amplitude through its absolute value (the factor before cos in the formula above the graph).
+Left image: a gives the x-coordinate of the left endpoint of the plotted trace. Right image: a sets the vertical scale of the cosine function shown above the plot, with amplitude |a|.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-On the left, a denotes a specific value on the horizontal input axis (the label beneath the left dashed projection). On the right, a scales the trigonometric output and gives the amplitude through its absolute value (the factor before cos in the formula above the graph).
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, a gives the x-coordinate of the left endpoint of the plotted trace. On the right, a sets the vertical scale of the cosine function shown above the plot, with amplitude |a|.

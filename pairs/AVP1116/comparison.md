@@ -1,18 +1,23 @@
-# AVP1116 — Single visual target
-
-VisioMath:1338_A / VisioMath:639_A · different type · Geometric markers
+# AVP1116 — Geometric markers
 
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/1338_A.jpg`
 [Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/639_A.jpg`
 
-## Shared or similar visual information
+## Visual feature
 
 A vertical dashed line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The vertical dashed segment nearest the left face.
-- Right image: The vertical dashes descending from the bend to 4.
+Left image: The vertical dashed segment nearest the left face. Right image: The vertical dashes descending from the bend to 4.
+
+## Binding
+
+Left image: The rear vertical edge at the left of the cube. Right image: The bend of the piecewise graph and its projection on the x-axis at 4.
+
+## Mathematical type
+
+Left image: boundary Right image: coordinate projection
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the dashed vertical segment depicts an occluded edge of a solid. In the right image, the vertical dashed segment projects a plotted position to its horizontal coordinate.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the vertical dashed segment nearest the left face, where the dashed segment joins corners along an edge that is hidden in the solid view. The right image shows the vertical dashes descending from the bend to 4, where the vertical dashes link a plotted location to its value on the horizontal axis.

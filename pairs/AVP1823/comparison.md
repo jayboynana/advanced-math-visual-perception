@@ -1,22 +1,27 @@
-# AVP1823 — Single visual target
-
-MathVista:434 / MathVerse:351 · same type · Mathematical roles of symbols
+# AVP1823 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The lowercase letter x.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: x at the x° label inside the top angle at B.
-- Right image: x at the label along the horizontal distance AB to the first pole.
+Left image: x at the x° label inside the top angle at B. Right image: x at the label along the horizontal distance AB to the first pole.
+
+## Binding
+
+Left image: The interior angle ABC. Right image: The horizontal segment AB from the observer to the first pole.
+
+## Mathematical type
+
+Left image: angle Right image: length
 
 ## Mathematical meanings
 
-Left image: x gives an unknown angle measure (the x° label inside the top angle at B). Right image: x gives an unknown length (the label along the horizontal distance AB to the first pole).
+Left image: x denotes the unknown measure of the interior angle ABC. Right image: x denotes the unknown length of the horizontal segment AB from the observer to the first pole.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-On the left, x represents an unknown angle measure (the x° label inside the top angle at B). On the right, x represents an unknown length (the label along the horizontal distance AB to the first pole).
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, x denotes the unknown measure of the interior angle ABC. On the right, x denotes the unknown length of the horizontal segment AB from the observer to the first pole.

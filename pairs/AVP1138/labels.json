@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The line depicts the cube's hidden vertical edge. Right image: The line represents the vertical component from the lower point up to the horizontal reference.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "In the left image, the dashed vertical segment depicts an occluded edge of a solid. In the right image, a vertical auxiliary segment marks a perpendicular height relative to a geometric base."
+  "Binding": "Left image: The cube's rear vertical edge below the left end of its upper rear edge. Right image: The end of the slanted route and its north–south projection to the east–west reference line.",
+  "Mathematical_type": "Left image: boundary Right image: length",
+  "Mathematical_meanings": "Left image: The line depicts the cube's hidden vertical edge. Right image: The dashed line represents the southward distance component of the plotted route.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left image shows the dashed vertical segment beside the left slanted rear edge. The line depicts the cube's hidden vertical edge. The right image shows the vertical dashed projection below the left portion of the horizontal line. The dashed line represents the southward distance component of the plotted route. The marked features serve different mathematical roles in their diagrams."
 }

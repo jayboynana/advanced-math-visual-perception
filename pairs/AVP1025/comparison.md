@@ -1,29 +1,32 @@
-# AVP1025 — Single visual target
-
-We-Math:1542 / We-Math:1261 · different type · Geometric markers
+# AVP1025 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A horizontal double-headed arrow separate from the coordinate axes.
+A horizontal double-headed arrow.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The horizontal arrow at the top labeled 3 cm.
-- Right image: The short horizontal double-headed arrow at the cone base.
+Left image: The horizontal arrow at the top labeled 3 cm. Right image: The short horizontal double-headed arrow at the cone base.
+
+## Binding
+
+Left image: Horizontal diagonal BD. Right image: The base radius from the cone axis to its right base rim.
+
+## Mathematical type
+
+Left image: length Right image: length
 
 ## Mathematical meanings
 
-Left image: The arrow gives the horizontal diagonal length BD. Right image: The arrow gives the base radius of 1 cm.
+Left image: The double-headed arrow marks the length of diagonal BD. Right image: The double-headed arrow marks the radius of the cone’s base.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-Both images use the mark in the same way: the endpoints of the arrow delimit a spatial length on the construction.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the horizontal arrow at the top labeled 3 cm. The double-headed arrow marks the length of diagonal BD. The right image shows the short horizontal double-headed arrow at the cone base. The double-headed arrow marks the radius of the cone’s base. The endpoints of the two arrows select different mathematical dimensions.

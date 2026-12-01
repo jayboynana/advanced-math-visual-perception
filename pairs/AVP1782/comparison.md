@@ -1,22 +1,27 @@
-# AVP1782 — Single visual target
-
-DynaMath:62 / DynaMath:121 · different type · Mathematical roles of symbols
+# AVP1782 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The uppercase letter A.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: A at the upper-left vertex of the trapezoid.
-- Right image: A at the label inside the larger green circle.
+Left image: A at the upper-left vertex of the trapezoid. Right image: A at the label inside the larger green circle.
+
+## Binding
+
+Left image: The upper-left vertex of the trapezoid. Right image: The set inside the larger green circle, including its overlap with B.
+
+## Mathematical type
+
+Left image: point Right image: set
 
 ## Mathematical meanings
 
-Left image: A names a specific point in the diagram (the upper-left vertex of the trapezoid). Right image: A names the set represented by the circle (the label inside the larger green circle).
+Left image: A identifies the upper-left vertex of the trapezoid. Right image: A names the set inside the larger green circle, including its overlap with B.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-On the left, A names a specific point in the diagram (the upper-left vertex of the trapezoid). On the right, A names the set represented by the circle (the label inside the larger green circle).
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, A identifies the upper-left vertex of the trapezoid. On the right, A names the set inside the larger green circle, including its overlap with B.

@@ -1,18 +1,23 @@
-# AVP1658 — Single visual target
-
-MathVerse:484 / MathVista:37 · same type · Mathematical roles of graphical elements
+# AVP1658 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-An unfilled circular outline.
+A circular outline with an unfilled interior.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The hollow circle at the right end of the curve at (3, 2).
-- Right image: The hollow point on g below the separate filled point.
+Left image: The hollow circle at the right end of the curve at (3, 2). Right image: The hollow point on g below the separate filled point.
+
+## Binding
+
+Left image: The right-hand endpoint (3, 2) of the blue trace. Right image: The point on the curve g directly below the separate filled marker.
+
+## Mathematical type
+
+Left image: point Right image: point
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images the feature marks an ordered pair excluded from the plotted trace. The hollow circle at the right end of the curve at (3, 2). The hollow point on g below the separate filled point.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the hollow circle at the right end of the curve at (3, 2). The right image shows the hollow point on g below the separate filled point. Each hollow marker excludes its bound ordered pair from the plotted graph. The positions of the two excluded points belong to their respective bindings.

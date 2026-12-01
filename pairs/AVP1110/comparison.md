@@ -1,22 +1,27 @@
-# AVP1110 — Single visual target
-
-MathVista:700 / VisioMath:59_A · different type · Geometric markers
+# AVP1110 — Geometric markers
 
 ![Left image](left.png)
 [Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/59_A.jpg`
 
-## Shared or similar visual information
+## Visual feature
 
 A dashed curve.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The dashed arc passing through B, D and A inside the larger circle.
-- Right image: The dashed arc on the end at the right of the horizontal cylinder.
+Left image: The dashed arc passing through B, D and A inside the larger circle. Right image: The dashed arc on the end at the right of the horizontal cylinder.
+
+## Binding
+
+Left image: The curved path from B through D to A inside the larger circle. Right image: The circular rim at the right end of the cylinder.
+
+## Mathematical type
+
+Left image: locus Right image: boundary
 
 ## Mathematical meanings
 
-Left image: The arc joins B and A along an auxiliary curved path through D in the planar construction. Right image: The arc traces the hidden portion of the right end rim.
+Left image: The dashed arc is an auxiliary curved path through B, D, and A inside the larger circle. Right image: The arc traces the hidden portion of the right end rim.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the dashes give an auxiliary curved locus in a planar geometric construction. In the right image, the dashes trace an occluded portion of a circular rim in a solid diagram.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the dashed arc passing through B, D and A inside the larger circle, where the dashed arc draws an auxiliary path through marked points of the planar figure. The right image shows the dashed arc on the end at the right of the horizontal cylinder, where the dashed arc depicts the far portion of a circular contour in a three-dimensional view.

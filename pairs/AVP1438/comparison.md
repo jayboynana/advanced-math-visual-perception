@@ -1,18 +1,23 @@
-# AVP1438 — Single visual target
-
-VisioMath:1256_A / VisioMath:478_A · same type · Mathematical roles of graphical elements
+# AVP1438 — Mathematical roles of graphical elements
 
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/1256_A.jpg`
 [Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/478_A.jpg`
 
-## Shared or similar visual information
+## Visual feature
 
-A solid horizontal segment distinct from any axis or gridline.
+A solid horizontal line segment other than an axis or gridline.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The flat top of the plotted trace between t = 4 and t = 8, at S = 16.
-- Right image: The horizontal piece between the rising and falling parts of the plotted trace.
+Left image: The flat top of the plotted trace between t = 4 and t = 8, at S = 16. Right image: The horizontal piece between the rising and falling parts of the plotted trace.
+
+## Binding
+
+Left image: The S-versus-time graph on t = 4 to t = 8. Right image: The interval of the S-versus-time trace between the rising and falling pieces.
+
+## Mathematical type
+
+Left image: function Right image: function
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images the feature plots a constant function output over an interval. The flat top of the plotted trace between t = 4 and t = 8, at S = 16. The horizontal piece between the rising and falling parts of the plotted trace.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the flat top of the plotted trace between t = 4 and t = 8, at S = 16, and the right image shows the horizontal piece between the rising and falling parts of the plotted trace. In each context, the specified feature shows that the plotted output stays constant over an interval.

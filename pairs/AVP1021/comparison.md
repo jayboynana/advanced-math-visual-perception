@@ -1,18 +1,23 @@
-# AVP1021 — Single visual target
-
-MathVerse:582 / MathVista:737 · different type · Geometric markers
+# AVP1021 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A vertical dashed line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The vertical dashed reference between the two black branches.
-- Right image: The magenta dashed vertical segment from the upper-left vertex.
+Left image: The vertical dashed reference between the two black branches. Right image: The magenta dashed vertical segment from the upper-left vertex.
+
+## Binding
+
+Left image: The two black graph branches on opposite sides of the vertical line. Right image: The upper-left vertex and its projection on the lower base of the parallelogram.
+
+## Mathematical type
+
+Left image: graph asymptote Right image: length
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the dashed line marks a vertical asymptote approached by the curve. In the right image, a vertical auxiliary segment marks a perpendicular height relative to a geometric base.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the vertical dashed reference between the two black branches, where the dashed vertical line marks the input value that the graph’s nearby unbounded branches approach. The right image shows the magenta dashed vertical segment from the upper-left vertex, where the vertical dashes trace a perpendicular separation from a point or side to the horizontal reference.

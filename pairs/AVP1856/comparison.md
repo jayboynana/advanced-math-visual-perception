@@ -1,22 +1,27 @@
-# AVP1856 — Single visual target
-
-MathVista:34 / DynaMath:55 · different type · Mathematical roles of symbols
+# AVP1856 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The lowercase letter x.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: x at the right end of the horizontal axis on the red stair-step plot.
-- Right image: x at the right arrow on the axis passing through A and B.
+Left image: x at the right end of the horizontal axis on the red stair-step plot. Right image: x at the right arrow on the axis passing through A and B.
+
+## Binding
+
+Left image: The horizontal coordinate axis. Right image: The horizontal coordinate axis.
+
+## Mathematical type
+
+Left image: coordinate axis Right image: coordinate axis
 
 ## Mathematical meanings
 
-Left image: x names the horizontal coordinate axis (the right end of the horizontal axis on the red stair-step plot). Right image: x names the horizontal coordinate axis (the right arrow on the axis passing through A and B).
+Left image: x names the horizontal coordinate axis. Right image: x names the horizontal coordinate axis.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images, x names the horizontal coordinate axis. The relevant locations are the right end of the horizontal axis on the red stair-step plot on the left and the right arrow on the axis passing through A and B on the right.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, x names the horizontal coordinate axis. On the right, x names the horizontal coordinate axis. Both uses have the role of horizontal coordinate axis name.

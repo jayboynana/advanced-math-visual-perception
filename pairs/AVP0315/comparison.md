@@ -1,22 +1,27 @@
-# AVP0315 — Single visual target
-
-MathVista:285 / MathVista:316 · same type · Mathematical roles of symbols
+# AVP0315 — Mathematical roles of symbols
 
 ![Left image](left.jpg)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
 The uppercase letter O.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: O at the center dot on the diameter AB.
-- Right image: O at the common endpoint of the segments to A and B.
+Left image: O at the center dot on the diameter AB. Right image: O at the common endpoint of the segments to A and B.
+
+## Binding
+
+Left image: The center dot on the diameter AB. Right image: The center of the circle, the common endpoint of the segments to A and B.
+
+## Mathematical type
+
+Left image: point Right image: point
 
 ## Mathematical meanings
 
-Left image: O names the center of the circle (the center dot on the diameter AB). Right image: O names the center of the circle (the common endpoint of the segments to A and B).
+Left image: O names the center of the shown circle. Right image: O names the center of the shown circle.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images, O names the center of the circle. The relevant locations are the center dot on the diameter AB on the left and the common endpoint of the segments to A and B on the right.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, O names the center of the shown circle. On the right, O names the center of the shown circle. Both uses have the role of circle center name.

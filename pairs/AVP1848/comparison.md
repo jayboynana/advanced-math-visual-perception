@@ -1,29 +1,32 @@
-# AVP1848 — Single visual target
-
-MathVista:160 / MV-MATH:505_1 · same type · Mathematical roles of symbols
+# AVP1848 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
 The lowercase letter x.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: x at the label beside the lower leg of the right triangle.
-- Right image: x at the lower segment of the rising slanted side.
+Left image: x at the label beside the lower leg of the right triangle. Right image: x at the lower segment of the rising slanted side.
+
+## Binding
+
+Left image: The lower leg of the right triangle. Right image: The lower segment of the rising slanted side.
+
+## Mathematical type
+
+Left image: length Right image: length
 
 ## Mathematical meanings
 
-Left image: x gives an unknown length (the label beside the lower leg of the right triangle). Right image: x gives an unknown length (the lower segment of the rising slanted side).
+Left image: x denotes the unknown length of the lower leg of the right triangle. Right image: x denotes the unknown length of the lower segment of the rising slanted side.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-In both images, x represents an unknown length. The relevant locations are the label beside the lower leg of the right triangle on the left and the lower segment of the rising slanted side on the right.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, x denotes the unknown length of the lower leg of the right triangle. On the right, x denotes the unknown length of the lower segment of the rising slanted side. Both are in the length category, with different roles as right-triangle leg length and length of part of a triangle side.

@@ -1,18 +1,23 @@
-# AVP0502 — Single visual target
-
-MathVerse:337 / MV-MATH:973_1 · same type · Numeric representation and conversion
+# AVP0502 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 48°.
+The number 48°.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 48° appears next to the purple wedge at B.
-- Right image: The notation 48° appears next to the arc at the top of the triangle.
+Left image: The notation 48° appears next to the purple wedge at B. Right image: The notation 48° appears next to the arc at the top of the triangle.
+
+## Binding
+
+Left image: The angle at B between the westward ray and ray BC. Right image: The triangle's interior angle at its top vertex between the sides labeled a and c.
+
+## Mathematical type
+
+Left image: angle Right image: angle
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Each notation is placed next to the marked angle and specifies the same angle measure of 48°.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 48° appears next to the purple wedge at B. In the right image, the notation 48° appears next to the arc at the top of the triangle. Each number gives an angle measure of 48°.

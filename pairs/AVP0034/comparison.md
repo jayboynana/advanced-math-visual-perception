@@ -1,18 +1,23 @@
-# AVP0034 — Single visual target
-
-MathVerse:343 / MathVerse:357 · same type · Geometric markers
+# AVP0034 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A purple shaded acute-angle arc at a vertex
+A purple shaded wedge.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: A purple angle arc lies at O between the upward vertical direction and the slanted line extending toward the upper right, beside the annotation a°.
-- Right image: A purple angle arc lies at B in the lower left between horizontal BA and BC extending toward the upper right, beside the annotation 35°.
+Left image: The purple wedge at O beside the a° annotation. Right image: The purple wedge between BA and BC at B beside the 35° annotation.
+
+## Binding
+
+Left image: The angle at O between the north ray and the line to the clearing. Right image: The angle at B between BA and BC.
+
+## Mathematical type
+
+Left image: angle Right image: angle
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-This item concerns the arc's function of identifying an angle, rather than the numerical value in the adjacent annotation; it does not assert equal angle values.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the purple wedge at O beside the a° annotation. The shaded angle arc identifies the angle being discussed between the two sides at O. The right image shows the purple wedge between BA and BC at B beside the 35° annotation. The shaded angle arc identifies the angle being discussed between the two sides at B. The target plays the same mathematical role in both diagrams.

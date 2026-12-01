@@ -1,22 +1,27 @@
-# AVP1738 — Single visual target
-
-DynaMath:145 / MathVista:30 · same type · Mathematical roles of symbols
+# AVP1738 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
 The uppercase letter B.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: B at the lower-left vertex of the square.
-- Right image: B at the left-hand point on the circle.
+Left image: B at the lower-left vertex of the square. Right image: B at the left-hand point on the circle.
+
+## Binding
+
+Left image: The lower-left vertex of the square. Right image: The left-hand point on the circle.
+
+## Mathematical type
+
+Left image: point Right image: point
 
 ## Mathematical meanings
 
-Left image: B names a specific point in the diagram (the lower-left vertex of the square). Right image: B names a specific point in the diagram (the left-hand point on the circle).
+Left image: B identifies the lower-left vertex of the square. Right image: B identifies the left-hand point on the circle.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images, B names a specific point in the diagram. The relevant locations are the lower-left vertex of the square on the left and the left-hand point on the circle on the right.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, B identifies the lower-left vertex of the square. On the right, B identifies the left-hand point on the circle. Both uses have the role of point name.

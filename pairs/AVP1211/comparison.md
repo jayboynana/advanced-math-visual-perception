@@ -1,18 +1,23 @@
-# AVP1211 — Single visual target
-
-We-Math:225 / We-Math:1447 · same type · Geometric markers
+# AVP1211 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A vertical dashed line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The dashed line through the height label 5 dm.
-- Right image: The vertical dashed segment GH labeled 8 cm.
+Left image: The dashed line through the height label 5 dm. Right image: The vertical dashed segment GH labeled 8 cm.
+
+## Binding
+
+Left image: The apex of the triangle and its projection on the lower side labeled 8 dm. Right image: Vertex G and foot H on segment AB.
+
+## Mathematical type
+
+Left image: length Right image: length
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Both images use the mark in the same way: a vertical auxiliary segment marks a perpendicular height relative to a geometric base.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the dashed line through the height label 5 dm, and the right image shows the vertical dashed segment GH labeled 8 cm. In both images, the vertical dashes trace a perpendicular separation from a point or side to the horizontal reference.

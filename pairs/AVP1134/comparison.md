@@ -1,22 +1,27 @@
-# AVP1134 — Single visual target
-
-We-Math:116 / We-Math:115 · same type · Geometric markers
+# AVP1134 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A vertical dashed line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The vertical dashed line HG through both bases of the trapezoid.
-- Right image: The vertical dashed line through A and D.
+Left image: The vertical dashed line HG through both bases of the trapezoid. Right image: The vertical dashed line through A and D.
+
+## Binding
+
+Left image: Trapezoid ABCD and the line through H and G on its parallel bases. Right image: Triangle ABC along the line through apex A and point D on the base.
+
+## Mathematical type
+
+Left image: reflection axis Right image: reflection axis
 
 ## Mathematical meanings
 
-Left image: The line is the given symmetry axis of the trapezoid. Right image: The line is the symmetry axis through the apex and the base of the triangle.
+Left image: The line is the given symmetry axis of the trapezoid. Right image: The dashed line AD is the reflection axis of triangle ABC.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Both images use the mark in the same way: the dashed line is the axis used to reflect a geometric figure.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the vertical dashed line HG through both bases of the trapezoid, and the right image shows the vertical dashed line through A and D. In both images, the dashed line gives the line about which the figure is symmetric or is to be reflected.

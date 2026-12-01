@@ -1,18 +1,23 @@
-# AVP1118 — Single visual target
-
-MathVision:2078 / MathVerse:542 · different type · Geometric markers
+# AVP1118 — Geometric markers
 
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A horizontal dashed line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The dashed horizontal edge from D to C.
-- Right image: The magenta dashed horizontal line through the lower orange point.
+Left image: The dashed horizontal edge from D to C. Right image: The magenta dashed horizontal line through the lower orange point.
+
+## Binding
+
+Left image: The cube edge joining rear vertices D and C. Right image: The oscillating curve through the orange point with ordinate 3.3.
+
+## Mathematical type
+
+Left image: boundary Right image: midline
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the dashes indicate a hidden horizontal edge of a solid. In the right image, the dashed line gives the midline about which a wave oscillates.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the dashed horizontal edge from D to C, where the dashed segment joins corners along an edge that is hidden in the solid view. The right image shows the magenta dashed horizontal line through the lower orange point, where the horizontal dashes mark the central level about which the graph oscillates.

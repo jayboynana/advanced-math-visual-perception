@@ -1,18 +1,23 @@
-# AVP0583 — Single visual target
-
-MV-MATH:1027_1 / MV-MATH:214_1 · same type · Numeric representation and conversion
+# AVP0583 — Numeric representation and conversion
 
 ![Left image](left.jpg)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
-The bare numeral 2.
+The standalone number 2.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 2 appears beside the lower-right arc of the parallelogram.
-- Right image: The notation 2 appears beside the right angle arc where the diagonals cross.
+Left image: The notation 2 appears beside the lower-right arc of the parallelogram. Right image: The notation 2 appears beside the right angle arc where the diagonals cross.
+
+## Binding
+
+Left image: The interior angle at the lower-right vertex of the parallelogram. Right image: The right-hand angle where the two diagonals cross.
+
+## Mathematical type
+
+Left image: angle identifier Right image: angle identifier
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-The bare numeral 2 is associated with an angle in both drawings and identifies which angle is referenced.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 2 appears beside the lower-right arc of the parallelogram. In the right image, the notation 2 appears beside the arc on the right where the diagonals cross. The unadorned number 2 serves as the local index of the marked angle in each diagram.

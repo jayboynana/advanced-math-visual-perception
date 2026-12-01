@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP1247",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP1247",
+  "authoring_id": "v10_AVP1247",
   "condition": "numeric_representation",
   "condition_name": "Numeric representation and conversion",
   "subcondition": "signed_value_difference",
@@ -11,13 +11,17 @@
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "The numerical notations 6 (left) and −6 (right).",
+    "visual_information": "The 6 and −6 labels directly below ticks on the horizontal axes.",
     "left_evidence": "The notation 6 appears below the horizontal axis between labels 4 and 8.",
-    "right_evidence": "The notation −6 appears at the foot of the dashed vertical projection.",
+    "right_evidence": "The selected −6 is directly under the leftmost horizontal-axis tick, at the bottom of the dashed guide from the blue point.",
     "left_meaning": "6 gives the horizontal-axis input at that tick.",
-    "right_meaning": "−6 is the horizontal coordinate of the blue point.",
+    "right_meaning": "The blue point projects to x = −6 on the horizontal axis.",
     "same_meaning": false,
-    "reason": "The numeric forms have opposite signs (6 and −6), so they denote different values in the same mathematical role."
+    "reason": "Both labels are below ticks on the horizontal axes. The left label sets x = 6 to the right of the origin. The right label sets x = −6 to the left of the origin, where the blue point’s vertical guide meets the axis. Their horizontal coordinate values differ.",
+    "left_binding": "The tick between 4 and 8 on the horizontal axis of the logarithm graph.",
+    "right_binding": "The labeled horizontal-axis tick reached by the blue point’s dashed vertical guide.",
+    "left_type": "coordinate",
+    "right_type": "coordinate"
   },
   "left": {
     "dataset": "MathVista",
@@ -76,21 +80,23 @@
     "condition": "condition/numeric_representation/AVP1247"
   },
   "label": {
-    "mathematical_meanings": "Left image: 6 gives the horizontal-axis input at that tick. Right image: −6 is the horizontal coordinate of the blue point.",
-    "same_mathematical_meanings": "no",
-    "Rationales": "The numeric forms have opposite signs (6 and −6), so they denote different values in the same mathematical role."
+    "Binding": "Left image: The tick between 4 and 8 on the horizontal axis of the logarithm graph. Right image: The labeled horizontal-axis tick reached by the blue point’s dashed vertical guide.",
+    "Mathematical_type": "Left image: coordinate Right image: coordinate",
+    "Mathematical_meanings": "Left image: 6 gives the horizontal-axis input at that tick. Right image: The blue point projects to x = −6 on the horizontal axis.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "Both labels are below ticks on the horizontal axes. The left label sets x = 6 to the right of the origin. The right label sets x = −6 to the left of the origin, where the blue point’s vertical guide meets the axis. Their horizontal coordinate values differ."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: The numerical notations 6 (left) and −6 (right).",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The 6 and −6 labels directly below ticks on the horizontal axes.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The notation 6 appears below the horizontal axis between labels 4 and 8. The notation −6 appears at the foot of the dashed vertical projection.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The notation 6 appears below the horizontal axis between labels 4 and 8. Right image: The selected −6 is directly under the leftmost horizontal-axis tick, at the bottom of the dashed guide from the blue point.",
     "eligible_for_strict_scoring": true
   }
 }

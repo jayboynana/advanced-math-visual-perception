@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The dashed arc represents the hidden half of the circular cone base. Right image: The dashed arc denotes the hidden part of the circular base rim of the hemisphere.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "In both images the feature shows the occluded part of the circular rim of a solid. The dashed arc spanning the rear portion of the cone base. The elliptical rear arc of the hemisphere’s base drawn with dashes."
+  "Binding": "Left image: The rear portion of the cone’s circular base rim. Right image: The rear portion of the hemisphere’s circular base rim.",
+  "Mathematical_type": "Left image: boundary Right image: boundary",
+  "Mathematical_meanings": "Left image: The dashed arc represents the hidden half of the circular cone base. Right image: The dashed arc denotes the hidden part of the circular base rim of the hemisphere.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the dashed arc spanning the rear portion of the cone base, and the right image shows the elliptical rear arc of the hemisphere’s base drawn with dashes. In each context, the specified feature shows the occluded part of a circular rim."
 }

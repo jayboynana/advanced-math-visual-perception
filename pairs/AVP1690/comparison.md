@@ -1,22 +1,27 @@
-# AVP1690 — Single visual target
-
-DynaMath:13 / DynaMath:195 · same type · Mathematical roles of symbols
+# AVP1690 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The uppercase letter A.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: A at the apex above base BC.
-- Right image: A at the upper-left corner of the square.
+Left image: A at the apex above base BC. Right image: A at the upper-left corner of the square.
+
+## Binding
+
+Left image: The apex above base BC. Right image: The upper-left corner of the square.
+
+## Mathematical type
+
+Left image: point Right image: point
 
 ## Mathematical meanings
 
-Left image: A names a specific point in the diagram (the apex above base BC). Right image: A names a specific point in the diagram (the upper-left corner of the square).
+Left image: A identifies the apex above base BC. Right image: A identifies the upper-left corner of the square.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images, A names a specific point in the diagram. The relevant locations are the apex above base BC on the left and the upper-left corner of the square on the right.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, A identifies the apex above base BC. On the right, A identifies the upper-left corner of the square. Both uses have the role of point name.

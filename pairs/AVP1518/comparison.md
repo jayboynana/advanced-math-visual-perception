@@ -1,18 +1,23 @@
-# AVP1518 — Single visual target
-
-VisioMath:413_A / MathVerse:332 · same type · Mathematical roles of graphical elements
+# AVP1518 — Mathematical roles of graphical elements
 
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/413_A.jpg`
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A shaded region.
+A region shaded with a single fill color.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The gray triangle against the baseline of the partitioned rectangle.
-- Right image: The red wedge at M between MP and MS.
+Left image: The gray triangle against the baseline of the partitioned rectangle. Right image: The red wedge at M between MP and MS.
+
+## Binding
+
+Left image: The triangular subregion inside the partitioned rectangle. Right image: The angle at M between ray MP and the southward ray MS.
+
+## Mathematical type
+
+Left image: region Right image: angle
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The feature selects a geometric area in the left image and highlights the angle between two rays in the right image. The gray triangle against the baseline of the partitioned rectangle. The red wedge at M between MP and MS.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature identifies a bounded geometric region for an area calculation, as shown by the gray triangle against the baseline of the partitioned rectangle. In the right image, it highlights the angle between the two rays, as shown by the red wedge at M between MP and MS.

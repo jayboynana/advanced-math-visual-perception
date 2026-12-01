@@ -1,18 +1,23 @@
-# AVP1137 — Single visual target
-
-We-Math:1447 / MathVerse:582 · different type · Geometric markers
+# AVP1137 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A vertical dashed line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The vertical dashed segment GH labeled 8 cm.
-- Right image: The vertical dashed reference between the two black branches.
+Left image: The vertical dashed segment GH labeled 8 cm. Right image: The vertical dashed reference between the two black branches.
+
+## Binding
+
+Left image: Vertex G and foot H on segment AB. Right image: The two black graph branches on opposite sides of the vertical line.
+
+## Mathematical type
+
+Left image: length Right image: graph asymptote
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, a vertical auxiliary segment marks a perpendicular height relative to a geometric base. In the right image, the dashed line marks a vertical asymptote approached by the curve.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the vertical dashed segment GH labeled 8 cm, where the vertical dashes trace a perpendicular separation from a point or side to the horizontal reference. The right image shows the vertical dashed reference between the two black branches, where the dashed vertical line marks the input value that the graph’s nearby unbounded branches approach.

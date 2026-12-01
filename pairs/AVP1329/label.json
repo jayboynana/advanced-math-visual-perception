@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: 2 names the marked angle at the lower intersection. Right image: 2 names the lower vertical angle.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "The bare numeral 2 is associated with an angle in both drawings and identifies which angle is referenced."
+  "Binding": "Left image: The angle above line b and to the left of the transversal c. Right image: The lower angle formed by the two intersecting lines.",
+  "Mathematical_type": "Left image: angle identifier Right image: angle identifier",
+  "Mathematical_meanings": "Left image: 2 names the marked angle at the lower intersection. Right image: 2 names the lower vertical angle.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "In the left image, the notation 2 appears beside the arc above line b. In the right image, the notation 2 appears next to the arc below the crossing. The unadorned number 2 serves as the local index of the marked angle in each diagram."
 }

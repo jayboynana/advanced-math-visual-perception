@@ -1,22 +1,27 @@
-# AVP1682 — Single visual target
-
-MathVerse:344 / MV-MATH:505_1 · same type · Mathematical roles of symbols
+# AVP1682 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
 The lowercase letter b.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: b at the b° label at O beside the dashed flight segment.
-- Right image: b at the label beneath the right portion of the base.
+Left image: b at the b° label at O beside the dashed flight segment. Right image: b at the label beneath the right portion of the base.
+
+## Binding
+
+Left image: The angle between due south from Sydney and the route to the plane. Right image: The right segment of the triangle’s base.
+
+## Mathematical type
+
+Left image: angle Right image: length
 
 ## Mathematical meanings
 
-Left image: b gives an unknown angle measure (the b° label at O beside the dashed flight segment). Right image: b gives an unknown length (the label beneath the right portion of the base).
+Left image: b denotes the unknown measure of the angle between due south from Sydney and the route to the plane. Right image: b denotes the unknown length of the right segment of the triangle’s base.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-On the left, b represents an unknown angle measure (the b° label at O beside the dashed flight segment). On the right, b represents an unknown length (the label beneath the right portion of the base).
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, b denotes the unknown measure of the angle between due south from Sydney and the route to the plane. On the right, b denotes the unknown length of the right segment of the triangle’s base.

@@ -1,18 +1,23 @@
-# AVP1361 — Single visual target
-
-MV-MATH:1855_2 / MathVista:342 · same type · Numeric representation and conversion
+# AVP1361 — Numeric representation and conversion
 
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 60°.
+The number 60°.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 60° appears beside the arc left of D.
-- Right image: The notation 60° appears beside the left base vertex.
+Left image: The notation 60° appears beside the arc left of D. Right image: The notation 60° appears beside the left base vertex.
+
+## Binding
+
+Left image: The angle at D between DC and DH. Right image: The triangle's interior angle at the left base vertex.
+
+## Mathematical type
+
+Left image: angle Right image: angle
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Each notation is placed next to the marked angle and specifies the same angle measure of 60°.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 60° appears beside the arc left of D. In the right image, the notation 60° appears beside the left base vertex. Each number gives an angle measure of 60°.

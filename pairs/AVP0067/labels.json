@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: y denotes the unknown total horizontal width of the construction. Right image: y names the vertical coordinate axis.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "In the left image, y represents the unknown total horizontal width of the construction. In the right image, y is the name of the vertical coordinate axis."
+  "Binding": "Left image: The full horizontal span between the outer projections. Right image: The vertical coordinate axis.",
+  "Mathematical_type": "Left image: length Right image: coordinate axis",
+  "Mathematical_meanings": "Left image: y denotes the unknown length of the full horizontal span between the outer projections. Right image: y names the vertical coordinate axis.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "On the left, y denotes the unknown length of the full horizontal span between the outer projections. On the right, y names the vertical coordinate axis."
 }

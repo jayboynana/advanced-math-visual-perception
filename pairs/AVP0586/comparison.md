@@ -1,18 +1,23 @@
-# AVP0586 — Single visual target
-
-MV-MATH:951_1 / MV-MATH:481_1 · same type · Numeric representation and conversion
+# AVP0586 — Numeric representation and conversion
 
 ![Left image](left.jpg)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
-The bare numeral 1.
+The standalone number 1.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 1 appears beside the left wedge at the common vertex.
-- Right image: The notation 1 appears under the horizontal line at the left intersection.
+Left image: The notation 1 appears beside the left wedge at the common vertex. Right image: The notation 1 appears under the horizontal line at the left intersection.
+
+## Binding
+
+Left image: The left marked angle between the leftward horizontal ray and the ray that slopes upward to the left. Right image: The marked angle below the horizontal line at the left crossing.
+
+## Mathematical type
+
+Left image: angle identifier Right image: angle identifier
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-The bare numeral 1 is associated with an angle in both drawings and identifies which angle is referenced.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 1 appears beside the left wedge at the common vertex. In the right image, the notation 1 appears under the horizontal line at the left intersection. The unadorned number 1 serves as the local index of the marked angle in each diagram.

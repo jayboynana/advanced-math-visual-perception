@@ -1,18 +1,23 @@
-# AVP1220 — Single visual target
-
-MathVision:2063 / MathVision:2180 · same type · Geometric markers
+# AVP1220 — Geometric markers
 
 ![Left image](left.jpg)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
-A right-angle square.
+A small square at the junction of two lines.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The square at B between the vertical side and the horizontal base.
-- Right image: The square at D where ED joins AB.
+Left image: The square at B between the vertical side and the horizontal base. Right image: The square at D where ED joins AB.
+
+## Binding
+
+Left image: Sides AB and BC at B. Right image: Segments ED and AB at D.
+
+## Mathematical type
+
+Left image: perpendicularity Right image: perpendicularity
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Both images use the mark in the same way: a square placed in the angle between two segments marks those segments as perpendicular.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the square at B between the vertical side and the horizontal base, and the right image shows the square at D where ED joins AB. In both images, the square at the junction marks a 90° angle between the indicated lines or segments.

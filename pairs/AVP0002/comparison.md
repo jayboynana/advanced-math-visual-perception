@@ -1,18 +1,23 @@
-# AVP0002 — Single visual target
-
-MathVerse:527 / MathVerse:4 · same type · Numeric representation and conversion
+# AVP0002 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-Numerical notations π/5 and 36°
+The notations π/5 and 36°.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The angle label π/5 below and to the left of the origin, between the negative x-axis and the radius.
-- Right image: The angle label 36° at A in the lower-left part of the image.
+Left image: The angle label π/5 below and to the left of the origin, between the negative x-axis and the radius. Right image: The angle label 36° at A in the lower-left part of the image.
+
+## Binding
+
+Left image: The angle at the circle's center between the negative x-axis and the radius to A. Right image: The angle at A between the tangent ray AB and the secant ray AC.
+
+## Mathematical type
+
+Left image: angle Right image: angle
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-π/5 radians equals 36 degrees; both numerical labels specify the size of an angle.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left π/5 is beside the angle arc at the circle’s center. The right 36° is inside the angle at A between AB and AC. Multiplying π/5 radians by 180°/π gives 36°, so the two angle measures agree.

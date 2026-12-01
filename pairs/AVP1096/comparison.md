@@ -1,18 +1,23 @@
-# AVP1096 — Single visual target
-
-We-Math:1364 / We-Math:239 · same type · Geometric markers
+# AVP1096 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A circular arc.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The short arc at C beside the 30-degree annotation.
-- Right image: The arc at the upper-right corner of the hexagon.
+Left image: The short arc at C beside the 30-degree annotation. Right image: The arc at the upper-right corner of the hexagon.
+
+## Binding
+
+Left image: The angle FCG between CF and CG. Right image: Interior angle 2 at the upper-right vertex of the hexagon.
+
+## Mathematical type
+
+Left image: angle Right image: angle
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Both images use the mark in the same way: the arc is drawn inside a vertex angle to show which angle is selected.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the short arc at C beside the 30-degree annotation, and the right image shows the arc at the upper-right corner of the hexagon. In both images, the arc marks the vertex angle between its two enclosing rays or sides.

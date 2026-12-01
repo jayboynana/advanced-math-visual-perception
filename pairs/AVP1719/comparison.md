@@ -1,22 +1,27 @@
-# AVP1719 — Single visual target
-
-MathVista:167 / MathVista:619 · same type · Mathematical roles of symbols
+# AVP1719 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The lowercase letter f.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: f at the f in the fraction formula beside the blue cubic graph.
-- Right image: f at the f in the exponential formula.
+Left image: f at the f in the fraction formula beside the blue cubic graph. Right image: f at the f in the exponential formula.
+
+## Binding
+
+Left image: The function written as a fraction beside the blue cubic graph. Right image: The exponential function f(x) = 2ˣ.
+
+## Mathematical type
+
+Left image: function Right image: function
 
 ## Mathematical meanings
 
-Left image: f names the plotted function (the f in the fraction formula beside the blue cubic graph). Right image: f names the plotted function (the f in the exponential formula).
+Left image: f names the function written as a fraction beside the blue cubic graph. Right image: f names the exponential function f(x) = 2ˣ.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images, f names the plotted function. The relevant locations are the f in the fraction formula beside the blue cubic graph on the left and the f in the exponential formula on the right.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, f names the function written as a fraction beside the blue cubic graph. On the right, f names the exponential function f(x) = 2ˣ. Both uses have the role of function name.

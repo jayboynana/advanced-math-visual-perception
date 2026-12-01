@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP1348",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP1348",
+  "authoring_id": "v10_AVP1348",
   "condition": "numeric_representation",
   "condition_name": "Numeric representation and conversion",
   "subcondition": "numeral_role_difference",
@@ -11,13 +11,17 @@
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "The numerical notation 4.",
+    "visual_information": "The number 4.",
     "left_evidence": "The notation 4 appears in the formula y = 4 − x.",
     "right_evidence": "The notation 4 appears in 4x by chord TY.",
     "left_meaning": "4 is the constant term of the linear expression.",
     "right_meaning": "4 multiplies x to give chord length TY.",
     "same_meaning": false,
-    "reason": "The notation on the left represents a constant term. The notation on the right represents a variable coefficient."
+    "reason": "In the left image, the notation 4 appears in the formula y = 4 − x. In the right image, the notation 4 appears in 4x by chord TY. The left number represents an additive constant. The right number represents a multiplicative coefficient.",
+    "left_binding": "The linear equation y = 4 − x.",
+    "right_binding": "Variable x in the expression 4x for chord TY.",
+    "left_type": "additive constant",
+    "right_type": "coefficient"
   },
   "left": {
     "dataset": "MathVerse",
@@ -79,21 +83,23 @@
     "condition": "condition/numeric_representation/AVP1348"
   },
   "label": {
-    "mathematical_meanings": "Left image: 4 is the constant term of the linear expression. Right image: 4 multiplies x to give chord length TY.",
-    "same_mathematical_meanings": "no",
-    "Rationales": "The notation on the left represents a constant term. The notation on the right represents a variable coefficient."
+    "Binding": "Left image: The linear equation y = 4 − x. Right image: Variable x in the expression 4x for chord TY.",
+    "Mathematical_type": "Left image: additive constant Right image: coefficient",
+    "Mathematical_meanings": "Left image: 4 is the constant term of the linear expression. Right image: 4 multiplies x to give chord length TY.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "In the left image, the notation 4 appears in the formula y = 4 − x. In the right image, the notation 4 appears in 4x by chord TY. The left number represents an additive constant. The right number represents a multiplicative coefficient."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: The numerical notation 4.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The number 4.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The notation 4 appears in the formula y = 4 − x. The notation 4 appears in 4x by chord TY.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The notation 4 appears in the formula y = 4 − x. Right image: The notation 4 appears in 4x by chord TY.",
     "eligible_for_strict_scoring": true
   }
 }

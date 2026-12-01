@@ -1,18 +1,23 @@
-# AVP0109 — Single visual target
-
-MathVista:48 / MathVerse:342 · same type · Numeric representation and conversion
+# AVP0109 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 38°.
+The number 38°.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 38° appears beside the diagonal near the bottom-left vertex.
-- Right image: The notation 38° appears beside the cyan wedge at A.
+Left image: The notation 38° appears beside the diagonal near the bottom-left vertex. Right image: The notation 38° appears beside the cyan wedge at A.
+
+## Binding
+
+Left image: The angle at Y between YW and YX. Right image: The angle at A between the eastward ray and ray AC.
+
+## Mathematical type
+
+Left image: angle Right image: angle
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Each notation is placed next to the marked angle and specifies the same angle measure of 38°.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 38° appears beside the diagonal near the bottom-left vertex. In the right image, the notation 38° appears beside the cyan wedge at A. Each number gives an angle measure of 38°.

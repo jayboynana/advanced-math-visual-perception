@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The exponential function has base 4. Right image: The linear function expression has constant term 4.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The same number serves as an exponential base in one expression and an additive constant in the other."
+  "Binding": "Left image: The exponential term 4ˣ in the function rule. Right image: The linear equation y = 4 − x.",
+  "Mathematical_type": "Left image: exponential base Right image: additive constant",
+  "Mathematical_meanings": "Left image: 4 is the base raised to the power x in the exponential function. Right image: The linear function expression has constant term 4.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left image shows the 4 in the equation y=4^x beside the curve. The right image shows the 4 in the equation y=4−x beside the straight line. The left number represents an exponential base. The right number represents an additive constant."
 }

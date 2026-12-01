@@ -1,29 +1,32 @@
-# AVP1797 — Single visual target
-
-MathVista:160 / MathVista:408 · same type · Mathematical roles of symbols
+# AVP1797 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The lowercase letter x.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: x at the label beside the lower leg of the right triangle.
-- Right image: x at the label beside the perpendicular from the lower-left vertex to the hypotenuse.
+Left image: x at the label beside the lower leg of the right triangle. Right image: x at the label beside the perpendicular from the lower-left vertex to the hypotenuse.
+
+## Binding
+
+Left image: The lower leg of the right triangle. Right image: The altitude from the right-angle vertex to the hypotenuse.
+
+## Mathematical type
+
+Left image: length Right image: length
 
 ## Mathematical meanings
 
-Left image: x gives an unknown length (the label beside the lower leg of the right triangle). Right image: x gives an unknown length (the label beside the perpendicular from the lower-left vertex to the hypotenuse).
+Left image: x denotes the unknown length of the lower leg of the right triangle. Right image: x denotes the unknown length of the altitude from the right-angle vertex to the hypotenuse.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-In both images, x represents an unknown length. The relevant locations are the label beside the lower leg of the right triangle on the left and the label beside the perpendicular from the lower-left vertex to the hypotenuse on the right.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, x denotes the unknown length of the lower leg of the right triangle. On the right, x denotes the unknown length of the altitude from the right-angle vertex to the hypotenuse. Both are in the length category, with different roles as right-triangle leg length and length of the altitude to the hypotenuse.

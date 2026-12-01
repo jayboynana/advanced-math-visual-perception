@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The line plots a positive-slope linear function with x-intercept −1 and y-intercept 1. Right image: The line is the graph of a positive-slope linear function.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "In both images the feature plots a linear relationship between coordinates. The rising line crossing the axes at the marks −1 and 1. The black straight line crossing the axes and rising to the right."
+  "Binding": "Left image: The coordinate relation with intercepts (−1, 0) and (0, 1). Right image: The input-output relation shown by the black line crossing the axes.",
+  "Mathematical_type": "Left image: function Right image: function",
+  "Mathematical_meanings": "Left image: The straight graph represents a function with a positive slope and crosses the vertical axis at y = 1. Right image: The straight graph represents a function with a positive slope and crosses the vertical axis at y = 3.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left image shows the rising line crossing the axes at the marks −1 and 1. The right image shows the black straight line crossing the axes and rising to the right. The left graph meets the vertical axis at y = 1, while the right graph meets the vertical axis at y = 3. The straight traces share a function type and encode different intercepts."
 }

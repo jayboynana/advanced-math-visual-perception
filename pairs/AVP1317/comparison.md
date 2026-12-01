@@ -1,18 +1,23 @@
-# AVP1317 — Single visual target
-
-DynaMath:475 / MathVista:236 · different type · Numeric representation and conversion
+# AVP1317 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 2.
+The number 2.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 2 appears top-right cell of matrix B.
-- Right image: The notation 2 appears in 2z − 15 beside SR.
+Left image: The notation 2 appears in the top-right cell of matrix B. Right image: The notation 2 appears in 2z − 15 beside SR.
+
+## Binding
+
+Left image: Row 1, column 2 of matrix B. Right image: The z term in the expression 2z − 15 for side SR.
+
+## Mathematical type
+
+Left image: matrix entry Right image: coefficient
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents a matrix entry. The notation on the right represents a variable coefficient.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 2 appears in the top-right cell of matrix B. In the right image, the notation 2 appears in 2z − 15 beside SR. The left number represents a matrix entry. The right number represents a multiplicative coefficient.

@@ -1,22 +1,27 @@
-# AVP1123 — Single visual target
-
-MathVista:523 / MathVerse:364 · same type · Geometric markers
+# AVP1123 — Geometric markers
 
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A horizontal double-headed arrow separate from the coordinate axes.
+A horizontal double-headed arrow.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The horizontal arrow beneath the pair of sight lines.
-- Right image: The double-headed horizontal arrow to the right of the bridge tower.
+Left image: The horizontal arrow beneath the pair of sight lines. Right image: The double-headed horizontal arrow to the right of the bridge tower.
+
+## Binding
+
+Left image: The horizontal segment AB between the two observation points. Right image: The horizontal separation from the bridge tower to the right cable attachment.
+
+## Mathematical type
+
+Left image: length Right image: length
 
 ## Mathematical meanings
 
-Left image: The arrow gives the 10 m horizontal distance AB between the two observation points. Right image: The arrow gives the horizontal run of 65.9 m between the tower and cable attachment.
+Left image: The double-headed arrow marks the horizontal separation of observation points A and B. Right image: The double-headed arrow marks the horizontal separation from the tower to the cable attachment.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Both images use the mark in the same way: the endpoints of the arrow delimit a spatial length on the construction.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the horizontal arrow beneath the pair of sight lines. The double-headed arrow marks the horizontal separation of observation points A and B. The right image shows the double-headed horizontal arrow to the right of the bridge tower. The double-headed arrow marks the horizontal separation from the tower to the cable attachment. Both arrows specify the horizontal separation between two locations.

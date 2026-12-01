@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The line represents the perpendicular height between the trapezoid bases. Right image: The line represents the triangle altitude from B to AD.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "Both images use the mark in the same way: a vertical auxiliary segment marks a perpendicular height relative to a geometric base."
+  "Binding": "Left image: Points E and F on opposite bases of the trapezoid. Right image: Vertex B and its foot C on base AD.",
+  "Mathematical_type": "Left image: length Right image: length",
+  "Mathematical_meanings": "Left image: The line represents the perpendicular height between the trapezoid bases. Right image: The line represents the triangle altitude from B to AD.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the vertical dashed segment EF in the trapezoid, and the right image shows the dashed segment between B and C. In both images, the vertical dashes trace a perpendicular separation from a point or side to the horizontal reference."
 }

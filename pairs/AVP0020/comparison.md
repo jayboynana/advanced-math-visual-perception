@@ -1,22 +1,27 @@
-# AVP0020 — Single visual target
-
-MathVerse:416 / MathVerse:542 · different type · Numeric representation and conversion
+# AVP0020 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-Multiples of π differing only by a minus sign: 2π and −2π.
+The expressions 2π (left) and −2π (right).
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The 2π in the label 2π cm above arc JK.
-- Right image: The first component, −2π, of the upper-left peak point's coordinate label (−2π,9.8).
+Left image: The 2π in the label 2π cm above arc JK. Right image: The first component, −2π, of the upper-left peak point's coordinate label (−2π,9.8).
+
+## Binding
+
+Left image: Arc JK of the sector. Right image: The orange point marked at the peak on the left side of the graph.
+
+## Mathematical type
+
+Left image: length Right image: coordinate
 
 ## Mathematical meanings
 
-Left image: Arc JK has numerical arc-length value 2π, in cm. Right image: The peak point has x-coordinate −2π.
+Left image: Arc JK is 2π cm long. Right image: The peak point has x-coordinate −2π.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The left notation 2π cm represents the length of arc JK. The right notation −2π is the x-coordinate of the peak. The two values have opposite signs and describe different quantities.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The positive 2π beside arc JK is part of the length label 2π cm. The right label’s first entry gives x = −2π at the marked peak. The types and signed values both differ.

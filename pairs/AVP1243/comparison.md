@@ -1,18 +1,23 @@
-# AVP1243 — Single visual target
-
-MathVista:633 / MathVista:938 · same type · Numeric representation and conversion
+# AVP1243 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The bare numeral 12.
+The standalone number 12.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 12 appears lower-right wedge of the upper-right crossing.
-- Right image: The notation 12 appears lower-left wedge at the right crossing.
+Left image: The number 12 appears in the lower-right wedge at the upper-right line crossing. Right image: The notation 12 appears in the lower-left wedge at the right crossing.
+
+## Binding
+
+Left image: The angle below the upper sloping line and to the right of the right vertical line. Right image: The angle to the left of line n and below transversal t.
+
+## Mathematical type
+
+Left image: angle identifier Right image: angle identifier
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-The bare numeral 12 is associated with an angle in both drawings and identifies which angle is referenced.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the number 12 appears in the lower-right wedge at the upper-right line crossing. In the right image, the notation 12 appears in the lower-left wedge at the right crossing. The unadorned number 12 serves as the local index of the marked angle in each diagram.

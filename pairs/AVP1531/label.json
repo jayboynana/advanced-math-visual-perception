@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The graph segment shows that height h stays constant during that interval. Right image: The graph segment gives a time interval of constant S.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "In both images the feature plots a constant function output over an interval. The flat middle part of the h-versus-t trace. The flat top joining the rising curve to the descending line."
+  "Binding": "Left image: The middle interval of the graph of h against t. Right image: The S-versus-time trace between the rising curve and descending segment.",
+  "Mathematical_type": "Left image: function Right image: function",
+  "Mathematical_meanings": "Left image: The graph segment shows that the plotted quantity h remains constant over the middle time interval. Right image: The graph segment gives a time interval of constant S.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the flat middle part of the h-versus-t trace, and the right image shows the flat top joining the rising curve to the descending line. In each context, the specified feature shows that the plotted output stays constant over an interval."
 }

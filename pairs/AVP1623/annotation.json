@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP1623",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP1623",
+  "authoring_id": "v10_AVP1623",
   "condition": "graphical_roles",
   "condition_name": "Mathematical roles of graphical elements",
   "subcondition": "horizontal_solid_segment",
@@ -11,13 +11,17 @@
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "A solid horizontal segment distinct from any axis or gridline.",
+    "visual_information": "A solid horizontal line segment other than an axis or gridline.",
     "left_evidence": "The flat part of the trace at y = 3 before the rising portion.",
     "right_evidence": "The bottom side marked a.",
-    "left_meaning": "The horizontal piece plots a constant output before the rising portion of the graph.",
+    "left_meaning": "The horizontal piece gives a constant output of 3 up to the corner at x = 4.",
     "right_meaning": "The horizontal segment is the designated base of the triangle.",
     "same_meaning": false,
-    "reason": "The feature plots a constant function output over an interval in the left image and forms a horizontal side of a polygon in the right image. The flat part of the trace at y = 3 before the rising portion. The bottom side marked a."
+    "reason": "In the left image, the feature shows that the plotted output stays constant over an interval, as shown by the flat part of the trace at y = 3 before the rising portion. In the right image, it forms the horizontal base of a triangle, as shown by the bottom side marked a.",
+    "left_binding": "The segment of the graph at y = 3 up to x = 4.",
+    "right_binding": "The two endpoints of the side labeled a.",
+    "left_type": "function",
+    "right_type": "segment"
   },
   "left": {
     "dataset": "VisioMath",
@@ -82,21 +86,23 @@
     "condition": "condition/graphical_roles/AVP1623"
   },
   "label": {
-    "mathematical_meanings": "Left image: The horizontal piece plots a constant output before the rising portion of the graph. Right image: The horizontal segment is the designated base of the triangle.",
-    "same_mathematical_meanings": "no",
-    "Rationales": "The feature plots a constant function output over an interval in the left image and forms a horizontal side of a polygon in the right image. The flat part of the trace at y = 3 before the rising portion. The bottom side marked a."
+    "Binding": "Left image: The segment of the graph at y = 3 up to x = 4. Right image: The two endpoints of the side labeled a.",
+    "Mathematical_type": "Left image: function Right image: segment",
+    "Mathematical_meanings": "Left image: The horizontal piece gives a constant output of 3 up to the corner at x = 4. Right image: The horizontal segment is the designated base of the triangle.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "In the left image, the feature shows that the plotted output stays constant over an interval, as shown by the flat part of the trace at y = 3 before the rising portion. In the right image, it forms the horizontal base of a triangle, as shown by the bottom side marked a."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: A solid horizontal segment distinct from any axis or gridline.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A solid horizontal line segment other than an axis or gridline.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The flat part of the trace at y = 3 before the rising portion. The bottom side marked a.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The flat part of the trace at y = 3 before the rising portion. Right image: The bottom side marked a.",
     "eligible_for_strict_scoring": true
   }
 }

@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The filled dot includes the coordinate (8, 6) at the end of the graph. Right image: The dot supplies the function value at the x-coordinate where the smooth trace has a hole.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The feature marks an endpoint included in the plotted branch in the left image and specifies an isolated included ordered pair off the nearby curve in the right image. The filled cyan point at (8, 6), at the right end of the trace. The filled red point at x = 1, above the hollow point on the curve."
+  "Binding": "Left image: The right endpoint (8, 6) of the blue line segment. Right image: The separately defined function point (1, 5).",
+  "Mathematical_type": "Left image: point Right image: point",
+  "Mathematical_meanings": "Left image: The filled dot includes the coordinate (8, 6) at the end of the graph. Right image: The filled point assigns the function value 5 at x = 1, where the curve has an open point at y = −4.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the feature marks an endpoint included in the plotted branch, as shown by the filled cyan point at (8, 6), at the right end of the trace. In the right image, it provides an included value separate from the nearby trace at the same input, as shown by the filled red point at x = 1, above the hollow point on the curve."
 }

@@ -1,18 +1,23 @@
-# AVP1437 — Single visual target
-
-DynaMath:112 / MathVerse:332 · same type · Mathematical roles of graphical elements
+# AVP1437 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A shaded region.
+A region shaded with a single fill color.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The pale blue patch between the semicircle and the arc inside the square.
-- Right image: The red wedge at M between MP and MS.
+Left image: The pale blue patch between the semicircle and the arc inside the square. Right image: The red wedge at M between MP and MS.
+
+## Binding
+
+Left image: The region inside the larger arc and outside the semicircle in the square. Right image: The angle at M between ray MP and the southward ray MS.
+
+## Mathematical type
+
+Left image: region Right image: angle
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The feature selects a geometric area in the left image and highlights the angle between two rays in the right image. The pale blue patch between the semicircle and the arc inside the square. The red wedge at M between MP and MS.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature identifies a bounded geometric region for an area calculation, as shown by the pale blue patch between the semicircle and the arc inside the square. In the right image, it highlights the angle between the two rays, as shown by the red wedge at M between MP and MS.

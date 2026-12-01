@@ -1,22 +1,27 @@
-# AVP1179 — Single visual target
-
-MathVerse:489 / We-Math:392 · different type · Geometric markers
+# AVP1179 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
 A vertical dashed line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The orange dashed vertical line at x = 3.
-- Right image: The vertical dashed line marked l on the grid.
+Left image: The orange dashed vertical line at x = 3. Right image: The vertical dashed line marked l on the grid.
+
+## Binding
+
+Left image: The unbounded branches of the blue graph near x = 3. Right image: Triangle ABC and the external vertical line ℓ on the grid.
+
+## Mathematical type
+
+Left image: graph asymptote Right image: reflection axis
 
 ## Mathematical meanings
 
-Left image: The line marks the vertical asymptote at x = 3. Right image: The line is the axis of reflection for triangle ABC.
+Left image: The line marks the vertical asymptote at x = 3. Right image: The external line ℓ provides the mirror line for reflecting triangle ABC.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the dashed line marks a vertical asymptote approached by the curve. In the right image, the dashed line is the axis used to reflect a geometric figure.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the orange dashed vertical line at x = 3. The line marks the vertical asymptote at x = 3. The right image shows the vertical dashed line marked l on the grid. The external line ℓ provides the mirror line for reflecting triangle ABC. The marked features serve different mathematical roles in their diagrams.

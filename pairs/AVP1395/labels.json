@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: 4 names the marked part of the angle at T. Right image: 4 names the marked angle in that wedge.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "The bare numeral 4 is associated with an angle in both drawings and identifies which angle is referenced."
+  "Binding": "Left image: The angle at T between TW and TZ. Right image: The angle below the lower sloping line and to the right of the right vertical line.",
+  "Mathematical_type": "Left image: angle identifier Right image: angle identifier",
+  "Mathematical_meanings": "Left image: 4 names the marked part of the angle at T. Right image: 4 names the marked angle in that wedge.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "In the left image, the notation 4 appears between the top side and TZ. In the right image, the number 4 appears in the lower-right wedge at the lower-right line crossing. The unadorned number 4 serves as the local index of the marked angle in each diagram."
 }

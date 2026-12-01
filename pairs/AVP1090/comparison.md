@@ -1,18 +1,23 @@
-# AVP1090 — Single visual target
-
-We-Math:768 / We-Math:1574 · same type · Geometric markers
+# AVP1090 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-An upward arrow on a straight vertical line.
+An upward-pointing arrow on a vertical line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The arrow under North beside the segment layout.
-- Right image: The upward arrow next to the label North to the right of C.
+Left image: The arrow under North beside the segment layout. Right image: The upward arrow next to the label North to the right of C.
+
+## Binding
+
+Left image: The orientation of the segment diagram containing A, B, C, D, and E. Right image: The orientation of the diagram with the 45° and 50° angles at C.
+
+## Mathematical type
+
+Left image: direction Right image: direction
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Both images use the mark in the same way: the arrow sets the compass-north reference for the geometry.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the arrow under North beside the segment layout, and the right image shows the upward arrow next to the label North to the right of C. In both images, the upward arrow under the north label gives the compass reference for interpreting bearings.

@@ -1,18 +1,23 @@
-# AVP1091 — Single visual target
-
-We-Math:498 / We-Math:666 · different type · Geometric markers
+# AVP1091 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A vertical dashed line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The vertical dashed segment EF in the trapezoid.
-- Right image: The dashed vertical segment within the cube outline.
+Left image: The vertical dashed segment EF in the trapezoid. Right image: The dashed vertical segment within the cube outline.
+
+## Binding
+
+Left image: Points E and F on opposite bases of the trapezoid. Right image: The cube's rear vertical edge above the junction of three dashed edges.
+
+## Mathematical type
+
+Left image: length Right image: boundary
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, a vertical auxiliary segment marks a perpendicular height relative to a geometric base. In the right image, the dashed vertical segment depicts an occluded edge of a solid.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the vertical dashed segment EF in the trapezoid, where the vertical dashes trace a perpendicular separation from a point or side to the horizontal reference. The right image shows the dashed vertical segment within the cube outline, where the dashed segment joins corners along an edge that is hidden in the solid view.

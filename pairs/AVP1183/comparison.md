@@ -1,18 +1,23 @@
-# AVP1183 — Single visual target
-
-MathVista:737 / VisioMath:1571_A · different type · Geometric markers
+# AVP1183 — Geometric markers
 
 ![Left image](left.png)
 [Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/1571_A.jpg`
 
-## Shared or similar visual information
+## Visual feature
 
 A vertical dashed line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The magenta dashed vertical segment from the upper-left vertex.
-- Right image: The vertical dashed segment descending from the right endpoint to 4.
+Left image: The magenta dashed vertical segment from the upper-left vertex. Right image: The vertical dashed segment descending from the right endpoint to 4.
+
+## Binding
+
+Left image: The upper-left vertex and its projection on the lower base of the parallelogram. Right image: The curve's right endpoint and its projection onto the x-axis at 4.
+
+## Mathematical type
+
+Left image: length Right image: coordinate projection
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, a vertical auxiliary segment marks a perpendicular height relative to a geometric base. In the right image, the vertical dashed segment projects a plotted position to its horizontal coordinate.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the magenta dashed vertical segment from the upper-left vertex, where the vertical dashes trace a perpendicular separation from a point or side to the horizontal reference. The right image shows the vertical dashed segment descending from the right endpoint to 4, where the vertical dashes link a plotted location to its value on the horizontal axis.

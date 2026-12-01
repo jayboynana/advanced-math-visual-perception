@@ -1,18 +1,23 @@
-# AVP1200 — Single visual target
-
-VisioMath:349_A / MathVerse:571 · different type · Geometric markers
+# AVP1200 — Geometric markers
 
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/349_A.jpg`
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A dashed curve.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The dashed part of the bottom rim, behind the solid front arc.
-- Right image: The dashed magenta downward-opening curve g.
+Left image: The dashed part of the bottom rim, behind the solid front arc. Right image: The dashed magenta downward-opening curve g.
+
+## Binding
+
+Left image: The lower circular rim of the cylinder. Right image: The magenta parabola labeled g.
+
+## Mathematical type
+
+Left image: boundary Right image: function
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the dashes trace an occluded portion of a circular rim in a solid diagram. In the right image, the dashed curve itself plots a function.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the dashed part of the bottom rim, behind the solid front arc, where the dashed arc depicts the far portion of a circular contour in a three-dimensional view. The right image shows the dashed magenta downward-opening curve g, where the dashed curve plots the function’s output against its input.

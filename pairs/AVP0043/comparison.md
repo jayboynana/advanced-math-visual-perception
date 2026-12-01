@@ -1,22 +1,27 @@
-# AVP0043 — Single visual target
-
-MathVerse:359 / MathVerse:548 · different type · Geometric markers
+# AVP0043 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-An arrowhead at the right end of a horizontal line
+A right-pointing arrowhead on a horizontal line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The uppermost horizontal double-ended dimension line labeled y has a right-pointing arrowhead at its far-right end.
-- Right image: The bottom t-axis has a right-pointing arrowhead at its far-right end, to the right of the 90 tick.
+Left image: The right-pointing arrowhead at the end of the uppermost horizontal dimension line y. Right image: The right-pointing arrowhead on the t-axis beyond the tick labeled 90.
+
+## Binding
+
+Left image: The right-hand end of the upper horizontal dimension line y. Right image: The positive end of the horizontal t-axis.
+
+## Mathematical type
+
+Left image: endpoint Right image: direction
 
 ## Mathematical meanings
 
-Left image: It is an endpoint marker on a dimension line, defining the right boundary of the indicated length y. Right image: It indicates the positive t direction and the axis continuing to the right.
+Left image: The right-pointing arrowhead marks the right endpoint of the horizontal span y. Right image: The arrowhead on the horizontal axis indicates the direction of increasing t.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The left arrowhead is the right endpoint marker of the dimension line for y. The right arrowhead indicates the positive direction of the t-axis.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the right-pointing arrowhead at the end of the uppermost horizontal dimension line y, where the arrowhead sets one endpoint of the horizontal span measured by the dimension line. The right image shows the right-pointing arrowhead on the t-axis beyond the tick labeled 90, where the arrowhead on the labeled coordinate axis shows the direction of increasing values.

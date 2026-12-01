@@ -1,22 +1,27 @@
-# AVP1074 — Single visual target
-
-VisioMath:111_A / MathVerse:599 · different type · Geometric markers
+# AVP1074 — Geometric markers
 
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/111_A.jpg`
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A dashed curve.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The dashed back arc of the bottom oval.
-- Right image: The dashed red S-shaped curve to the right of the solid blue curve.
+Left image: The dashed back arc of the bottom oval. Right image: The dashed red S-shaped curve to the right of the solid blue curve.
+
+## Binding
+
+Left image: The lower circular rim of the cylinder. Right image: The red cubic graph labeled y₁ = x³.
+
+## Mathematical type
+
+Left image: boundary Right image: function
 
 ## Mathematical meanings
 
-Left image: The arc depicts the hidden portion of the cylinder's lower rim. Right image: The curve is the second plotted function trace.
+Left image: The arc depicts the hidden portion of the cylinder's lower rim. Right image: The dashed red curve plots the cubic function y₁ = x³.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the dashes trace an occluded portion of a circular rim in a solid diagram. In the right image, the dashed curve itself plots a function.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the dashed back arc of the bottom oval, where the dashed arc depicts the far portion of a circular contour in a three-dimensional view. The right image shows the dashed red S-shaped curve to the right of the solid blue curve, where the dashed curve plots the function’s output against its input.

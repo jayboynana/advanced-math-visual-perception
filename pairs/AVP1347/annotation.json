@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP1347",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP1347",
+  "authoring_id": "v10_AVP1347",
   "condition": "numeric_representation",
   "condition_name": "Numeric representation and conversion",
   "subcondition": "same_coordinate_notation",
@@ -11,13 +11,17 @@
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "The numerical notation 6.",
+    "visual_information": "The number 6.",
     "left_evidence": "The notation 6 appears below the horizontal axis between labels 4 and 8.",
     "right_evidence": "The notation 6 appears at the right intercept of the semicircle.",
     "left_meaning": "6 gives the horizontal-axis input at that tick.",
     "right_meaning": "6 gives the horizontal coordinate where the semicircle meets the axis on the right.",
     "same_meaning": true,
-    "reason": "The numeral gives the same horizontal coordinate in both images."
+    "reason": "In the left image, the notation 6 appears below the horizontal axis between labels 4 and 8. In the right image, the notation 6 appears at the right intercept of the semicircle. The notation sets the same horizontal coordinate value in both.",
+    "left_binding": "The tick between 4 and 8 on the horizontal axis of the logarithm graph.",
+    "right_binding": "The right endpoint at which the semicircle meets the x-axis.",
+    "left_type": "coordinate",
+    "right_type": "coordinate"
   },
   "left": {
     "dataset": "MathVista",
@@ -87,21 +91,23 @@
     "condition": "condition/numeric_representation/AVP1347"
   },
   "label": {
-    "mathematical_meanings": "Left image: 6 gives the horizontal-axis input at that tick. Right image: 6 gives the horizontal coordinate where the semicircle meets the axis on the right.",
-    "same_mathematical_meanings": "yes",
-    "Rationales": "The numeral gives the same horizontal coordinate in both images."
+    "Binding": "Left image: The tick between 4 and 8 on the horizontal axis of the logarithm graph. Right image: The right endpoint at which the semicircle meets the x-axis.",
+    "Mathematical_type": "Left image: coordinate Right image: coordinate",
+    "Mathematical_meanings": "Left image: 6 gives the horizontal-axis input at that tick. Right image: 6 gives the horizontal coordinate where the semicircle meets the axis on the right.",
+    "Same_mathematical_meanings": "yes",
+    "Rationales": "In the left image, the notation 6 appears below the horizontal axis between labels 4 and 8. In the right image, the notation 6 appears at the right intercept of the semicircle. The notation sets the same horizontal coordinate value in both."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: The numerical notation 6.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The number 6.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The notation 6 appears below the horizontal axis between labels 4 and 8. The notation 6 appears at the right intercept of the semicircle.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The notation 6 appears below the horizontal axis between labels 4 and 8. Right image: The notation 6 appears at the right intercept of the semicircle.",
     "eligible_for_strict_scoring": true
   }
 }

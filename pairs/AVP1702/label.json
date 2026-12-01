@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: b gives the additive constant and vertical intercept of the line (the final term in y = kx + b). Right image: b scales the input of the trigonometric function and controls the period (the factor multiplying x inside the sine argument).",
-  "same_mathematical_meanings": "no",
-  "Rationales": "On the left, b gives the additive constant and vertical intercept of the line (the final term in y = kx + b). On the right, b scales the input of the trigonometric function and controls the period (the factor multiplying x inside the sine argument)."
+  "Binding": "Left image: The graphed line with equation y = kx + b. Right image: The sine function shown above the plot.",
+  "Mathematical_type": "Left image: parameter Right image: parameter",
+  "Mathematical_meanings": "Left image: b gives the vertical intercept of the graphed line with equation y = kx + b. Right image: b scales the input and controls the period of the sine function shown above the plot.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "On the left, b gives the vertical intercept of the graphed line with equation y = kx + b. On the right, b scales the input and controls the period of the sine function shown above the plot. Both are in the parameter category, with different roles as vertical intercept parameter and input scale parameter."
 }

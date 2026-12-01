@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The hollow circle excludes the ordered pair at the right endpoint of the segment. Right image: The outline is the circumference of the circle whose diameter is AB.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The feature marks an ordered pair excluded from the plotted trace in the left image and traces the circumference of a geometric circle in the right image. The hollow circle at the lower right end of the short descending segment. The circular outline through A, B and C."
+  "Binding": "Left image: The lower-right endpoint of the short descending portion of the graph. Right image: The geometric circle with diameter AB and point C on its circumference.",
+  "Mathematical_type": "Left image: point Right image: circle",
+  "Mathematical_meanings": "Left image: The hollow circle excludes the ordered pair at the right endpoint of the segment. Right image: The outline is the circumference of the circle whose diameter is AB.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the feature marks a coordinate pair excluded from the graph, as shown by the hollow circle at the lower right end of the short descending segment. In the right image, it traces the circumference of a geometric circle, as shown by the circular outline through A, B and C."
 }

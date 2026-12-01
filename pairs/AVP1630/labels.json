@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The dot highlights a particular maximum on the continuing function curve. Right image: The dot includes the endpoint of the branch defined for x ≥ 1.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The feature identifies a specific point on the interior of the continuing graph in the left image and marks an endpoint included in the plotted branch in the right image. The orange point labeled (1.2, 5.5) at the curve’s peak. The filled blue point at the start of the right-hand branch."
+  "Binding": "Left image: The peak labeled (1.2, 5.5) on the cyan function graph. Right image: The endpoint at x = 1 of the blue curved branch.",
+  "Mathematical_type": "Left image: point Right image: point",
+  "Mathematical_meanings": "Left image: The dot highlights a particular maximum on the continuing function curve. Right image: The dot includes the endpoint of the branch defined for x ≥ 1.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the feature highlights a particular point along a continuing function graph, as shown by the orange point labeled (1.2, 5.5) at the curve’s peak. In the right image, it marks an endpoint included in the plotted branch, as shown by the filled blue point at the start of the right-hand branch."
 }

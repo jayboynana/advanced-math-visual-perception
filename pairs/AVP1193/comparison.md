@@ -1,18 +1,23 @@
-# AVP1193 — Single visual target
-
-MathVerse:568 / VisioMath:302_A · different type · Geometric markers
+# AVP1193 — Geometric markers
 
 ![Left image](left.png)
 [Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/302_A.jpg`
 
-## Shared or similar visual information
+## Visual feature
 
 A dashed curve.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The dashed magenta upward-opening curve g.
-- Right image: The dashed curved part of the cone's basal ellipse.
+Left image: The dashed magenta upward-opening curve g. Right image: The dashed curved part of the cone's basal ellipse.
+
+## Binding
+
+Left image: The magenta parabola labeled g. Right image: The cone's circular base rim.
+
+## Mathematical type
+
+Left image: function Right image: boundary
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the dashed curve itself plots a function. In the right image, the dashes trace an occluded portion of a circular rim in a solid diagram.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the dashed magenta upward-opening curve g, where the dashed curve plots the function’s output against its input. The right image shows the dashed curved part of the cone's basal ellipse, where the dashed arc depicts the far portion of a circular contour in a three-dimensional view.

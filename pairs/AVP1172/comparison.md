@@ -1,18 +1,23 @@
-# AVP1172 — Single visual target
-
-VisioMath:111_A / VisioMath:59_A · same type · Geometric markers
+# AVP1172 — Geometric markers
 
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/111_A.jpg`
 [Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/59_A.jpg`
 
-## Shared or similar visual information
+## Visual feature
 
 A dashed curve.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The dashed back arc of the bottom oval.
-- Right image: The dashed arc on the end at the right of the horizontal cylinder.
+Left image: The dashed back arc of the bottom oval. Right image: The dashed arc on the end at the right of the horizontal cylinder.
+
+## Binding
+
+Left image: The lower circular rim of the cylinder. Right image: The circular rim at the right end of the cylinder.
+
+## Mathematical type
+
+Left image: boundary Right image: boundary
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Both images use the mark in the same way: the dashes trace an occluded portion of a circular rim in a solid diagram.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the dashed back arc of the bottom oval, and the right image shows the dashed arc on the end at the right of the horizontal cylinder. In both images, the dashed arc depicts the far portion of a circular contour in a three-dimensional view.

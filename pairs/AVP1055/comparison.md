@@ -1,22 +1,27 @@
-# AVP1055 — Single visual target
-
-MathVista:592 / VisioMath:1654_A · same type · Geometric markers
+# AVP1055 — Geometric markers
 
 ![Left image](left.png)
 [Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/1654_A.jpg`
 
-## Shared or similar visual information
+## Visual feature
 
 A horizontal dashed line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The orange dashed horizontal line crossing the wave at y = 1.
-- Right image: The short horizontal dashed line from 24 to the beginning of the plateau.
+Left image: The orange dashed horizontal line crossing the wave at y = 1. Right image: The short horizontal dashed line from 24 to the beginning of the plateau.
+
+## Binding
+
+Left image: The blue oscillating curve. Right image: The start of the plateau at t = 4 and its projection on the S-axis.
+
+## Mathematical type
+
+Left image: midline Right image: coordinate projection
 
 ## Mathematical meanings
 
-Left image: The line gives the vertical midpoint of the plotted wave at y = 1. Right image: It gives the constant plotted area of 24 square centimeters.
+Left image: The dashed line marks the midline y = 1 of the oscillating graph. Right image: The dashed line projects the beginning of the plateau to the ordinate S = 24 square centimeters.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the dashed line gives the midline about which a wave oscillates. In the right image, the horizontal dashed segment projects a plotted point or plateau to its ordinate.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the orange dashed horizontal line crossing the wave at y = 1, where the horizontal dashes mark the central level about which the graph oscillates. The right image shows the short horizontal dashed line from 24 to the beginning of the plateau, where the horizontal dashes run from the graph to the vertical axis to read its ordinate.

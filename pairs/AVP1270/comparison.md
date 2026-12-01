@@ -1,22 +1,27 @@
-# AVP1270 — Single visual target
-
-DynaMath:474 / MathVista:375 · different type · Numeric representation and conversion
+# AVP1270 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation −0.5.
+The printed minus sign followed by the decimal 0.5 in both images.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation −0.5 appears first row and first column of matrix A.
-- Right image: The notation −0.5 appears in 5x − 0.5 on the right side of the triangle.
+Left image: The notation −0.5 appears in the first row and first column of matrix A. Right image: The decimal 0.5 follows the minus sign in the expression 5x − 0.5 beside BC.
+
+## Binding
+
+Left image: Row 1, column 1 of matrix A. Right image: The expression 5x − 0.5 for side BC.
+
+## Mathematical type
+
+Left image: matrix entry Right image: additive constant
 
 ## Mathematical meanings
 
-Left image: −0.5 is the top-left entry of A. Right image: 0.5 is subtracted in the length expression for BC.
+Left image: −0.5 is the top-left entry of A. Right image: The additive constant of the length expression 5x − 0.5 is −0.5.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents a matrix entry. The notation on the right represents a constant term.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left notation is printed in the first row and first column of matrix A. The right notation is the constant term in the expression for BC. Their signed values agree, while their mathematical roles differ.

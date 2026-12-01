@@ -1,22 +1,27 @@
-# AVP1803 — Single visual target
-
-DynaMath:182 / MathVista:30 · same type · Mathematical roles of symbols
+# AVP1803 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
 The uppercase letter B.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: B at the arc above the lower horizontal line.
-- Right image: B at the left-hand point on the circle.
+Left image: B at the arc above the lower horizontal line. Right image: B at the left-hand point on the circle.
+
+## Binding
+
+Left image: The angle above the lower horizontal line, to the right of the transversal. Right image: The left-hand point on the circle.
+
+## Mathematical type
+
+Left image: angle identifier Right image: point
 
 ## Mathematical meanings
 
-Left image: B identifies the marked angle (the arc above the lower horizontal line). Right image: B names a specific point in the diagram (the left-hand point on the circle).
+Left image: B identifies the angle above the lower horizontal line, to the right of the transversal. Right image: B identifies the left-hand point on the circle.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-On the left, B identifies the marked angle (the arc above the lower horizontal line). On the right, B names a specific point in the diagram (the left-hand point on the circle).
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, B identifies the angle above the lower horizontal line, to the right of the transversal. On the right, B identifies the left-hand point on the circle.

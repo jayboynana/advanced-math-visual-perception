@@ -1,18 +1,23 @@
-# AVP1120 — Single visual target
-
-We-Math:995 / MathVision:2257 · same type · Geometric markers
+# AVP1120 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
 An unfilled square outline.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The four-sided outline labeled A, B, C and D.
-- Right image: The square at D beside the segment ED.
+Left image: The four-sided outline labeled A, B, C and D. Right image: The square at D beside the segment ED.
+
+## Binding
+
+Left image: The four sides joining vertices A, B, C, and D. Right image: Segments ED and AB at D.
+
+## Mathematical type
+
+Left image: boundary Right image: perpendicularity
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the outline itself bounds a square polygon. In the right image, a square placed in the angle between two segments marks those segments as perpendicular.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the four-sided outline labeled A, B, C and D, where the four sides form the boundary of the square figure. The right image shows the square at D beside the segment ED, where the square at the junction marks a 90° angle between the indicated lines or segments.

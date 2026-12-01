@@ -1,18 +1,23 @@
-# AVP1639 — Single visual target
-
-MathVista:273 / MathVerse:334 · same type · Mathematical roles of graphical elements
+# AVP1639 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A shaded region.
+A region shaded with a single fill color.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The blue interior of the diamond divided by two magenta diagonals.
-- Right image: The cyan wedge next to 28° at O.
+Left image: The blue interior of the diamond divided by two magenta diagonals. Right image: The cyan wedge next to 28° at O.
+
+## Binding
+
+Left image: The diamond-shaped quadrilateral divided by two diagonals. Right image: The angle at O from the rightward horizontal ray down to OA.
+
+## Mathematical type
+
+Left image: region Right image: angle
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The feature selects a geometric area in the left image and highlights the angle between two rays in the right image. The blue interior of the diamond divided by two magenta diagonals. The cyan wedge next to 28° at O.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature identifies a bounded geometric region for an area calculation, as shown by the blue interior of the diamond divided by two magenta diagonals. In the right image, it highlights the angle between the two rays, as shown by the cyan wedge next to 28° at O.

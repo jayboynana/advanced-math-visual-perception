@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP1293",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP1293",
+  "authoring_id": "v10_AVP1293",
   "condition": "numeric_representation",
   "condition_name": "Numeric representation and conversion",
   "subcondition": "numeral_role_difference",
@@ -11,13 +11,17 @@
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "The numerical notation 12.",
+    "visual_information": "The number 12.",
     "left_evidence": "The notation 12 appears in the angle expression (5x − 12)° beside C.",
     "right_evidence": "The notation 12 appears above the gray inner rectangle.",
     "left_meaning": "12 is subtracted in the expression for the angle at C.",
-    "right_meaning": "12 labels the horizontal side of the gray rectangle.",
+    "right_meaning": "12 specifies the length of the upper horizontal side of the shaded rectangle.",
     "same_meaning": false,
-    "reason": "The notation on the left represents a constant term. The notation on the right represents a segment length."
+    "reason": "In the left image, the notation 12 appears in the angle expression (5x − 12)° beside C. In the right image, the notation 12 appears above the gray inner rectangle. The left number represents an additive constant. The right number represents a length.",
+    "left_binding": "The expression (5x − 12)° for angle DCE.",
+    "right_binding": "The upper horizontal side of the shaded rectangle.",
+    "left_type": "additive constant",
+    "right_type": "length"
   },
   "left": {
     "dataset": "MathVista",
@@ -82,21 +86,23 @@
     "condition": "condition/numeric_representation/AVP1293"
   },
   "label": {
-    "mathematical_meanings": "Left image: 12 is subtracted in the expression for the angle at C. Right image: 12 labels the horizontal side of the gray rectangle.",
-    "same_mathematical_meanings": "no",
-    "Rationales": "The notation on the left represents a constant term. The notation on the right represents a segment length."
+    "Binding": "Left image: The expression (5x − 12)° for angle DCE. Right image: The upper horizontal side of the shaded rectangle.",
+    "Mathematical_type": "Left image: additive constant Right image: length",
+    "Mathematical_meanings": "Left image: 12 is subtracted in the expression for the angle at C. Right image: 12 specifies the length of the upper horizontal side of the shaded rectangle.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "In the left image, the notation 12 appears in the angle expression (5x − 12)° beside C. In the right image, the notation 12 appears above the gray inner rectangle. The left number represents an additive constant. The right number represents a length."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: The numerical notation 12.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The number 12.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The notation 12 appears in the angle expression (5x − 12)° beside C. The notation 12 appears above the gray inner rectangle.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The notation 12 appears in the angle expression (5x − 12)° beside C. Right image: The notation 12 appears above the gray inner rectangle.",
     "eligible_for_strict_scoring": true
   }
 }

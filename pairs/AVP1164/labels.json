@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The arrow gives the horizontal diagonal length BD. Right image: The arrow gives the base length BC, 4 cm.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "Both images use the mark in the same way: the endpoints of the arrow delimit a spatial length on the construction."
+  "Binding": "Left image: Horizontal diagonal BD. Right image: The base segment BC.",
+  "Mathematical_type": "Left image: length Right image: length",
+  "Mathematical_meanings": "Left image: The double-headed arrow marks the length of diagonal BD. Right image: The double-headed arrow marks the length of base BC.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left image shows the horizontal arrow at the top labeled 3 cm. The double-headed arrow marks the length of diagonal BD. The right image shows the double-headed arrow below BC, labeled 4 cm. The double-headed arrow marks the length of base BC. The endpoints of the two arrows select different mathematical dimensions."
 }

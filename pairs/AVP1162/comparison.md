@@ -1,18 +1,23 @@
-# AVP1162 — Single visual target
-
-We-Math:239 / We-Math:1304 · same type · Geometric markers
+# AVP1162 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A circular arc.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The arc at the upper-right corner of the hexagon.
-- Right image: The arc near B beside the 42-degree annotation.
+Left image: The arc at the upper-right corner of the hexagon. Right image: The arc near B beside the 42-degree annotation.
+
+## Binding
+
+Left image: Interior angle 2 at the upper-right vertex of the hexagon. Right image: The angle ABC between BA and BC.
+
+## Mathematical type
+
+Left image: angle Right image: angle
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Both images use the mark in the same way: the arc is drawn inside a vertex angle to show which angle is selected.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the arc at the upper-right corner of the hexagon, and the right image shows the arc near B beside the 42-degree annotation. In both images, the arc marks the vertex angle between its two enclosing rays or sides.

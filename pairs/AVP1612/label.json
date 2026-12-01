@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The dotted line supplies a comparison level of 0.2 for the plotted points. Right image: The dashed line shows the fixed output level y = 3.3.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "In both images the feature marks a fixed output level for comparison. The red dotted horizontal line through the 0.2 tick. The pink dashed horizontal line through the marked point of height 3.3."
+  "Binding": "Left image: The level 1/N = 0.2 on the plotted coordinate plane. Right image: The midline at y = 3.3 halfway between the peaks and troughs of the wave.",
+  "Mathematical_type": "Left image: reference line Right image: midline",
+  "Mathematical_meanings": "Left image: The dotted line marks the comparison level 1/N = 0.2 across the plotted data. Right image: The horizontal guide indicates that the oscillation is centered on y = 3.3.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left image shows the red dotted horizontal line through the 0.2 mark on the vertical scale. The right image shows the pink dashed horizontal line through the marked point of height 3.3. The left horizontal reference aligns with 1/N = 0.2, and the right horizontal reference aligns with y = 3.3. The two lines specify different vertical levels."
 }

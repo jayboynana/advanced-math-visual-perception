@@ -1,18 +1,23 @@
-# AVP1445 — Single visual target
-
-MathVista:399 / MathVerse:413 · same type · Mathematical roles of graphical elements
+# AVP1445 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A shaded region.
+A region shaded with a single fill color.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The lavender triangle with three 2 in side labels.
-- Right image: The lavender wedge at the right-hand junction of the two radii.
+Left image: The lavender triangle with three 2 in side labels. Right image: The lavender wedge at the right-hand junction of the two radii.
+
+## Binding
+
+Left image: The equilateral triangle with sides labeled 2 in. Right image: The 27° angle formed by the two radii at the right-hand vertex.
+
+## Mathematical type
+
+Left image: region Right image: angle
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The feature selects a geometric area in the left image and highlights the angle between two rays in the right image. The lavender triangle with three 2 in side labels. The lavender wedge at the right-hand junction of the two radii.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature identifies a bounded geometric region for an area calculation, as shown by the lavender triangle with three 2 in side labels. In the right image, it highlights the angle between the two rays, as shown by the lavender wedge at the right-hand junction of the two radii.

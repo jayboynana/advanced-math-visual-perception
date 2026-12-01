@@ -1,22 +1,27 @@
-# AVP1077 — Single visual target
-
-We-Math:404 / We-Math:239 · same type · Geometric markers
+# AVP1077 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A circular arc.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The short arc near the School point.
-- Right image: The arc at the upper-right corner of the hexagon.
+Left image: The short arc near the School point. Right image: The arc at the upper-right corner of the hexagon.
+
+## Binding
+
+Left image: The angle at the School point between the bookstore route and the horizontal base. Right image: Interior angle 2 at the upper-right vertex of the hexagon.
+
+## Mathematical type
+
+Left image: angle Right image: angle
 
 ## Mathematical meanings
 
-Left image: The arc identifies the 25-degree angle between the school-to-bookstore line and the bottom horizontal line. Right image: The arc identifies the interior angle labeled 2.
+Left image: The arc identifies the 25° angle between the route from the school to the bookstore and the bottom horizontal line. Right image: The arc identifies the interior angle labeled 2.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Both images use the mark in the same way: the arc is drawn inside a vertex angle to show which angle is selected.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the short arc near the School point, and the right image shows the arc at the upper-right corner of the hexagon. In both images, the arc marks the vertex angle between its two enclosing rays or sides.

@@ -1,18 +1,23 @@
-# AVP1382 — Single visual target
-
-DynaMath:36 / MathVerse:437 · different type · Numeric representation and conversion
+# AVP1382 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notations 3 ft (left) and 3 (right).
+The 3 ft label (left) and the complete number 3 without a minus sign (right).
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 3 ft appears beside the left vertical edge.
-- Right image: The notation 3 appears second component of the upper vertex label (−1, 3).
+Left image: The notation 3 ft appears beside the left vertical edge. Right image: The notation 3 appears as the second component of the upper vertex label (−1, 3).
+
+## Binding
+
+Left image: The vertical edge at the front left of the rectangular prism. Right image: The upper vertex of the hyperbola.
+
+## Mathematical type
+
+Left image: length Right image: coordinate
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents a segment length. The notation on the right represents a vertical coordinate.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 3 ft appears beside the left vertical edge. In the right image, the notation 3 appears as the second component of the upper vertex label (−1, 3). The left number represents a length. The right number represents a vertical coordinate.

@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: 4 is the base of the exponential expression. Right image: 4 multiplies x in the length expression for AC.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The notation on the left represents an exponential base. The notation on the right represents a variable coefficient."
+  "Binding": "Left image: The exponential term 4ˣ in the function rule. Right image: The x term in the expression 4x + 1 for side AC.",
+  "Mathematical_type": "Left image: exponential base Right image: coefficient",
+  "Mathematical_meanings": "Left image: 4 is the base of the exponential expression. Right image: 4 multiplies x in the length expression for AC.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the notation 4 appears in the formula y = 4ˣ. In the right image, the notation 4 appears in 4x + 1 on the left side of the triangle. The left number represents an exponential base. The right number represents a multiplicative coefficient."
 }

@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: a denotes a specific value on the horizontal input axis (the label under the first marked position on the horizontal axis). Right image: a scales the trigonometric output and gives the amplitude through its absolute value (the factor before cos in the formula above the graph).",
-  "same_mathematical_meanings": "no",
-  "Rationales": "On the left, a denotes a specific value on the horizontal input axis (the label under the first marked position on the horizontal axis). On the right, a scales the trigonometric output and gives the amplitude through its absolute value (the factor before cos in the formula above the graph)."
+  "Binding": "Left image: The first marked position on the horizontal axis. Right image: The cosine function shown above the plot.",
+  "Mathematical_type": "Left image: coordinate Right image: parameter",
+  "Mathematical_meanings": "Left image: a marks a reference input on the horizontal axis. Right image: a sets the vertical scale of the cosine function shown above the plot, with amplitude |a|.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "On the left, a marks a reference input on the horizontal axis. On the right, a sets the vertical scale of the cosine function shown above the plot, with amplitude |a|."
 }

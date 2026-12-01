@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP0519",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP0519",
+  "authoring_id": "v10_AVP0519",
   "condition": "numeric_representation",
   "condition_name": "Numeric representation and conversion",
   "subcondition": "same_coordinate_notation",
@@ -11,13 +11,17 @@
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "The numerical notations 12/5 (left) and 2.4 (right).",
+    "visual_information": "The notations 12/5 (left) and 2.4 (right).",
     "left_evidence": "The notation 12/5 appears on the vertical axis beside the lower dashed guide.",
-    "right_evidence": "The notation 2.4 appears second coordinate of the lower orange point.",
-    "left_meaning": "12/5 is the output at the right-hand end of the segment.",
+    "right_evidence": "The notation 2.4 appears as the second coordinate of the lower orange point.",
+    "left_meaning": "12/5 gives the y-coordinate of the segment’s right endpoint.",
     "right_meaning": "2.4 is the vertical coordinate at the marked trough.",
     "same_meaning": true,
-    "reason": "12/5 and 2.4 denote equal values, and both give a vertical coordinate."
+    "reason": "In the left image, the notation 12/5 appears on the vertical axis beside the lower dashed guide. In the right image, the notation 2.4 appears as the second coordinate of the lower orange point. 12/5 and 2.4 denote equal values, and both give a vertical coordinate.",
+    "left_binding": "The right endpoint of the plotted line segment.",
+    "right_binding": "The lower orange point marked at the trough.",
+    "left_type": "coordinate",
+    "right_type": "coordinate"
   },
   "left": {
     "dataset": "MV-MATH",
@@ -73,21 +77,23 @@
     "condition": "condition/numeric_representation/AVP0519"
   },
   "label": {
-    "mathematical_meanings": "Left image: 12/5 is the output at the right-hand end of the segment. Right image: 2.4 is the vertical coordinate at the marked trough.",
-    "same_mathematical_meanings": "yes",
-    "Rationales": "12/5 and 2.4 denote equal values, and both give a vertical coordinate."
+    "Binding": "Left image: The right endpoint of the plotted line segment. Right image: The lower orange point marked at the trough.",
+    "Mathematical_type": "Left image: coordinate Right image: coordinate",
+    "Mathematical_meanings": "Left image: 12/5 gives the y-coordinate of the segment’s right endpoint. Right image: 2.4 is the vertical coordinate at the marked trough.",
+    "Same_mathematical_meanings": "yes",
+    "Rationales": "In the left image, the notation 12/5 appears on the vertical axis beside the lower dashed guide. In the right image, the notation 2.4 appears as the second coordinate of the lower orange point. 12/5 and 2.4 denote equal values, and both give a vertical coordinate."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: The numerical notations 12/5 (left) and 2.4 (right).",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The notations 12/5 (left) and 2.4 (right).",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The notation 12/5 appears on the vertical axis beside the lower dashed guide. The notation 2.4 appears second coordinate of the lower orange point.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The notation 12/5 appears on the vertical axis beside the lower dashed guide. Right image: The notation 2.4 appears as the second coordinate of the lower orange point.",
     "eligible_for_strict_scoring": true
   }
 }

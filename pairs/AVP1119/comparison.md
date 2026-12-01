@@ -1,18 +1,23 @@
-# AVP1119 — Single visual target
-
-MathVerse:548 / MathVerse:535 · same type · Geometric markers
+# AVP1119 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A horizontal dashed line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The magenta dashed horizontal line at level 35.
-- Right image: The magenta dashed horizontal line through the first orange point.
+Left image: The magenta dashed horizontal line at level 35. Right image: The magenta dashed horizontal line through the first orange point.
+
+## Binding
+
+Left image: The oscillating graph H. Right image: The oscillating curve through the orange point with ordinate 1.2.
+
+## Mathematical type
+
+Left image: midline Right image: midline
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Both images use the mark in the same way: the dashed line gives the midline about which a wave oscillates.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the magenta dashed horizontal line at level 35, and the right image shows the magenta dashed horizontal line through the first orange point. In both images, the horizontal dashes mark the central level about which the graph oscillates.

@@ -1,18 +1,23 @@
-# AVP1136 — Single visual target
-
-VisioMath:505_A / MathVision:2163 · same type · Geometric markers
+# AVP1136 — Geometric markers
 
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/505_A.jpg`
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
 A horizontal dashed line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The horizontal dashed line joining the rear-left and rear-right base vertices.
-- Right image: The dashed horizontal segment at the bottom rear of the box.
+Left image: The horizontal dashed line joining the rear-left and rear-right base vertices. Right image: The dashed horizontal segment at the bottom rear of the box.
+
+## Binding
+
+Left image: The rear bottom edge of the cuboid. Right image: The rear bottom edge of the box.
+
+## Mathematical type
+
+Left image: boundary Right image: boundary
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Both images use the mark in the same way: the dashes indicate a hidden horizontal edge of a solid.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the horizontal dashed line joining the rear-left and rear-right base vertices, and the right image shows the dashed horizontal segment at the bottom rear of the box. In both images, the dashed segment joins corners along an edge that is hidden in the solid view.

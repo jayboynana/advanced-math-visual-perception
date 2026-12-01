@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP1284",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP1284",
+  "authoring_id": "v10_AVP1284",
   "condition": "numeric_representation",
   "condition_name": "Numeric representation and conversion",
   "subcondition": "scaled_radical_length",
@@ -11,13 +11,17 @@
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "The numerical notations √3 (left) and 4√3 (right).",
+    "visual_information": "The notations √3 (left) and 4√3 (right).",
     "left_evidence": "The notation √3 appears left of AB.",
     "right_evidence": "The notation 4√3 appears below BC.",
     "left_meaning": "√3 gives the vertical leg length AB.",
     "right_meaning": "4√3 gives the lower side length BC.",
     "same_meaning": false,
-    "reason": "The left notation √3 and the right notation 4√3 represent lengths expressed using √3. Their different multipliers give different lengths."
+    "reason": "In the left image, the notation √3 appears left of AB. In the right image, the notation 4√3 appears below BC. Both numbers specify a length. The radical multiplier changes the length value.",
+    "left_binding": "Segment AB, the vertical leg of triangle ABC.",
+    "right_binding": "Segment BC, the triangle's bottom side.",
+    "left_type": "length",
+    "right_type": "length"
   },
   "left": {
     "dataset": "MathVerse",
@@ -79,21 +83,23 @@
     "condition": "condition/numeric_representation/AVP1284"
   },
   "label": {
-    "mathematical_meanings": "Left image: √3 gives the vertical leg length AB. Right image: 4√3 gives the lower side length BC.",
-    "same_mathematical_meanings": "no",
-    "Rationales": "The left notation √3 and the right notation 4√3 represent lengths expressed using √3. Their different multipliers give different lengths."
+    "Binding": "Left image: Segment AB, the vertical leg of triangle ABC. Right image: Segment BC, the triangle's bottom side.",
+    "Mathematical_type": "Left image: length Right image: length",
+    "Mathematical_meanings": "Left image: √3 gives the vertical leg length AB. Right image: 4√3 gives the lower side length BC.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "In the left image, the notation √3 appears left of AB. In the right image, the notation 4√3 appears below BC. Both numbers specify a length. The radical multiplier changes the length value."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: The numerical notations √3 (left) and 4√3 (right).",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The notations √3 (left) and 4√3 (right).",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The notation √3 appears left of AB. The notation 4√3 appears below BC.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The notation √3 appears left of AB. Right image: The notation 4√3 appears below BC.",
     "eligible_for_strict_scoring": true
   }
 }

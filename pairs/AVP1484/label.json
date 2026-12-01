@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The oval is the plotted ellipse with horizontal semiaxis 5 and vertical semiaxis 3. Right image: The oval is the ellipse marked with semiaxes along the coordinate axes.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "In both images the feature traces a plane ellipse on the axes. The closed curve through A1, A2, B1 and B2. The plane oval through A1 at x = 4 and A2 at x = −4."
+  "Binding": "Left image: The planar locus through the four labeled vertices A1, A2, B1 and B2. Right image: The planar locus through the four labeled vertices with A1 and A2 at x = ±4.",
+  "Mathematical_type": "Left image: ellipse Right image: ellipse",
+  "Mathematical_meanings": "Left image: The ellipse has horizontal semiaxis 5, as shown by the vertices at x = −5 and x = 5. Right image: The ellipse has horizontal semiaxis 4, as shown by the vertices at x = −4 and x = 4.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left image shows the closed curve through A1, A2, B1 and B2. The right image shows the plane oval through A1 at x = 4 and A2 at x = −4. The marked horizontal vertices give semiaxis 5 on the left and 4 on the right, so the ellipses define different loci."
 }

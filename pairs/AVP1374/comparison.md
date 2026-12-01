@@ -1,22 +1,27 @@
-# AVP1374 — Single visual target
-
-MathVista:819 / DynaMath:489 · different type · Numeric representation and conversion
+# AVP1374 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 8.
+The number 8.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 8 appears on the upper-left piece of diagonal WZ.
-- Right image: The notation 8 appears top-right cell of matrix A.
+Left image: The notation 8 appears on the upper-left piece of diagonal WZ. Right image: The notation 8 appears in the top-right cell of matrix A.
+
+## Binding
+
+Left image: The portion of diagonal WZ from W to the intersection of the diagonals. Right image: Row 1, column 2 of matrix A.
+
+## Mathematical type
+
+Left image: length Right image: matrix entry
 
 ## Mathematical meanings
 
-Left image: 8 labels the indicated segment length. Right image: 8 is the top-right entry of A.
+Left image: 8 gives the length of the portion of diagonal WZ from W to the diagonal intersection. Right image: 8 is the top-right entry of A.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents a segment length. The notation on the right represents a matrix entry.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 8 appears on the upper-left piece of diagonal WZ. In the right image, the notation 8 appears in the top-right cell of matrix A. The left number represents a length. The right number represents a matrix entry.

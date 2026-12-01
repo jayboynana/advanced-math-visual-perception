@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The line projects the graph's peak to t = 8. Right image: The line is the given symmetry axis of the trapezoid.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "In the left image, the vertical dashed segment projects a plotted position to its horizontal coordinate. In the right image, the dashed line is the axis used to reflect a geometric figure."
+  "Binding": "Left image: The graph's peak and its projection on the t-axis at 8. Right image: Trapezoid ABCD and the line through H and G on its parallel bases.",
+  "Mathematical_type": "Left image: coordinate projection Right image: reflection axis",
+  "Mathematical_meanings": "Left image: The line projects the graph's peak to t = 8. Right image: The line is the given symmetry axis of the trapezoid.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left image shows the dashed line from the triangular graph's peak down to 8, where the vertical dashes link a plotted location to its value on the horizontal axis. The right image shows the vertical dashed line HG through both bases of the trapezoid, where the dashed line gives the line about which the figure is symmetric or is to be reflected."
 }

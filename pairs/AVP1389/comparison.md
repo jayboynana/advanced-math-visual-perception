@@ -1,18 +1,23 @@
-# AVP1389 — Single visual target
-
-DynaMath:113 / MathVerse:626 · different type · Numeric representation and conversion
+# AVP1389 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 4.
+The number 4.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 4 appears in r = 4 along the diameter line.
-- Right image: The notation 4 appears in the formula y = 4 − x.
+Left image: The notation 4 appears in r = 4 along the diameter line. Right image: The notation 4 appears in the formula y = 4 − x.
+
+## Binding
+
+Left image: The radius of the inner circle, marked r. Right image: The linear equation y = 4 − x.
+
+## Mathematical type
+
+Left image: length Right image: additive constant
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents a radius length. The notation on the right represents a constant term.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 4 appears in r = 4 along the diameter line. In the right image, the notation 4 appears in the formula y = 4 − x. The left number represents a length. The right number represents an additive constant.

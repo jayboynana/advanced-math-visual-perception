@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP1510",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP1510",
+  "authoring_id": "v10_AVP1510",
   "condition": "graphical_roles",
   "condition_name": "Mathematical roles of graphical elements",
   "subcondition": "ascending_straight_line",
@@ -11,13 +11,17 @@
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "A solid straight line rising from left to right.",
+    "visual_information": "A solid straight line sloping upward from left to right.",
     "left_evidence": "The shallow rising diagonal crossing the x-axis to the right of O.",
     "right_evidence": "The rising diagonal that crosses the y-axis below the origin.",
-    "left_meaning": "The trace plots a linear function with positive slope.",
-    "right_meaning": "The line plots a linear function with positive slope and negative vertical intercept.",
+    "left_meaning": "The straight graph represents a function with a positive slope and a negative vertical intercept.",
+    "right_meaning": "The straight graph represents a function with a positive slope and a negative vertical intercept.",
     "same_meaning": true,
-    "reason": "In both images the feature plots a linear relationship between coordinates. The shallow rising diagonal crossing the x-axis to the right of O. The rising diagonal that crosses the y-axis below the origin."
+    "reason": "The left image shows the shallow rising diagonal crossing the x-axis to the right of O. The right image shows the rising diagonal that crosses the y-axis below the origin. Both straight graphs express a increasing affine relation with a negative vertical intercept.",
+    "left_binding": "The coordinate relation whose horizontal intercept is right of O.",
+    "right_binding": "The coordinate relation with its vertical intercept below the origin.",
+    "left_type": "function",
+    "right_type": "function"
   },
   "left": {
     "dataset": "VisioMath",
@@ -82,21 +86,23 @@
     "condition": "condition/graphical_roles/AVP1510"
   },
   "label": {
-    "mathematical_meanings": "Left image: The trace plots a linear function with positive slope. Right image: The line plots a linear function with positive slope and negative vertical intercept.",
-    "same_mathematical_meanings": "yes",
-    "Rationales": "In both images the feature plots a linear relationship between coordinates. The shallow rising diagonal crossing the x-axis to the right of O. The rising diagonal that crosses the y-axis below the origin."
+    "Binding": "Left image: The coordinate relation whose horizontal intercept is right of O. Right image: The coordinate relation with its vertical intercept below the origin.",
+    "Mathematical_type": "Left image: function Right image: function",
+    "Mathematical_meanings": "Left image: The straight graph represents a function with a positive slope and a negative vertical intercept. Right image: The straight graph represents a function with a positive slope and a negative vertical intercept.",
+    "Same_mathematical_meanings": "yes",
+    "Rationales": "The left image shows the shallow rising diagonal crossing the x-axis to the right of O. The right image shows the rising diagonal that crosses the y-axis below the origin. Both straight graphs express a increasing affine relation with a negative vertical intercept."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: A solid straight line rising from left to right.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A solid straight line sloping upward from left to right.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The shallow rising diagonal crossing the x-axis to the right of O. The rising diagonal that crosses the y-axis below the origin.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The shallow rising diagonal crossing the x-axis to the right of O. Right image: The rising diagonal that crosses the y-axis below the origin.",
     "eligible_for_strict_scoring": true
   }
 }

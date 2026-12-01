@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The arc is the semicircular boundary above the diameter. Right image: The arc marks the 35-degree angle between BA and BC.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "In the left image, the arc forms a part of the boundary of a geometric figure. In the right image, the arc is drawn inside a vertex angle to show which angle is selected."
+  "Binding": "Left image: The semicircular figure above the diameter marked 52.72 cm. Right image: The angle at B between BA and BC.",
+  "Mathematical_type": "Left image: boundary Right image: angle",
+  "Mathematical_meanings": "Left image: The arc is the semicircular boundary above the diameter. Right image: The arc marks the 35-degree angle between BA and BC.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left image shows the upper curved outline above the 52.72 cm dimension arrow, where the curve runs between the ends of the diameter and traces the semicircle’s outer boundary. The right image shows the arc edge of the purple wedge at B, where the arc marks the vertex angle between its two enclosing rays or sides."
 }

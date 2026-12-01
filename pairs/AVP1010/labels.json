@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The arrow indicates the positive vertical-coordinate direction. Right image: The arrow gives the north reference of the construction.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "In the left image, the arrow indicates the increasing direction of the vertical coordinate. In the right image, the arrow sets the compass-north reference for the geometry."
+  "Binding": "Left image: The vertical coordinate axis through the circle center. Right image: The orientation of the bearing diagram centered at A.",
+  "Mathematical_type": "Left image: direction Right image: direction",
+  "Mathematical_meanings": "Left image: The arrow indicates the positive vertical-coordinate direction. Right image: The arrow gives the north reference of the construction.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left image shows the upward arrow at the top of the thin vertical axis through the circle center, where the arrowhead at the positive end of the vertical axis points toward increasing ordinate values. The right image shows the upward arrow under North at the upper left of the diagram, where the upward arrow under the north label gives the compass reference for interpreting bearings."
 }

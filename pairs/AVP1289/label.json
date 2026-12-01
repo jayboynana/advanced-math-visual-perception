@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The variable x is squared in the displayed function rule. Right image: The variable x is squared in the term subtracted from 36.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "The exponent 2 applies squaring to the base shown in each formula."
+  "Binding": "Left image: The base x in the plotted function f(x) = x². Right image: The base x in the term x² subtracted from 36.",
+  "Mathematical_type": "Left image: exponent Right image: exponent",
+  "Mathematical_meanings": "Left image: The variable x is squared in the displayed function rule. Right image: The variable x is squared in the term subtracted from 36.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "In the left image, the notation x² appears in the blue expression f(x) = x². In the right image, the notation x² appears in the formula y = 36 − x². The raised numeral applies the same operation, squaring, to the displayed base in each formula."
 }

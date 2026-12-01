@@ -1,22 +1,27 @@
-# AVP1702 — Single visual target
-
-MV-MATH:950_1 / DynaMath:345 · same type · Mathematical roles of symbols
+# AVP1702 — Mathematical roles of symbols
 
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The lowercase letter b.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: b at the final term in y = kx + b.
-- Right image: b at the factor multiplying x inside the sine argument.
+Left image: b at the final term in y = kx + b. Right image: b at the factor multiplying x inside the sine argument.
+
+## Binding
+
+Left image: The graphed line with equation y = kx + b. Right image: The sine function shown above the plot.
+
+## Mathematical type
+
+Left image: parameter Right image: parameter
 
 ## Mathematical meanings
 
-Left image: b gives the additive constant and vertical intercept of the line (the final term in y = kx + b). Right image: b scales the input of the trigonometric function and controls the period (the factor multiplying x inside the sine argument).
+Left image: b gives the vertical intercept of the graphed line with equation y = kx + b. Right image: b scales the input and controls the period of the sine function shown above the plot.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-On the left, b gives the additive constant and vertical intercept of the line (the final term in y = kx + b). On the right, b scales the input of the trigonometric function and controls the period (the factor multiplying x inside the sine argument).
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, b gives the vertical intercept of the graphed line with equation y = kx + b. On the right, b scales the input and controls the period of the sine function shown above the plot. Both are in the parameter category, with different roles as vertical intercept parameter and input scale parameter.

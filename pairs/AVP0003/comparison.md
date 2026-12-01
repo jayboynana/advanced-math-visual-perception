@@ -1,18 +1,23 @@
-# AVP0003 — Single visual target
-
-MathVerse:354 / MathVerse:375 · same type · Numeric representation and conversion
+# AVP0003 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The 45° angle label.
+The notation 45° in both images.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The label 45° at D, the right endpoint of the large triangle's base.
-- Right image: The label 45° beside the upper-left angle of the single right triangle.
+Left image: The label 45° at D, the right endpoint of the large triangle's base. Right image: The label 45° beside the upper-left angle of the single right triangle.
+
+## Binding
+
+Left image: The triangle's interior angle at D between DA and DB. Right image: The upper-left angle between the triangle's vertical leg and hypotenuse.
+
+## Mathematical type
+
+Left image: angle Right image: angle
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Both 45° labels give an interior angle measure, with matching numerical values and local roles.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The 45° labels are attached to the marked interior angles at D on the left and the upper-left vertex on the right. Both labels measure the opening of the corresponding angle as 45°.

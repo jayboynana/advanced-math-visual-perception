@@ -1,22 +1,27 @@
-# AVP1859 — Single visual target
-
-MathVerse:358 / MathVista:512 · same type · Mathematical roles of symbols
+# AVP1859 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The lowercase letter y.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: y at the label on the bottom arrow spanning the full width.
-- Right image: y at the top of the axis through the triangular region.
+Left image: y at the label on the bottom arrow spanning the full width. Right image: y at the top of the axis through the triangular region.
+
+## Binding
+
+Left image: The full horizontal span between the outer projections. Right image: The vertical coordinate axis.
+
+## Mathematical type
+
+Left image: length Right image: coordinate axis
 
 ## Mathematical meanings
 
-Left image: y gives an unknown length (the label on the bottom arrow spanning the full width). Right image: y names the vertical coordinate axis (the top of the axis through the triangular region).
+Left image: y denotes the unknown length of the full horizontal span between the outer projections. Right image: y names the vertical coordinate axis.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-On the left, y represents an unknown length (the label on the bottom arrow spanning the full width). On the right, y names the vertical coordinate axis (the top of the axis through the triangular region).
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, y denotes the unknown length of the full horizontal span between the outer projections. On the right, y names the vertical coordinate axis.

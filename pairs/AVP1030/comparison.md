@@ -1,22 +1,27 @@
-# AVP1030 — Single visual target
-
-MathVista:700 / VisioMath:380_A · same type · Geometric markers
+# AVP1030 — Geometric markers
 
 ![Left image](left.png)
 [Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/380_A.jpg`
 
-## Shared or similar visual information
+## Visual feature
 
-A dashed curve.
+A dashed curve on the left and a dotted curve on the right.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The dashed arc passing through B, D and A inside the larger circle.
-- Right image: The dashed arc crossing the triangle side near A and the base at P.
+Left image: The dashed arc passing through B, D and A inside the larger circle. Right image: The dotted arc crossing the triangle side near A and the base at P.
+
+## Binding
+
+Left image: The curved path from B through D to A inside the larger circle. Right image: The construction curve through vertex A and point P on side BC.
+
+## Mathematical type
+
+Left image: locus Right image: locus
 
 ## Mathematical meanings
 
-Left image: The arc joins B and A along an auxiliary curved path through D in the planar construction. Right image: The arc marks the auxiliary locus used to locate P on BC.
+Left image: The dashed arc is an auxiliary curved path through B, D, and A inside the larger circle. Right image: The dotted arc is an auxiliary locus through A that meets side BC at P.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Both images use the mark in the same way: the dashes give an auxiliary curved locus in a planar geometric construction.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the dashed arc passing through B, D and A inside the larger circle. The dashed arc is an auxiliary curved path through B, D, and A inside the larger circle. The right image shows the dotted arc crossing the triangle side near A and the base at P. The dotted arc is an auxiliary locus through A that meets side BC at P. Both curves mark auxiliary loci through points of a planar construction.

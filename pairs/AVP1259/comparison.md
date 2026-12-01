@@ -1,18 +1,23 @@
-# AVP1259 — Single visual target
-
-MathVista:342 / MV-MATH:484_1 · same type · Numeric representation and conversion
+# AVP1259 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 60°.
+The number 60°.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 60° appears beside the left base vertex.
-- Right image: The notation 60° appears at the left vertex beside the angle arc.
+Left image: The notation 60° appears beside the left base vertex. Right image: The notation 60° appears at the left vertex beside the angle arc.
+
+## Binding
+
+Left image: The triangle's interior angle at the left base vertex. Right image: The acute angle at the left end of the triangle's horizontal hypotenuse.
+
+## Mathematical type
+
+Left image: angle Right image: angle
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Each notation is placed next to the marked angle and specifies the same angle measure of 60°.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 60° appears beside the left base vertex. In the right image, the notation 60° appears at the left vertex beside the angle arc. Each number gives an angle measure of 60°.

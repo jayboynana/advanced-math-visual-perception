@@ -1,22 +1,27 @@
-# AVP1760 — Single visual target
-
-MathVista:238 / MathVerse:493 · different type · Mathematical roles of symbols
+# AVP1760 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The lowercase letter x.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: x at the label beside the vertical segment TR.
-- Right image: x at the right tip of the horizontal axis beside the V-shaped graph.
+Left image: x at the label beside the vertical segment TR. Right image: x at the right tip of the horizontal axis beside the V-shaped graph.
+
+## Binding
+
+Left image: The vertical segment TR. Right image: The horizontal coordinate axis.
+
+## Mathematical type
+
+Left image: length Right image: coordinate axis
 
 ## Mathematical meanings
 
-Left image: x gives an unknown length (the label beside the vertical segment TR). Right image: x names the horizontal coordinate axis (the right tip of the horizontal axis beside the V-shaped graph).
+Left image: x denotes the unknown length of the vertical segment TR. Right image: x names the horizontal coordinate axis.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-On the left, x represents an unknown length (the label beside the vertical segment TR). On the right, x names the horizontal coordinate axis (the right tip of the horizontal axis beside the V-shaped graph).
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, x denotes the unknown length of the vertical segment TR. On the right, x names the horizontal coordinate axis.

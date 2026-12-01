@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The oval is the ellipse marked with semiaxes along the coordinate axes. Right image: The oval is the perspective drawing of the top circular rim.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The feature traces a plane ellipse on the axes in the left image and shows a circular rim of a solid in perspective in the right image. The plane oval through A1 at x = 4 and A2 at x = −4. The continuous oval at the top of the squat cylinder."
+  "Binding": "Left image: The planar locus through the four labeled vertices with A1 and A2 at x = ±4. Right image: The rim of the squat cylinder’s top circular face.",
+  "Mathematical_type": "Left image: ellipse Right image: circle",
+  "Mathematical_meanings": "Left image: The oval is the ellipse marked with semiaxes along the coordinate axes. Right image: The oval is the perspective drawing of the top circular rim.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the feature traces a planar ellipse on coordinate axes, as shown by the plane oval through A1 at x = 4 and A2 at x = −4. In the right image, it shows a circular rim of a solid in perspective, as shown by the continuous oval at the top of the squat cylinder."
 }

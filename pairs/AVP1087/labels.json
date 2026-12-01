@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The line projects the rightmost endpoint to x = 4. Right image: The line depicts the cube's hidden vertical edge.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "In the left image, the vertical dashed segment projects a plotted position to its horizontal coordinate. In the right image, the dashed vertical segment depicts an occluded edge of a solid."
+  "Binding": "Left image: The curve's right endpoint and its projection onto the x-axis at 4. Right image: The cube's rear vertical edge below the left end of its upper rear edge.",
+  "Mathematical_type": "Left image: coordinate projection Right image: boundary",
+  "Mathematical_meanings": "Left image: The line projects the rightmost endpoint to x = 4. Right image: The line depicts the cube's hidden vertical edge.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left image shows the vertical dashed segment descending from the right endpoint to 4, where the vertical dashes link a plotted location to its value on the horizontal axis. The right image shows the dashed vertical segment beside the left slanted rear edge, where the dashed segment joins corners along an edge that is hidden in the solid view."
 }

@@ -1,22 +1,27 @@
-# AVP1294 — Single visual target
-
-DynaMath:318 / MV-MATH:969_1 · different type · Numeric representation and conversion
+# AVP1294 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 3.
+The number 3.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 3 appears first entry of the blue point label (3, 10, 7).
-- Right image: The notation 3 appears below the right x-intercept.
+Left image: The number 3 is the first component of the blue tangency point label (3, −4). Right image: The notation 3 appears below the right x-intercept.
+
+## Binding
+
+Left image: The blue point of tangency between the circle and the blue line. Right image: The right zero of the plotted parabola.
+
+## Mathematical type
+
+Left image: coordinate Right image: coordinate
 
 ## Mathematical meanings
 
-Left image: 3 gives the first coordinate of the blue point. Right image: 3 is the horizontal coordinate of the right zero.
+Left image: The x-coordinate of the blue tangency point is 3. Right image: 3 is the horizontal coordinate of the right zero.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-The numeral gives the same horizontal coordinate in both images.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the number 3 is the first component of the blue tangency point label (3, −4). In the right image, the notation 3 appears below the right x-intercept. The notation sets the same horizontal coordinate value in both.

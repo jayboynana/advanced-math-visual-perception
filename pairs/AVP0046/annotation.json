@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP0046",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP0046",
+  "authoring_id": "v10_AVP0046",
   "condition": "geometric_markers",
   "condition_name": "Geometric markers",
   "subcondition": "circle_arc_dash_vs_function_curve_dash",
@@ -12,12 +12,16 @@
   "target_count": 1,
   "target": {
     "visual_information": "An upward-opening dashed curve.",
-    "left_evidence": "The lower semicircle of the inner circle on the left, running from A through the bottom to B, is drawn with black dashes.",
-    "right_evidence": "The upward-opening curve g on the left is drawn with magenta dashes, with its lowest point in the lower-left quadrant.",
-    "left_meaning": "It represents a portion of an inner circle's circumference in the composite circular diagram.",
+    "left_evidence": "The upward-opening dashed arc from A to B in the left inner circle.",
+    "right_evidence": "The upward-opening dashed magenta curve to the left of the cyan graph.",
+    "left_meaning": "The upward-opening dashed arc is the lower half of the circumference of the left inner circle.",
     "right_meaning": "It represents the graph of function g, distinguishing it from the cyan solid graph of function f.",
     "same_meaning": false,
-    "reason": "The dashed curve on the left represents part of the circumference of an inner circle. The dashed curve on the right represents the graph of g."
+    "reason": "The left image shows the upward-opening dashed arc from A to B in the left inner circle, where the upward-opening dashes form the lower semicircle of an inner circle. The right image shows the upward-opening dashed magenta curve to the left of the cyan graph, where the dashed curve plots the function’s output against its input.",
+    "left_binding": "The left inner circle between A and B.",
+    "right_binding": "The magenta parabola labeled g.",
+    "left_type": "boundary",
+    "right_type": "function"
   },
   "left": {
     "dataset": "MathVerse",
@@ -70,21 +74,23 @@
     "condition": "condition/geometric_markers/AVP0046"
   },
   "label": {
-    "mathematical_meanings": "Left image: It represents a portion of an inner circle's circumference in the composite circular diagram. Right image: It represents the graph of function g, distinguishing it from the cyan solid graph of function f.",
-    "same_mathematical_meanings": "no",
-    "Rationales": "The dashed curve on the left represents part of the circumference of an inner circle. The dashed curve on the right represents the graph of g."
+    "Binding": "Left image: The left inner circle between A and B. Right image: The magenta parabola labeled g.",
+    "Mathematical_type": "Left image: boundary Right image: function",
+    "Mathematical_meanings": "Left image: The upward-opening dashed arc is the lower half of the circumference of the left inner circle. Right image: It represents the graph of function g, distinguishing it from the cyan solid graph of function f.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "The left image shows the upward-opening dashed arc from A to B in the left inner circle, where the upward-opening dashes form the lower semicircle of an inner circle. The right image shows the upward-opening dashed magenta curve to the left of the cyan graph, where the dashed curve plots the function’s output against its input."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: An upward-opening dashed curve.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: An upward-opening dashed curve.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The lower semicircle of the inner circle on the left, running from A through the bottom to B, is drawn with black dashes. The upward-opening curve g on the left is drawn with magenta dashes, with its lowest point in the lower-left quadrant.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The upward-opening dashed arc from A to B in the left inner circle. Right image: The upward-opening dashed magenta curve to the left of the cyan graph.",
     "eligible_for_strict_scoring": true
   }
 }

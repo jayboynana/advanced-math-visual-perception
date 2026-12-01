@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: A names a specific point in the diagram (the apex between the sides labeled 8 and 11). Right image: A identifies a square region (the label inside the large tilted square).",
-  "same_mathematical_meanings": "no",
-  "Rationales": "On the left, A names a specific point in the diagram (the apex between the sides labeled 8 and 11). On the right, A identifies a square region (the label inside the large tilted square)."
+  "Binding": "Left image: The apex between the sides labeled 8 and 11. Right image: The larger tilted square region attached to the triangle.",
+  "Mathematical_type": "Left image: point Right image: region",
+  "Mathematical_meanings": "Left image: A identifies the apex between the sides labeled 8 and 11. Right image: A names the larger tilted square region attached to the triangle.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "On the left, A identifies the apex between the sides labeled 8 and 11. On the right, A names the larger tilted square region attached to the triangle."
 }

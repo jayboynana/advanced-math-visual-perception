@@ -1,22 +1,27 @@
-# AVP1728 — Single visual target
-
-DynaMath:49 / DynaMath:62 · same type · Mathematical roles of symbols
+# AVP1728 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The uppercase letter A.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: A at the upper-left vertex of the parallelogram.
-- Right image: A at the upper-left vertex of the trapezoid.
+Left image: A at the upper-left vertex of the parallelogram. Right image: A at the upper-left vertex of the trapezoid.
+
+## Binding
+
+Left image: The upper-left vertex of the parallelogram. Right image: The upper-left vertex of the trapezoid.
+
+## Mathematical type
+
+Left image: point Right image: point
 
 ## Mathematical meanings
 
-Left image: A names a specific point in the diagram (the upper-left vertex of the parallelogram). Right image: A names a specific point in the diagram (the upper-left vertex of the trapezoid).
+Left image: A identifies the upper-left vertex of the parallelogram. Right image: A identifies the upper-left vertex of the trapezoid.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images, A names a specific point in the diagram. The relevant locations are the upper-left vertex of the parallelogram on the left and the upper-left vertex of the trapezoid on the right.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, A identifies the upper-left vertex of the parallelogram. On the right, A identifies the upper-left vertex of the trapezoid. Both uses have the role of point name.

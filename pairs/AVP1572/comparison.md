@@ -1,22 +1,27 @@
-# AVP1572 — Single visual target
-
-MathVerse:510 / MathVista:399 · different type · Mathematical roles of graphical elements
+# AVP1572 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A shaded region.
+A region shaded with a single fill color.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The gray half-plane on the right side of the solid oblique boundary.
-- Right image: The lavender triangle with three 2 in side labels.
+Left image: The gray half-plane on the right side of the solid oblique boundary. Right image: The lavender triangle with three 2 in side labels.
+
+## Binding
+
+Left image: The half-plane on the shaded side of the solid descending boundary line. Right image: The equilateral triangle with sides labeled 2 in.
+
+## Mathematical type
+
+Left image: region Right image: region
 
 ## Mathematical meanings
 
-Left image: The shaded points constitute the solution region on one side of the linear boundary. Right image: The shading designates the entire area inside the equilateral triangle.
+Left image: The shading shows the solution half-plane of a linear inequality. The solid boundary indicates inclusion of equality. Right image: The shading designates the entire area inside the equilateral triangle.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The feature selects the solution half-plane of a linear inequality in the left image and selects a geometric area in the right image. The gray half-plane on the right side of the solid oblique boundary. The lavender triangle with three 2 in side labels.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature identifies the solution half-plane of a linear inequality, as shown by the gray half-plane on the right side of the solid oblique boundary. In the right image, it identifies a bounded geometric region for an area calculation, as shown by the lavender triangle with three 2 in side labels.

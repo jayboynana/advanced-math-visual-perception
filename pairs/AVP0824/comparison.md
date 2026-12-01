@@ -1,22 +1,27 @@
-# AVP0824 — Single visual target
-
-DynaMath:178 / DynaMath:478 · different type · Mathematical roles of symbols
+# AVP0824 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The uppercase letter A.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: A at the top of the left vertical side.
-- Right image: A at the label before the leftmost of three matrices.
+Left image: A at the top of the left vertical side. Right image: A at the label before the leftmost of three matrices.
+
+## Binding
+
+Left image: The top of the left vertical side. Right image: The leftmost of three matrices.
+
+## Mathematical type
+
+Left image: point Right image: matrix
 
 ## Mathematical meanings
 
-Left image: A names a specific point in the diagram (the top of the left vertical side). Right image: A names the matrix printed after the equals sign (the label before the leftmost of three matrices).
+Left image: A identifies the top of the left vertical side. Right image: A names the leftmost of three matrices.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-On the left, A names a specific point in the diagram (the top of the left vertical side). On the right, A names the matrix printed after the equals sign (the label before the leftmost of three matrices).
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, A identifies the top of the left vertical side. On the right, A names the leftmost of three matrices.

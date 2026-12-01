@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP1788",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP1788",
+  "authoring_id": "v10_AVP1788",
   "condition": "symbolic_roles",
   "condition_name": "Mathematical roles of symbols",
   "subcondition": "point_vs_square_region",
@@ -14,10 +14,14 @@
     "visual_information": "The uppercase letter B.",
     "left_evidence": "B at the lower-left vertex of the square.",
     "right_evidence": "B at the label inside the smaller tilted square.",
-    "left_meaning": "B names a specific point in the diagram (the lower-left vertex of the square).",
-    "right_meaning": "B identifies a square region (the label inside the smaller tilted square).",
+    "left_meaning": "B identifies the lower-left vertex of the square.",
+    "right_meaning": "B names the smaller tilted square region attached to the triangle.",
     "same_meaning": false,
-    "reason": "On the left, B names a specific point in the diagram (the lower-left vertex of the square). On the right, B identifies a square region (the label inside the smaller tilted square)."
+    "reason": "On the left, B identifies the lower-left vertex of the square. On the right, B names the smaller tilted square region attached to the triangle.",
+    "left_binding": "The lower-left vertex of the square.",
+    "right_binding": "The smaller tilted square region attached to the triangle.",
+    "left_type": "point",
+    "right_type": "region"
   },
   "left": {
     "dataset": "DynaMath",
@@ -66,21 +70,23 @@
     "condition": "condition/symbolic_roles/AVP1788"
   },
   "label": {
-    "mathematical_meanings": "Left image: B names a specific point in the diagram (the lower-left vertex of the square). Right image: B identifies a square region (the label inside the smaller tilted square).",
-    "same_mathematical_meanings": "no",
-    "Rationales": "On the left, B names a specific point in the diagram (the lower-left vertex of the square). On the right, B identifies a square region (the label inside the smaller tilted square)."
+    "Binding": "Left image: The lower-left vertex of the square. Right image: The smaller tilted square region attached to the triangle.",
+    "Mathematical_type": "Left image: point Right image: region",
+    "Mathematical_meanings": "Left image: B identifies the lower-left vertex of the square. Right image: B names the smaller tilted square region attached to the triangle.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "On the left, B identifies the lower-left vertex of the square. On the right, B names the smaller tilted square region attached to the triangle."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: The uppercase letter B.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The uppercase letter B.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "B at the lower-left vertex of the square. B at the label inside the smaller tilted square.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: B at the lower-left vertex of the square. Right image: B at the label inside the smaller tilted square.",
     "eligible_for_strict_scoring": true
   }
 }

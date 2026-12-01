@@ -2,7 +2,7 @@
 
 [Browse the dataset](https://jayboynana.github.io/advanced-math-visual-perception/)
 
-1,000 image pairs, four conditions, and English labels. Each pair includes two original images, one visual target, mathematical meanings, a yes/no judgment, and a rationale. Labels are an AI-reviewed draft.
+Version 0.10.0 contains 1,000 image pairs across four conditions. Each pair includes two original images, one specified visual feature, and an English reference annotation. The labels are an AI-reviewed draft.
 
 | Condition | Pairs |
 |---|---:|
@@ -13,7 +13,7 @@
 
 [Annotations](annotations.json) · [Model inputs](evaluation_inputs.jsonl) · [Reference labels](labels.jsonl) · [CSV](pairs_summary.csv)
 
-Each model input includes the two image references and a complete prompt with its specific visual feature. The three reference fields cover mathematical meanings, a yes/no judgment, and the rationale.
+Each model input includes two image references and the complete prompt for its visual feature. The five reference fields cover the binding, mathematical type, and meaning in each image, followed by the yes/no judgment and the rationale.
 
 Sources include [MathVerse](https://huggingface.co/datasets/AI4Math/MathVerse), [MathVista](https://huggingface.co/datasets/AI4Math/MathVista), [MATH-VISION](https://huggingface.co/datasets/MathLLMs/MathVision), [MV-MATH](https://huggingface.co/datasets/PeijieWang/MV-MATH), [VisioMath](https://github.com/Nefefilibata/VisioMath), [DynaMath](https://huggingface.co/datasets/DynaMath/DynaMath_Sample), and [We-Math](https://huggingface.co/datasets/We-Math/We-Math).
 

@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP1264",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP1264",
+  "authoring_id": "v10_AVP1264",
   "condition": "numeric_representation",
   "condition_name": "Numeric representation and conversion",
   "subcondition": "same_angle_measure",
@@ -11,13 +11,17 @@
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "The numerical notation 40°.",
+    "visual_information": "The number 40°.",
     "left_evidence": "The notation 40° appears next to the shaded wedge at the sector vertex.",
     "right_evidence": "The notation 40° appears beside the arc at A.",
     "left_meaning": "40° measures the angle between the sector radii.",
     "right_meaning": "40° gives the angle at A between AB and AH.",
     "same_meaning": true,
-    "reason": "Each notation is placed next to the marked angle and specifies the same angle measure of 40°."
+    "reason": "In the left image, the notation 40° appears next to the shaded wedge at the sector vertex. In the right image, the notation 40° appears beside the arc at A. Each number gives an angle measure of 40°.",
+    "left_binding": "The angle at the left vertex of the sector between its two radii.",
+    "right_binding": "The angle at A between AB and AH.",
+    "left_type": "angle",
+    "right_type": "angle"
   },
   "left": {
     "dataset": "MathVerse",
@@ -73,21 +77,23 @@
     "condition": "condition/numeric_representation/AVP1264"
   },
   "label": {
-    "mathematical_meanings": "Left image: 40° measures the angle between the sector radii. Right image: 40° gives the angle at A between AB and AH.",
-    "same_mathematical_meanings": "yes",
-    "Rationales": "Each notation is placed next to the marked angle and specifies the same angle measure of 40°."
+    "Binding": "Left image: The angle at the left vertex of the sector between its two radii. Right image: The angle at A between AB and AH.",
+    "Mathematical_type": "Left image: angle Right image: angle",
+    "Mathematical_meanings": "Left image: 40° measures the angle between the sector radii. Right image: 40° gives the angle at A between AB and AH.",
+    "Same_mathematical_meanings": "yes",
+    "Rationales": "In the left image, the notation 40° appears next to the shaded wedge at the sector vertex. In the right image, the notation 40° appears beside the arc at A. Each number gives an angle measure of 40°."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: The numerical notation 40°.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The number 40°.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The notation 40° appears next to the shaded wedge at the sector vertex. The notation 40° appears beside the arc at A.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The notation 40° appears next to the shaded wedge at the sector vertex. Right image: The notation 40° appears beside the arc at A.",
     "eligible_for_strict_scoring": true
   }
 }

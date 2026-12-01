@@ -1,18 +1,23 @@
-# AVP1315 — Single visual target
-
-MV-MATH:464_1 / MathVista:817 · same type · Numeric representation and conversion
+# AVP1315 — Numeric representation and conversion
 
 ![Left image](left.jpg)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
-The bare numeral 1.
+The standalone number 1.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 1 appears beside the upper intersection arc.
-- Right image: The notation 1 appears at B beside the arc above line b.
+Left image: The notation 1 appears beside the upper intersection arc. Right image: The notation 1 appears at B beside the arc above line b.
+
+## Binding
+
+Left image: The marked angle just below the upper horizontal line at the upper crossing. Right image: The angle between BA and the leftward ray of line b at B.
+
+## Mathematical type
+
+Left image: angle identifier Right image: angle identifier
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-The bare numeral 1 is associated with an angle in both drawings and identifies which angle is referenced.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 1 appears beside the upper intersection arc. In the right image, the notation 1 appears at B beside the arc above line b. The unadorned number 1 serves as the local index of the marked angle in each diagram.

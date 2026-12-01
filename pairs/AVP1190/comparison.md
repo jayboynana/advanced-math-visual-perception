@@ -1,18 +1,23 @@
-# AVP1190 — Single visual target
-
-We-Math:1304 / MathVision:1434 · same type · Geometric markers
+# AVP1190 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
 A circular arc.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The arc near B beside the 42-degree annotation.
-- Right image: The large semicircular outline above the baseline.
+Left image: The arc near B beside the 42-degree annotation. Right image: The large semicircular outline above the baseline.
+
+## Binding
+
+Left image: The angle ABC between BA and BC. Right image: The semicircular region that encloses the rectangle.
+
+## Mathematical type
+
+Left image: angle Right image: boundary
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the arc is drawn inside a vertex angle to show which angle is selected. In the right image, the arc forms a part of the boundary of a geometric figure.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the arc near B beside the 42-degree annotation, where the arc marks the vertex angle between its two enclosing rays or sides. The right image shows the large semicircular outline above the baseline, where the curve runs between the ends of the diameter and traces the semicircle’s outer boundary.

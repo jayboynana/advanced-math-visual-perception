@@ -1,29 +1,32 @@
-# AVP1215 — Single visual target
-
-We-Math:1377 / MathVerse:359 · same type · Geometric markers
+# AVP1215 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A horizontal double-headed arrow separate from the coordinate axes.
+A horizontal double-headed arrow.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The horizontal arrow labeled 3 cm above the four-vertex figure.
-- Right image: The double-headed horizontal arrow labeled y above the geometry.
+Left image: The horizontal arrow labeled 3 cm above the four-vertex figure. Right image: The double-headed horizontal arrow labeled y above the geometry.
+
+## Binding
+
+Left image: Horizontal diagonal BD. Right image: The full horizontal span y from the left upright edge to the far right of the construction.
+
+## Mathematical type
+
+Left image: length Right image: length
 
 ## Mathematical meanings
 
-Left image: The arrow gives the distance between B and D. Right image: The arrow gives the full horizontal span y of the construction.
+Left image: The double-headed arrow marks the length of diagonal BD. Right image: The double-headed arrow marks the full horizontal extent of the construction.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-Both images use the mark in the same way: the endpoints of the arrow delimit a spatial length on the construction.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the horizontal arrow labeled 3 cm above the four-vertex figure. The double-headed arrow marks the length of diagonal BD. The right image shows the double-headed horizontal arrow labeled y above the geometry. The double-headed arrow marks the full horizontal extent of the construction. The endpoints of the two arrows select different mathematical dimensions.

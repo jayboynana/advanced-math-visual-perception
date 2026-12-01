@@ -1,18 +1,23 @@
-# AVP1300 — Single visual target
-
-MathVista:938 / MathVista:499 · same type · Numeric representation and conversion
+# AVP1300 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The bare numeral 8.
+The standalone number 8.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 8 appears lower-left wedge at the middle crossing.
-- Right image: The notation 8 appears to the right of the diagonal crossing.
+Left image: The notation 8 appears in the lower-left wedge at the middle crossing. Right image: The notation 8 appears to the right of the diagonal crossing.
+
+## Binding
+
+Left image: The angle to the left of line m and below transversal t. Right image: The angle between the rays toward C and D at the intersection of the diagonals.
+
+## Mathematical type
+
+Left image: angle identifier Right image: angle identifier
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-The bare numeral 8 is associated with an angle in both drawings and identifies which angle is referenced.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 8 appears in the lower-left wedge at the middle crossing. In the right image, the notation 8 appears to the right of the diagonal crossing. The unadorned number 8 serves as the local index of the marked angle in each diagram.

@@ -1,18 +1,23 @@
-# AVP1194 — Single visual target
-
-We-Math:411 / We-Math:406 · same type · Geometric markers
+# AVP1194 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-An upward arrow on a straight vertical line.
+An upward-pointing arrow on a vertical line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The arrow under North to the left of the route segments.
-- Right image: The upward arrow beside North at the upper left.
+Left image: The arrow under North to the left of the route segments. Right image: The upward arrow beside North at the upper left.
+
+## Binding
+
+Left image: The orientation of the routes extending from A. Right image: The orientation of the route through the labeled points.
+
+## Mathematical type
+
+Left image: direction Right image: direction
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Both images use the mark in the same way: the arrow sets the compass-north reference for the geometry.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the arrow under North to the left of the route segments, and the right image shows the upward arrow beside North at the upper left. In both images, the upward arrow under the north label gives the compass reference for interpreting bearings.

@@ -1,29 +1,32 @@
-# AVP1679 — Single visual target
-
-MathVerse:374 / MathVista:250 · same type · Mathematical roles of symbols
+# AVP1679 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The lowercase letter x.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: x at the label below the right triangle’s base.
-- Right image: x at the label x cm beside the vertical diameter dimension arrow.
+Left image: x at the label below the right triangle’s base. Right image: x at the label x cm beside the vertical diameter dimension arrow.
+
+## Binding
+
+Left image: The horizontal leg of the right triangle. Right image: The circle with vertical diameter JL.
+
+## Mathematical type
+
+Left image: length Right image: length
 
 ## Mathematical meanings
 
-Left image: x gives an unknown length (the label below the right triangle’s base). Right image: x gives an unknown length (the label x cm beside the vertical diameter dimension arrow).
+Left image: x denotes the unknown length of the horizontal leg of the right triangle. Right image: x denotes the unknown diameter of the circle with vertical diameter JL.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-In both images, x represents an unknown length. The relevant locations are the label below the right triangle’s base on the left and the label x cm beside the vertical diameter dimension arrow on the right.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, x denotes the unknown length of the horizontal leg of the right triangle. On the right, x denotes the unknown diameter of the circle with vertical diameter JL. Both are in the length category, with different roles as right-triangle leg length and circle diameter.

@@ -1,22 +1,27 @@
-# AVP1737 — Single visual target
-
-MV-MATH:635_1 / DynaMath:184 · same type · Mathematical roles of symbols
+# AVP1737 — Mathematical roles of symbols
 
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The uppercase letter A.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: A at the lower-left corner of the rectangle.
-- Right image: A at the angle arc above the upper horizontal line.
+Left image: A at the lower-left corner of the rectangle. Right image: A at the angle arc above the upper horizontal line.
+
+## Binding
+
+Left image: The lower-left corner of the rectangle. Right image: The angle above the upper horizontal line, to the right of the transversal.
+
+## Mathematical type
+
+Left image: point Right image: angle identifier
 
 ## Mathematical meanings
 
-Left image: A names a specific point in the diagram (the lower-left corner of the rectangle). Right image: A identifies the marked angle (the angle arc above the upper horizontal line).
+Left image: A identifies the lower-left corner of the rectangle. Right image: A identifies the angle above the upper horizontal line, to the right of the transversal.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-On the left, A names a specific point in the diagram (the lower-left corner of the rectangle). On the right, A identifies the marked angle (the angle arc above the upper horizontal line).
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, A identifies the lower-left corner of the rectangle. On the right, A identifies the angle above the upper horizontal line, to the right of the transversal.

@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The marked interior angle at D measures 45 degrees. Right image: The marked upper-left interior angle measures 45 degrees.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "Both 45° labels give an interior angle measure, with matching numerical values and local roles."
+  "Binding": "Left image: The triangle's interior angle at D between DA and DB. Right image: The upper-left angle between the triangle's vertical leg and hypotenuse.",
+  "Mathematical_type": "Left image: angle Right image: angle",
+  "Mathematical_meanings": "Left image: The marked interior angle at D measures 45 degrees. Right image: The marked upper-left interior angle measures 45 degrees.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The 45° labels are attached to the marked interior angles at D on the left and the upper-left vertex on the right. Both labels measure the opening of the corresponding angle as 45°."
 }

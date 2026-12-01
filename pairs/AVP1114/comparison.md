@@ -1,18 +1,23 @@
-# AVP1114 — Single visual target
-
-We-Math:1532 / MathVerse:489 · different type · Geometric markers
+# AVP1114 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A vertical dashed line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The vertical dashes labeled 12 cm running from P to C.
-- Right image: The orange dashed vertical line at x = 3.
+Left image: The vertical dashes labeled 12 cm running from P to C. Right image: The orange dashed vertical line at x = 3.
+
+## Binding
+
+Left image: Point P on the top base and vertex C on the bottom base of the trapezoid. Right image: The unbounded branches of the blue graph near x = 3.
+
+## Mathematical type
+
+Left image: length Right image: graph asymptote
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, a vertical auxiliary segment marks a perpendicular height relative to a geometric base. In the right image, the dashed line marks a vertical asymptote approached by the curve.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the vertical dashes labeled 12 cm running from P to C, where the vertical dashes trace a perpendicular separation from a point or side to the horizontal reference. The right image shows the orange dashed vertical line at x = 3, where the dashed vertical line marks the input value that the graph’s nearby unbounded branches approach.

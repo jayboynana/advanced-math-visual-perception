@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: 8 is the top-right entry of A. Right image: 8 labels the right part of the split triangle side.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The notation on the left represents a matrix entry. The notation on the right represents a segment length."
+  "Binding": "Left image: Row 1, column 2 of matrix A. Right image: The right-hand portion of the triangle's top side.",
+  "Mathematical_type": "Left image: matrix entry Right image: length",
+  "Mathematical_meanings": "Left image: 8 is the top-right entry of A. Right image: 8 labels the right part of the split triangle side.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the notation 8 appears in the top-right cell of matrix A. In the right image, the notation 8 appears above the shorter right part of the top edge. The left number represents a matrix entry. The right number represents a length."
 }

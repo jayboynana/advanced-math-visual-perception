@@ -1,18 +1,23 @@
-# AVP1284 — Single visual target
-
-MathVerse:369 / MathVista:920 · same type · Numeric representation and conversion
+# AVP1284 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notations √3 (left) and 4√3 (right).
+The notations √3 (left) and 4√3 (right).
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation √3 appears left of AB.
-- Right image: The notation 4√3 appears below BC.
+Left image: The notation √3 appears left of AB. Right image: The notation 4√3 appears below BC.
+
+## Binding
+
+Left image: Segment AB, the vertical leg of triangle ABC. Right image: Segment BC, the triangle's bottom side.
+
+## Mathematical type
+
+Left image: length Right image: length
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The left notation √3 and the right notation 4√3 represent lengths expressed using √3. Their different multipliers give different lengths.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation √3 appears left of AB. In the right image, the notation 4√3 appears below BC. Both numbers specify a length. The radical multiplier changes the length value.

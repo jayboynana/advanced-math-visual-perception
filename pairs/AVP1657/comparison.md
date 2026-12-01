@@ -1,18 +1,23 @@
-# AVP1657 — Single visual target
-
-MathVerse:331 / DynaMath:154 · same type · Mathematical roles of graphical elements
+# AVP1657 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A shaded region.
+A region shaded with a single fill color.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The red wedge beside 45° at A.
-- Right image: The pale blue central patch between four quarter-circle arcs in the square.
+Left image: The red wedge beside 45° at A. Right image: The pale blue central patch between four quarter-circle arcs in the square.
+
+## Binding
+
+Left image: The angle at A between the vertical north ray and ray AP. Right image: The central region of the square outside the four corner sectors.
+
+## Mathematical type
+
+Left image: angle Right image: region
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The feature highlights the angle between two rays in the left image and selects a geometric area in the right image. The red wedge beside 45° at A. The pale blue central patch between four quarter-circle arcs in the square.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature highlights the angle between the two rays, as shown by the red wedge beside 45° at A. In the right image, it identifies a bounded geometric region for an area calculation, as shown by the pale blue central patch between four quarter-circle arcs in the square.

@@ -1,22 +1,27 @@
-# AVP1138 — Single visual target
-
-We-Math:448 / MathVerse:345 · different type · Geometric markers
+# AVP1138 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A vertical dashed line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The dashed vertical segment beside the left slanted rear edge.
-- Right image: The vertical dashed projection below the left portion of the horizontal line.
+Left image: The dashed vertical segment beside the left slanted rear edge. Right image: The vertical dashed projection below the left portion of the horizontal line.
+
+## Binding
+
+Left image: The cube's rear vertical edge below the left end of its upper rear edge. Right image: The end of the slanted route and its north–south projection to the east–west reference line.
+
+## Mathematical type
+
+Left image: boundary Right image: length
 
 ## Mathematical meanings
 
-Left image: The line depicts the cube's hidden vertical edge. Right image: The line represents the vertical component from the lower point up to the horizontal reference.
+Left image: The line depicts the cube's hidden vertical edge. Right image: The dashed line represents the southward distance component of the plotted route.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the dashed vertical segment depicts an occluded edge of a solid. In the right image, a vertical auxiliary segment marks a perpendicular height relative to a geometric base.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the dashed vertical segment beside the left slanted rear edge. The line depicts the cube's hidden vertical edge. The right image shows the vertical dashed projection below the left portion of the horizontal line. The dashed line represents the southward distance component of the plotted route. The marked features serve different mathematical roles in their diagrams.

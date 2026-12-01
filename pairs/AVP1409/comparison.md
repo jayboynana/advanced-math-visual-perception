@@ -1,22 +1,27 @@
-# AVP1409 — Single visual target
-
-MV-MATH:101_1 / MathVista:388 · different type · Numeric representation and conversion
+# AVP1409 — Numeric representation and conversion
 
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 15.
+The number 15.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 15 appears on the y₁-axis at the level of the plateau.
-- Right image: The notation 15 appears beside PN.
+Left image: The notation 15 appears on the y₁-axis at the level of the plateau. Right image: The notation 15 appears beside PN.
+
+## Binding
+
+Left image: The flat portion of the graph between the two sloping segments. Right image: Segment PN, the vertical leg.
+
+## Mathematical type
+
+Left image: coordinate Right image: length
 
 ## Mathematical meanings
 
-Left image: 15 gives the output along the plateau. Right image: 15 gives the length of the vertical leg PN.
+Left image: 15 is the constant output along the graph’s flat segment. Right image: 15 gives the length of the vertical leg PN.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents a vertical coordinate. The notation on the right represents a segment length.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 15 appears on the y₁-axis at the level of the plateau. In the right image, the notation 15 appears beside PN. The left number represents a vertical coordinate. The right number represents a length.

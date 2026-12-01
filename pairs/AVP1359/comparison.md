@@ -1,18 +1,23 @@
-# AVP1359 — Single visual target
-
-DynaMath:473 / MathVista:333 · different type · Numeric representation and conversion
+# AVP1359 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 13.
+The number 13.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 13 appears inside the A-only region.
-- Right image: The notation 13 appears next to the sloping edge.
+Left image: The notation 13 appears inside the A-only region. Right image: The notation 13 appears next to the sloping edge.
+
+## Binding
+
+Left image: The part of set A outside set B. Right image: The hypotenuse opposite the right-angle marker.
+
+## Mathematical type
+
+Left image: set element Right image: length
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents an element of one set. The notation on the right represents a hypotenuse length.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 13 appears inside the A-only region. In the right image, the notation 13 appears next to the sloping edge. The left number represents a member of a set. The right number represents a length.

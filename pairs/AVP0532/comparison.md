@@ -1,18 +1,23 @@
-# AVP0532 — Single visual target
-
-DynaMath:470 / DynaMath:469 · same type · Numeric representation and conversion
+# AVP0532 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 2.
+The number 2.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 2 appears at the top of the overlap.
-- Right image: The notation 2 appears inside the overlap of circles A and B.
+Left image: The notation 2 appears at the top of the overlap. Right image: The notation 2 appears inside the overlap of circles A and B.
+
+## Binding
+
+Left image: The intersection of sets A and B. Right image: The intersection of sets A and B.
+
+## Mathematical type
+
+Left image: set element Right image: set element
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-2 is written inside the overlap of circles A and B in both diagrams, so it belongs to both sets in each.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In both Venn diagrams, 2 is inside the overlap of A and B. Its placement makes 2 a member of A ∩ B in each.

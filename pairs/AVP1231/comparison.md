@@ -1,22 +1,27 @@
-# AVP1231 — Single visual target
-
-We-Math:123 / MathVerse:544 · different type · Geometric markers
+# AVP1231 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A horizontal double-headed arrow separate from the coordinate axes.
+A horizontal double-headed arrow.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The horizontal double-headed arrow at the bottom.
-- Right image: The magenta arrow joining the first two peaks, above the t-axis.
+Left image: The horizontal double-headed arrow at the bottom. Right image: The magenta arrow joining the first two peaks, above the t-axis.
+
+## Binding
+
+Left image: Segment AB joining the outer extremities of the two circles. Right image: The interval from the first crest at t = 5 to the second at t = 15.
+
+## Mathematical type
+
+Left image: length Right image: period
 
 ## Mathematical meanings
 
-Left image: The arrow gives the full distance AB of 12 cm. Right image: The arrow gives one period of the graph, from t = 5 to t = 15.
+Left image: The double-headed arrow marks the combined horizontal extent of the two circles. Right image: The arrow gives one period of the graph, from t = 5 to t = 15.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the endpoints of the arrow delimit a spatial length on the construction. In the right image, the arrow spans the horizontal distance between successive peaks of a periodic graph.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the horizontal double-headed arrow at the bottom. The double-headed arrow marks the combined horizontal extent of the two circles. The right image shows the magenta arrow joining the first two peaks, above the t-axis. The arrow gives one period of the graph, from t = 5 to t = 15. The physical dimension and the interval for one repetition are different quantities.

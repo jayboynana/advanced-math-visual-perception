@@ -1,22 +1,27 @@
-# AVP0025 — Single visual target
-
-MathVerse:354 / MathVerse:548 · different type · Numeric representation and conversion
+# AVP0025 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The integer 35 in both images.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The 35 beside the large triangle's right sloping side BD.
-- Right image: The tick label 35 where the pink horizontal dashed line meets the vertical axis.
+Left image: The 35 beside the large triangle's right sloping side BD. Right image: The tick label 35 where the pink horizontal dashed line meets the vertical axis.
+
+## Binding
+
+Left image: Segment BD, the right sloping side of the triangle. Right image: The dashed horizontal reference line through the plotted curve.
+
+## Mathematical type
+
+Left image: length Right image: coordinate
 
 ## Mathematical meanings
 
-Left image: Segment BD has a length value of 35. Right image: The horizontal dashed line marks the y-coordinate level 35.
+Left image: 35 gives the length of segment BD. Right image: 35 is the vertical coordinate of the dashed reference line.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The numeral 35 represents the length of BD on the left. On the right, it is the y-coordinate of the dashed reference line.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the 35 beside the large triangle's right sloping side BD. The right image shows the tick label 35 where the pink horizontal dashed line meets the vertical axis. The left number represents a length. The right number represents a vertical coordinate.

@@ -1,18 +1,23 @@
-# AVP1004 — Single visual target
-
-VisioMath:55_A / We-Math:116 · different type · Geometric markers
+# AVP1004 — Geometric markers
 
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/55_A.jpg`
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A vertical dashed line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The dashed line from the triangular graph's peak down to 8.
-- Right image: The vertical dashed line HG through both bases of the trapezoid.
+Left image: The dashed line from the triangular graph's peak down to 8. Right image: The vertical dashed line HG through both bases of the trapezoid.
+
+## Binding
+
+Left image: The graph's peak and its projection on the t-axis at 8. Right image: Trapezoid ABCD and the line through H and G on its parallel bases.
+
+## Mathematical type
+
+Left image: coordinate projection Right image: reflection axis
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the vertical dashed segment projects a plotted position to its horizontal coordinate. In the right image, the dashed line is the axis used to reflect a geometric figure.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the dashed line from the triangular graph's peak down to 8, where the vertical dashes link a plotted location to its value on the horizontal axis. The right image shows the vertical dashed line HG through both bases of the trapezoid, where the dashed line gives the line about which the figure is symmetric or is to be reflected.

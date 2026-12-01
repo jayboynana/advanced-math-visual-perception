@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: It gives the vertical coordinate 2 of the graph's maximum. Right image: It projects the maximum to the y-axis value 900.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "Both images use the mark in the same way: the horizontal dashed segment projects a plotted point or plateau to its ordinate."
+  "Binding": "Left image: The graph's peak at (2, 2) and its projection on the S-axis. Right image: The peak at (20, 900) and its projection on the y-axis.",
+  "Mathematical_type": "Left image: coordinate projection Right image: coordinate projection",
+  "Mathematical_meanings": "Left image: The dashed line projects the peak to its vertical coordinate S = 2. Right image: The dashed line projects the maximum to the y-axis value 900.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the short horizontal dashed segment at level 2, and the right image shows the horizontal dashed segment from the y-axis to the triangular peak. In both images, the horizontal dashes run from the graph to the vertical axis to read its ordinate."
 }

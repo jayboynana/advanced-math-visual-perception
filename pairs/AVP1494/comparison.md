@@ -1,29 +1,32 @@
-# AVP1494 — Single visual target
-
-VisioMath:510_A / MathVista:28 · same type · Mathematical roles of graphical elements
+# AVP1494 — Mathematical roles of graphical elements
 
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/510_A.jpg`
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-An unfilled circular outline.
+A circular outline with an unfilled interior.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The circular outline touching the three sides of the triangle.
-- Right image: The circular outline through A, B and C.
+Left image: The circular outline touching the three sides of the triangle. Right image: The circular outline through A, B and C.
+
+## Binding
+
+Left image: The circle inscribed in the triangle and tangent to all three sides. Right image: The geometric circle with diameter AB and point C on its circumference.
+
+## Mathematical type
+
+Left image: circle Right image: circle
 
 ## Mathematical meanings
 
-Left image: The outline is the incircle of the triangle. Right image: The outline is the circumference of the circle whose diameter is AB.
+Left image: The outline represents the incircle tangent to the three sides of the triangle. Right image: The outline represents the circumcircle of triangle ABC with AB as a diameter.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-In both images the feature traces the circumference of a geometric circle. The circular outline touching the three sides of the triangle. The circular outline through A, B and C.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the circular outline touching the three sides of the triangle. The right image shows the circular outline through A, B and C. The left outline represents the incircle tangent to the three sides of the triangle, and the right outline represents the circumcircle of triangle ABC with AB as a diameter.

@@ -1,22 +1,27 @@
-# AVP0538 — Single visual target
-
-DynaMath:424 / MV-MATH:526_1 · different type · Numeric representation and conversion
+# AVP0538 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notations 78 (left) and 78° (right).
+The notations 78 (left) and 78° (right).
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 78 appears Student B row and Math column.
-- Right image: The notation 78° appears beside the arc where the interior segment meets BC.
+Left image: The notation 78 appears in the Student B row and Math column. Right image: The number 78° appears beside the arc at the interior segment’s foot on BC.
+
+## Binding
+
+Left image: Student B's math result. Right image: The angle formed between the interior segment and the ray along BC toward C, at the segment's foot on BC.
+
+## Mathematical type
+
+Left image: score Right image: angle
 
 ## Mathematical meanings
 
-Left image: 78 is Student B's math score. Right image: 78° measures the marked angle at the foot of the interior segment.
+Left image: 78 is Student B's math score. Right image: 78° measures the angle between the interior segment and the portion of the base that leads toward C.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents a tabulated score. The notation on the right represents an angle measure.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 78 appears in the Student B row and Math column. In the right image, the number 78° appears beside the arc at the interior segment’s foot on BC. The left number represents a score. The right number represents an angle measure.

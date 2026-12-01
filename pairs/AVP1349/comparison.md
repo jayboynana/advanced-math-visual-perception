@@ -1,18 +1,23 @@
-# AVP1349 — Single visual target
-
-MV-MATH:952_1 / MV-MATH:615_1 · same type · Numeric representation and conversion
+# AVP1349 — Numeric representation and conversion
 
 ![Left image](left.jpg)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 1.
+The number 1.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 1 appears below the vertical projection of a point on the right branch.
-- Right image: The notation 1 appears below the positive x-axis tick.
+Left image: The notation 1 appears below the vertical projection of a point on the right branch. Right image: The notation 1 appears below the positive x-axis tick.
+
+## Binding
+
+Left image: The point on the curve aligned with both dashed guides. Right image: The indicated tick on the parabola's horizontal axis.
+
+## Mathematical type
+
+Left image: coordinate Right image: coordinate
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-The numeral gives the same horizontal coordinate in both images.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 1 appears below the vertical projection of a point on the right branch. In the right image, the notation 1 appears below the positive x-axis tick. The notation sets the same horizontal coordinate value in both.

@@ -1,22 +1,27 @@
-# AVP1691 — Single visual target
-
-MathVista:59 / MV-MATH:634_1 · different type · Mathematical roles of symbols
+# AVP1691 — Mathematical roles of symbols
 
 ![Left image](left.jpg)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
 The uppercase letter O.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: O at the center dot on the diameter AB.
-- Right image: O at the label at the crossing of the axes to the right of the parabola’s vertex.
+Left image: O at the center dot on the diameter AB. Right image: O at the label at the crossing of the axes to the right of the parabola’s vertex.
+
+## Binding
+
+Left image: The center dot on the diameter AB. Right image: The point at the crossing of the axes to the right of the parabola’s vertex.
+
+## Mathematical type
+
+Left image: point Right image: point
 
 ## Mathematical meanings
 
-Left image: O names the center of the circle (the center dot on the diameter AB). Right image: O names the origin of the coordinate axes (the label at the crossing of the axes to the right of the parabola’s vertex).
+Left image: O names the center of the shown circle. Right image: O names the coordinate origin, the point at the crossing of the axes to the right of the parabola’s vertex.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-On the left, O names the center of the circle (the center dot on the diameter AB). On the right, O names the origin of the coordinate axes (the label at the crossing of the axes to the right of the parabola’s vertex).
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, O names the center of the shown circle. On the right, O names the coordinate origin, the point at the crossing of the axes to the right of the parabola’s vertex. Both are in the point category, with different roles as circle center name and coordinate origin name.

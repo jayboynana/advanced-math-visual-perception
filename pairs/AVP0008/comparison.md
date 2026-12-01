@@ -1,18 +1,23 @@
-# AVP0008 — Single visual target
-
-MathVerse:531 / MathVerse:535 · same type · Numeric representation and conversion
+# AVP0008 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The decimal 1.2 in both images.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The first component, 1.2, of the orange peak point's coordinate label (1.2,5.5).
-- Right image: The second component, 1.2, of the orange point's coordinate label (2π/3,1.2).
+Left image: The first component, 1.2, of the orange peak point's coordinate label (1.2,5.5). Right image: The second component, 1.2, of the orange point's coordinate label (2π/3,1.2).
+
+## Binding
+
+Left image: The marked orange peak of the curve. Right image: The orange point on the dashed horizontal guide.
+
+## Mathematical type
+
+Left image: coordinate Right image: coordinate
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The decimal 1.2 is the x-coordinate of the marked point on the left and the y-coordinate of the marked point on the right.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left 1.2 is the first entry of the orange peak’s coordinate pair. The right 1.2 is the second entry of the indicated point’s pair. The two entries are coordinates with equal numbers but along different axes.

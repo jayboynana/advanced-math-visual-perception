@@ -1,23 +1,27 @@
 {
   "pair_id": "AVP1653",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP1653",
+  "authoring_id": "v10_AVP1653",
   "condition": "graphical_roles",
   "condition_name": "Mathematical roles of graphical elements",
   "subcondition": "horizontal_dashed_line",
   "type_class": "same type",
-  "semantic_relation": "same_meaning",
+  "semantic_relation": "different_meaning",
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "A horizontal dashed line.",
+    "visual_information": "A horizontal dashed or dotted line.",
     "left_evidence": "The orange dashed horizontal line through the tick at 1.",
     "right_evidence": "The pink dashed horizontal line through the marked point of height 3.3.",
-    "left_meaning": "The dashed line marks the fixed output level y = 1.",
-    "right_meaning": "The dashed line shows the fixed output level y = 3.3.",
-    "same_meaning": true,
-    "reason": "In both images the feature marks a fixed output level for comparison. The orange dashed horizontal line through the tick at 1. The pink dashed horizontal line through the marked point of height 3.3."
+    "left_meaning": "The horizontal guide indicates that the oscillation is centered on y = 1.",
+    "right_meaning": "The horizontal guide indicates that the oscillation is centered on y = 3.3.",
+    "same_meaning": false,
+    "reason": "The left image shows the orange dashed horizontal line through the tick at 1. The right image shows the pink dashed horizontal line through the marked point of height 3.3. The left horizontal reference aligns with y = 1, and the right horizontal reference aligns with y = 3.3. The two lines specify different vertical levels.",
+    "left_binding": "The midline at y = 1 halfway between the peaks and troughs of the wave.",
+    "right_binding": "The midline at y = 3.3 halfway between the peaks and troughs of the wave.",
+    "left_type": "midline",
+    "right_type": "midline"
   },
   "left": {
     "dataset": "MathVista",
@@ -78,21 +82,23 @@
     "condition": "condition/graphical_roles/AVP1653"
   },
   "label": {
-    "mathematical_meanings": "Left image: The dashed line marks the fixed output level y = 1. Right image: The dashed line shows the fixed output level y = 3.3.",
-    "same_mathematical_meanings": "yes",
-    "Rationales": "In both images the feature marks a fixed output level for comparison. The orange dashed horizontal line through the tick at 1. The pink dashed horizontal line through the marked point of height 3.3."
+    "Binding": "Left image: The midline at y = 1 halfway between the peaks and troughs of the wave. Right image: The midline at y = 3.3 halfway between the peaks and troughs of the wave.",
+    "Mathematical_type": "Left image: midline Right image: midline",
+    "Mathematical_meanings": "Left image: The horizontal guide indicates that the oscillation is centered on y = 1. Right image: The horizontal guide indicates that the oscillation is centered on y = 3.3.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "The left image shows the orange dashed horizontal line through the tick at 1. The right image shows the pink dashed horizontal line through the marked point of height 3.3. The left horizontal reference aligns with y = 1, and the right horizontal reference aligns with y = 3.3. The two lines specify different vertical levels."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: A horizontal dashed line.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A horizontal dashed or dotted line.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The orange dashed horizontal line through the tick at 1. The pink dashed horizontal line through the marked point of height 3.3.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The orange dashed horizontal line through the tick at 1. Right image: The pink dashed horizontal line through the marked point of height 3.3.",
     "eligible_for_strict_scoring": true
   }
 }

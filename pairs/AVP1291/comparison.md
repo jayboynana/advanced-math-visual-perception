@@ -1,18 +1,23 @@
-# AVP1291 — Single visual target
-
-MathVerse:337 / MathVista:318 · same type · Numeric representation and conversion
+# AVP1291 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notations 48° (left) and 48 ft (right).
+The notations 48° (left) and 48 ft (right).
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 48° appears next to the purple wedge at B.
-- Right image: The notation 48 ft appears beside the left vertical side.
+Left image: The notation 48° appears next to the purple wedge at B. Right image: The notation 48 ft appears beside the left vertical side.
+
+## Binding
+
+Left image: The angle at B between the westward ray and ray BC. Right image: The left vertical side, perpendicular to both bases of the trapezoid.
+
+## Mathematical type
+
+Left image: angle Right image: length
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents an angle measure. The notation on the right represents a height.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 48° appears next to the purple wedge at B. In the right image, the notation 48 ft appears beside the left vertical side. The left number represents an angle measure. The right number represents a length.

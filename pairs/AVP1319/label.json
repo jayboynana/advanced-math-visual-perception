@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: 1 names the marked angle at A. Right image: 1 names the marked angle on the left of the crossing.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "The bare numeral 1 is associated with an angle in both drawings and identifies which angle is referenced."
+  "Binding": "Left image: The marked angle at A between the horizontal rightward ray and ray AB. Right image: The left-hand angle where the two diagonals cross.",
+  "Mathematical_type": "Left image: angle identifier Right image: angle identifier",
+  "Mathematical_meanings": "Left image: 1 names the marked angle at A. Right image: 1 names the marked angle on the left of the crossing.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "In the left image, the notation 1 appears beside the arc at A below the transversal. In the right image, the notation 1 appears beside the left angle arc where the diagonals cross. The unadorned number 1 serves as the local index of the marked angle in each diagram."
 }

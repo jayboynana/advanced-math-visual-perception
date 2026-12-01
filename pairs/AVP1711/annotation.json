@@ -1,23 +1,27 @@
 {
   "pair_id": "AVP1711",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP1711",
+  "authoring_id": "v10_AVP1711",
   "condition": "symbolic_roles",
   "condition_name": "Mathematical roles of symbols",
   "subcondition": "horizontal_coordinate_same",
   "type_class": "same type",
-  "semantic_relation": "same_meaning",
+  "semantic_relation": "different_meaning",
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
     "visual_information": "The lowercase letter a.",
     "left_evidence": "a at the label under the first marked position on the horizontal axis.",
     "right_evidence": "a at the label beneath the left dashed projection.",
-    "left_meaning": "a denotes a specific value on the horizontal input axis (the label under the first marked position on the horizontal axis).",
-    "right_meaning": "a denotes a specific value on the horizontal input axis (the label beneath the left dashed projection).",
-    "same_meaning": true,
-    "reason": "In both images, a denotes a specific value on the horizontal input axis. The relevant locations are the label under the first marked position on the horizontal axis on the left and the label beneath the left dashed projection on the right."
+    "left_meaning": "a marks a reference input on the horizontal axis.",
+    "right_meaning": "a gives the x-coordinate of the left endpoint of the plotted trace.",
+    "same_meaning": false,
+    "reason": "On the left, a marks a reference input on the horizontal axis. On the right, a gives the x-coordinate of the left endpoint of the plotted trace. Both are in the coordinate category, with different roles as reference input coordinate and left endpoint coordinate.",
+    "left_binding": "The first marked position on the horizontal axis.",
+    "right_binding": "The line segment’s left endpoint projected to the horizontal axis.",
+    "left_type": "coordinate",
+    "right_type": "coordinate"
   },
   "left": {
     "dataset": "MathVista",
@@ -76,21 +80,23 @@
     "condition": "condition/symbolic_roles/AVP1711"
   },
   "label": {
-    "mathematical_meanings": "Left image: a denotes a specific value on the horizontal input axis (the label under the first marked position on the horizontal axis). Right image: a denotes a specific value on the horizontal input axis (the label beneath the left dashed projection).",
-    "same_mathematical_meanings": "yes",
-    "Rationales": "In both images, a denotes a specific value on the horizontal input axis. The relevant locations are the label under the first marked position on the horizontal axis on the left and the label beneath the left dashed projection on the right."
+    "Binding": "Left image: The first marked position on the horizontal axis. Right image: The line segment’s left endpoint projected to the horizontal axis.",
+    "Mathematical_type": "Left image: coordinate Right image: coordinate",
+    "Mathematical_meanings": "Left image: a marks a reference input on the horizontal axis. Right image: a gives the x-coordinate of the left endpoint of the plotted trace.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "On the left, a marks a reference input on the horizontal axis. On the right, a gives the x-coordinate of the left endpoint of the plotted trace. Both are in the coordinate category, with different roles as reference input coordinate and left endpoint coordinate."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: The lowercase letter a.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The lowercase letter a.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "a at the label under the first marked position on the horizontal axis. a at the label beneath the left dashed projection.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: a at the label under the first marked position on the horizontal axis. Right image: a at the label beneath the left dashed projection.",
     "eligible_for_strict_scoring": true
   }
 }

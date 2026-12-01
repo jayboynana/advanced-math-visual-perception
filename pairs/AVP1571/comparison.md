@@ -1,18 +1,23 @@
-# AVP1571 — Single visual target
-
-MathVerse:481 / VisioMath:131_A · same type · Mathematical roles of graphical elements
+# AVP1571 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 [Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/131_A.jpg`
 
-## Shared or similar visual information
+## Visual feature
 
-An unfilled circular outline.
+A circular outline with an unfilled interior.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The hollow circle at the left end of the curve at (−3, 0).
-- Right image: The hollow circle at O at the start of the piecewise straight trace.
+Left image: The hollow circle at the left end of the curve at (−3, 0). Right image: The hollow circle at O at the start of the piecewise trace.
+
+## Binding
+
+Left image: The left-hand endpoint (−3, 0) of the blue trace. Right image: The origin O at the start of the piecewise trace.
+
+## Mathematical type
+
+Left image: point Right image: point
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images the feature marks an ordered pair excluded from the plotted trace. The hollow circle at the left end of the curve at (−3, 0). The hollow circle at O at the start of the piecewise straight trace.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the hollow circle at the left end of the curve at (−3, 0). The right image shows the hollow circle at O at the start of the piecewise trace. Each hollow marker excludes its bound ordered pair from the plotted graph. The positions of the two excluded points belong to their respective bindings.

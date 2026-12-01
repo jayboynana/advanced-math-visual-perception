@@ -1,22 +1,27 @@
-# AVP1608 — Single visual target
-
-DynaMath:15 / MathVista:32 · different type · Mathematical roles of graphical elements
+# AVP1608 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A solid straight line rising from left to right.
+A solid straight line sloping upward from left to right.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The red straight line rising from left to right.
-- Right image: The rising straight segment from A to C inside ABCD.
+Left image: The red straight line rising from left to right. Right image: The rising straight segment from A to C inside ABCD.
+
+## Binding
+
+Left image: The coordinate relation traced by the red line across the graph. Right image: Opposite vertices A and C of quadrilateral ABCD.
+
+## Mathematical type
+
+Left image: function Right image: segment
 
 ## Mathematical meanings
 
-Left image: The red trace gives a linear function with positive slope. Right image: The segment is a diagonal connecting opposite vertices of the quadrilateral.
+Left image: The straight graph represents a function with a positive slope and a positive vertical intercept. Right image: The segment is a diagonal connecting opposite vertices of the quadrilateral.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The feature plots a linear relationship between coordinates in the left image and connects opposite vertices of a quadrilateral in the right image. The red straight line rising from left to right. The rising straight segment from A to C inside ABCD.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature plots a positive-slope linear relationship, as shown by the red straight line rising from left to right. In the right image, it connects opposite vertices as a quadrilateral diagonal, as shown by the rising straight segment from A to C inside ABCD.

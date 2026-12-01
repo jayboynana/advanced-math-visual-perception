@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP1331",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP1331",
+  "authoring_id": "v10_AVP1331",
   "condition": "numeric_representation",
   "condition_name": "Numeric representation and conversion",
   "subcondition": "numeral_role_difference",
@@ -11,13 +11,17 @@
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "The numerical notation 14.",
+    "visual_information": "The number 14.",
     "left_evidence": "The notation 14 appears beside JK.",
     "right_evidence": "The notation 14 appears inside circle A outside the overlap.",
     "left_meaning": "14 is the length of the hypotenuse JK.",
     "right_meaning": "14 belongs to A only.",
     "same_meaning": false,
-    "reason": "The notation on the left represents a hypotenuse length. The notation on the right represents an element of one set."
+    "reason": "In the left image, the notation 14 appears beside JK. In the right image, the notation 14 appears inside circle A outside the overlap. The left number represents a length. The right number represents a member of a set.",
+    "left_binding": "Segment JK, the triangle's hypotenuse.",
+    "right_binding": "The part of set A outside set B.",
+    "left_type": "length",
+    "right_type": "set element"
   },
   "left": {
     "dataset": "MathVista",
@@ -77,21 +81,23 @@
     "condition": "condition/numeric_representation/AVP1331"
   },
   "label": {
-    "mathematical_meanings": "Left image: 14 is the length of the hypotenuse JK. Right image: 14 belongs to A only.",
-    "same_mathematical_meanings": "no",
-    "Rationales": "The notation on the left represents a hypotenuse length. The notation on the right represents an element of one set."
+    "Binding": "Left image: Segment JK, the triangle's hypotenuse. Right image: The part of set A outside set B.",
+    "Mathematical_type": "Left image: length Right image: set element",
+    "Mathematical_meanings": "Left image: 14 is the length of the hypotenuse JK. Right image: 14 belongs to A only.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "In the left image, the notation 14 appears beside JK. In the right image, the notation 14 appears inside circle A outside the overlap. The left number represents a length. The right number represents a member of a set."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: The numerical notation 14.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The number 14.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The notation 14 appears beside JK. The notation 14 appears inside circle A outside the overlap.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The notation 14 appears beside JK. Right image: The notation 14 appears inside circle A outside the overlap.",
     "eligible_for_strict_scoring": true
   }
 }

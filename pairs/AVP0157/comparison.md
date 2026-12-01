@@ -1,18 +1,23 @@
-# AVP0157 — Single visual target
-
-MathVista:154 / MathVista:308 · same type · Numeric representation and conversion
+# AVP0157 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 0.5.
+The number 0.5.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 0.5 appears in g(x) = 0.5ˣ.
-- Right image: The notation 0.5 appears at the vertical-axis tick midway above the x-axis.
+Left image: The notation 0.5 appears in g(x) = 0.5ˣ. Right image: The notation 0.5 appears at the vertical-axis tick midway above the x-axis.
+
+## Binding
+
+Left image: The exponential power 0.5ˣ in the formula for g(x). Right image: The vertical-axis tick between the horizontal axis and the top labeled tick.
+
+## Mathematical type
+
+Left image: exponential base Right image: coordinate
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents an exponential base. The notation on the right represents a vertical coordinate.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 0.5 appears in g(x) = 0.5ˣ. In the right image, the notation 0.5 appears at the vertical-axis tick midway above the x-axis. The left number represents an exponential base. The right number represents a vertical coordinate.

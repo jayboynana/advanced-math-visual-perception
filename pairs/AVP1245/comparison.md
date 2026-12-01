@@ -1,18 +1,23 @@
-# AVP1245 — Single visual target
-
-MV-MATH:1905_2 / MathVista:318 · same type · Numeric representation and conversion
+# AVP1245 — Numeric representation and conversion
 
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notations 53° (left) and 53 ft (right).
+The notations 53° (left) and 53 ft (right).
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 53° appears beside the arc at C.
-- Right image: The notation 53 ft appears below the trapezoid.
+Left image: The notation 53° appears beside the arc at C. Right image: The notation 53 ft appears below the trapezoid.
+
+## Binding
+
+Left image: The angle at C between CA and CB. Right image: The lower horizontal base of the trapezoid.
+
+## Mathematical type
+
+Left image: angle Right image: length
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents an angle measure. The notation on the right represents a segment length.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 53° appears beside the arc at C. In the right image, the notation 53 ft appears below the trapezoid. The left number represents an angle measure. The right number represents a length.

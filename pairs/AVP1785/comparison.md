@@ -1,22 +1,27 @@
-# AVP1785 — Single visual target
-
-DynaMath:195 / DynaMath:89 · different type · Mathematical roles of symbols
+# AVP1785 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The uppercase letter A.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: A at the upper-left corner of the square.
-- Right image: A at the top element in the f(x) oval receiving an arrow from 2.
+Left image: A at the upper-left corner of the square. Right image: A at the top element in the f(x) oval receiving an arrow from 2.
+
+## Binding
+
+Left image: The upper-left corner of the square. Right image: The top output element reached by the arrow from 2.
+
+## Mathematical type
+
+Left image: point Right image: set element
 
 ## Mathematical meanings
 
-Left image: A names a specific point in the diagram (the upper-left corner of the square). Right image: A names an element of the output set of the mapping (the top element in the f(x) oval receiving an arrow from 2).
+Left image: A identifies the upper-left corner of the square. Right image: A identifies the top output element reached by the arrow from 2.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-On the left, A names a specific point in the diagram (the upper-left corner of the square). On the right, A names an element of the output set of the mapping (the top element in the f(x) oval receiving an arrow from 2).
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, A identifies the upper-left corner of the square. On the right, A identifies the top output element reached by the arrow from 2.

@@ -1,22 +1,27 @@
-# AVP1390 — Single visual target
-
-MV-MATH:952_1 / MV-MATH:96_1 · same type · Numeric representation and conversion
+# AVP1390 — Numeric representation and conversion
 
 ![Left image](left.jpg)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 4.
+The number 4.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 4 appears left of the y-axis at the guide level.
-- Right image: The notation 4 appears on the y-axis beside the upper horizontal guide.
+Left image: The notation 4 appears left of the y-axis at the guide level. Right image: The notation 4 appears on the y-axis beside the upper horizontal guide.
+
+## Binding
+
+Left image: The point on the curve aligned with both dashed guides. Right image: The left endpoint of the plotted line segment.
+
+## Mathematical type
+
+Left image: coordinate Right image: coordinate
 
 ## Mathematical meanings
 
-Left image: 4 is the vertical coordinate of the point indicated by the guide. Right image: 4 is the height of the segment's left endpoint.
+Left image: 4 is the vertical coordinate of the point indicated by the guide. Right image: 4 is the y-coordinate of the left endpoint of the plotted line segment.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-The numeral gives the same vertical coordinate in both images.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 4 appears left of the y-axis at the guide level. In the right image, the notation 4 appears on the y-axis beside the upper horizontal guide. The notation sets the same vertical coordinate value in both.

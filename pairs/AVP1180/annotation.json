@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP1180",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP1180",
+  "authoring_id": "v10_AVP1180",
   "condition": "geometric_markers",
   "condition_name": "Geometric markers",
   "subcondition": "dashed_curve_hidden_rim",
@@ -17,7 +17,11 @@
     "left_meaning": "The arc depicts the hidden lower rim of the truncated cone.",
     "right_meaning": "The arc depicts the hidden rear part of the cylinder's base rim.",
     "same_meaning": true,
-    "reason": "Both images use the mark in the same way: the dashes trace an occluded portion of a circular rim in a solid diagram."
+    "reason": "The left image shows the dashed rear arc of the larger bottom rim, and the right image shows the dashed back arc of the gray lower oval. In both images, the dashed arc depicts the far portion of a circular contour in a three-dimensional view.",
+    "left_binding": "The lower circular rim of the truncated cone.",
+    "right_binding": "The rim of the shaded lower circular base of the cylinder.",
+    "left_type": "boundary",
+    "right_type": "boundary"
   },
   "left": {
     "dataset": "VisioMath",
@@ -74,21 +78,23 @@
     "condition": "condition/geometric_markers/AVP1180"
   },
   "label": {
-    "mathematical_meanings": "Left image: The arc depicts the hidden lower rim of the truncated cone. Right image: The arc depicts the hidden rear part of the cylinder's base rim.",
-    "same_mathematical_meanings": "yes",
-    "Rationales": "Both images use the mark in the same way: the dashes trace an occluded portion of a circular rim in a solid diagram."
+    "Binding": "Left image: The lower circular rim of the truncated cone. Right image: The rim of the shaded lower circular base of the cylinder.",
+    "Mathematical_type": "Left image: boundary Right image: boundary",
+    "Mathematical_meanings": "Left image: The arc depicts the hidden lower rim of the truncated cone. Right image: The arc depicts the hidden rear part of the cylinder's base rim.",
+    "Same_mathematical_meanings": "yes",
+    "Rationales": "The left image shows the dashed rear arc of the larger bottom rim, and the right image shows the dashed back arc of the gray lower oval. In both images, the dashed arc depicts the far portion of a circular contour in a three-dimensional view."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: A dashed curve.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A dashed curve.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The dashed rear arc of the larger bottom rim. The dashed back arc of the gray lower oval.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The dashed rear arc of the larger bottom rim. Right image: The dashed back arc of the gray lower oval.",
     "eligible_for_strict_scoring": true
   }
 }

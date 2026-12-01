@@ -1,18 +1,23 @@
-# AVP1306 — Single visual target
-
-DynaMath:487 / MathVista:310 · different type · Numeric representation and conversion
+# AVP1306 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 8.
+The number 8.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 8 appears top-left cell of matrix A.
-- Right image: The notation 8 appears next to the interior segment with the pink square at the upper end.
+Left image: The notation 8 appears in the top-left cell of matrix A. Right image: The notation 8 appears next to the interior segment with the pink square at the upper end.
+
+## Binding
+
+Left image: Row 1, column 1 of matrix A. Right image: The altitude from the lower-left vertex to the hypotenuse.
+
+## Mathematical type
+
+Left image: matrix entry Right image: length
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents a matrix entry. The notation on the right represents a height.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 8 appears in the top-left cell of matrix A. In the right image, the notation 8 appears next to the interior segment with the pink square at the upper end. The left number represents a matrix entry. The right number represents a length.

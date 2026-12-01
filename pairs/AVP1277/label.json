@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: 45° measures the angle between BA and BH. Right image: 45° measures the indicated angle at A.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "Each notation is placed next to the marked angle and specifies the same angle measure of 45°."
+  "Binding": "Left image: The angle at B between BA and BH. Right image: The angle at A between the northward ray and ray AM.",
+  "Mathematical_type": "Left image: angle Right image: angle",
+  "Mathematical_meanings": "Left image: 45° measures the angle between BA and BH. Right image: 45° measures the indicated angle at A.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "In the left image, the notation 45° appears beside the angle arc at B. In the right image, the notation 45° appears between the north direction and the line from A to M. Each number gives an angle measure of 45°."
 }

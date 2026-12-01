@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: BD is perpendicular to AC. Right image: AB is perpendicular to BC.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "Both images use the mark in the same way: a square placed in the angle between two segments marks those segments as perpendicular."
+  "Binding": "Left image: Segments BD and AC at D. Right image: Sides AB and BC at B.",
+  "Mathematical_type": "Left image: perpendicularity Right image: perpendicularity",
+  "Mathematical_meanings": "Left image: BD is perpendicular to AC. Right image: AB is perpendicular to BC.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the square at D on the diagonal through A and C, and the right image shows the square at B where AB meets the triangle base. In both images, the square at the junction marks a 90° angle between the indicated lines or segments."
 }

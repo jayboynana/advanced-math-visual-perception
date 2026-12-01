@@ -1,22 +1,27 @@
-# AVP0516 — Single visual target
-
-MathVerse:331 / MathVerse:530 · different type · Numeric representation and conversion
+# AVP0516 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notations 45° and (1/4)π.
+The expressions 45° (left) and (1/4)π (right).
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The single 45° label inside the red angle at A.
-- Right image: The (1/4)π expression as the first component of the upper orange point annotation.
+Left image: The single 45° label inside the red angle at A. Right image: The (1/4)π expression as the first component of the upper orange point annotation.
+
+## Binding
+
+Left image: The angle at A between the northward ray and ray AP. Right image: The upper orange peak on the oscillating curve.
+
+## Mathematical type
+
+Left image: angle Right image: coordinate
 
 ## Mathematical meanings
 
-Left image: 45° measures the angle between ray AP and the northward ray at A. Right image: (1/4)π gives the horizontal coordinate of the upper marked point on the function graph.
+Left image: 45° measures the angle between ray AP and the northward ray at A. Right image: π/4 is the x-coordinate of the upper orange peak.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-45 degrees equals pi/4 radians numerically. The first expression specifies an angle measure, while the second specifies an x-coordinate.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left notation is inside the arc at A, where it measures an angle of 45°. The right notation is the first component of the marked peak’s coordinate pair, where it gives x = π/4. Converting 45° gives π/4 radians, while the two diagrams assign these equal numbers to different mathematical quantities.

@@ -1,22 +1,27 @@
-# AVP1784 — Single visual target
-
-MathVerse:519 / MathVista:23 · same type · Mathematical roles of symbols
+# AVP1784 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The lowercase letter f.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: f at the label beside the cyan parabola.
-- Right image: f at the f in the absolute-value formula beside the blue V.
+Left image: f at the label beside the cyan parabola. Right image: f at the f in the absolute-value formula beside the blue V.
+
+## Binding
+
+Left image: The function graphed as the cyan parabola y = 5x − x². Right image: The absolute-value function f(x) = |2x − 3| + 1.
+
+## Mathematical type
+
+Left image: function Right image: function
 
 ## Mathematical meanings
 
-Left image: f names the plotted function (the label beside the cyan parabola). Right image: f names the plotted function (the f in the absolute-value formula beside the blue V).
+Left image: f names the function graphed as the cyan parabola y = 5x − x². Right image: f names the absolute-value function f(x) = |2x − 3| + 1.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images, f names the plotted function. The relevant locations are the label beside the cyan parabola on the left and the f in the absolute-value formula beside the blue V on the right.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, f names the function graphed as the cyan parabola y = 5x − x². On the right, f names the absolute-value function f(x) = |2x − 3| + 1. Both uses have the role of function name.

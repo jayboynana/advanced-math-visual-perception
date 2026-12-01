@@ -1,18 +1,23 @@
-# AVP1085 — Single visual target
-
-MathVerse:334 / We-Math:406 · same type · Geometric markers
+# AVP1085 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-An upward arrow on a straight vertical line.
+An upward-pointing arrow on a vertical line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The upward arrow under N at the top of the vertical line through O.
-- Right image: The upward arrow beside North at the upper left.
+Left image: The upward arrow under N at the top of the vertical line through O. Right image: The upward arrow beside North at the upper left.
+
+## Binding
+
+Left image: The compass line through O under the label N. Right image: The orientation of the route through the labeled points.
+
+## Mathematical type
+
+Left image: direction Right image: direction
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Both images use the mark in the same way: the arrow sets the compass-north reference for the geometry.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the upward arrow under N at the top of the vertical line through O, and the right image shows the upward arrow beside North at the upper left. In both images, the upward arrow under the north label gives the compass reference for interpreting bearings.

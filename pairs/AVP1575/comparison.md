@@ -1,18 +1,23 @@
-# AVP1575 — Single visual target
-
-VisioMath:540_A / VisioMath:1256_A · same type · Mathematical roles of graphical elements
+# AVP1575 — Mathematical roles of graphical elements
 
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/540_A.jpg`
 [Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/1256_A.jpg`
 
-## Shared or similar visual information
+## Visual feature
 
-A solid horizontal segment distinct from any axis or gridline.
+A solid horizontal line segment other than an axis or gridline.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The solid flat part of the temperature trace at 100 °C.
-- Right image: The flat top of the plotted trace between t = 4 and t = 8, at S = 16.
+Left image: The solid flat part of the temperature trace at 100 °C. Right image: The flat top of the plotted trace between t = 4 and t = 8, at S = 16.
+
+## Binding
+
+Left image: The temperature-versus-time graph during the interval at 100 °C. Right image: The S-versus-time graph on t = 4 to t = 8.
+
+## Mathematical type
+
+Left image: function Right image: function
 
 ## Mathematical meanings
 
@@ -20,10 +25,8 @@ Left image: The graph segment indicates that the temperature remains 100 °C dur
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-In both images the feature plots a constant function output over an interval. The solid flat part of the temperature trace at 100 °C. The flat top of the plotted trace between t = 4 and t = 8, at S = 16.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the solid flat part of the temperature trace at 100 °C. The right image shows the flat top of the plotted trace between t = 4 and t = 8, at S = 16. The plateaus encode different constant outputs on their respective intervals. The left output is T = 100 °C, and the right output is S = 16 cm².

@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: 0.5 is a vertical-axis coordinate. Right image: 0.5 is the vertical coordinate at that tick.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "The numeral gives the same vertical coordinate in both images."
+  "Binding": "Left image: The vertical-axis tick between the horizontal axis and the top labeled tick. Right image: The vertical-axis tick between 0.0 and 1.0.",
+  "Mathematical_type": "Left image: coordinate Right image: coordinate",
+  "Mathematical_meanings": "Left image: 0.5 is a vertical-axis coordinate. Right image: 0.5 is the vertical coordinate at that tick.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "In the left image, the notation 0.5 appears at the vertical-axis tick midway above the x-axis. In the right image, the notation 0.5 appears at the vertical-axis tick midway between 0.0 and 1.0. The notation sets the same vertical coordinate value in both."
 }

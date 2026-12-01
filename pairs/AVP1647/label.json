@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The axis gives the first Cartesian coordinate of points in the geometric construction. Right image: The axis measures the horizontal Cartesian input to the curve.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "In both images the feature measures the horizontal Cartesian coordinate. The x-axis through the circle’s center and across the tangent drawing. The x-axis labeled with −π and π."
+  "Binding": "Left image: The coordinate plane carrying the circle x² + y² = 25 and its tangent. Right image: The coordinate plane carrying the curve shown between −π and π.",
+  "Mathematical_type": "Left image: coordinate axis Right image: coordinate axis",
+  "Mathematical_meanings": "Left image: The axis gives the first Cartesian coordinate of points in the geometric construction. Right image: The axis measures the horizontal Cartesian input to the curve.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the horizontal axis through the center of the circle labeled x² + y² = 25. The right image shows the x-axis labeled with −π and π. Both axes give the first Cartesian coordinate of points in their respective plots."
 }

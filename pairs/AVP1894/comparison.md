@@ -1,29 +1,32 @@
-# AVP1894 — Single visual target
-
-MathVista:206 / MathVista:310 · same type · Mathematical roles of symbols
+# AVP1894 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The lowercase letter x.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: x at the label beneath the segment from Q′ to Q.
-- Right image: x at the label on the dimension arrow spanning the slanted side.
+Left image: x at the label beneath the segment from Q′ to Q. Right image: x at the label on the dimension arrow spanning the slanted side.
+
+## Binding
+
+Left image: The horizontal segment Q′Q. Right image: The whole slanted side of the right triangle.
+
+## Mathematical type
+
+Left image: length Right image: length
 
 ## Mathematical meanings
 
-Left image: x gives an unknown length (the label beneath the segment from Q′ to Q). Right image: x gives an unknown length (the label on the dimension arrow spanning the slanted side).
+Left image: x denotes the unknown length of the horizontal segment Q′Q. Right image: x denotes the unknown length of the whole slanted side of the right triangle.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-In both images, x represents an unknown length. The relevant locations are the label beneath the segment from Q′ to Q on the left and the label on the dimension arrow spanning the slanted side on the right.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, x denotes the unknown length of the horizontal segment Q′Q. On the right, x denotes the unknown length of the whole slanted side of the right triangle. Both are in the length category, with different roles as separation between corresponding vertices and hypotenuse length.

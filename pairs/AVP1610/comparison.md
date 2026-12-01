@@ -1,18 +1,23 @@
-# AVP1610 — Single visual target
-
-DynaMath:154 / DynaMath:97 · same type · Mathematical roles of graphical elements
+# AVP1610 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A shaded region.
+A region shaded with a single fill color.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The pale blue central patch between four quarter-circle arcs in the square.
-- Right image: The dark segment enclosed by the chord and arc in the upper-right of the circle.
+Left image: The pale blue central patch between four quarter-circle arcs in the square. Right image: The dark segment enclosed by the chord and arc in the upper-right of the circle.
+
+## Binding
+
+Left image: The central region of the square outside the four corner sectors. Right image: The circular segment between the upper-right chord and its subtended arc.
+
+## Mathematical type
+
+Left image: region Right image: region
 
 ## Mathematical meanings
 
@@ -20,10 +25,8 @@ Left image: The shading selects the central area left outside the four corner se
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-In both images the feature selects a geometric area. The pale blue central patch between four quarter-circle arcs in the square. The dark segment enclosed by the chord and arc in the upper-right of the circle.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the pale blue central patch between four quarter-circle arcs in the square. The right image shows the dark segment enclosed by the chord and arc in the upper-right of the circle. The left fill selects the remainder after unshaded pieces are removed. The right fill selects the circular segment enclosed by an arc and a chord.

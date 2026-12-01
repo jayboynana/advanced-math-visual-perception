@@ -1,18 +1,23 @@
-# AVP1073 — Single visual target
-
-MathVision:2078 / VisioMath:505_A · same type · Geometric markers
+# AVP1073 — Geometric markers
 
 ![Left image](left.jpg)
 [Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/505_A.jpg`
 
-## Shared or similar visual information
+## Visual feature
 
 A vertical dashed line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The dashed vertical edge joining H and D.
-- Right image: The vertical dashed segment at the rear-left corner of the cuboid.
+Left image: The dashed vertical edge joining H and D. Right image: The vertical dashed segment at the rear-left corner of the cuboid.
+
+## Binding
+
+Left image: Edge HD at the rear corner of the solid. Right image: The rear vertical edge at the left of the cuboid.
+
+## Mathematical type
+
+Left image: boundary Right image: boundary
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Both images use the mark in the same way: the dashed vertical segment depicts an occluded edge of a solid.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the dashed vertical edge joining H and D, and the right image shows the vertical dashed segment at the rear-left corner of the cuboid. In both images, the dashed segment joins corners along an edge that is hidden in the solid view.

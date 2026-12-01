@@ -1,18 +1,23 @@
-# AVP1327 — Single visual target
-
-MathVista:767 / MathVista:997 · different type · Numeric representation and conversion
+# AVP1327 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The exponent 2 in x².
+The raised numeral 2 in x².
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation x² appears in the first term of the circle equation.
-- Right image: The notation x² appears in kx²/2 to the right of the curve.
+Left image: The notation x² appears in the first term of the circle equation. Right image: The notation x² appears in kx²/2 to the right of the curve.
+
+## Binding
+
+Left image: The base x in the first term of the circle equation x² + y² = 25. Right image: The base x in the term kx²/2 that defines the parabola.
+
+## Mathematical type
+
+Left image: exponent Right image: exponent
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-The exponent 2 applies squaring to the base shown in each formula.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation x² appears in the first term of the circle equation. In the right image, the notation x² appears in kx²/2 to the right of the curve. The raised numeral applies the same operation, squaring, to the displayed base in each formula.

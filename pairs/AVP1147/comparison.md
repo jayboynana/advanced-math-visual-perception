@@ -1,18 +1,23 @@
-# AVP1147 — Single visual target
-
-VisioMath:1291_A / MathVista:822 · different type · Geometric markers
+# AVP1147 — Geometric markers
 
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/1291_A.jpg`
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A vertical dashed line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The dashed line from the peak to the t-axis at 2.
-- Right image: The magenta vertical dashes descending to the lower-right corner.
+Left image: The dashed line from the peak to the t-axis at 2. Right image: The magenta vertical dashes descending to the lower-right corner.
+
+## Binding
+
+Left image: The graph's peak and its projection on the t-axis at 2. Right image: The lower-right vertex and its projection on the upper base of the parallelogram.
+
+## Mathematical type
+
+Left image: coordinate projection Right image: length
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the vertical dashed segment projects a plotted position to its horizontal coordinate. In the right image, a vertical auxiliary segment marks a perpendicular height relative to a geometric base.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the dashed line from the peak to the t-axis at 2, where the vertical dashes link a plotted location to its value on the horizontal axis. The right image shows the magenta vertical dashes descending to the lower-right corner, where the vertical dashes trace a perpendicular separation from a point or side to the horizontal reference.

@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP0043",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP0043",
+  "authoring_id": "v10_AVP0043",
   "condition": "geometric_markers",
   "condition_name": "Geometric markers",
   "subcondition": "dimension_arrow_vs_axis_arrow",
@@ -11,13 +11,17 @@
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "An arrowhead at the right end of a horizontal line",
-    "left_evidence": "The uppermost horizontal double-ended dimension line labeled y has a right-pointing arrowhead at its far-right end.",
-    "right_evidence": "The bottom t-axis has a right-pointing arrowhead at its far-right end, to the right of the 90 tick.",
-    "left_meaning": "It is an endpoint marker on a dimension line, defining the right boundary of the indicated length y.",
-    "right_meaning": "It indicates the positive t direction and the axis continuing to the right.",
+    "visual_information": "A right-pointing arrowhead on a horizontal line.",
+    "left_evidence": "The right-pointing arrowhead at the end of the uppermost horizontal dimension line y.",
+    "right_evidence": "The right-pointing arrowhead on the t-axis beyond the tick labeled 90.",
+    "left_meaning": "The right-pointing arrowhead marks the right endpoint of the horizontal span y.",
+    "right_meaning": "The arrowhead on the horizontal axis indicates the direction of increasing t.",
     "same_meaning": false,
-    "reason": "The left arrowhead is the right endpoint marker of the dimension line for y. The right arrowhead indicates the positive direction of the t-axis."
+    "reason": "The left image shows the right-pointing arrowhead at the end of the uppermost horizontal dimension line y, where the arrowhead sets one endpoint of the horizontal span measured by the dimension line. The right image shows the right-pointing arrowhead on the t-axis beyond the tick labeled 90, where the arrowhead on the labeled coordinate axis shows the direction of increasing values.",
+    "left_binding": "The right-hand end of the upper horizontal dimension line y.",
+    "right_binding": "The positive end of the horizontal t-axis.",
+    "left_type": "endpoint",
+    "right_type": "direction"
   },
   "left": {
     "dataset": "MathVerse",
@@ -70,21 +74,23 @@
     "condition": "condition/geometric_markers/AVP0043"
   },
   "label": {
-    "mathematical_meanings": "Left image: It is an endpoint marker on a dimension line, defining the right boundary of the indicated length y. Right image: It indicates the positive t direction and the axis continuing to the right.",
-    "same_mathematical_meanings": "no",
-    "Rationales": "The left arrowhead is the right endpoint marker of the dimension line for y. The right arrowhead indicates the positive direction of the t-axis."
+    "Binding": "Left image: The right-hand end of the upper horizontal dimension line y. Right image: The positive end of the horizontal t-axis.",
+    "Mathematical_type": "Left image: endpoint Right image: direction",
+    "Mathematical_meanings": "Left image: The right-pointing arrowhead marks the right endpoint of the horizontal span y. Right image: The arrowhead on the horizontal axis indicates the direction of increasing t.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "The left image shows the right-pointing arrowhead at the end of the uppermost horizontal dimension line y, where the arrowhead sets one endpoint of the horizontal span measured by the dimension line. The right image shows the right-pointing arrowhead on the t-axis beyond the tick labeled 90, where the arrowhead on the labeled coordinate axis shows the direction of increasing values."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: An arrowhead at the right end of a horizontal line",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A right-pointing arrowhead on a horizontal line.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The uppermost horizontal double-ended dimension line labeled y has a right-pointing arrowhead at its far-right end. The bottom t-axis has a right-pointing arrowhead at its far-right end, to the right of the 90 tick.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The right-pointing arrowhead at the end of the uppermost horizontal dimension line y. Right image: The right-pointing arrowhead on the t-axis beyond the tick labeled 90.",
     "eligible_for_strict_scoring": true
   }
 }

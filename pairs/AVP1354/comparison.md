@@ -1,18 +1,23 @@
-# AVP1354 — Single visual target
-
-MV-MATH:969_1 / MathVista:217 · same type · Numeric representation and conversion
+# AVP1354 — Numeric representation and conversion
 
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notations 3 (left) and 3.000000 (right).
+The notations 3 (left) and 3.000000 (right).
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 3 appears below the right x-intercept.
-- Right image: The notation 3.000000 appears in the calculator display under the word Maximum.
+Left image: The notation 3 appears below the right x-intercept. Right image: The notation 3.000000 appears in the calculator display under the word Maximum.
+
+## Binding
+
+Left image: The right zero of the plotted parabola. Right image: The marked maximum of the parabola on the calculator display.
+
+## Mathematical type
+
+Left image: coordinate Right image: coordinate
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-3 and 3.000000 denote equal values, and both give a horizontal coordinate.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 3 appears below the right x-intercept. In the right image, the notation 3.000000 appears in the calculator display under the word Maximum. 3 and 3.000000 denote equal values, and both give a horizontal coordinate.

@@ -1,18 +1,23 @@
-# AVP1052 — Single visual target
-
-We-Math:229 / We-Math:995 · same type · Geometric markers
+# AVP1052 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 An unfilled square outline.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The tilted square at triangle vertex A.
-- Right image: The four-sided outline labeled A, B, C and D.
+Left image: The tilted square at triangle vertex A. Right image: The four-sided outline labeled A, B, C and D.
+
+## Binding
+
+Left image: Segments OA and AB at A. Right image: The four sides joining vertices A, B, C, and D.
+
+## Mathematical type
+
+Left image: perpendicularity Right image: boundary
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, a square placed in the angle between two segments marks those segments as perpendicular. In the right image, the outline itself bounds a square polygon.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the tilted square at triangle vertex A, where the square at the junction marks a 90° angle between the indicated lines or segments. The right image shows the four-sided outline labeled A, B, C and D, where the four sides form the boundary of the square figure.

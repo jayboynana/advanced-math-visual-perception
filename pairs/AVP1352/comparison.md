@@ -1,18 +1,23 @@
-# AVP1352 — Single visual target
-
-MV-MATH:85_1 / MV-MATH:91_1 · same type · Numeric representation and conversion
+# AVP1352 — Numeric representation and conversion
 
 ![Left image](left.jpg)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation −1.
+The number −1.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation −1 appears at the left intercept.
-- Right image: The notation −1 appears beside the tick to the left of the origin.
+Left image: The notation −1 appears at the left intercept. Right image: The notation −1 appears beside the tick to the left of the origin.
+
+## Binding
+
+Left image: The left zero of the plotted parabola. Right image: The tick to the left of the origin on the x-axis.
+
+## Mathematical type
+
+Left image: coordinate Right image: coordinate
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-The numeral gives the same horizontal coordinate in both images.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation −1 appears at the left intercept. In the right image, the notation −1 appears beside the tick to the left of the origin. The notation sets the same horizontal coordinate value in both.

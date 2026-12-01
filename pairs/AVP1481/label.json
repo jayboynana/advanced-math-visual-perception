@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The horizontal segment is the base and hypotenuse of the displayed right triangle. Right image: The horizontal piece plots constant y during that interval.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The feature forms a horizontal side of a polygon in the left image and plots a constant function output over an interval in the right image. The bottom blue side joining the two lower vertices. The flat top of the piecewise graph above the horizontal axis."
+  "Binding": "Left image: The two acute-angle vertices of the right triangle, joined by the bottom side. Right image: The top interval of the piecewise graph.",
+  "Mathematical_type": "Left image: segment Right image: function",
+  "Mathematical_meanings": "Left image: The horizontal segment forms the lower side of the triangle, opposite the right-angle marker at the upper vertex. It is the triangle’s hypotenuse. Right image: The horizontal piece plots constant y during that interval.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the feature forms the horizontal base of a triangle, as shown by the bottom blue side joining the two lower vertices. In the right image, it shows that the plotted output stays constant over an interval, as shown by the flat top of the piecewise graph above the horizontal axis."
 }

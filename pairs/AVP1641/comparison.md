@@ -1,18 +1,23 @@
-# AVP1641 — Single visual target
-
-MathVista:700 / VisioMath:302_A · different type · Mathematical roles of graphical elements
+# AVP1641 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 [Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/302_A.jpg`
 
-## Shared or similar visual information
+## Visual feature
 
-A dashed curve.
+A dashed or dotted curve.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The dashed arc from B through D to A inside the circle.
-- Right image: The dashed arc spanning the rear portion of the cone base.
+Left image: The dashed arc from B through D to A inside the circle. Right image: The dashed arc spanning the rear portion of the cone base.
+
+## Binding
+
+Left image: The construction points A, D and B inside or on the outer circle. Right image: The rear portion of the cone’s circular base rim.
+
+## Mathematical type
+
+Left image: locus Right image: boundary
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The feature represents an auxiliary arc in a plane construction in the left image and shows the occluded part of the circular rim of a solid in the right image. The dashed arc from B through D to A inside the circle. The dashed arc spanning the rear portion of the cone base.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature draws an auxiliary arc through geometric construction points, as shown by the dashed arc from B through D to A inside the circle. In the right image, it shows the occluded part of a circular rim, as shown by the dashed arc spanning the rear portion of the cone base.

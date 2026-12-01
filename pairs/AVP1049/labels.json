@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The arrow establishes north as the upward direction in the diagram. Right image: The arrow gives the increasing vertical-coordinate direction.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "In the left image, the arrow sets the compass-north reference for the geometry. In the right image, the arrow indicates the increasing direction of the vertical coordinate."
+  "Binding": "Left image: The orientation of the scene containing triangle ABC. Right image: The vertical y-axis.",
+  "Mathematical_type": "Left image: direction Right image: direction",
+  "Mathematical_meanings": "Left image: The arrow establishes north as the upward direction in the diagram. Right image: The arrow gives the increasing vertical-coordinate direction.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left image shows the arrow under North to the right of triangle ABC, where the upward arrow under the north label gives the compass reference for interpreting bearings. The right image shows the upward arrow at the top of the axis labeled y, where the arrowhead at the positive end of the vertical axis points toward increasing ordinate values."
 }

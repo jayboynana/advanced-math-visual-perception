@@ -1,18 +1,23 @@
-# AVP1422 — Single visual target
-
-VisioMath:413_A / MathVista:606 · same type · Mathematical roles of graphical elements
+# AVP1422 — Mathematical roles of graphical elements
 
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/413_A.jpg`
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A shaded region.
+A region shaded with a single fill color.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The gray triangle against the baseline of the partitioned rectangle.
-- Right image: The lavender rectangle with dimensions 3 cm and 2 cm.
+Left image: The gray triangle against the baseline of the partitioned rectangle. Right image: The lavender rectangle with dimensions 3 cm and 2 cm.
+
+## Binding
+
+Left image: The triangular subregion inside the partitioned rectangle. Right image: The rectangle with side lengths 3 cm and 2 cm.
+
+## Mathematical type
+
+Left image: region Right image: region
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images the feature selects a geometric area. The gray triangle against the baseline of the partitioned rectangle. The lavender rectangle with dimensions 3 cm and 2 cm.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the gray triangle against the baseline of the partitioned rectangle, and the right image shows the lavender rectangle with dimensions 3 cm and 2 cm. In each context, the specified feature identifies a bounded geometric region for an area calculation.

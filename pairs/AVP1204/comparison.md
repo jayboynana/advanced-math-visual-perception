@@ -1,18 +1,23 @@
-# AVP1204 — Single visual target
-
-We-Math:239 / MathVerse:331 · same type · Geometric markers
+# AVP1204 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A circular arc.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The arc at the upper-right corner of the hexagon.
-- Right image: The arc edge of the red wedge at A.
+Left image: The arc at the upper-right corner of the hexagon. Right image: The arc edge of the red wedge at A.
+
+## Binding
+
+Left image: Interior angle 2 at the upper-right vertex of the hexagon. Right image: The angle at A between AP and the north ray.
+
+## Mathematical type
+
+Left image: angle Right image: angle
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Both images use the mark in the same way: the arc is drawn inside a vertex angle to show which angle is selected.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the arc at the upper-right corner of the hexagon, and the right image shows the arc edge of the red wedge at A. In both images, the arc marks the vertex angle between its two enclosing rays or sides.

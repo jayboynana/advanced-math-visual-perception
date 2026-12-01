@@ -1,18 +1,23 @@
-# AVP1249 — Single visual target
-
-DynaMath:26 / MathVista:866 · same type · Numeric representation and conversion
+# AVP1249 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 120°.
+The number 120°.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 120° appears inside the circle below the shaded wedge.
-- Right image: The notation 120° appears inside the upper-left vertex T.
+Left image: The notation 120° appears inside the circle below the shaded wedge. Right image: The notation 120° appears inside the upper-left vertex T.
+
+## Binding
+
+Left image: The central angle between the two radii bounding the gray sector. Right image: The interior angle at T between TS and TQ.
+
+## Mathematical type
+
+Left image: angle Right image: angle
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Each notation is placed next to the marked angle and specifies the same angle measure of 120°.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 120° appears inside the circle below the shaded wedge. In the right image, the notation 120° appears inside the upper-left vertex T. Each number gives an angle measure of 120°.

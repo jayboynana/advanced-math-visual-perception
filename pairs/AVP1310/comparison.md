@@ -1,18 +1,23 @@
-# AVP1310 — Single visual target
-
-MV-MATH:471_1 / MV-MATH:465_1 · same type · Numeric representation and conversion
+# AVP1310 — Numeric representation and conversion
 
 ![Left image](left.jpg)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
-The bare numeral 1.
+The standalone number 1.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 1 appears at the left crossing above the transversal.
-- Right image: The notation 1 appears right of the middle ray above the horizontal ray.
+Left image: The notation 1 appears at the left crossing above the transversal. Right image: The notation 1 appears right of the middle ray above the horizontal ray.
+
+## Binding
+
+Left image: The marked angle above the horizontal line at its left crossing. Right image: The angle between the rightward sloping ray and the horizontal ray at the common vertex.
+
+## Mathematical type
+
+Left image: angle identifier Right image: angle identifier
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-The bare numeral 1 is associated with an angle in both drawings and identifies which angle is referenced.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 1 appears at the left crossing above the transversal. In the right image, the notation 1 appears right of the middle ray above the horizontal ray. The unadorned number 1 serves as the local index of the marked angle in each diagram.

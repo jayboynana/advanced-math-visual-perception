@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP1099",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP1099",
+  "authoring_id": "v10_AVP1099",
   "condition": "geometric_markers",
   "condition_name": "Geometric markers",
   "subcondition": "vertical_upward_arrow_positive_vertical_axis_vs_north_reference",
@@ -11,13 +11,17 @@
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "An upward arrow on a straight vertical line.",
+    "visual_information": "An upward-pointing arrow on a vertical line.",
     "left_evidence": "The upward arrow at the top of the axis labeled y.",
     "right_evidence": "The arrow to the left of the word North, above the right slanted line.",
     "left_meaning": "The arrow gives the increasing vertical-coordinate direction.",
     "right_meaning": "The arrow sets the compass-direction reference for the route.",
     "same_meaning": false,
-    "reason": "In the left image, the arrow indicates the increasing direction of the vertical coordinate. In the right image, the arrow sets the compass-north reference for the geometry."
+    "reason": "The left image shows the upward arrow at the top of the axis labeled y, where the arrowhead at the positive end of the vertical axis points toward increasing ordinate values. The right image shows the arrow to the left of the word North, above the right slanted line, where the upward arrow under the north label gives the compass reference for interpreting bearings.",
+    "left_binding": "The vertical y-axis.",
+    "right_binding": "The orientation of the broken route from A through B to C.",
+    "left_type": "direction",
+    "right_type": "direction"
   },
   "left": {
     "dataset": "MathVerse",
@@ -68,21 +72,23 @@
     "condition": "condition/geometric_markers/AVP1099"
   },
   "label": {
-    "mathematical_meanings": "Left image: The arrow gives the increasing vertical-coordinate direction. Right image: The arrow sets the compass-direction reference for the route.",
-    "same_mathematical_meanings": "no",
-    "Rationales": "In the left image, the arrow indicates the increasing direction of the vertical coordinate. In the right image, the arrow sets the compass-north reference for the geometry."
+    "Binding": "Left image: The vertical y-axis. Right image: The orientation of the broken route from A through B to C.",
+    "Mathematical_type": "Left image: direction Right image: direction",
+    "Mathematical_meanings": "Left image: The arrow gives the increasing vertical-coordinate direction. Right image: The arrow sets the compass-direction reference for the route.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "The left image shows the upward arrow at the top of the axis labeled y, where the arrowhead at the positive end of the vertical axis points toward increasing ordinate values. The right image shows the arrow to the left of the word North, above the right slanted line, where the upward arrow under the north label gives the compass reference for interpreting bearings."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: An upward arrow on a straight vertical line.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: An upward-pointing arrow on a vertical line.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The upward arrow at the top of the axis labeled y. The arrow to the left of the word North, above the right slanted line.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The upward arrow at the top of the axis labeled y. Right image: The arrow to the left of the word North, above the right slanted line.",
     "eligible_for_strict_scoring": true
   }
 }

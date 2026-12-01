@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The arc identifies the triangle apex angle labeled 1. Right image: The arc identifies the 25-degree angle between the school-to-bookstore line and the bottom horizontal line.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "Both images use the mark in the same way: the arc is drawn inside a vertex angle to show which angle is selected."
+  "Binding": "Left image: The apex angle of the outer triangle, labeled 1. Right image: The angle at the School point between the bookstore route and the horizontal base.",
+  "Mathematical_type": "Left image: angle Right image: angle",
+  "Mathematical_meanings": "Left image: The arc identifies the triangle apex angle labeled 1. Right image: The arc identifies the 25° angle between the route from the school to the bookstore and the bottom horizontal line.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the short curved mark just inside the orange apex, and the right image shows the short arc near the School point. In both images, the arc marks the vertex angle between its two enclosing rays or sides."
 }

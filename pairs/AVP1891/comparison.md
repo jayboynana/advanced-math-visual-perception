@@ -1,22 +1,27 @@
-# AVP1891 — Single visual target
-
-MathVerse:375 / MathVerse:558 · different type · Mathematical roles of symbols
+# AVP1891 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The lowercase letter x.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: x at the label beside the hypotenuse.
-- Right image: x at the right tip of the horizontal axis under graph h.
+Left image: x at the label beside the hypotenuse. Right image: x at the right tip of the horizontal axis under graph h.
+
+## Binding
+
+Left image: The hypotenuse of the right triangle. Right image: The horizontal coordinate axis.
+
+## Mathematical type
+
+Left image: length Right image: coordinate axis
 
 ## Mathematical meanings
 
-Left image: x gives an unknown length (the label beside the hypotenuse). Right image: x names the horizontal coordinate axis (the right tip of the horizontal axis under graph h).
+Left image: x denotes the unknown length of the hypotenuse of the right triangle. Right image: x names the horizontal coordinate axis.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-On the left, x represents an unknown length (the label beside the hypotenuse). On the right, x names the horizontal coordinate axis (the right tip of the horizontal axis under graph h).
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, x denotes the unknown length of the hypotenuse of the right triangle. On the right, x names the horizontal coordinate axis.

@@ -1,18 +1,23 @@
-# AVP0170 — Single visual target
-
-MathVista:583 / MathVerse:363 · same type · Numeric representation and conversion
+# AVP0170 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notations 21° (left) and 21 m (right).
+The notations 21° (left) and 21 m (right).
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 21° appears near the lower-right angle at C.
-- Right image: The notation 21 m appears below the quadrilateral.
+Left image: The notation 21° appears near the lower-right angle at C. Right image: The notation 21 m appears below the quadrilateral.
+
+## Binding
+
+Left image: The interior angle at C of triangle ABC. Right image: The bottom edge of the quadrilateral.
+
+## Mathematical type
+
+Left image: angle Right image: length
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents an angle measure. The notation on the right represents a segment length.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 21° appears near the lower-right angle at C. In the right image, the notation 21 m appears below the quadrilateral. The left number represents an angle measure. The right number represents a length.

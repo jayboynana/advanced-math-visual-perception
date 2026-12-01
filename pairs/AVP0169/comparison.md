@@ -1,18 +1,23 @@
-# AVP0169 — Single visual target
-
-MathVista:318 / MathVerse:339 · same type · Numeric representation and conversion
+# AVP0169 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notations 41 ft (left) and 41° (right).
+The notations 41 ft (left) and 41° (right).
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 41 ft appears above the trapezoid.
-- Right image: The notation 41° appears beside the purple wedge at B.
+Left image: The notation 41 ft appears above the trapezoid. Right image: The notation 41° appears beside the purple wedge at B.
+
+## Binding
+
+Left image: The upper horizontal base of the trapezoid. Right image: The angle at B between the westward ray and ray BC.
+
+## Mathematical type
+
+Left image: length Right image: angle
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents a segment length. The notation on the right represents an angle measure.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 41 ft appears above the trapezoid. In the right image, the notation 41° appears beside the purple wedge at B. The left number represents a length. The right number represents an angle measure.

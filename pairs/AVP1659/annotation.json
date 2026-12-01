@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP1659",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP1659",
+  "authoring_id": "v10_AVP1659",
   "condition": "graphical_roles",
   "condition_name": "Mathematical roles of graphical elements",
   "subcondition": "horizontal_dashed_line",
@@ -11,13 +11,17 @@
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "A horizontal dashed line.",
+    "visual_information": "A horizontal dashed or dotted line.",
     "left_evidence": "The magenta dashed horizontal line at 35.",
     "right_evidence": "The horizontal dashed line at the bottom back of the rectangular box.",
-    "left_meaning": "The dashed line shows the central output level H = 35.",
+    "left_meaning": "The horizontal guide indicates that the oscillation is centered on H = 35.",
     "right_meaning": "The dashed horizontal line depicts the hidden back edge of the box base.",
     "same_meaning": false,
-    "reason": "The feature marks a fixed output level for comparison in the left image and shows an occluded horizontal edge of a solid in the right image. The magenta dashed horizontal line at 35. The horizontal dashed line at the bottom back of the rectangular box."
+    "reason": "In the left image, the feature marks a fixed output level for comparison, as shown by the magenta dashed horizontal line at 35. In the right image, it shows an occluded straight edge of the solid, as shown by the horizontal dashed line at the bottom back of the rectangular box.",
+    "left_binding": "The midline at H = 35 halfway between the peaks and troughs of the wave.",
+    "right_binding": "The rear horizontal edge of the rectangular solid’s bottom face.",
+    "left_type": "midline",
+    "right_type": "boundary"
   },
   "left": {
     "dataset": "MathVerse",
@@ -76,21 +80,23 @@
     "condition": "condition/graphical_roles/AVP1659"
   },
   "label": {
-    "mathematical_meanings": "Left image: The dashed line shows the central output level H = 35. Right image: The dashed horizontal line depicts the hidden back edge of the box base.",
-    "same_mathematical_meanings": "no",
-    "Rationales": "The feature marks a fixed output level for comparison in the left image and shows an occluded horizontal edge of a solid in the right image. The magenta dashed horizontal line at 35. The horizontal dashed line at the bottom back of the rectangular box."
+    "Binding": "Left image: The midline at H = 35 halfway between the peaks and troughs of the wave. Right image: The rear horizontal edge of the rectangular solid’s bottom face.",
+    "Mathematical_type": "Left image: midline Right image: boundary",
+    "Mathematical_meanings": "Left image: The horizontal guide indicates that the oscillation is centered on H = 35. Right image: The dashed horizontal line depicts the hidden back edge of the box base.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "In the left image, the feature marks a fixed output level for comparison, as shown by the magenta dashed horizontal line at 35. In the right image, it shows an occluded straight edge of the solid, as shown by the horizontal dashed line at the bottom back of the rectangular box."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: A horizontal dashed line.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A horizontal dashed or dotted line.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The magenta dashed horizontal line at 35. The horizontal dashed line at the bottom back of the rectangular box.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The magenta dashed horizontal line at 35. Right image: The horizontal dashed line at the bottom back of the rectangular box.",
     "eligible_for_strict_scoring": true
   }
 }

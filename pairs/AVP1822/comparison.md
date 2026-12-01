@@ -1,22 +1,27 @@
-# AVP1822 — Single visual target
-
-DynaMath:62 / MV-MATH:91_1 · different type · Mathematical roles of symbols
+# AVP1822 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
 The uppercase letter A.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: A at the upper-left vertex of the trapezoid.
-- Right image: A at the point on the x-axis above B.
+Left image: A at the upper-left vertex of the trapezoid. Right image: A at the point on the x-axis above B.
+
+## Binding
+
+Left image: The upper-left vertex of the trapezoid. Right image: The point on the x-axis above B.
+
+## Mathematical type
+
+Left image: point Right image: point
 
 ## Mathematical meanings
 
-Left image: A names a specific point in the diagram (the upper-left vertex of the trapezoid). Right image: A names a specific point in the diagram (the point on the x-axis above B).
+Left image: A identifies the upper-left vertex of the trapezoid. Right image: A identifies the point on the x-axis above B.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images, A names a specific point in the diagram. The relevant locations are the upper-left vertex of the trapezoid on the left and the point on the x-axis above B on the right.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, A identifies the upper-left vertex of the trapezoid. On the right, A identifies the point on the x-axis above B. Both uses have the role of point name.

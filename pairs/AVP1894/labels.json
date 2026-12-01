@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: x gives an unknown length (the label beneath the segment from Q′ to Q). Right image: x gives an unknown length (the label on the dimension arrow spanning the slanted side).",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "In both images, x represents an unknown length. The relevant locations are the label beneath the segment from Q′ to Q on the left and the label on the dimension arrow spanning the slanted side on the right."
+  "Binding": "Left image: The horizontal segment Q′Q. Right image: The whole slanted side of the right triangle.",
+  "Mathematical_type": "Left image: length Right image: length",
+  "Mathematical_meanings": "Left image: x denotes the unknown length of the horizontal segment Q′Q. Right image: x denotes the unknown length of the whole slanted side of the right triangle.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "On the left, x denotes the unknown length of the horizontal segment Q′Q. On the right, x denotes the unknown length of the whole slanted side of the right triangle. Both are in the length category, with different roles as separation between corresponding vertices and hypotenuse length."
 }

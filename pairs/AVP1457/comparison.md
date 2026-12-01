@@ -1,18 +1,23 @@
-# AVP1457 — Single visual target
-
-VisioMath:435_A / VisioMath:1095_A · same type · Mathematical roles of graphical elements
+# AVP1457 — Mathematical roles of graphical elements
 
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/435_A.jpg`
 [Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/1095_A.jpg`
 
-## Shared or similar visual information
+## Visual feature
 
-A solid horizontal segment distinct from any axis or gridline.
+A solid horizontal line segment other than an axis or gridline.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The bottom side marked a.
-- Right image: The lower horizontal edge of the three-sided outline.
+Left image: The bottom side marked a. Right image: The lower horizontal edge of the three-sided outline.
+
+## Binding
+
+Left image: The two endpoints of the side labeled a. Right image: The bottom pair of vertices of the right triangle.
+
+## Mathematical type
+
+Left image: segment Right image: segment
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images the feature forms a horizontal side of a polygon. The bottom side marked a. The lower horizontal edge of the three-sided outline.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the bottom side marked a, and the right image shows the lower horizontal edge of the three-sided outline. In each context, the specified feature forms the horizontal base of a triangle.

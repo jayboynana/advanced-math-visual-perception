@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The variable x is squared in the first branch expression. Right image: The variable x is squared in the expression for the parabolic curve.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "The exponent 2 applies squaring to the base shown in each formula."
+  "Binding": "Left image: The base x in the term −2x² of the first formula. Right image: The base x in the term kx²/2 that defines the parabola.",
+  "Mathematical_type": "Left image: exponent Right image: exponent",
+  "Mathematical_meanings": "Left image: The variable x is squared in the first branch expression. Right image: The variable x is squared in the expression for the parabolic curve.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "In the left image, the notation x^2 appears in the first branch formula with coefficient −2. In the right image, the notation x² appears in kx²/2 to the right of the curve. The raised numeral applies the same operation, squaring, to the displayed base in each formula."
 }

@@ -1,18 +1,23 @@
-# AVP1397 — Single visual target
-
-MathVista:776 / DynaMath:473 · different type · Numeric representation and conversion
+# AVP1397 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 9.
+The number 9.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 9 appears next to QM.
-- Right image: The notation 9 appears inside the central overlap.
+Left image: The notation 9 appears next to QM. Right image: The notation 9 appears inside the central overlap.
+
+## Binding
+
+Left image: Segment QM, perpendicular to side NL. Right image: The intersection of sets A and B.
+
+## Mathematical type
+
+Left image: length Right image: set element
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents a segment length. The notation on the right represents an element of both sets.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 9 appears next to QM. In the right image, the notation 9 appears inside the central overlap. The left number represents a length. The right number represents a member of a set.

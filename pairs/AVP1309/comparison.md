@@ -1,22 +1,27 @@
-# AVP1309 — Single visual target
-
-MV-MATH:96_1 / MathVista:767 · different type · Numeric representation and conversion
+# AVP1309 — Numeric representation and conversion
 
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notations 4 (left) and −4 (right).
+The notations 4 (left) and −4 (right).
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 4 appears on the y-axis beside the upper horizontal guide.
-- Right image: The notation −4 appears second coordinate of the blue point label (3, −4).
+Left image: The notation 4 appears on the y-axis beside the upper horizontal guide. Right image: The notation −4 appears as the second coordinate of the blue point label (3, −4).
+
+## Binding
+
+Left image: The left endpoint of the plotted line segment. Right image: The blue tangency point shared by the circle and the blue line.
+
+## Mathematical type
+
+Left image: coordinate Right image: coordinate
 
 ## Mathematical meanings
 
-Left image: 4 is the height of the segment's left endpoint. Right image: −4 gives the vertical coordinate of the tangent point.
+Left image: 4 is the y-coordinate of the left endpoint of the plotted line segment. Right image: −4 gives the vertical coordinate of the tangent point.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The numeric forms have opposite signs (4 and −4), so they denote different values in the same mathematical role.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 4 appears on the y-axis beside the upper horizontal guide. In the right image, the notation −4 appears as the second coordinate of the blue point label (3, −4). Both numbers give vertical coordinates. The opposite signs give different coordinate values.

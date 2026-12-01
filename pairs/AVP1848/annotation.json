@@ -1,23 +1,27 @@
 {
   "pair_id": "AVP1848",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP1848",
+  "authoring_id": "v10_AVP1848",
   "condition": "symbolic_roles",
   "condition_name": "Mathematical roles of symbols",
   "subcondition": "length_same",
   "type_class": "same type",
-  "semantic_relation": "same_meaning",
+  "semantic_relation": "different_meaning",
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
     "visual_information": "The lowercase letter x.",
     "left_evidence": "x at the label beside the lower leg of the right triangle.",
     "right_evidence": "x at the lower segment of the rising slanted side.",
-    "left_meaning": "x gives an unknown length (the label beside the lower leg of the right triangle).",
-    "right_meaning": "x gives an unknown length (the lower segment of the rising slanted side).",
-    "same_meaning": true,
-    "reason": "In both images, x represents an unknown length. The relevant locations are the label beside the lower leg of the right triangle on the left and the lower segment of the rising slanted side on the right."
+    "left_meaning": "x denotes the unknown length of the lower leg of the right triangle.",
+    "right_meaning": "x denotes the unknown length of the lower segment of the rising slanted side.",
+    "same_meaning": false,
+    "reason": "On the left, x denotes the unknown length of the lower leg of the right triangle. On the right, x denotes the unknown length of the lower segment of the rising slanted side. Both are in the length category, with different roles as right-triangle leg length and length of part of a triangle side.",
+    "left_binding": "The lower leg of the right triangle.",
+    "right_binding": "The lower segment of the rising slanted side.",
+    "left_type": "length",
+    "right_type": "length"
   },
   "left": {
     "dataset": "MathVista",
@@ -82,21 +86,23 @@
     "condition": "condition/symbolic_roles/AVP1848"
   },
   "label": {
-    "mathematical_meanings": "Left image: x gives an unknown length (the label beside the lower leg of the right triangle). Right image: x gives an unknown length (the lower segment of the rising slanted side).",
-    "same_mathematical_meanings": "yes",
-    "Rationales": "In both images, x represents an unknown length. The relevant locations are the label beside the lower leg of the right triangle on the left and the lower segment of the rising slanted side on the right."
+    "Binding": "Left image: The lower leg of the right triangle. Right image: The lower segment of the rising slanted side.",
+    "Mathematical_type": "Left image: length Right image: length",
+    "Mathematical_meanings": "Left image: x denotes the unknown length of the lower leg of the right triangle. Right image: x denotes the unknown length of the lower segment of the rising slanted side.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "On the left, x denotes the unknown length of the lower leg of the right triangle. On the right, x denotes the unknown length of the lower segment of the rising slanted side. Both are in the length category, with different roles as right-triangle leg length and length of part of a triangle side."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: The lowercase letter x.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The lowercase letter x.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "x at the label beside the lower leg of the right triangle. x at the lower segment of the rising slanted side.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: x at the label beside the lower leg of the right triangle. Right image: x at the lower segment of the rising slanted side.",
     "eligible_for_strict_scoring": true
   }
 }

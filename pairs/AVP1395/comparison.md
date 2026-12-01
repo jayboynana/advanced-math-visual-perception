@@ -1,18 +1,23 @@
-# AVP1395 — Single visual target
-
-MathVista:48 / MathVista:633 · same type · Numeric representation and conversion
+# AVP1395 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The bare numeral 4.
+The standalone number 4.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 4 appears between the top side and TZ.
-- Right image: The notation 4 appears lower-right wedge of the right crossing.
+Left image: The notation 4 appears between the top side and TZ. Right image: The number 4 appears in the lower-right wedge at the lower-right line crossing.
+
+## Binding
+
+Left image: The angle at T between TW and TZ. Right image: The angle below the lower sloping line and to the right of the right vertical line.
+
+## Mathematical type
+
+Left image: angle identifier Right image: angle identifier
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-The bare numeral 4 is associated with an angle in both drawings and identifies which angle is referenced.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 4 appears between the top side and TZ. In the right image, the number 4 appears in the lower-right wedge at the lower-right line crossing. The unadorned number 4 serves as the local index of the marked angle in each diagram.

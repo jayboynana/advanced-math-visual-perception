@@ -1,18 +1,23 @@
-# AVP1264 — Single visual target
-
-MathVerse:408 / MV-MATH:1855_2 · same type · Numeric representation and conversion
+# AVP1264 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 40°.
+The number 40°.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 40° appears next to the shaded wedge at the sector vertex.
-- Right image: The notation 40° appears beside the arc at A.
+Left image: The notation 40° appears next to the shaded wedge at the sector vertex. Right image: The notation 40° appears beside the arc at A.
+
+## Binding
+
+Left image: The angle at the left vertex of the sector between its two radii. Right image: The angle at A between AB and AH.
+
+## Mathematical type
+
+Left image: angle Right image: angle
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Each notation is placed next to the marked angle and specifies the same angle measure of 40°.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 40° appears next to the shaded wedge at the sector vertex. In the right image, the notation 40° appears beside the arc at A. Each number gives an angle measure of 40°.

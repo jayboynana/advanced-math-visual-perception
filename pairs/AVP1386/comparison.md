@@ -1,18 +1,23 @@
-# AVP1386 — Single visual target
-
-DynaMath:122 / DynaMath:488 · different type · Numeric representation and conversion
+# AVP1386 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 5.
+The number 5.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 5 appears in d = 5 at the right end of the horizontal base.
-- Right image: The notation 5 appears bottom-right cell of matrix B.
+Left image: The notation 5 appears in d = 5 at the right end of the horizontal base. Right image: The notation 5 appears in the bottom-right cell of matrix B.
+
+## Binding
+
+Left image: The diameter of the small right semicircle. Right image: Row 2, column 2 of matrix B.
+
+## Mathematical type
+
+Left image: length Right image: matrix entry
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents a diameter length. The notation on the right represents a matrix entry.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 5 appears in d = 5 at the right end of the horizontal base. In the right image, the notation 5 appears in the bottom-right cell of matrix B. The left number represents a length. The right number represents a matrix entry.

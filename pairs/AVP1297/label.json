@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: 20 gives the hypotenuse length. Right image: 20° measures the angle between the two radii.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The notation on the left represents a hypotenuse length. The notation on the right represents an angle measure."
+  "Binding": "Left image: The hypotenuse opposite the red right-angle marker. Right image: The angle at the narrow end of the sector between its two radii.",
+  "Mathematical_type": "Left image: length Right image: angle",
+  "Mathematical_meanings": "Left image: 20 gives the hypotenuse length. Right image: 20° measures the angle between the two radii.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the notation 20 appears beside the sloping side opposite the pink square. In the right image, the notation 20° appears next to the purple wedge at the sector vertex. The left number represents a length. The right number represents an angle measure."
 }

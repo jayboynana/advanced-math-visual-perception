@@ -1,22 +1,27 @@
-# AVP1536 — Single visual target
-
-VisioMath:483_A / MathVista:179 · different type · Mathematical roles of graphical elements
+# AVP1536 — Mathematical roles of graphical elements
 
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/483_A.jpg`
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A solid straight line descending from left to right.
+A solid straight line sloping downward from left to right.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The straight line descending across the axes through a negative y-intercept.
-- Right image: The downward sloping segment AC inside the parallelogram.
+Left image: The straight line descending across the axes through a negative y-intercept. Right image: The downward sloping segment AC inside the parallelogram.
+
+## Binding
+
+Left image: The input-output relation with a negative vertical intercept. Right image: Opposite vertices A and C of the parallelogram.
+
+## Mathematical type
+
+Left image: function Right image: segment
 
 ## Mathematical meanings
 
-Left image: The line is the graph of a decreasing linear function. Right image: The segment is a diagonal between opposite vertices A and C.
+Left image: The straight graph represents a function with a negative slope and a negative vertical intercept. Right image: The segment is a diagonal between opposite vertices A and C.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The feature plots a linear relationship between coordinates in the left image and connects opposite vertices of a quadrilateral in the right image. The straight line descending across the axes through a negative y-intercept. The downward sloping segment AC inside the parallelogram.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature plots a negative-slope linear relationship, as shown by the straight line descending across the axes through a negative y-intercept. In the right image, it connects opposite vertices as a quadrilateral diagonal, as shown by the downward sloping segment AC inside the parallelogram.

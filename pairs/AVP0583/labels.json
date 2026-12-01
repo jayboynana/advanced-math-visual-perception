@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: 2 names the marked lower-right angle. Right image: 2 names the marked angle on the right of the crossing.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "The bare numeral 2 is associated with an angle in both drawings and identifies which angle is referenced."
+  "Binding": "Left image: The interior angle at the lower-right vertex of the parallelogram. Right image: The right-hand angle where the two diagonals cross.",
+  "Mathematical_type": "Left image: angle identifier Right image: angle identifier",
+  "Mathematical_meanings": "Left image: 2 names the marked lower-right angle. Right image: 2 names the marked angle on the right of the crossing.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "In the left image, the notation 2 appears beside the lower-right arc of the parallelogram. In the right image, the notation 2 appears beside the arc on the right where the diagonals cross. The unadorned number 2 serves as the local index of the marked angle in each diagram."
 }

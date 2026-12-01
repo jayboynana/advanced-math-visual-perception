@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The line gives the sinusoid's midline at y = 3.3. Right image: The line depicts a hidden bottom edge of the solid.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "In the left image, the dashed line gives the midline about which a wave oscillates. In the right image, the dashes indicate a hidden horizontal edge of a solid."
+  "Binding": "Left image: The oscillating curve through the orange point with ordinate 3.3. Right image: The solid's rear edge of the shaded base.",
+  "Mathematical_type": "Left image: midline Right image: boundary",
+  "Mathematical_meanings": "Left image: The line gives the sinusoid's midline at y = 3.3. Right image: The line depicts a hidden bottom edge of the solid.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left image shows the magenta dashed horizontal line through the lower orange point, where the horizontal dashes mark the central level about which the graph oscillates. The right image shows the horizontal dashed segment along the shaded bottom face's rear edge, where the dashed segment joins corners along an edge that is hidden in the solid view."
 }

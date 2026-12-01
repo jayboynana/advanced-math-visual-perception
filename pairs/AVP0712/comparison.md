@@ -1,29 +1,32 @@
-# AVP0712 — Single visual target
-
-We-Math:117 / We-Math:392 · same type · Geometric markers
+# AVP0712 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
 A vertical dashed line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The vertical dashed line HG through the center of the trapezoid.
-- Right image: The vertical dashed line marked l on the grid.
+Left image: The vertical dashed line HG through the center of the trapezoid. Right image: The vertical dashed line marked l on the grid.
+
+## Binding
+
+Left image: Trapezoid ABCD and the central line through H and G on its parallel bases. Right image: Triangle ABC and the external vertical line ℓ on the grid.
+
+## Mathematical type
+
+Left image: reflection axis Right image: reflection axis
 
 ## Mathematical meanings
 
-Left image: The line is the symmetry axis of the trapezoid. Right image: The line is the axis of reflection for triangle ABC.
+Left image: The line is the symmetry axis of the trapezoid. Right image: The external line ℓ provides the mirror line for reflecting triangle ABC.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-Both images use the mark in the same way: the dashed line is the axis used to reflect a geometric figure.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+Line HG runs through the center of the trapezoid, marking a symmetry of that figure. Triangle ABC lies entirely to the left of line ℓ, which serves as an external mirror line in the grid construction. Both lines involve reflection, and they play different roles for the original figures.

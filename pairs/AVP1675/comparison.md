@@ -1,22 +1,27 @@
-# AVP1675 — Single visual target
-
-MV-MATH:1063_1 / MV-MATH:610_1 · same type · Mathematical roles of symbols
+# AVP1675 — Mathematical roles of symbols
 
 ![Left image](left.jpg)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
 The uppercase letter O.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: O at the label where the x and h axes meet.
-- Right image: O at the label at the coordinate origin marked by an open circle.
+Left image: O at the label where the x and h axes meet. Right image: O at the label at the coordinate origin marked by an open circle.
+
+## Binding
+
+Left image: The intersection of the x- and h-axes. Right image: The point at the coordinate origin marked by an open circle.
+
+## Mathematical type
+
+Left image: point Right image: point
 
 ## Mathematical meanings
 
-Left image: O names the origin of the coordinate axes (the label where the x and h axes meet). Right image: O names the origin of the coordinate axes (the label at the coordinate origin marked by an open circle).
+Left image: O names the coordinate origin where the x- and h-axes meet. Right image: O names the coordinate origin, the point at the coordinate origin marked by an open circle.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images, O names the origin of the coordinate axes. The relevant locations are the label where the x and h axes meet on the left and the label at the coordinate origin marked by an open circle on the right.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, O names the coordinate origin where the x- and h-axes meet. On the right, O names the coordinate origin, the point at the coordinate origin marked by an open circle. Both uses have the role of coordinate origin name.

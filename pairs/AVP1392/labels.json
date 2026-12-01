@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: 60° measures the angle between the vertical leg and the hypotenuse. Right image: 60° measures the acute angle at that vertex.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "Each notation is placed next to the marked angle and specifies the same angle measure of 60°."
+  "Binding": "Left image: The upper-right angle between the vertical leg and hypotenuse. Right image: The acute angle at the left end of the triangle's horizontal hypotenuse.",
+  "Mathematical_type": "Left image: angle Right image: angle",
+  "Mathematical_meanings": "Left image: 60° measures the angle between the vertical leg and the hypotenuse. Right image: 60° measures the acute angle at that vertex.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "In the left image, the notation 60° appears beside the upper-right acute angle. In the right image, the notation 60° appears at the left vertex beside the angle arc. Each number gives an angle measure of 60°."
 }

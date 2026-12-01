@@ -1,18 +1,23 @@
-# AVP1364 — Single visual target
-
-MathVerse:373 / MathVerse:379 · same type · Numeric representation and conversion
+# AVP1364 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 30°.
+The number 30°.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 30° appears beside the upper-right corner.
-- Right image: The notation 30° appears beside the wedge at the right tip.
+Left image: The notation 30° appears beside the upper-right corner. Right image: The notation 30° appears beside the wedge at the right tip.
+
+## Binding
+
+Left image: The acute angle between the two sides meeting at the right tip of triangle P. Right image: The acute angle between the bottom edge and the upper sloping edge at the right tip.
+
+## Mathematical type
+
+Left image: angle Right image: angle
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Each notation is placed next to the marked angle and specifies the same angle measure of 30°.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 30° appears beside the upper-right corner. In the right image, the notation 30° appears beside the wedge at the right tip. Each number gives an angle measure of 30°.

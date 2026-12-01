@@ -1,22 +1,27 @@
-# AVP1553 — Single visual target
-
-DynaMath:102 / DynaMath:87 · same type · Mathematical roles of graphical elements
+# AVP1553 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A filled circular point marker.
+A filled circular dot.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The solid red point below the open point at x = 1.
-- Right image: The filled purple point at (1, 2) starting the descending branch.
+Left image: The solid red point below the open point at x = 1. Right image: The filled purple point at (1, 2) starting the descending branch.
+
+## Binding
+
+Left image: The separately defined function point (1, −1). Right image: The starting point (1, 2) of the descending branch.
+
+## Mathematical type
+
+Left image: point Right image: point
 
 ## Mathematical meanings
 
-Left image: The dot specifies the actual red-graph function value at x = 1. Right image: The dot includes the initial point of the linear branch defined for x ≥ 1.
+Left image: The filled point assigns the function value −1 at x = 1, where the continuous-looking trace has an open point at y = 4. Right image: The dot includes the initial point of the linear branch defined for x ≥ 1.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The feature specifies an isolated included ordered pair off the nearby curve in the left image and marks an endpoint included in the plotted branch in the right image. The solid red point below the open point at x = 1. The filled purple point at (1, 2) starting the descending branch.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature provides an included value separate from the nearby trace at the same input, as shown by the solid red point below the open point at x = 1. In the right image, it marks an endpoint included in the plotted branch, as shown by the filled purple point at (1, 2) starting the descending branch.

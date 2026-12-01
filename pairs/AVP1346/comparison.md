@@ -1,22 +1,27 @@
-# AVP1346 — Single visual target
-
-DynaMath:474 / MathVerse:531 · different type · Numeric representation and conversion
+# AVP1346 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notations −1.2 (left) and 1.2 (right).
+The notations −1.2 (left) and 1.2 (right).
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation −1.2 appears first row and second column of matrix A.
-- Right image: The notation 1.2 appears first component of the marked coordinate pair (1.2, 5.5).
+Left image: The notation −1.2 appears in the first row and second column of matrix A. Right image: The notation 1.2 appears as the first component of the marked coordinate pair (1.2, 5.5).
+
+## Binding
+
+Left image: Row 1, column 2 of matrix A. Right image: The marked orange peak of the curve.
+
+## Mathematical type
+
+Left image: matrix entry Right image: coordinate
 
 ## Mathematical meanings
 
-Left image: −1.2 is an entry of A. Right image: 1.2 is the horizontal coordinate of the marked peak.
+Left image: −1.2 is the entry in row 1, column 2 of matrix A. Right image: 1.2 is the horizontal coordinate of the marked peak.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents a matrix entry. The notation on the right represents a horizontal coordinate.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation −1.2 appears in the first row and second column of matrix A. In the right image, the notation 1.2 appears as the first component of the marked coordinate pair (1.2, 5.5). The left number represents a matrix entry. The right number represents a horizontal coordinate.

@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The curve plots a function with minimum at the origin. Right image: The curve plots a function with its minimum at (−1, 0).",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "In both images the feature traces a function that reaches its lowest output at the bottom of the U. The smooth purple U-shaped trace with vertex at the origin. The U-shaped curve tangent to the horizontal axis at x = −1."
+  "Binding": "Left image: The function traced by the purple curve with its minimum at the origin. Right image: The function traced by the curve touching the horizontal axis at x = −1.",
+  "Mathematical_type": "Left image: function Right image: function",
+  "Mathematical_meanings": "Left image: The trace plots a function whose minimum is at the origin. Right image: The trace plots a function whose minimum is where the curve touches the horizontal axis at x = −1.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left image shows the U-shaped trace with its lowest point at the origin. The right image shows the U-shaped trace with its lowest point where the curve touches the horizontal axis at x = −1. Their lowest points occupy different coordinates, so the curves encode different input-to-output assignments."
 }

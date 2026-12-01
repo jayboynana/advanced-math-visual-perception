@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: 30° measures the acute angle at that corner. Right image: 30° gives the measure of the angle between AB and AH.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "Each notation is placed next to the marked angle and specifies the same angle measure of 30°."
+  "Binding": "Left image: The acute angle between the two sides meeting at the right tip of triangle P. Right image: The angle at A between AB and AH.",
+  "Mathematical_type": "Left image: angle Right image: angle",
+  "Mathematical_meanings": "Left image: 30° measures the acute angle at that corner. Right image: 30° gives the measure of the angle between AB and AH.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "In the left image, the notation 30° appears beside the upper-right corner. In the right image, the number 30° is written next to the arc between AB and AH at A. Each number gives an angle measure of 30°."
 }

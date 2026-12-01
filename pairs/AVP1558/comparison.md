@@ -1,29 +1,32 @@
-# AVP1558 — Single visual target
-
-VisioMath:538_A / MathVerse:507 · same type · Mathematical roles of graphical elements
+# AVP1558 — Mathematical roles of graphical elements
 
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/538_A.jpg`
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A solid straight line rising from left to right.
+A solid straight line sloping upward from left to right.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The steep rising straight line through O.
-- Right image: The black straight line crossing the axes and rising to the right.
+Left image: The steep rising straight line through O. Right image: The black straight line crossing the axes and rising to the right.
+
+## Binding
+
+Left image: The proportional coordinate relation traced through the origin O. Right image: The input-output relation shown by the black line crossing the axes.
+
+## Mathematical type
+
+Left image: function Right image: function
 
 ## Mathematical meanings
 
-Left image: The line plots a proportional relationship between the coordinates. Right image: The line is the graph of a positive-slope linear function.
+Left image: The straight graph through the origin represents direct proportionality with a positive slope. Right image: The straight graph represents a function with a positive slope and crosses the vertical axis at y = 3.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-In both images the feature plots a linear relationship between coordinates. The steep rising straight line through O. The black straight line crossing the axes and rising to the right.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the steep rising straight line through O. The right image shows the black straight line crossing the axes and rising to the right. The left graph meets the origin O, while the right graph meets the vertical axis at y = 3. The straight traces share a function type and encode different intercepts.

@@ -1,18 +1,23 @@
-# AVP1348 — Single visual target
-
-MathVerse:626 / MathVista:283 · different type · Numeric representation and conversion
+# AVP1348 — Numeric representation and conversion
 
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 4.
+The number 4.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 4 appears in the formula y = 4 − x.
-- Right image: The notation 4 appears in 4x by chord TY.
+Left image: The notation 4 appears in the formula y = 4 − x. Right image: The notation 4 appears in 4x by chord TY.
+
+## Binding
+
+Left image: The linear equation y = 4 − x. Right image: Variable x in the expression 4x for chord TY.
+
+## Mathematical type
+
+Left image: additive constant Right image: coefficient
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents a constant term. The notation on the right represents a variable coefficient.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 4 appears in the formula y = 4 − x. In the right image, the notation 4 appears in 4x by chord TY. The left number represents an additive constant. The right number represents a multiplicative coefficient.

@@ -1,22 +1,27 @@
-# AVP1776 — Single visual target
-
-MV-MATH:505_1 / MathVista:723 · different type · Mathematical roles of symbols
+# AVP1776 — Mathematical roles of symbols
 
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The lowercase letter a.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: a at the label under the left portion of the triangle base.
-- Right image: a at the label under the first marked position on the horizontal axis.
+Left image: a at the label under the left portion of the triangle base. Right image: a at the label under the first marked position on the horizontal axis.
+
+## Binding
+
+Left image: The left segment of the triangle’s base. Right image: The first marked position on the horizontal axis.
+
+## Mathematical type
+
+Left image: length Right image: coordinate
 
 ## Mathematical meanings
 
-Left image: a gives an unknown length (the label under the left portion of the triangle base). Right image: a denotes a specific value on the horizontal input axis (the label under the first marked position on the horizontal axis).
+Left image: a denotes the unknown length of the left segment of the triangle’s base. Right image: a marks a reference input on the horizontal axis.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-On the left, a represents an unknown length (the label under the left portion of the triangle base). On the right, a denotes a specific value on the horizontal input axis (the label under the first marked position on the horizontal axis).
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, a denotes the unknown length of the left segment of the triangle’s base. On the right, a marks a reference input on the horizontal axis.

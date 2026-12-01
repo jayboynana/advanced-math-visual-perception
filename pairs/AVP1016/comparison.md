@@ -1,22 +1,27 @@
-# AVP1016 — Single visual target
-
-MathVista:592 / MathVerse:548 · same type · Geometric markers
+# AVP1016 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A horizontal dashed line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The orange dashed horizontal line crossing the wave at y = 1.
-- Right image: The magenta dashed horizontal line at level 35.
+Left image: The orange dashed horizontal line crossing the wave at y = 1. Right image: The magenta dashed horizontal line at level 35.
+
+## Binding
+
+Left image: The blue oscillating curve. Right image: The oscillating graph H.
+
+## Mathematical type
+
+Left image: midline Right image: midline
 
 ## Mathematical meanings
 
-Left image: The line gives the vertical midpoint of the plotted wave at y = 1. Right image: The line gives the sinusoid's midline at y = 35.
+Left image: The dashed line marks the midline y = 1 of the oscillating graph. Right image: The line gives the sinusoid's midline at y = 35.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Both images use the mark in the same way: the dashed line gives the midline about which a wave oscillates.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the orange dashed horizontal line crossing the wave at y = 1, and the right image shows the magenta dashed horizontal line at level 35. In both images, the horizontal dashes mark the central level about which the graph oscillates.

@@ -1,18 +1,23 @@
-# AVP1384 — Single visual target
-
-MathVerse:394 / MathVista:23 · different type · Numeric representation and conversion
+# AVP1384 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notations 2 cm (left) and 2 (right).
+The notations 2 cm (left) and 2 (right).
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 2 cm appears beside the vertical radius.
-- Right image: The notation 2 appears in the term 2x within the absolute value bars.
+Left image: The notation 2 cm appears beside the vertical radius. Right image: The notation 2 appears in the term 2x within the absolute value bars.
+
+## Binding
+
+Left image: The vertical radius of the circular outline. Right image: The x term of 2x − 3 inside the absolute-value bars.
+
+## Mathematical type
+
+Left image: length Right image: coefficient
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The notation on the left represents a radius length in centimeters. The notation on the right represents a variable coefficient.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 2 cm appears beside the vertical radius. In the right image, the notation 2 appears in the term 2x within the absolute value bars. The left number represents a length. The right number represents a multiplicative coefficient.

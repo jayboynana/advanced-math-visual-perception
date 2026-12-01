@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP0026",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP0026",
+  "authoring_id": "v10_AVP0026",
   "condition": "geometric_markers",
   "condition_name": "Geometric markers",
   "subcondition": "right_angle_square_same",
@@ -11,13 +11,17 @@
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "A right-angle square.",
-    "left_evidence": "A small magenta square is drawn directly below A, where the magenta vertical line meets the horizontal axis.",
-    "right_evidence": "A small black square is drawn at C on the base, where the dashed segment BC meets the base.",
+    "visual_information": "A small square at the junction of two lines.",
+    "left_evidence": "The small magenta square where the vertical segment below A meets the horizontal axis.",
+    "right_evidence": "The small black square where the dashed segment BC meets the base at C.",
     "left_meaning": "It indicates that the vertical line from A to the horizontal axis is perpendicular to that axis, forming a right angle.",
     "right_meaning": "It indicates that BC is perpendicular to the base AD, forming a right angle at C.",
     "same_meaning": true,
-    "reason": "Both small squares are explicit right-angle symbols; their colors and the solid or dashed styles of the attached lines do not change this meaning."
+    "reason": "On the left, the small square is where the segment descending from A meets the x-axis. On the right, it is where BC meets AD. Each square asserts the same perpendicularity relation between its two bound segments.",
+    "left_binding": "The vertical segment down from A and the horizontal x-axis.",
+    "right_binding": "Segment BC and base AD at C.",
+    "left_type": "perpendicularity",
+    "right_type": "perpendicularity"
   },
   "left": {
     "dataset": "MathVerse",
@@ -70,21 +74,23 @@
     "condition": "condition/geometric_markers/AVP0026"
   },
   "label": {
-    "mathematical_meanings": "Left image: It indicates that the vertical line from A to the horizontal axis is perpendicular to that axis, forming a right angle. Right image: It indicates that BC is perpendicular to the base AD, forming a right angle at C.",
-    "same_mathematical_meanings": "yes",
-    "Rationales": "Both small squares are explicit right-angle symbols; their colors and the solid or dashed styles of the attached lines do not change this meaning."
+    "Binding": "Left image: The vertical segment down from A and the horizontal x-axis. Right image: Segment BC and base AD at C.",
+    "Mathematical_type": "Left image: perpendicularity Right image: perpendicularity",
+    "Mathematical_meanings": "Left image: It indicates that the vertical line from A to the horizontal axis is perpendicular to that axis, forming a right angle. Right image: It indicates that BC is perpendicular to the base AD, forming a right angle at C.",
+    "Same_mathematical_meanings": "yes",
+    "Rationales": "On the left, the small square is where the segment descending from A meets the x-axis. On the right, it is where BC meets AD. Each square asserts the same perpendicularity relation between its two bound segments."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: A right-angle square.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A small square at the junction of two lines.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "A small magenta square is drawn directly below A, where the magenta vertical line meets the horizontal axis. A small black square is drawn at C on the base, where the dashed segment BC meets the base.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The small magenta square where the vertical segment below A meets the horizontal axis. Right image: The small black square where the dashed segment BC meets the base at C.",
     "eligible_for_strict_scoring": true
   }
 }

@@ -1,18 +1,23 @@
-# AVP1015 — Single visual target
-
-We-Math:1146 / MathVerse:402 · same type · Geometric markers
+# AVP1015 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A circular arc.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The short curved mark just inside the orange apex.
-- Right image: The upper curved outline above the 52.72 cm dimension arrow.
+Left image: The short curved mark just inside the orange apex. Right image: The upper curved outline above the 52.72 cm dimension arrow.
+
+## Binding
+
+Left image: The apex angle of the outer triangle, labeled 1. Right image: The semicircular figure above the diameter marked 52.72 cm.
+
+## Mathematical type
+
+Left image: angle Right image: boundary
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the arc is drawn inside a vertex angle to show which angle is selected. In the right image, the arc forms a part of the boundary of a geometric figure.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the short curved mark just inside the orange apex, where the arc marks the vertex angle between its two enclosing rays or sides. The right image shows the upper curved outline above the 52.72 cm dimension arrow, where the curve runs between the ends of the diameter and traces the semicircle’s outer boundary.

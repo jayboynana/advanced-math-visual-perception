@@ -1,18 +1,23 @@
-# AVP1153 — Single visual target
-
-We-Math:43 / We-Math:1251 · same type · Geometric markers
+# AVP1153 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-An upward arrow on a straight vertical line.
+An upward-pointing arrow on a vertical line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The arrow to the left of the word North, above the right slanted line.
-- Right image: The arrow under North to the right of triangle ABC.
+Left image: The arrow to the left of the word North, above the right slanted line. Right image: The arrow under North to the right of triangle ABC.
+
+## Binding
+
+Left image: The orientation of the broken route from A through B to C. Right image: The orientation of the scene containing triangle ABC.
+
+## Mathematical type
+
+Left image: direction Right image: direction
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Both images use the mark in the same way: the arrow sets the compass-north reference for the geometry.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the arrow to the left of the word North, above the right slanted line, and the right image shows the arrow under North to the right of triangle ABC. In both images, the upward arrow under the north label gives the compass reference for interpreting bearings.

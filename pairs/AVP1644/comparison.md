@@ -1,18 +1,23 @@
-# AVP1644 — Single visual target
-
-DynaMath:87 / MathVerse:531 · same type · Mathematical roles of graphical elements
+# AVP1644 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A filled circular point marker.
+A filled circular dot.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The filled purple point at (1, 2) starting the descending branch.
-- Right image: The orange point labeled (1.2, 5.5) at the curve’s peak.
+Left image: The filled purple point at (1, 2) starting the descending branch. Right image: The orange point labeled (1.2, 5.5) at the curve’s peak.
+
+## Binding
+
+Left image: The starting point (1, 2) of the descending branch. Right image: The peak labeled (1.2, 5.5) on the cyan function graph.
+
+## Mathematical type
+
+Left image: point Right image: point
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The feature marks an endpoint included in the plotted branch in the left image and identifies a specific point on the interior of the continuing graph in the right image. The filled purple point at (1, 2) starting the descending branch. The orange point labeled (1.2, 5.5) at the curve’s peak.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature marks an endpoint included in the plotted branch, as shown by the filled purple point at (1, 2) starting the descending branch. In the right image, it highlights a particular point along a continuing function graph, as shown by the orange point labeled (1.2, 5.5) at the curve’s peak.

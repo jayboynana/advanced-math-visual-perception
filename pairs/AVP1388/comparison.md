@@ -1,22 +1,27 @@
-# AVP1388 — Single visual target
-
-MV-MATH:1830_2 / MV-MATH:1855_2 · same type · Numeric representation and conversion
+# AVP1388 — Numeric representation and conversion
 
 ![Left image](left.jpg)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 40°.
+The number 40°.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 40° appears beside the arc at O.
-- Right image: The notation 40° appears beside the arc at A.
+Left image: The notation 40° appears beside the arc at O. Right image: The notation 40° appears beside the arc at A.
+
+## Binding
+
+Left image: The angle at O between rays OD and OC. Right image: The angle at A between AB and AH.
+
+## Mathematical type
+
+Left image: angle Right image: angle
 
 ## Mathematical meanings
 
-Left image: 40° gives the measure of the angle between the horizontal ray toward D and the slanted ray toward C. Right image: 40° gives the angle at A between AB and AH.
+Left image: 40° measures the angle at O formed by rays OD and OC. Right image: 40° gives the angle at A between AB and AH.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Each notation is placed next to the marked angle and specifies the same angle measure of 40°.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 40° appears beside the arc at O. In the right image, the notation 40° appears beside the arc at A. Each number gives an angle measure of 40°.

@@ -1,18 +1,23 @@
-# AVP1645 — Single visual target
-
-VisioMath:349_A / MathVerse:568 · different type · Mathematical roles of graphical elements
+# AVP1645 — Mathematical roles of graphical elements
 
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/349_A.jpg`
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A dashed curve.
+A dashed or dotted curve.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The dashed arc at the rear of the lower cylinder rim.
-- Right image: The dashed magenta parabola labeled g, with a vertex left of the y-axis.
+Left image: The dashed arc at the rear of the lower cylinder rim. Right image: The dashed magenta parabola labeled g, with a vertex left of the y-axis.
+
+## Binding
+
+Left image: The rear portion of the cylinder’s lower circular rim. Right image: The function g with the vertex left of the vertical axis.
+
+## Mathematical type
+
+Left image: boundary Right image: function
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The feature shows the occluded part of the circular rim of a solid in the left image and plots the values of a function in the right image. The dashed arc at the rear of the lower cylinder rim. The dashed magenta parabola labeled g, with a vertex left of the y-axis.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature shows the occluded part of a circular rim, as shown by the dashed arc at the rear of the lower cylinder rim. In the right image, it plots a function distinguishable from the solid trace, as shown by the dashed magenta parabola labeled g, with a vertex left of the y-axis.

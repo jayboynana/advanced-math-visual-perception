@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The marked hyperbola vertex has y-coordinate −3. Right image: The orange point on the oscillating curve has y-coordinate −3.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "The complete signed values and their y-coordinate roles match; x-coordinates and object identities are outside the selected target."
+  "Binding": "Left image: The lower vertex of the hyperbola. Right image: The upper orange point marked at a local maximum of the oscillating curve.",
+  "Mathematical_type": "Left image: coordinate Right image: coordinate",
+  "Mathematical_meanings": "Left image: The marked hyperbola vertex has y-coordinate −3. Right image: The orange point on the oscillating curve has y-coordinate −3.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the second component, −3, of the lower hyperbola vertex's label (−1,−3). The right image shows the second component, −3, of the upper orange point's label (−2,−3). The notation sets the same vertical coordinate value in both."
 }

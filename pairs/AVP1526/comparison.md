@@ -1,18 +1,23 @@
-# AVP1526 — Single visual target
-
-MathVerse:531 / MathVerse:484 · same type · Mathematical roles of graphical elements
+# AVP1526 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A filled circular point marker.
+A filled circular dot.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The orange point labeled (1.2, 5.5) at the curve’s peak.
-- Right image: The filled cyan point at (−5, 2), where the curve ends on the left.
+Left image: The orange point labeled (1.2, 5.5) at the curve’s peak. Right image: The filled cyan point at (−5, 2), where the curve ends on the left.
+
+## Binding
+
+Left image: The peak labeled (1.2, 5.5) on the cyan function graph. Right image: The left endpoint (−5, 2) of the blue graph.
+
+## Mathematical type
+
+Left image: point Right image: point
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The feature identifies a specific point on the interior of the continuing graph in the left image and marks an endpoint included in the plotted branch in the right image. The orange point labeled (1.2, 5.5) at the curve’s peak. The filled cyan point at (−5, 2), where the curve ends on the left.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature highlights a particular point along a continuing function graph, as shown by the orange point labeled (1.2, 5.5) at the curve’s peak. In the right image, it marks an endpoint included in the plotted branch, as shown by the filled cyan point at (−5, 2), where the curve ends on the left.

@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: A names an element of the output set of the mapping (the top element in the f(x) oval receiving an arrow from 2). Right image: A names an element of the output set of the mapping (the top element in the f(x) oval receiving arrows from 1 and 4).",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "In both images, A names an element of the output set of the mapping. The relevant locations are the top element in the f(x) oval receiving an arrow from 2 on the left and the top element in the f(x) oval receiving arrows from 1 and 4 on the right."
+  "Binding": "Left image: The top output element reached by the arrow from 2. Right image: The top output element reached by the arrows from 1 and 4.",
+  "Mathematical_type": "Left image: set element Right image: set element",
+  "Mathematical_meanings": "Left image: A identifies the top output element reached by the arrow from 2. Right image: A identifies the top output element reached by the arrows from 1 and 4.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "On the left, A identifies the top output element reached by the arrow from 2. On the right, A identifies the top output element reached by the arrows from 1 and 4. Both uses have the role of output-set element name."
 }

@@ -1,18 +1,23 @@
-# AVP1053 — Single visual target
-
-We-Math:1426 / MathVista:822 · same type · Geometric markers
+# AVP1053 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 A vertical dashed line.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The vertical dashed segment inside the triangle.
-- Right image: The magenta vertical dashes descending to the lower-right corner.
+Left image: The vertical dashed segment inside the triangle. Right image: The magenta vertical dashes descending to the lower-right corner.
+
+## Binding
+
+Left image: The triangular apex and its projection on the horizontal base. Right image: The lower-right vertex and its projection on the upper base of the parallelogram.
+
+## Mathematical type
+
+Left image: length Right image: length
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Both images use the mark in the same way: a vertical auxiliary segment marks a perpendicular height relative to a geometric base.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the vertical dashed segment inside the triangle, and the right image shows the magenta vertical dashes descending to the lower-right corner. In both images, the vertical dashes trace a perpendicular separation from a point or side to the horizontal reference.

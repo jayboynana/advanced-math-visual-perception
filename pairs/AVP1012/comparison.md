@@ -1,29 +1,32 @@
-# AVP1012 — Single visual target
-
-We-Math:653 / MathVista:523 · different type · Geometric markers
+# AVP1012 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
-A horizontal double-headed arrow separate from the coordinate axes.
+A horizontal double-headed arrow.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The lower horizontal double-headed arrow.
-- Right image: The horizontal arrow beneath the pair of sight lines.
+Left image: The lower horizontal double-headed arrow. Right image: The horizontal arrow beneath the pair of sight lines.
+
+## Binding
+
+Left image: The diameter of the cylinder's lower circular base. Right image: The horizontal segment AB between the two observation points.
+
+## Mathematical type
+
+Left image: length Right image: length
 
 ## Mathematical meanings
 
-Left image: The arrow gives the cylinder's 20 cm base diameter. Right image: The arrow gives the 10 m horizontal distance AB between the two observation points.
+Left image: The double-headed arrow marks the diameter across the cylinder’s lower circular base. Right image: The double-headed arrow marks the horizontal separation of observation points A and B.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-Both images use the mark in the same way: the endpoints of the arrow delimit a spatial length on the construction.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the lower horizontal double-headed arrow. The double-headed arrow marks the diameter across the cylinder’s lower circular base. The right image shows the horizontal arrow beneath the pair of sight lines. The double-headed arrow marks the horizontal separation of observation points A and B. The endpoints of the two arrows select different mathematical dimensions.

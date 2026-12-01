@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: 73 is the count of Grade 3 students. Right image: 73 is Student A's science score.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The notation on the left represents a group count. The notation on the right represents a tabulated score."
+  "Binding": "Left image: The group of students in Grade 3. Right image: Student A's science result.",
+  "Mathematical_type": "Left image: count Right image: score",
+  "Mathematical_meanings": "Left image: 73 is the count of Grade 3 students. Right image: 73 is Student A's science score.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the notation 73 appears inside the green Grade 3 sector. In the right image, the notation 73 appears in the Student A row and Science column. The left number represents a count. The right number represents a score."
 }

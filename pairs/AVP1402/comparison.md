@@ -1,18 +1,23 @@
-# AVP1402 — Single visual target
-
-MathVerse:373 / MV-MATH:1874_2 · same type · Numeric representation and conversion
+# AVP1402 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 30°.
+The number 30°.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 30° appears beside the upper-right corner.
-- Right image: The notation 30° appears beside the arc at A.
+Left image: The notation 30° appears beside the upper-right corner. Right image: The number 30° is written next to the arc between AB and AH at A.
+
+## Binding
+
+Left image: The acute angle between the two sides meeting at the right tip of triangle P. Right image: The angle at A between AB and AH.
+
+## Mathematical type
+
+Left image: angle Right image: angle
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Each notation is placed next to the marked angle and specifies the same angle measure of 30°.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 30° appears beside the upper-right corner. In the right image, the number 30° is written next to the arc between AB and AH at A. Each number gives an angle measure of 30°.

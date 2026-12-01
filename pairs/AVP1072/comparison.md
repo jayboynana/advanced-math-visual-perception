@@ -1,22 +1,27 @@
-# AVP1072 — Single visual target
-
-MathVerse:569 / MathVision:2965 · different type · Geometric markers
+# AVP1072 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
 A dashed curve.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The dashed magenta parabola below the other parabola near the vertical axis.
-- Right image: The curved dashed portion of the lower outline.
+Left image: The dashed magenta parabola below the other parabola near the vertical axis. Right image: The curved dashed portion of the lower outline.
+
+## Binding
+
+Left image: The magenta parabola labeled g. Right image: The lower semicircular rim of the half-cylinder.
+
+## Mathematical type
+
+Left image: function Right image: boundary
 
 ## Mathematical meanings
 
-Left image: The curve is the second function graph, distinguished by its dashed treatment. Right image: The arc shows the hidden portion of the lower curved rim.
+Left image: The dashed magenta parabola plots the function g. Right image: The dashed curve traces the hidden semicircular rim at the bottom of the half-cylinder.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the dashed curve itself plots a function. In the right image, the dashes trace an occluded portion of a circular rim in a solid diagram.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the dashed magenta parabola below the other parabola near the vertical axis. The dashed magenta parabola plots the function g. The right image shows the curved dashed portion of the lower outline. The dashed curve traces the hidden semicircular rim at the bottom of the half-cylinder. The marked features serve different mathematical roles in their diagrams.

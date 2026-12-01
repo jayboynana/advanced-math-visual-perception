@@ -1,22 +1,27 @@
-# AVP1530 — Single visual target
-
-VisioMath:643_A / VisioMath:1168_A · different type · Mathematical roles of graphical elements
+# AVP1530 — Mathematical roles of graphical elements
 
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/643_A.jpg`
 [Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/1168_A.jpg`
 
-## Shared or similar visual information
+## Visual feature
 
-A solid straight line descending from left to right.
+A solid straight line sloping downward from left to right.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The straight trace descending from upper left to lower right through the axes.
-- Right image: The descending segment joining opposite corners of the rectangle.
+Left image: The straight trace descending from upper left to lower right through the axes. Right image: The descending segment joining opposite corners of the rectangle.
+
+## Binding
+
+Left image: The input-output relation traced by the line across both axes. Right image: The upper-left and lower-right corners of the rectangle.
+
+## Mathematical type
+
+Left image: function Right image: segment
 
 ## Mathematical meanings
 
-Left image: The trace plots a linear function with negative slope. Right image: The segment is a diagonal within the rectangle.
+Left image: The straight graph represents a function with a negative slope and a positive vertical intercept. Right image: The segment is a diagonal within the rectangle.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The feature plots a linear relationship between coordinates in the left image and connects opposite vertices of a quadrilateral in the right image. The straight trace descending from upper left to lower right through the axes. The descending segment joining opposite corners of the rectangle.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature plots a negative-slope linear relationship, as shown by the straight trace descending from upper left to lower right through the axes. In the right image, it connects opposite vertices as a quadrilateral diagonal, as shown by the descending segment joining opposite corners of the rectangle.

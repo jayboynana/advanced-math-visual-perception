@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: 40° measures the angle between the sector radii. Right image: 40° gives the measure of the angle between the horizontal ray toward D and the slanted ray toward C.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "Each notation is placed next to the marked angle and specifies the same angle measure of 40°."
+  "Binding": "Left image: The angle at the left vertex of the sector between its two radii. Right image: The angle at O between rays OD and OC.",
+  "Mathematical_type": "Left image: angle Right image: angle",
+  "Mathematical_meanings": "Left image: 40° measures the angle between the sector radii. Right image: 40° measures the angle at O formed by rays OD and OC.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "In the left image, the notation 40° appears next to the shaded wedge at the sector vertex. In the right image, the notation 40° appears beside the arc at O. Each number gives an angle measure of 40°."
 }

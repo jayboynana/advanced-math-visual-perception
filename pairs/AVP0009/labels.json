@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The marked point has x-coordinate −π/2. Right image: The marked point has x-coordinate −π/2.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "The complete signed values match and both are x-coordinates; the different y-coordinates are outside the selected target."
+  "Binding": "Left image: The lower orange point at the trough of the curve. Right image: The orange point on the dashed horizontal guide.",
+  "Mathematical_type": "Left image: coordinate Right image: coordinate",
+  "Mathematical_meanings": "Left image: The marked point has x-coordinate −π/2. Right image: −π/2 is the x-coordinate of the orange point on the dashed horizontal guide.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the first component of the lower-left orange point's coordinate label (−(1/2)π,2.4). The right image shows the first component of the orange point's coordinate label (−(1/2)π,3.3), near the vertical axis. The notation sets the same horizontal coordinate value in both."
 }

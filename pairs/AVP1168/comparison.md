@@ -1,29 +1,32 @@
-# AVP1168 — Single visual target
-
-We-Math:123 / MathVista:273 · same type · Geometric markers
+# AVP1168 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A horizontal double-headed arrow separate from the coordinate axes.
+A horizontal double-headed arrow.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The horizontal double-headed arrow at the bottom.
-- Right image: The lower horizontal arrow labeled 2x.
+Left image: The horizontal double-headed arrow at the bottom. Right image: The lower horizontal arrow labeled 2x.
+
+## Binding
+
+Left image: Segment AB joining the outer extremities of the two circles. Right image: The horizontal diagonal of the rhombus.
+
+## Mathematical type
+
+Left image: length Right image: length
 
 ## Mathematical meanings
 
-Left image: The arrow gives the full distance AB of 12 cm. Right image: The arrow gives the horizontal diagonal length of the rhombus.
+Left image: The double-headed arrow marks the combined horizontal extent of the two circles. Right image: The double-headed arrow marks the length of the rhombus’s horizontal diagonal.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-Both images use the mark in the same way: the endpoints of the arrow delimit a spatial length on the construction.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the horizontal double-headed arrow at the bottom. The double-headed arrow marks the combined horizontal extent of the two circles. The right image shows the lower horizontal arrow labeled 2x. The double-headed arrow marks the length of the rhombus’s horizontal diagonal. The endpoints of the two arrows select different mathematical dimensions.

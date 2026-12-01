@@ -1,18 +1,23 @@
-# AVP0032 — Single visual target
-
-MathVerse:369 / MathVerse:371 · same type · Geometric markers
+# AVP0032 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A right-angle square.
+A small square at the junction of two lines.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: At B in the lower left, a small light-purple filled square lies between the vertical side AB and the base BC.
-- Right image: A small blue unfilled square lies inside the upper-left vertex of the green triangle.
+Left image: The small light-purple square between AB and BC at B. Right image: The small blue square inside the upper-left corner of the green triangle.
+
+## Binding
+
+Left image: Sides AB and BC at B. Right image: The left vertical and top horizontal sides of the green triangle.
+
+## Mathematical type
+
+Left image: perpendicularity Right image: perpendicularity
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Despite different fills and vertex locations, both squares explicitly mark a right angle in a triangle.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the small light-purple square between AB and BC at B, and the right image shows the small blue square inside the upper-left corner of the green triangle. In both images, the square at the junction marks a 90° angle between the indicated lines or segments.

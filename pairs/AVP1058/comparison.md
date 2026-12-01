@@ -1,29 +1,32 @@
-# AVP1058 — Single visual target
-
-We-Math:654 / We-Math:94 · different type · Geometric markers
+# AVP1058 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A horizontal double-headed arrow separate from the coordinate axes.
+A horizontal double-headed arrow.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The long horizontal double-headed arrow above the cylinder.
-- Right image: The horizontal arrow from the left edge toward O.
+Left image: The long horizontal double-headed arrow above the cylinder. Right image: The horizontal arrow from the left edge toward O.
+
+## Binding
+
+Left image: The axial span between the two circular ends of the cylinder. Right image: The horizontal radius from O to the leftmost outer boundary of region A.
+
+## Mathematical type
+
+Left image: length Right image: length
 
 ## Mathematical meanings
 
-Left image: The arrow gives the cylinder's 9 dm axial length. Right image: The arrow gives the radius of 4 dm of the larger circular arc.
+Left image: The double-headed arrow marks the cylinder’s full length along its axis. Right image: The double-headed arrow marks the radius from O to the outer circular arc of region A.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-Both images use the mark in the same way: the endpoints of the arrow delimit a spatial length on the construction.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the long horizontal double-headed arrow above the cylinder. The double-headed arrow marks the cylinder’s full length along its axis. The right image shows the horizontal arrow from the left edge toward O. The double-headed arrow marks the radius from O to the outer circular arc of region A. The endpoints of the two arrows select different mathematical dimensions.

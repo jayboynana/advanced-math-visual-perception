@@ -1,18 +1,23 @@
-# AVP1385 — Single visual target
-
-MathVista:329 / MV-MATH:103_1 · same type · Numeric representation and conversion
+# AVP1385 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
-The numerical notation 8.
+The number 8.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The notation 8 appears on the horizontal axis directly below the rightmost dot.
-- Right image: The notation 8 appears beneath the vertical dashed projection.
+Left image: The notation 8 appears on the horizontal axis directly below the rightmost dot. Right image: The notation 8 appears beneath the vertical dashed projection.
+
+## Binding
+
+Left image: The rightmost black point of the logarithmic curve, vertically aligned with the tick. Right image: The upper endpoint of the plotted line segment.
+
+## Mathematical type
+
+Left image: coordinate Right image: coordinate
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-The numeral gives the same horizontal coordinate in both images.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the notation 8 appears on the horizontal axis directly below the rightmost dot. In the right image, the notation 8 appears beneath the vertical dashed projection. The notation sets the same horizontal coordinate value in both.

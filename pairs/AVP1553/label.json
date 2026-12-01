@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The dot specifies the actual red-graph function value at x = 1. Right image: The dot includes the initial point of the linear branch defined for x ≥ 1.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The feature specifies an isolated included ordered pair off the nearby curve in the left image and marks an endpoint included in the plotted branch in the right image. The solid red point below the open point at x = 1. The filled purple point at (1, 2) starting the descending branch."
+  "Binding": "Left image: The separately defined function point (1, −1). Right image: The starting point (1, 2) of the descending branch.",
+  "Mathematical_type": "Left image: point Right image: point",
+  "Mathematical_meanings": "Left image: The filled point assigns the function value −1 at x = 1, where the continuous-looking trace has an open point at y = 4. Right image: The dot includes the initial point of the linear branch defined for x ≥ 1.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the feature provides an included value separate from the nearby trace at the same input, as shown by the solid red point below the open point at x = 1. In the right image, it marks an endpoint included in the plotted branch, as shown by the filled purple point at (1, 2) starting the descending branch."
 }

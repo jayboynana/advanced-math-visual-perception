@@ -1,29 +1,32 @@
-# AVP1715 — Single visual target
-
-MathVerse:366 / MathVerse:358 · same type · Mathematical roles of symbols
+# AVP1715 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The lowercase letter y.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: y at the label beside the longest vertical dimension arrow at the lighthouse.
-- Right image: y at the label on the bottom arrow spanning the full width.
+Left image: y at the label beside the longest vertical dimension arrow at the lighthouse. Right image: y at the label on the bottom arrow spanning the full width.
+
+## Binding
+
+Left image: The full vertical span from ground level to the top of the lighthouse. Right image: The full horizontal span between the outer projections.
+
+## Mathematical type
+
+Left image: length Right image: length
 
 ## Mathematical meanings
 
-Left image: y gives an unknown length (the label beside the longest vertical dimension arrow at the lighthouse). Right image: y gives an unknown length (the label on the bottom arrow spanning the full width).
+Left image: y denotes the unknown length of the full vertical span from ground level to the top of the lighthouse. Right image: y denotes the unknown length of the full horizontal span between the outer projections.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-In both images, y represents an unknown length. The relevant locations are the label beside the longest vertical dimension arrow at the lighthouse on the left and the label on the bottom arrow spanning the full width on the right.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, y denotes the unknown length of the full vertical span from ground level to the top of the lighthouse. On the right, y denotes the unknown length of the full horizontal span between the outer projections. Both are in the length category, with different roles as overall vertical height and overall horizontal width.

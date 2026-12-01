@@ -1,18 +1,23 @@
-# AVP1462 — Single visual target
-
-MathVista:640 / MathVista:37 · different type · Mathematical roles of graphical elements
+# AVP1462 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-An unfilled circular outline.
+A circular outline with an unfilled interior.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The blue circle centered at I through W and N.
-- Right image: The hollow point on g below the separate filled point.
+Left image: The blue circle centered at I through W and N. Right image: The hollow point on g below the separate filled point.
+
+## Binding
+
+Left image: The circle centered at I and passing through W and N. Right image: The point on the curve g directly below the separate filled marker.
+
+## Mathematical type
+
+Left image: circle Right image: point
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The feature traces the circumference of a geometric circle in the left image and marks an ordered pair excluded from the plotted trace in the right image. The blue circle centered at I through W and N. The hollow point on g below the separate filled point.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature traces the circumference of a geometric circle, as shown by the blue circle centered at I through W and N. In the right image, it marks a coordinate pair excluded from the graph, as shown by the hollow point on g below the separate filled point.

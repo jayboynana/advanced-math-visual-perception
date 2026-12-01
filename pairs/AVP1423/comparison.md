@@ -1,18 +1,23 @@
-# AVP1423 — Single visual target
-
-DynaMath:109 / MathVerse:481 · same type · Mathematical roles of graphical elements
+# AVP1423 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A filled circular point marker.
+A filled circular dot.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The filled yellow-orange dot on the line near its x-intercept.
-- Right image: The filled cyan point at (1, −4), where the curve ends on the right.
+Left image: The yellow-orange point at the x-intercept (−1, 0) of the green line. Right image: The filled cyan point at (1, −4), where the curve ends on the right.
+
+## Binding
+
+Left image: The x-intercept (−1, 0) on the green line. Right image: The right endpoint (1, −4) of the blue graph.
+
+## Mathematical type
+
+Left image: point Right image: point
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The feature identifies a specific point on the interior of the continuing graph in the left image and marks an endpoint included in the plotted branch in the right image. The filled yellow-orange dot on the line near its x-intercept. The filled cyan point at (1, −4), where the curve ends on the right.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature highlights a particular point along a continuing function graph, as shown by the yellow-orange point at the x-intercept (−1, 0) of the green line. In the right image, it marks an endpoint included in the plotted branch, as shown by the filled cyan point at (1, −4), where the curve ends on the right.

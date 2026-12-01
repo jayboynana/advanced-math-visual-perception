@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The shading designates the annular area inside the outer circle and outside the inner circle. Right image: The shading designates the interior area of the square.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "In both images the feature selects a geometric area. The light-blue ring between the circles marked R = 7 and r = 5. The green square with 4 m on its sides."
+  "Binding": "Left image: The annulus between the circles of radii 7 and 5. Right image: The square with side length 4 m.",
+  "Mathematical_type": "Left image: region Right image: region",
+  "Mathematical_meanings": "Left image: The shading designates the annular area inside the outer circle and outside the inner circle. Right image: The shading designates the interior area of the square.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left image shows the light-blue ring between the circles marked R = 7 and r = 5. The right image shows the green square with 4 m on its sides. The left fill selects the remainder after unshaded pieces are removed. The right fill selects the full interior of the indicated polygon."
 }

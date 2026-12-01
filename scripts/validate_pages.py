@@ -9,6 +9,15 @@ import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
 errors = []
+LABEL_KEYS = ('Binding', 'Mathematical_type', 'Mathematical_meanings', 'Same_mathematical_meanings', 'Rationales')
+
+
+def read_json(relative):
+    return json.loads((ROOT / relative).read_text(encoding='utf-8'))
+
+
+def read_jsonl(relative):
+    return [json.loads(line) for line in (ROOT / relative).read_text(encoding='utf-8').splitlines()]
 
 class Gallery(HTMLParser):
     def __init__(self):
@@ -48,21 +57,46 @@ for target in gallery.links:
     elif not (ROOT / target).is_file():
         errors.append('Missing linked file: ' + target)
 
-annotations = json.loads((ROOT / 'annotations.json').read_text(encoding='utf-8'))
-stats = json.loads((ROOT / 'dataset_stats.json').read_text(encoding='utf-8'))
+annotations = read_json('annotations.json')
+stats = read_json('dataset_stats.json')
+release = read_json('sources/SOURCE_REGISTRY.json')['release']
 total = len(annotations)
 archive_count = sum('image_archive' in a[side] for a in annotations for side in ('left', 'right'))
 if total != stats['pair_count'] or gallery.articles != total:
     errors.append('Dataset statistics, annotations and displayed pairs disagree')
 if page.count('<h3>Rationales</h3>') != total:
     errors.append('Expected one rationale per pair')
+if page.count('<b>Mathematical type</b>') != total or page.count('<b>Binding</b>') != total:
+    errors.append('Expected binding and category labels for every displayed pair')
+if {a['schema_version'] for a in annotations} != {release} or stats['schema_version'] != release:
+    errors.append('Release metadata disagrees with the dataset')
+if read_jsonl('manifest.jsonl') != annotations:
+    errors.append('Manifest does not match published annotations')
+if read_jsonl('labels.jsonl') != [{'pair_id': a['pair_id'], 'label': a['label']} for a in annotations]:
+    errors.append('Reference labels export does not match published annotations')
+inputs = read_jsonl('evaluation_inputs.jsonl')
+expected_inputs = [
+    {'pair_id': a['pair_id'], 'images': [a[s].get('image_archive') or a[s]['image_path'] for s in ('left', 'right')],
+     'prompt': a['prompt']} for a in annotations
+]
+if inputs != expected_inputs:
+    errors.append('Model inputs do not match the published prompts and source images')
 if page.count('original image ↗') != 2 * total - archive_count or page.count('official archive ↗') != archive_count:
     errors.append('Unexpected count of original-image or source-archive links')
 for annotation in annotations:
     pair_id = annotation['pair_id']
-    label = json.loads((ROOT / 'pairs' / pair_id / 'label.json').read_text(encoding='utf-8'))
-    if annotation['label'] != label:
+    folder = Path('pairs') / pair_id
+    label = read_json(folder / 'labels.json')
+    if (annotation['label'] != label or read_json(folder / 'label.json') != label
+            or tuple(label) != LABEL_KEYS or any(type(value) is not str for value in label.values())):
         errors.append(pair_id + ': label mismatch')
+    prompt = read_json(folder / 'prompt.json')
+    target = annotation['target']['visual_information']
+    if (set(prompt) != {'System_prompt', 'Shared_or_similar_visual_information'}
+            or prompt['Shared_or_similar_visual_information'] != target
+            or annotation['prompt'] != f"{prompt['System_prompt']}\n\nShared or similar visual feature: {target}"
+            or read_json(folder / 'annotation.json') != annotation):
+        errors.append(pair_id + ': prompt or annotation mismatch')
     for side in ['left', 'right']:
         entity = annotation[side]
         archive = entity.get('image_archive')

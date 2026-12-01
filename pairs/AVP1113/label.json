@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The arc depicts the hidden rear part of the cylinder's base rim. Right image: The arc shows the hidden portion of the lower curved rim.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "Both images use the mark in the same way: the dashes trace an occluded portion of a circular rim in a solid diagram."
+  "Binding": "Left image: The rim of the shaded lower circular base of the cylinder. Right image: The lower semicircular rim of the half-cylinder.",
+  "Mathematical_type": "Left image: boundary Right image: boundary",
+  "Mathematical_meanings": "Left image: The arc depicts the hidden rear part of the cylinder's base rim. Right image: The dashed curve traces the hidden semicircular rim at the bottom of the half-cylinder.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the dashed back arc of the gray lower oval. The arc depicts the hidden rear part of the cylinder's base rim. The right image shows the curved dashed portion of the lower outline. The dashed curve traces the hidden semicircular rim at the bottom of the half-cylinder. In both images, the curve shows a hidden portion of a curved rim or section."
 }

@@ -1,18 +1,23 @@
-# AVP1661 — Single visual target
-
-VisioMath:1226_A / MathVista:33 · same type · Mathematical roles of graphical elements
+# AVP1661 — Mathematical roles of graphical elements
 
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/1226_A.jpg`
 ![Right image](right.jpg)
 
-## Shared or similar visual information
+## Visual feature
 
-A dashed curve.
+A dashed or dotted curve.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The elliptical rear arc of the hemisphere’s base drawn with dashes.
-- Right image: The curved dashed arc at the rear of the cone base.
+Left image: The elliptical rear arc of the hemisphere’s base drawn with dashes. Right image: The curved dashed arc at the rear of the cone base.
+
+## Binding
+
+Left image: The rear portion of the hemisphere’s circular base rim. Right image: The rear portion of the circular base rim on the cone at the right.
+
+## Mathematical type
+
+Left image: boundary Right image: boundary
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images the feature shows the occluded part of the circular rim of a solid. The elliptical rear arc of the hemisphere’s base drawn with dashes. The curved dashed arc at the rear of the cone base.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the elliptical rear arc of the hemisphere’s base drawn with dashes, and the right image shows the curved dashed arc at the rear of the cone base. In each context, the specified feature shows the occluded part of a circular rim.

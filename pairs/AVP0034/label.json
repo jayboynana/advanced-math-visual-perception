@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The shaded angle arc identifies the angle being discussed between the two sides at O. Right image: The shaded angle arc identifies the angle being discussed between the two sides at B.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "This item concerns the arc's function of identifying an angle, rather than the numerical value in the adjacent annotation; it does not assert equal angle values."
+  "Binding": "Left image: The angle at O between the north ray and the line to the clearing. Right image: The angle at B between BA and BC.",
+  "Mathematical_type": "Left image: angle Right image: angle",
+  "Mathematical_meanings": "Left image: The shaded angle arc identifies the angle being discussed between the two sides at O. Right image: The shaded angle arc identifies the angle being discussed between the two sides at B.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the purple wedge at O beside the a° annotation. The shaded angle arc identifies the angle being discussed between the two sides at O. The right image shows the purple wedge between BA and BC at B beside the 35° annotation. The shaded angle arc identifies the angle being discussed between the two sides at B. The target plays the same mathematical role in both diagrams."
 }

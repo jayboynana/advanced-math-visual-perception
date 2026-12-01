@@ -1,22 +1,27 @@
-# AVP1878 — Single visual target
-
-DynaMath:474 / DynaMath:478 · same type · Mathematical roles of symbols
+# AVP1878 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The uppercase letter A.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: A at the label before the three-row decimal matrix.
-- Right image: A at the label before the leftmost of three matrices.
+Left image: A at the label before the three-row decimal matrix. Right image: A at the label before the leftmost of three matrices.
+
+## Binding
+
+Left image: The three-row decimal matrix. Right image: The leftmost of three matrices.
+
+## Mathematical type
+
+Left image: matrix Right image: matrix
 
 ## Mathematical meanings
 
-Left image: A names the matrix printed after the equals sign (the label before the three-row decimal matrix). Right image: A names the matrix printed after the equals sign (the label before the leftmost of three matrices).
+Left image: A names the three-row decimal matrix. Right image: A names the leftmost of three matrices.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-In both images, A names the matrix printed after the equals sign. The relevant locations are the label before the three-row decimal matrix on the left and the label before the leftmost of three matrices on the right.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, A names the three-row decimal matrix. On the right, A names the leftmost of three matrices. Both uses have the role of matrix name.

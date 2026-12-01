@@ -1,22 +1,27 @@
-# AVP1743 — Single visual target
-
-MathVista:386 / MathVerse:366 · same type · Mathematical roles of symbols
+# AVP1743 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 The lowercase letter y.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: y at the y° label at the upper vertex of the right triangle.
-- Right image: y at the label beside the longest vertical dimension arrow at the lighthouse.
+Left image: y at the y° label at the upper vertex of the right triangle. Right image: y at the label beside the longest vertical dimension arrow at the lighthouse.
+
+## Binding
+
+Left image: The upper acute angle of the right triangle. Right image: The full vertical span from ground level to the top of the lighthouse.
+
+## Mathematical type
+
+Left image: angle Right image: length
 
 ## Mathematical meanings
 
-Left image: y gives an unknown angle measure (the y° label at the upper vertex of the right triangle). Right image: y gives an unknown length (the label beside the longest vertical dimension arrow at the lighthouse).
+Left image: y denotes the unknown measure of the upper acute angle of the right triangle. Right image: y denotes the unknown length of the full vertical span from ground level to the top of the lighthouse.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-On the left, y represents an unknown angle measure (the y° label at the upper vertex of the right triangle). On the right, y represents an unknown length (the label beside the longest vertical dimension arrow at the lighthouse).
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+On the left, y denotes the unknown measure of the upper acute angle of the right triangle. On the right, y denotes the unknown length of the full vertical span from ground level to the top of the lighthouse.

@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: 3 multiplies x in the second linear equation. Right image: 3 is the length BD along the right vertical side.",
-  "same_mathematical_meanings": "no",
-  "Rationales": "The notation on the left represents a variable coefficient. The notation on the right represents a segment length."
+  "Binding": "Left image: The x term in the second linear equation. Right image: The upper vertical segment BD.",
+  "Mathematical_type": "Left image: coefficient Right image: length",
+  "Mathematical_meanings": "Left image: 3 multiplies x in the second linear equation. Right image: 3 is the length BD along the right vertical side.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the notation 3 appears in the term 3x on the second line. In the right image, the notation 3 appears next to the brace joining B and D. The left number represents a multiplicative coefficient. The right number represents a length."
 }

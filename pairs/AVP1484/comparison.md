@@ -1,29 +1,32 @@
-# AVP1484 — Single visual target
-
-DynaMath:175 / DynaMath:177 · same type · Mathematical roles of graphical elements
+# AVP1484 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-An oval drawn with an unbroken outline.
+A closed oval with a solid outline.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The closed curve through A1, A2, B1 and B2.
-- Right image: The plane oval through A1 at x = 4 and A2 at x = −4.
+Left image: The closed curve through A1, A2, B1 and B2. Right image: The plane oval through A1 at x = 4 and A2 at x = −4.
+
+## Binding
+
+Left image: The planar locus through the four labeled vertices A1, A2, B1 and B2. Right image: The planar locus through the four labeled vertices with A1 and A2 at x = ±4.
+
+## Mathematical type
+
+Left image: ellipse Right image: ellipse
 
 ## Mathematical meanings
 
-Left image: The oval is the plotted ellipse with horizontal semiaxis 5 and vertical semiaxis 3. Right image: The oval is the ellipse marked with semiaxes along the coordinate axes.
+Left image: The ellipse has horizontal semiaxis 5, as shown by the vertices at x = −5 and x = 5. Right image: The ellipse has horizontal semiaxis 4, as shown by the vertices at x = −4 and x = 4.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-In both images the feature traces a plane ellipse on the axes. The closed curve through A1, A2, B1 and B2. The plane oval through A1 at x = 4 and A2 at x = −4.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the closed curve through A1, A2, B1 and B2. The right image shows the plane oval through A1 at x = 4 and A2 at x = −4. The marked horizontal vertices give semiaxis 5 on the left and 4 on the right, so the ellipses define different loci.

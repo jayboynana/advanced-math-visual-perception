@@ -1,8 +1,8 @@
 {
   "pair_id": "AVP1621",
-  "schema_version": "0.8.0",
+  "schema_version": "0.10.0",
   "language": "en",
-  "authoring_id": "v08_AVP1621",
+  "authoring_id": "v10_AVP1621",
   "condition": "graphical_roles",
   "condition_name": "Mathematical roles of graphical elements",
   "subcondition": "horizontal_dashed_line",
@@ -11,13 +11,17 @@
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "A horizontal dashed line.",
+    "visual_information": "A horizontal dashed or dotted line.",
     "left_evidence": "The long horizontal dashed line at the rear of the cube’s bottom face.",
     "right_evidence": "The magenta dashed horizontal line at 35.",
     "left_meaning": "The dashed horizontal line represents the hidden rear edge of the cube base.",
-    "right_meaning": "The dashed line shows the central output level H = 35.",
+    "right_meaning": "The horizontal guide indicates that the oscillation is centered on H = 35.",
     "same_meaning": false,
-    "reason": "The feature shows an occluded horizontal edge of a solid in the left image and marks a fixed output level for comparison in the right image. The long horizontal dashed line at the rear of the cube’s bottom face. The magenta dashed horizontal line at 35."
+    "reason": "In the left image, the feature shows an occluded straight edge of the solid, as shown by the long horizontal dashed line at the rear of the cube’s bottom face. In the right image, it marks a fixed output level for comparison, as shown by the magenta dashed horizontal line at 35.",
+    "left_binding": "The rear horizontal edge of the cube’s bottom face.",
+    "right_binding": "The midline at H = 35 halfway between the peaks and troughs of the wave.",
+    "left_type": "boundary",
+    "right_type": "midline"
   },
   "left": {
     "dataset": "VisioMath",
@@ -76,21 +80,23 @@
     "condition": "condition/graphical_roles/AVP1621"
   },
   "label": {
-    "mathematical_meanings": "Left image: The dashed horizontal line represents the hidden rear edge of the cube base. Right image: The dashed line shows the central output level H = 35.",
-    "same_mathematical_meanings": "no",
-    "Rationales": "The feature shows an occluded horizontal edge of a solid in the left image and marks a fixed output level for comparison in the right image. The long horizontal dashed line at the rear of the cube’s bottom face. The magenta dashed horizontal line at 35."
+    "Binding": "Left image: The rear horizontal edge of the cube’s bottom face. Right image: The midline at H = 35 halfway between the peaks and troughs of the wave.",
+    "Mathematical_type": "Left image: boundary Right image: midline",
+    "Mathematical_meanings": "Left image: The dashed horizontal line represents the hidden rear edge of the cube base. Right image: The horizontal guide indicates that the oscillation is centered on H = 35.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "In the left image, the feature shows an occluded straight edge of the solid, as shown by the long horizontal dashed line at the rear of the cube’s bottom face. In the right image, it marks a fixed output level for comparison, as shown by the magenta dashed horizontal line at 35."
   },
-  "prompt": "Use the context in the left (first) and right (second) images to explain what the shared or similar visual feature listed below represents mathematically in each image. Answer \"yes\" if the feature has the same mathematical meaning in both images, or \"no\" if its meanings differ. Justify your judgment using evidence visible in the images. Return one English JSON object with exactly three string fields: mathematical_meanings (format: Left image: ... Right image: ...), same_mathematical_meanings (\"yes\" or \"no\"), and Rationales.\n\nShared or similar visual feature: A horizontal dashed line.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A horizontal dashed or dotted line.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
-    "method": "Direct source-image inspection and pairing by visual form and contextual role",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "specific_roles_checked",
-    "finding": "The long horizontal dashed line at the rear of the cube’s bottom face. The magenta dashed horizontal line at 35.",
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The long horizontal dashed line at the rear of the cube’s bottom face. Right image: The magenta dashed horizontal line at 35.",
     "eligible_for_strict_scoring": true
   }
 }

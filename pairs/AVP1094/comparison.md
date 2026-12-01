@@ -1,22 +1,27 @@
-# AVP1094 — Single visual target
-
-MathVerse:368 / MathVista:822 · same type · Geometric markers
+# AVP1094 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-A vertical dashed line.
+A vertical dotted line on the left and a vertical dashed line on the right.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The vertical blue dashed segment between F and G.
-- Right image: The magenta vertical dashes descending to the lower-right corner.
+Left image: The vertical blue dotted line between F and G. Right image: The magenta vertical dashes descending to the lower-right corner.
+
+## Binding
+
+Left image: Vertex F and its projection G on the horizontal line through B and D. Right image: The lower-right vertex and its projection on the upper base of the parallelogram.
+
+## Mathematical type
+
+Left image: length Right image: length
 
 ## Mathematical meanings
 
-Left image: The line represents the perpendicular height FG to the horizontal line through G. Right image: The line represents the perpendicular distance between the parallelogram bases.
+Left image: The dotted segment FG gives the perpendicular separation from F to the horizontal line through B and D. Right image: The line represents the perpendicular distance between the parallelogram bases.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ yes
 
 ## Rationales
 
-Both images use the mark in the same way: a vertical auxiliary segment marks a perpendicular height relative to a geometric base.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the vertical blue dotted line between F and G. The dotted segment FG gives the perpendicular separation from F to the horizontal line through B and D. The right image shows the magenta vertical dashes descending to the lower-right corner. The line represents the perpendicular distance between the parallelogram bases. Both marks give a perpendicular separation to a horizontal reference line.

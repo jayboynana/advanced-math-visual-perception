@@ -1,22 +1,27 @@
-# AVP0046 — Single visual target
-
-MathVerse:787 / MathVerse:568 · different type · Geometric markers
+# AVP0046 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
 An upward-opening dashed curve.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The lower semicircle of the inner circle on the left, running from A through the bottom to B, is drawn with black dashes.
-- Right image: The upward-opening curve g on the left is drawn with magenta dashes, with its lowest point in the lower-left quadrant.
+Left image: The upward-opening dashed arc from A to B in the left inner circle. Right image: The upward-opening dashed magenta curve to the left of the cyan graph.
+
+## Binding
+
+Left image: The left inner circle between A and B. Right image: The magenta parabola labeled g.
+
+## Mathematical type
+
+Left image: boundary Right image: function
 
 ## Mathematical meanings
 
-Left image: It represents a portion of an inner circle's circumference in the composite circular diagram. Right image: It represents the graph of function g, distinguishing it from the cyan solid graph of function f.
+Left image: The upward-opening dashed arc is the lower half of the circumference of the left inner circle. Right image: It represents the graph of function g, distinguishing it from the cyan solid graph of function f.
 
 ## Same mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The dashed curve on the left represents part of the circumference of an inner circle. The dashed curve on the right represents the graph of g.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+The left image shows the upward-opening dashed arc from A to B in the left inner circle, where the upward-opening dashes form the lower semicircle of an inner circle. The right image shows the upward-opening dashed magenta curve to the left of the cyan graph, where the dashed curve plots the function’s output against its input.

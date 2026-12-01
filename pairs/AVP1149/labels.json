@@ -1,5 +1,7 @@
 {
-  "mathematical_meanings": "Left image: The arc depicts the hidden lower rim of the truncated cone. Right image: The arc depicts the hidden part of the cone's base rim.",
-  "same_mathematical_meanings": "yes",
-  "Rationales": "Both images use the mark in the same way: the dashes trace an occluded portion of a circular rim in a solid diagram."
+  "Binding": "Left image: The lower circular rim of the truncated cone. Right image: The circular base rim of the cone in the right-hand drawing.",
+  "Mathematical_type": "Left image: boundary Right image: boundary",
+  "Mathematical_meanings": "Left image: The arc depicts the hidden lower rim of the truncated cone. Right image: The arc depicts the hidden part of the cone's base rim.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the dashed rear arc of the larger bottom rim, and the right image shows the dashed rear arc of the cone base in the right-hand drawing. In both images, the dashed arc depicts the far portion of a circular contour in a three-dimensional view."
 }

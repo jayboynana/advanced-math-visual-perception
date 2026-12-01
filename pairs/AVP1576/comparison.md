@@ -1,18 +1,23 @@
-# AVP1576 — Single visual target
-
-MathVerse:484 / MathVista:409 · different type · Mathematical roles of graphical elements
+# AVP1576 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Shared or similar visual information
+## Visual feature
 
-An unfilled circular outline.
+A circular outline with an unfilled interior.
 
-## Evidence locations
+## Visible evidence
 
-- Left image: The hollow circle at the right end of the curve at (3, 2).
-- Right image: The cyan circle centered where the two axes meet.
+Left image: The hollow circle at the right end of the curve at (3, 2). Right image: The cyan circle centered where the two axes meet.
+
+## Binding
+
+Left image: The right-hand endpoint (3, 2) of the blue trace. Right image: The geometric circle with center at the origin.
+
+## Mathematical type
+
+Left image: point Right image: circle
 
 ## Mathematical meanings
 
@@ -24,6 +29,4 @@ no
 
 ## Rationales
 
-The feature marks an ordered pair excluded from the plotted trace in the left image and traces the circumference of a geometric circle in the right image. The hollow circle at the right end of the curve at (3, 2). The cyan circle centered where the two axes meet.
-
-Only the selected target is annotated. AI visual-review draft; not independently double-annotated by humans.
+In the left image, the feature marks a coordinate pair excluded from the graph, as shown by the hollow circle at the right end of the curve at (3, 2). In the right image, it traces the circumference of a geometric circle, as shown by the cyan circle centered where the two axes meet.
