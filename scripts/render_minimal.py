@@ -55,7 +55,7 @@ for annotation in annotations:
 <p><b>Binding</b><br>{escape(label['Binding'])}</p>
 <p><b>Mathematical type</b><br>{escape(label['Mathematical_type'])}</p>
 <p><b>Mathematical meanings</b><br>{escape(label['Mathematical_meanings'])}</p>
-<p><b>Same mathematical meanings</b> <span class="judgment">{escape(label['Same_mathematical_meanings'])}</span></p>
+<p><b>Same mathematical meanings:</b> <span class="judgment">{escape(label['Same_mathematical_meanings'])}</span></p>
 <h3>Rationales</h3><p>{escape(label['Rationales'])}</p>
 <p class="evidence"><b>Left-image evidence:</b> {escape(target['left_evidence'])}<br><b>Right-image evidence:</b> {escape(target['right_evidence'])}</p>
 <p class="files">{left_link} · {right_link}<br><a href="pairs/{pid}/prompt.json">Prompt JSON</a> · <a href="pairs/{pid}/labels.json">Label JSON</a> · <a href="pairs/{pid}/annotation.json">Full annotation</a></p>
