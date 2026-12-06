@@ -1,7 +1,7 @@
 {
-  "Binding": "Left image: The angle at O between the north ray and the line to the clearing. Right image: The angle at B between BA and BC.",
-  "Mathematical_type": "Left image: angle Right image: angle",
-  "Mathematical_meanings": "Left image: The shaded angle arc identifies the angle being discussed between the two sides at O. Right image: The shaded angle arc identifies the angle being discussed between the two sides at B.",
+  "Binding": "Left image: The angle at Y between YW and YX. Right image: The angle at A between the eastward ray and ray AC.",
+  "Mathematical_type": "Left image: angle. Right image: angle.",
+  "Mathematical_meanings": "Left image: 38° measures the angle at Y between YW and YX. Right image: 38° measures the angle between the eastward ray and AC.",
   "Same_mathematical_meanings": "yes",
-  "Rationales": "The left image shows the purple wedge at O beside the a° annotation. The shaded angle arc identifies the angle being discussed between the two sides at O. The right image shows the purple wedge between BA and BC at B beside the 35° annotation. The shaded angle arc identifies the angle being discussed between the two sides at B. The target plays the same mathematical role in both diagrams."
+  "Rationales": "In the left image, the notation 38° appears beside the diagonal near the bottom-left vertex. In the right image, the notation 38° appears beside the cyan wedge at A. Each number gives an angle measure of 38°."
 }

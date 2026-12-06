@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The right bracketed array. Right image: The lower-left vertex of the square.",
+  "Mathematical_type": "Left image: matrix. Right image: point.",
+  "Mathematical_meanings": "Left image: B names the right bracketed array. Right image: B identifies the lower-left vertex of the square.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "On the left, B names the right bracketed array. On the right, B identifies the lower-left vertex of the square."
+}

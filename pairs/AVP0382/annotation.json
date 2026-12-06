@@ -1,0 +1,102 @@
+{
+  "pair_id": "AVP0382",
+  "schema_version": "0.10.1",
+  "language": "en",
+  "authoring_id": "v10_1_AVP0382",
+  "condition": "numeric_representation",
+  "condition_name": "Numeric representation and conversion",
+  "subcondition": "same_angle_index",
+  "type_class": "same type",
+  "semantic_relation": "same_meaning",
+  "annotation_status": "ai_visually_reviewed_draft",
+  "target_count": 1,
+  "target": {
+    "visual_information": "The standalone number 2.",
+    "left_evidence": "The notation 2 appears next to the lower intersection arc.",
+    "right_evidence": "The notation 2 appears beside the arc above the line intersection.",
+    "left_meaning": "2 names the lower marked angle.",
+    "right_meaning": "2 names the marked upper vertical angle.",
+    "same_meaning": true,
+    "reason": "In the left image, the notation 2 appears next to the lower intersection arc. In the right image, the notation 2 appears beside the arc above the line intersection. The unadorned number 2 serves as the local index of the marked angle in each diagram.",
+    "left_binding": "The marked angle just above the lower of the two near-horizontal lines.",
+    "right_binding": "The upper angle formed by the two intersecting lines.",
+    "left_type": "angle identifier",
+    "right_type": "angle identifier"
+  },
+  "left": {
+    "dataset": "MV-MATH",
+    "source_revision": "b22144b7d9315ce30c7ee8ce1bbaaa7b52fa8674",
+    "config": "official_json",
+    "split": "benchmark",
+    "problem_index": "761_1",
+    "sample_index": "761_1",
+    "problem_version": "original",
+    "source_subject": "Metric Geometry",
+    "source_metadata": {
+      "problem_id": 761,
+      "subject": "Metric Geometry",
+      "grade": "Junior",
+      "difficulty": "Low",
+      "image_relavance": "0",
+      "answer_type": "choice",
+      "image_index": 1
+    },
+    "image_type": "geometry",
+    "original_relative_path": "images/batch30-2024_06_17_94cae917628bb2f1b9fbg_0047_1.jpg",
+    "sha256": "1ccff6e727a0d282957c58a39237f4bc36bc85fa994d17dcae858925de3822f5",
+    "width": 146,
+    "height": 180,
+    "original_image_modified": false,
+    "image_path": "pairs/AVP0382/left.jpg"
+  },
+  "right": {
+    "dataset": "MV-MATH",
+    "source_revision": "b22144b7d9315ce30c7ee8ce1bbaaa7b52fa8674",
+    "config": "official_json",
+    "split": "benchmark",
+    "problem_index": "500_1",
+    "sample_index": "500_1",
+    "problem_version": "original",
+    "source_subject": "Metric Geometry",
+    "source_metadata": {
+      "problem_id": 500,
+      "subject": "Metric Geometry",
+      "grade": "Junior",
+      "difficulty": "Medium",
+      "image_relavance": "0",
+      "answer_type": "choice",
+      "image_index": 1
+    },
+    "image_type": "geometry",
+    "original_relative_path": "images/batch30-2024_06_17_f66b39c27dd26482c43dg_0011_1.jpg",
+    "sha256": "b3fbcbb92c99cf66ca238ac912b46bbb6b27b32d2f0d7e03765adeb94c7e4ae0",
+    "width": 231,
+    "height": 149,
+    "original_image_modified": false,
+    "image_path": "pairs/AVP0382/right.jpg"
+  },
+  "views": {
+    "type": "type/same type/AVP0382",
+    "condition": "condition/numeric_representation/AVP0382"
+  },
+  "label": {
+    "Binding": "Left image: The marked angle just above the lower of the two near-horizontal lines. Right image: The upper angle formed by the two intersecting lines.",
+    "Mathematical_type": "Left image: angle identifier. Right image: angle identifier.",
+    "Mathematical_meanings": "Left image: 2 names the lower marked angle. Right image: 2 names the marked upper vertical angle.",
+    "Same_mathematical_meanings": "yes",
+    "Rationales": "In the left image, the notation 2 appears next to the lower intersection arc. In the right image, the notation 2 appears beside the arc above the line intersection. The unadorned number 2 serves as the local index of the marked angle in each diagram."
+  },
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The standalone number 2.",
+  "quality_review": {
+    "status": "gpt_review_passed",
+    "reviewer": "GPT-6.2",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "occurrence_count": {
+      "left": 1,
+      "right": 1
+    },
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The notation 2 appears next to the lower intersection arc. Right image: The notation 2 appears beside the arc above the line intersection.",
+    "eligible_for_strict_scoring": true
+  }
+}

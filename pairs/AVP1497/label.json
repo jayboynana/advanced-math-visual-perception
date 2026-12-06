@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The half-plane on the shaded side of the rising dashed boundary line. Right image: The triangular subregion spanning the square assembly.",
-  "Mathematical_type": "Left image: region Right image: region",
-  "Mathematical_meanings": "Left image: The shaded half-plane is the solution region of a strict linear inequality. Right image: The shading selects the area of the triangle drawn across the assembly.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "In the left image, the feature identifies the solution half-plane of a linear inequality, as shown by the gray half-plane to the right of the rising dashed boundary. In the right image, it identifies a bounded geometric region for an area calculation, as shown by the dark triangular patch crossing the lines of the square assembly."
-}

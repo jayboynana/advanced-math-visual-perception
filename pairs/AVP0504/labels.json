@@ -1,7 +1,7 @@
 {
-  "Binding": "Left image: The angle at the left vertex of the sector between its two radii. Right image: The angle at O between rays OD and OC.",
-  "Mathematical_type": "Left image: angle Right image: angle",
-  "Mathematical_meanings": "Left image: 40° measures the angle between the sector radii. Right image: 40° measures the angle at O formed by rays OD and OC.",
+  "Binding": "Left image: The base x in the term x² subtracted from 36. Right image: The base x in the term 2x² of the first formula.",
+  "Mathematical_type": "Left image: exponent. Right image: exponent.",
+  "Mathematical_meanings": "Left image: The variable x is squared in the term subtracted from 36. Right image: The variable x is squared in the first branch expression.",
   "Same_mathematical_meanings": "yes",
-  "Rationales": "In the left image, the notation 40° appears next to the shaded wedge at the sector vertex. In the right image, the notation 40° appears beside the arc at O. Each number gives an angle measure of 40°."
+  "Rationales": "In the left image, the notation x² appears in the formula y = 36 − x². In the right image, the notation x^2 appears in the first branch formula with coefficient 2. The raised numeral applies the same operation, squaring, to the displayed base in each formula."
 }

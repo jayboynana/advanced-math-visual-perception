@@ -1,7 +1,7 @@
 {
-  "Binding": "Left image: The top of the left vertical side. Right image: The leftmost of three matrices.",
-  "Mathematical_type": "Left image: point Right image: matrix",
-  "Mathematical_meanings": "Left image: A identifies the top of the left vertical side. Right image: A names the leftmost of three matrices.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "On the left, A identifies the top of the left vertical side. On the right, A names the leftmost of three matrices."
+  "Binding": "Left image: The center of the circle, the common endpoint of the segments to A and B. Right image: The center of the circle, the dot at the common endpoint of the two rays.",
+  "Mathematical_type": "Left image: point. Right image: point.",
+  "Mathematical_meanings": "Left image: O names the center of the shown circle. Right image: O names the center of the shown circle.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "On the left, O names the center of the shown circle. On the right, O names the center of the shown circle. Both uses have the role of circle center name."
 }

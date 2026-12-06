@@ -1,27 +1,27 @@
-# AVP0920 — Mathematical roles of graphical elements
+# AVP0920 — Mathematical roles of symbols
 
-[Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/246_A.jpg`
-![Right image](right.png)
+![Left image](left.jpg)
+![Right image](right.jpg)
 
 ## Visual feature
 
-A region shaded with a single fill color.
+The uppercase letter O.
 
 ## Visible evidence
 
-Left image: The single dark polygonal patch sharing the right side of the outer figure. Right image: The light-blue ring between the circles marked R = 7 and r = 5.
+Left image: O at the center dot on the diameter AB. Right image: O at the dot at the common endpoint of the two rays.
 
 ## Binding
 
-Left image: The polygonal part of the outer figure outside the unshaded triangular cutout. Right image: The annulus between the circles of radii 7 and 5.
+Left image: The center dot on the diameter AB. Right image: The center of the circle, the dot at the common endpoint of the two rays.
 
 ## Mathematical type
 
-Left image: region Right image: region
+Left image: point. Right image: point.
 
 ## Mathematical meanings
 
-Left image: The shading selects the planar area left after removing the white triangular cutout. Right image: The shading designates the annular area inside the outer circle and outside the inner circle.
+Left image: O names the center of the shown circle. Right image: O names the center of the shown circle.
 
 ## Same mathematical meanings
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-The left image shows the single dark polygonal patch sharing the right side of the outer figure. The right image shows the light-blue ring between the circles marked R = 7 and r = 5. Each fill selects the part of an outer region remaining after the unshaded pieces inside it are removed.
+On the left, O names the center of the shown circle. On the right, O names the center of the shown circle. Both uses have the role of circle center name.

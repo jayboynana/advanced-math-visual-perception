@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The lower pair of vertices of the outlined triangle. Right image: The bottom pair of vertices of the triangle with sloping sides labeled 7 and 12.",
+  "Mathematical_type": "Left image: segment. Right image: segment.",
+  "Mathematical_meanings": "Left image: The horizontal segment is a triangle side used as its base. Right image: The horizontal segment is the base of a triangle.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the long horizontal bottom edge of the outline, and the right image shows the unlabelled horizontal side of the triangular outline. In each context, the specified feature forms the horizontal base of a triangle."
+}

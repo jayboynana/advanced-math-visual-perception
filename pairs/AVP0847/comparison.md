@@ -1,32 +1,32 @@
 # AVP0847 — Mathematical roles of symbols
 
-![Left image](left.jpg)
-![Right image](right.jpg)
+![Left image](left.png)
+![Right image](right.png)
 
 ## Visual feature
 
-The uppercase letter O.
+The uppercase letter A.
 
 ## Visible evidence
 
-Left image: O at the dot on the line through the middle of the circle. Right image: O at the label at the crossing of the axes to the right of the parabola’s vertex.
+Left image: A at the label before the first parenthesized matrix. Right image: A at the label before the three-row decimal matrix.
 
 ## Binding
 
-Left image: The center of the circle, the dot on the line through the middle of the circle. Right image: The point at the crossing of the axes to the right of the parabola’s vertex.
+Left image: The first parenthesized matrix. Right image: The three-row decimal matrix.
 
 ## Mathematical type
 
-Left image: point Right image: point
+Left image: matrix. Right image: matrix.
 
 ## Mathematical meanings
 
-Left image: O names the center of the shown circle. Right image: O names the coordinate origin, the point at the crossing of the axes to the right of the parabola’s vertex.
+Left image: A names the first parenthesized matrix. Right image: A names the three-row decimal matrix.
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-On the left, O names the center of the shown circle. On the right, O names the coordinate origin, the point at the crossing of the axes to the right of the parabola’s vertex. Both are in the point category, with different roles as circle center name and coordinate origin name.
+On the left, A names the first parenthesized matrix. On the right, A names the three-row decimal matrix. Both uses have the role of matrix name.

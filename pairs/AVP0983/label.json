@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The curve’s left endpoint on the horizontal axis. Right image: The sine function shown above the plot.",
+  "Mathematical_type": "Left image: coordinate. Right image: parameter.",
+  "Mathematical_meanings": "Left image: a gives the x-coordinate of the left endpoint of the plotted trace. Right image: a sets the vertical scale of the sine function shown above the plot, with amplitude |a|.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "On the left, a gives the x-coordinate of the left endpoint of the plotted trace. On the right, a sets the vertical scale of the sine function shown above the plot, with amplitude |a|."
+}

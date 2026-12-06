@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The region inside the large semicircle and outside both smaller semicircles. Right image: The equilateral triangle with sides labeled 2 in.",
+  "Mathematical_type": "Left image: region. Right image: region.",
+  "Mathematical_meanings": "Left image: The shading selects the area bounded by the three semicircular arcs. Right image: The shading designates the entire area inside the equilateral triangle.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left image shows the pale blue patch inside the large semicircle and above the two smaller ones. The right image shows the lavender triangle with three 2 in side labels. The left fill selects the remainder after unshaded pieces are removed. The right fill selects the full interior of the indicated polygon."
+}

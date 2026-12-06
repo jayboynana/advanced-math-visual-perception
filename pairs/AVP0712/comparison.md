@@ -1,27 +1,27 @@
-# AVP0712 — Geometric markers
+# AVP0712 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
-![Right image](right.jpg)
+![Right image](right.png)
 
 ## Visual feature
 
-A vertical dashed line.
+A horizontal dashed or dotted line.
 
 ## Visible evidence
 
-Left image: The vertical dashed line HG through the center of the trapezoid. Right image: The vertical dashed line marked l on the grid.
+Left image: The red dotted horizontal line through the 0.2 mark on the vertical scale. Right image: The pink dashed horizontal line through the marked point of height 3.3.
 
 ## Binding
 
-Left image: Trapezoid ABCD and the central line through H and G on its parallel bases. Right image: Triangle ABC and the external vertical line ℓ on the grid.
+Left image: The level 1/N = 0.2 on the plotted coordinate plane. Right image: The midline at y = 3.3 halfway between the peaks and troughs of the wave.
 
 ## Mathematical type
 
-Left image: reflection axis Right image: reflection axis
+Left image: reference line. Right image: midline.
 
 ## Mathematical meanings
 
-Left image: The line is the symmetry axis of the trapezoid. Right image: The external line ℓ provides the mirror line for reflecting triangle ABC.
+Left image: The dotted line marks the comparison level 1/N = 0.2 across the plotted data. Right image: The horizontal guide indicates that the oscillation is centered on y = 3.3.
 
 ## Same mathematical meanings
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-Line HG runs through the center of the trapezoid, marking a symmetry of that figure. Triangle ABC lies entirely to the left of line ℓ, which serves as an external mirror line in the grid construction. Both lines involve reflection, and they play different roles for the original figures.
+The left image shows the red dotted horizontal line through the 0.2 mark on the vertical scale. The right image shows the pink dashed horizontal line through the marked point of height 3.3. The left horizontal reference aligns with 1/N = 0.2, and the right horizontal reference aligns with y = 3.3. The two lines specify different vertical levels.

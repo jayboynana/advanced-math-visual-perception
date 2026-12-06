@@ -1,26 +1,26 @@
 {
   "pair_id": "AVP0013",
-  "schema_version": "0.10.0",
+  "schema_version": "0.10.1",
   "language": "en",
-  "authoring_id": "v10_AVP0013",
+  "authoring_id": "v10_1_AVP0013",
   "condition": "numeric_representation",
   "condition_name": "Numeric representation and conversion",
-  "subcondition": "same_pi_value_angle_vs_abscissa",
+  "subcondition": "sign_change_length_vs_ordinate",
   "type_class": "different type",
   "semantic_relation": "different_meaning",
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "The expressions π/4 (left) and (1/4)π (right).",
-    "left_evidence": "The angle label π/4 at the origin.",
-    "right_evidence": "The first component, (1/4)π, of the upper orange point's coordinate label ((1/4)π,−2.2).",
-    "left_meaning": "π/4 radians measures the angle from the positive x-axis to ray OA.",
-    "right_meaning": "π/4 is the x-coordinate of the upper orange peak.",
+    "visual_information": "The decimal labels 8.5 (left) and −8.5 (right).",
+    "left_evidence": "The label 8.5 beside the short side on the left of the triangle.",
+    "right_evidence": "The second component, −8.5, of the lower orange point's coordinate label ((3/4)π,−8.5).",
+    "left_meaning": "8.5 gives the length of the left leg of the right triangle.",
+    "right_meaning": "The function's trough point has negative y-coordinate −8.5.",
     "same_meaning": false,
-    "reason": "The left notation is next to an angle arc, while the right notation is the first component of a plotted coordinate pair. The fractional layouts represent the same number, but the arc denotes angular magnitude and the coordinate pair gives a horizontal position.",
-    "left_binding": "The angle at the origin between the positive x-axis and ray OA.",
-    "right_binding": "The upper orange peak on the oscillating curve.",
-    "left_type": "angle",
+    "reason": "The label beside the left triangle side gives its positive length, 8.5. The second component of the right trough’s coordinate pair is −8.5. Their signed values and their mathematical types differ.",
+    "left_binding": "The left sloping leg leading to the right-angle marker of triangle P.",
+    "right_binding": "The lower orange point at the trough of the oscillating curve.",
+    "left_type": "length",
     "right_type": "coordinate"
   },
   "left": {
@@ -28,23 +28,23 @@
     "source_revision": "3bc86196678bad115a923d2851c6821dbe235939",
     "config": "testmini",
     "split": "testmini",
-    "problem_index": "439",
-    "sample_index": "2194",
+    "problem_index": "373",
+    "sample_index": "1864",
     "problem_version": "Vision Dominant",
     "source_subject": "Plane Geometry",
     "source_metadata": {
       "split": "testmini",
       "source": "Geo2D_collected",
       "subject": "Plane Geometry",
-      "subfield": "Analytic"
+      "subfield": "Length"
     },
-    "original_relative_path": "images_version_5/image_439.png",
+    "original_relative_path": "images_version_5/image_373.png",
     "original_image_modified": false,
     "image_type": "geometry",
     "image_path": "pairs/AVP0013/left.png",
-    "sha256": "23fafaf74b08d6d9e8b5c4b65e3feb3bb19e7c8444d49be70c26bd196a824056",
-    "width": 254,
-    "height": 259
+    "sha256": "e27143dc5dd2b42ecffeaa6f506263275e05570344f05de17e6536aed8fee1e6",
+    "width": 202,
+    "height": 119
   },
   "right": {
     "dataset": "MathVerse",
@@ -74,13 +74,13 @@
     "condition": "condition/numeric_representation/AVP0013"
   },
   "label": {
-    "Binding": "Left image: The angle at the origin between the positive x-axis and ray OA. Right image: The upper orange peak on the oscillating curve.",
-    "Mathematical_type": "Left image: angle Right image: coordinate",
-    "Mathematical_meanings": "Left image: π/4 radians measures the angle from the positive x-axis to ray OA. Right image: π/4 is the x-coordinate of the upper orange peak.",
+    "Binding": "Left image: The left sloping leg leading to the right-angle marker of triangle P. Right image: The lower orange point at the trough of the oscillating curve.",
+    "Mathematical_type": "Left image: length. Right image: coordinate.",
+    "Mathematical_meanings": "Left image: 8.5 gives the length of the left leg of the right triangle. Right image: The function's trough point has negative y-coordinate −8.5.",
     "Same_mathematical_meanings": "no",
-    "Rationales": "The left notation is next to an angle arc, while the right notation is the first component of a plotted coordinate pair. The fractional layouts represent the same number, but the arc denotes angular magnitude and the coordinate pair gives a horizontal position."
+    "Rationales": "The label beside the left triangle side gives its positive length, 8.5. The second component of the right trough’s coordinate pair is −8.5. Their signed values and their mathematical types differ."
   },
-  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The expressions π/4 (left) and (1/4)π (right).",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The decimal labels 8.5 (left) and −8.5 (right).",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
@@ -90,7 +90,7 @@
       "right": 1
     },
     "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
-    "finding": "Left image: The angle label π/4 at the origin. Right image: The first component, (1/4)π, of the upper orange point's coordinate label ((1/4)π,−2.2).",
+    "finding": "Left image: The label 8.5 beside the short side on the left of the triangle. Right image: The second component, −8.5, of the lower orange point's coordinate label ((3/4)π,−8.5).",
     "eligible_for_strict_scoring": true
   }
 }

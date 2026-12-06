@@ -1,32 +1,32 @@
-# AVP0531 — Numeric representation and conversion
+# AVP0531 — Mathematical roles of graphical elements
 
-![Left image](left.png)
-![Right image](right.png)
+[Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/643_A.jpg`
+[Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/483_A.jpg`
 
 ## Visual feature
 
-The numeral 2 in x^2.
+A solid straight line sloping downward from left to right.
 
 ## Visible evidence
 
-Left image: The notation x^2 appears in the formula for the branch with x < 1. Right image: The notation x^2 appears in the first branch formula with coefficient −2.
+Left image: The straight trace descending from upper left to lower right through the axes. Right image: The straight line descending across the axes through a negative y-intercept.
 
 ## Binding
 
-Left image: The base x in the first formula y = −x². Right image: The base x in the term −2x² of the first formula.
+Left image: The input-output relation traced by the line across both axes. Right image: The input-output relation with a negative vertical intercept.
 
 ## Mathematical type
 
-Left image: exponent Right image: exponent
+Left image: function. Right image: function.
 
 ## Mathematical meanings
 
-Left image: The variable x is raised to the second power in the first branch formula. Right image: The variable x is squared in the first branch expression.
+Left image: The straight graph represents a function with a negative slope and a positive vertical intercept. Right image: The straight graph represents a function with a negative slope and a negative vertical intercept.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-In the left image, the notation x^2 appears in the formula for the branch with x < 1. In the right image, the notation x^2 appears in the first branch formula with coefficient −2. The raised numeral applies the same operation, squaring, to the displayed base in each formula.
+The left image shows the straight trace descending from upper left to lower right through the axes. The right image shows the straight line descending across the axes through a negative y-intercept. The left graph meets the vertical axis above the origin, while the right graph meets the vertical axis below the origin. The straight traces share a function type and encode different intercepts.

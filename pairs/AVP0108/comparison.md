@@ -1,32 +1,32 @@
-# AVP0108 — Numeric representation and conversion
+# AVP0108 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
 ## Visual feature
 
-The number 20°.
+A horizontal double-headed arrow.
 
 ## Visible evidence
 
-Left image: The notation 20° appears at the tip of the curved annotation near Z. Right image: The notation 20° appears next to the purple wedge at the sector vertex.
+Left image: The magenta arrow joining the first two peaks near y = 50. Right image: The front-facing horizontal arrow above the cube.
 
 ## Binding
 
-Left image: The angle at Z between the leftward horizontal ray and the sloping ray toward G. Right image: The angle at the narrow end of the sector between its two radii.
+Left image: The interval from the first crest at t = 1 to the second at t = 5. Right image: The horizontal rear edge of the top face of the cube.
 
 ## Mathematical type
 
-Left image: angle Right image: angle
+Left image: period. Right image: length.
 
 ## Mathematical meanings
 
-Left image: 20° measures the marked angle where the long oblique line meets the baseline. Right image: 20° measures the angle between the two radii.
+Left image: The arrow gives one period of the graph, from t = 1 to t = 5. Right image: The double-headed arrow marks the length of the rear edge of the cube’s top face.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-In the left image, the notation 20° appears at the tip of the curved annotation near Z. In the right image, the notation 20° appears next to the purple wedge at the sector vertex. Each number gives an angle measure of 20°.
+The left image shows the magenta arrow joining the first two peaks near y = 50. The arrow gives one period of the graph, from t = 1 to t = 5. The right image shows the front-facing horizontal arrow above the cube. The double-headed arrow marks the length of the rear edge of the cube’s top face. The physical dimension and the interval for one repetition are different quantities.

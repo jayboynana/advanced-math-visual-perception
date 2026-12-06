@@ -1,0 +1,103 @@
+{
+  "pair_id": "AVP0082",
+  "schema_version": "0.10.1",
+  "language": "en",
+  "authoring_id": "v10_1_AVP0082",
+  "condition": "numeric_representation",
+  "condition_name": "Numeric representation and conversion",
+  "subcondition": "numeral_role_difference",
+  "type_class": "different type",
+  "semantic_relation": "different_meaning",
+  "annotation_status": "ai_visually_reviewed_draft",
+  "target_count": 1,
+  "target": {
+    "visual_information": "The number 8.",
+    "left_evidence": "The notation 8 appears in the top-right cell of matrix A.",
+    "right_evidence": "The notation 8 appears above the shorter right part of the top edge.",
+    "left_meaning": "8 is the top-right entry of A.",
+    "right_meaning": "8 labels the right part of the split triangle side.",
+    "same_meaning": false,
+    "reason": "In the left image, the notation 8 appears in the top-right cell of matrix A. In the right image, the notation 8 appears above the shorter right part of the top edge. The left number represents a matrix entry. The right number represents a length.",
+    "left_binding": "Row 1, column 2 of matrix A.",
+    "right_binding": "The right-hand portion of the triangle's top side.",
+    "left_type": "matrix entry",
+    "right_type": "length"
+  },
+  "left": {
+    "dataset": "DynaMath",
+    "source_revision": "bc7fcd1ae58caa445d61f6dc0c241b0bb8a7f4c6",
+    "config": "default",
+    "split": "sample_variant1",
+    "problem_index": "489",
+    "sample_index": "489",
+    "problem_version": "sample_variant1",
+    "source_subject": "algebra",
+    "source_metadata": {
+      "subject": "algebra",
+      "knowledge_level": "undergraduate"
+    },
+    "original_relative_path": "image/image489.png",
+    "sha256": "b41c7ac82c4211d12cb99d4c25d5b5a22c5089a8dad51a73c5d0664644e6d7c9",
+    "width": 886,
+    "height": 101,
+    "original_image_modified": false,
+    "image_type": "symbolic_expression",
+    "image_path": "pairs/AVP0082/left.png"
+  },
+  "right": {
+    "dataset": "MathVista",
+    "source_revision": "2b6ad69445fbb5695c9b165475e8decdbeb97747",
+    "config": "default",
+    "split": "testmini",
+    "problem_index": "713",
+    "sample_index": "713",
+    "problem_version": "original",
+    "image_type": "geometry",
+    "source_subject": "math-targeted-vqa",
+    "source_metadata": {
+      "category": "math-targeted-vqa",
+      "context": "geometry diagram",
+      "grade": "high school",
+      "img_height": 422,
+      "img_width": 521,
+      "language": "english",
+      "skills": [
+        "geometry reasoning",
+        "algebraic reasoning"
+      ],
+      "source": "Geometry3K",
+      "split": "testmini",
+      "task": "geometry problem solving"
+    },
+    "original_relative_path": "images/713.jpg",
+    "sha256": "28e41abef6c3558b1b91146e0cb0d433c39a1e785dc793172a330a77689a9039",
+    "width": 521,
+    "height": 422,
+    "original_image_modified": false,
+    "image_path": "pairs/AVP0082/right.png"
+  },
+  "views": {
+    "type": "type/different type/AVP0082",
+    "condition": "condition/numeric_representation/AVP0082"
+  },
+  "label": {
+    "Binding": "Left image: Row 1, column 2 of matrix A. Right image: The right-hand portion of the triangle's top side.",
+    "Mathematical_type": "Left image: matrix entry. Right image: length.",
+    "Mathematical_meanings": "Left image: 8 is the top-right entry of A. Right image: 8 labels the right part of the split triangle side.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "In the left image, the notation 8 appears in the top-right cell of matrix A. In the right image, the notation 8 appears above the shorter right part of the top edge. The left number represents a matrix entry. The right number represents a length."
+  },
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The number 8.",
+  "quality_review": {
+    "status": "gpt_review_passed",
+    "reviewer": "GPT-6.2",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "occurrence_count": {
+      "left": 1,
+      "right": 1
+    },
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The notation 8 appears in the top-right cell of matrix A. Right image: The notation 8 appears above the shorter right part of the top edge.",
+    "eligible_for_strict_scoring": true
+  }
+}

@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The rim of the cylinder’s top circular face. Right image: The planar locus through the four labeled vertices with B1 and B2 at y = ±1.",
-  "Mathematical_type": "Left image: circle Right image: ellipse",
-  "Mathematical_meanings": "Left image: The oval represents the circular rim of the upper face of a cylinder in perspective. Right image: The oval is the plane ellipse with a shorter vertical than horizontal semiaxis.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "In the left image, the feature shows a circular rim of a solid in perspective, as shown by the continuous oval at the upper end of the cylinder. In the right image, it traces a planar ellipse on coordinate axes, as shown by the closed curve through the four vertices, with B1 and B2 at y = 1 and −1."
-}

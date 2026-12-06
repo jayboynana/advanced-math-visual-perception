@@ -1,0 +1,108 @@
+{
+  "pair_id": "AVP0631",
+  "schema_version": "0.10.1",
+  "language": "en",
+  "authoring_id": "v10_1_AVP0631",
+  "condition": "graphical_roles",
+  "condition_name": "Mathematical roles of graphical elements",
+  "subcondition": "horizontal_solid_segment",
+  "type_class": "same type",
+  "semantic_relation": "same_meaning",
+  "annotation_status": "ai_visually_reviewed_draft",
+  "target_count": 1,
+  "target": {
+    "visual_information": "A solid horizontal line segment other than an axis or gridline.",
+    "left_evidence": "The flat middle part of the h-versus-t trace.",
+    "right_evidence": "The flat top joining the rising curve to the descending line.",
+    "left_meaning": "The graph segment shows that the plotted quantity h remains constant over the middle time interval.",
+    "right_meaning": "The graph segment gives a time interval of constant S.",
+    "same_meaning": true,
+    "reason": "The left image shows the flat middle part of the h-versus-t trace, and the right image shows the flat top joining the rising curve to the descending line. In each context, the specified feature shows that the plotted output stays constant over an interval.",
+    "left_binding": "The middle interval of the graph of h against t.",
+    "right_binding": "The S-versus-time trace between the rising curve and descending segment.",
+    "left_type": "function",
+    "right_type": "function"
+  },
+  "left": {
+    "dataset": "VisioMath",
+    "source_revision": "4a912153e110001da261917902e1d3cc163b7c6a",
+    "config": "default",
+    "split": "benchmark",
+    "problem_index": "1296_A",
+    "sample_index": "1296",
+    "problem_version": "original",
+    "image_type": "function",
+    "source_subject": "Descriptive Geometry",
+    "source_metadata": {
+      "upstream_question_index": 1296,
+      "image_role": "A"
+    },
+    "original_relative_path": "images/1296_A.jpg",
+    "sha256": "2c3292dedeccf47b3a1d952f26a7ceb028ac0bd63025a8b1bd2a6deb469093c0",
+    "width": 147,
+    "height": 153,
+    "original_image_modified": false,
+    "image_path": null,
+    "image_archive": {
+      "url": "https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip",
+      "member": "images/1296_A.jpg",
+      "start": 3244993,
+      "length": 1911,
+      "method": 8,
+      "media_type": "image/jpeg"
+    }
+  },
+  "right": {
+    "dataset": "VisioMath",
+    "source_revision": "4a912153e110001da261917902e1d3cc163b7c6a",
+    "config": "default",
+    "split": "benchmark",
+    "problem_index": "162_A",
+    "sample_index": "162",
+    "problem_version": "original",
+    "image_type": "function",
+    "source_subject": "Analytic Geometry",
+    "source_metadata": {
+      "upstream_question_index": 162,
+      "image_role": "A"
+    },
+    "original_relative_path": "images/162_A.jpg",
+    "sha256": "faaaff8dc8b05978e5def8ca30dbce142a596ae0c883ba96c64361bf2d7fb4e1",
+    "width": 127,
+    "height": 126,
+    "original_image_modified": false,
+    "image_path": null,
+    "image_archive": {
+      "url": "https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip",
+      "member": "images/162_A.jpg",
+      "start": 7388026,
+      "length": 1813,
+      "method": 8,
+      "media_type": "image/jpeg"
+    }
+  },
+  "views": {
+    "type": "type/same type/AVP0631",
+    "condition": "condition/graphical_roles/AVP0631"
+  },
+  "label": {
+    "Binding": "Left image: The middle interval of the graph of h against t. Right image: The S-versus-time trace between the rising curve and descending segment.",
+    "Mathematical_type": "Left image: function. Right image: function.",
+    "Mathematical_meanings": "Left image: The graph segment shows that the plotted quantity h remains constant over the middle time interval. Right image: The graph segment gives a time interval of constant S.",
+    "Same_mathematical_meanings": "yes",
+    "Rationales": "The left image shows the flat middle part of the h-versus-t trace, and the right image shows the flat top joining the rising curve to the descending line. In each context, the specified feature shows that the plotted output stays constant over an interval."
+  },
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A solid horizontal line segment other than an axis or gridline.",
+  "quality_review": {
+    "status": "gpt_review_passed",
+    "reviewer": "GPT-6.2",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "occurrence_count": {
+      "left": 1,
+      "right": 1
+    },
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The flat middle part of the h-versus-t trace. Right image: The flat top joining the rising curve to the descending line.",
+    "eligible_for_strict_scoring": true
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The start of the plateau at t = 13 and its projection on the y-axis. Right image: The rear bottom edge of the cube.",
+  "Mathematical_type": "Left image: coordinate projection. Right image: boundary.",
+  "Mathematical_meanings": "Left image: The dashed line projects the beginning of the plateau to the ordinate y = 78 square centimeters. Right image: The line depicts the hidden rear bottom edge of the cube.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left image shows the short horizontal dashed segment at level 78, where the horizontal dashes run from the graph to the vertical axis to read its ordinate. The right image shows the horizontal dashed line at the bottom back of the cube, where the dashed segment joins corners along an edge that is hidden in the solid view."
+}

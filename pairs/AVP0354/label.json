@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The hypotenuse opposite the red right-angle marker. Right image: The flat portion of the graph between the two sloping segments.",
+  "Mathematical_type": "Left image: length. Right image: coordinate.",
+  "Mathematical_meanings": "Left image: 15 is the hypotenuse length. Right image: 15 is the constant output along the graph’s flat segment.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the notation 15 appears above the sloping side opposite the right-angle mark. In the right image, the notation 15 appears on the y₁-axis at the level of the plateau. The left number represents a length. The right number represents a vertical coordinate."
+}

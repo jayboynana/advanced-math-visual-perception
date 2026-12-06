@@ -5,28 +5,28 @@
 
 ## Visual feature
 
-The labels 13 m (left) and 13 (right).
+The number 3 as a complete entry inside parentheses in each image.
 
 ## Visible evidence
 
-Left image: The 13 in the label 13 m beside the quadrilateral's left vertical side. Right image: The second component, 13, of the upper orange point's coordinate label ((3/2)π,13).
+Left image: The second component, 3, of the upper hyperbola vertex's label (−1,3). Right image: The second component, 3, of the magenta point's label (2,3).
 
 ## Binding
 
-Left image: The left edge of the quadrilateral. Right image: The higher orange point marked at the peak.
+Left image: The upper vertex of the hyperbola. Right image: The marked red point on the dashed parabola g.
 
 ## Mathematical type
 
-Left image: length Right image: coordinate
+Left image: coordinate. Right image: coordinate.
 
 ## Mathematical meanings
 
-Left image: The quadrilateral’s left side is 13 m long. Right image: The function point has y-coordinate 13.
+Left image: The marked hyperbola vertex has y-coordinate 3. Right image: 3 is the y-coordinate of the marked point on the dashed parabola g.
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-The 13 m label on the left borders a side of the quadrilateral. The right 13 is the second entry next to the orange peak. One measures a side length and the other specifies a y-coordinate.
+The left image shows the second component, 3, of the upper hyperbola vertex's label (−1,3). The right image shows the second component, 3, of the magenta point's label (2,3). The notation sets the same vertical coordinate value in both.

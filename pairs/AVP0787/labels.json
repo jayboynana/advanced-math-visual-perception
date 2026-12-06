@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The lower-left corner of the rectangle. Right image: The first parenthesized matrix.",
+  "Mathematical_type": "Left image: point. Right image: matrix.",
+  "Mathematical_meanings": "Left image: A identifies the lower-left corner of the rectangle. Right image: A names the first parenthesized matrix.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "On the left, A identifies the lower-left corner of the rectangle. On the right, A names the first parenthesized matrix."
+}

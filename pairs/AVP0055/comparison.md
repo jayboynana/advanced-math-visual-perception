@@ -1,32 +1,32 @@
-# AVP0055 — Mathematical roles of symbols
+# AVP0055 — Numeric representation and conversion
 
 ![Left image](left.png)
-![Right image](right.png)
+![Right image](right.jpg)
 
 ## Visual feature
 
-The lowercase letter x.
+The number 48°.
 
 ## Visible evidence
 
-Left image: x at the wedge between the base and slanted side at C. Right image: x at the label below the right triangle’s base.
+Left image: The notation 48° appears next to the purple wedge at B. Right image: The notation 48° appears next to the arc at the top of the triangle.
 
 ## Binding
 
-Left image: The angle between the horizontal base and slanted side at C. Right image: The horizontal leg of the right triangle.
+Left image: The angle at B between the westward ray and ray BC. Right image: The triangle's interior angle at its top vertex between the sides labeled a and c.
 
 ## Mathematical type
 
-Left image: angle Right image: length
+Left image: angle. Right image: angle.
 
 ## Mathematical meanings
 
-Left image: x denotes the unknown measure of the angle between the horizontal base and slanted side at C. Right image: x denotes the unknown length of the horizontal leg of the right triangle.
+Left image: 48° measures the bearing offset between the westward horizontal ray and BC. Right image: 48° measures the interior angle at the top vertex.
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-On the left, x denotes the unknown measure of the angle between the horizontal base and slanted side at C. On the right, x denotes the unknown length of the horizontal leg of the right triangle.
+In the left image, the notation 48° appears next to the purple wedge at B. In the right image, the notation 48° appears next to the arc at the top of the triangle. Each number gives an angle measure of 48°.

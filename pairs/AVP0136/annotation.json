@@ -1,0 +1,94 @@
+{
+  "pair_id": "AVP0136",
+  "schema_version": "0.10.1",
+  "language": "en",
+  "authoring_id": "v10_1_AVP0136",
+  "condition": "geometric_markers",
+  "condition_name": "Geometric markers",
+  "subcondition": "horizontal_dashed_line_midline_vs_hidden_edge",
+  "type_class": "different type",
+  "semantic_relation": "different_meaning",
+  "annotation_status": "ai_visually_reviewed_draft",
+  "target_count": 1,
+  "target": {
+    "visual_information": "A horizontal dashed line.",
+    "left_evidence": "The magenta dashed horizontal line through the lower orange point.",
+    "right_evidence": "The horizontal dashed segment along the shaded bottom face's rear edge.",
+    "left_meaning": "The line gives the sinusoid's midline at y = 3.3.",
+    "right_meaning": "The line depicts a hidden bottom edge of the solid.",
+    "same_meaning": false,
+    "reason": "The left image shows the magenta dashed horizontal line through the lower orange point, where the horizontal dashes mark the central level about which the graph oscillates. The right image shows the horizontal dashed segment along the shaded bottom face's rear edge, where the dashed segment joins corners along an edge that is hidden in the solid view.",
+    "left_binding": "The oscillating curve through the orange point with ordinate 3.3.",
+    "right_binding": "The solid's rear edge of the shaded base.",
+    "left_type": "midline",
+    "right_type": "boundary"
+  },
+  "left": {
+    "dataset": "MathVerse",
+    "source_revision": "3bc86196678bad115a923d2851c6821dbe235939",
+    "config": "testmini",
+    "split": "testmini",
+    "problem_index": "542",
+    "sample_index": "2709",
+    "problem_version": "Vision Dominant",
+    "source_subject": "Functions",
+    "source_metadata": {
+      "split": "testmini",
+      "source": "Functions_collected",
+      "subject": "Functions",
+      "subfield": "Property"
+    },
+    "original_relative_path": "images_version_5/image_542.png",
+    "original_image_modified": false,
+    "image_type": "function",
+    "image_path": "pairs/AVP0136/left.png",
+    "sha256": "f0f9ec9c7cd61312db09be704f35d7d35020405b0dd14261098cce063299baeb",
+    "width": 405,
+    "height": 412
+  },
+  "right": {
+    "dataset": "We-Math",
+    "source_revision": "527c44d4d94c4e3c7c98157460146a8b18c8420a",
+    "config": "default",
+    "split": "testmini",
+    "problem_index": "267",
+    "sample_index": "267",
+    "problem_version": "2steps_1",
+    "image_type": "solid_geometry",
+    "source_subject": "Properties and Understanding of Rectangular Cuboids",
+    "source_metadata": {
+      "upstream_group_id": "2steps_267",
+      "step_variant": "2steps_1"
+    },
+    "original_relative_path": "267-1.png",
+    "sha256": "009c3b9702edfc29c9cba41639187a150727e9dd29caaaf18f45e8326ff871d9",
+    "width": 321,
+    "height": 176,
+    "original_image_modified": false,
+    "image_path": "pairs/AVP0136/right.png"
+  },
+  "views": {
+    "type": "type/different type/AVP0136",
+    "condition": "condition/geometric_markers/AVP0136"
+  },
+  "label": {
+    "Binding": "Left image: The oscillating curve through the orange point with ordinate 3.3. Right image: The solid's rear edge of the shaded base.",
+    "Mathematical_type": "Left image: midline. Right image: boundary.",
+    "Mathematical_meanings": "Left image: The line gives the sinusoid's midline at y = 3.3. Right image: The line depicts a hidden bottom edge of the solid.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "The left image shows the magenta dashed horizontal line through the lower orange point, where the horizontal dashes mark the central level about which the graph oscillates. The right image shows the horizontal dashed segment along the shaded bottom face's rear edge, where the dashed segment joins corners along an edge that is hidden in the solid view."
+  },
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A horizontal dashed line.",
+  "quality_review": {
+    "status": "gpt_review_passed",
+    "reviewer": "GPT-6.2",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "occurrence_count": {
+      "left": 1,
+      "right": 1
+    },
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The magenta dashed horizontal line through the lower orange point. Right image: The horizontal dashed segment along the shaded bottom face's rear edge.",
+    "eligible_for_strict_scoring": true
+  }
+}

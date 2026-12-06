@@ -1,7 +1,7 @@
 {
-  "Binding": "Left image: The lower orange point at the trough of the curve. Right image: The orange point on the dashed horizontal guide.",
-  "Mathematical_type": "Left image: coordinate Right image: coordinate",
-  "Mathematical_meanings": "Left image: The marked point has x-coordinate −π/2. Right image: −π/2 is the x-coordinate of the orange point on the dashed horizontal guide.",
+  "Binding": "Left image: The base x in the plotted function f(x) = x². Right image: The base x in the cubic function's term −x².",
+  "Mathematical_type": "Left image: exponent. Right image: exponent.",
+  "Mathematical_meanings": "Left image: The exponent squares x in the quadratic function. Right image: The exponent squares x in the negative quadratic term of the cubic function.",
   "Same_mathematical_meanings": "yes",
-  "Rationales": "The left image shows the first component of the lower-left orange point's coordinate label (−(1/2)π,2.4). The right image shows the first component of the orange point's coordinate label (−(1/2)π,3.3), near the vertical axis. The notation sets the same horizontal coordinate value in both."
+  "Rationales": "The left image shows the exponent in f(x) = x². The right image shows the exponent in the term −x² in the cubic formula. The raised numeral applies the same operation, squaring, to the displayed base in each formula."
 }

@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The left marked angle between the leftward horizontal ray and the ray that slopes upward to the left. Right image: The interior angle at the upper-left vertex of the parallelogram.",
-  "Mathematical_type": "Left image: angle identifier Right image: angle identifier",
-  "Mathematical_meanings": "Left image: 1 names the left marked angle. Right image: 1 names the marked upper-left angle.",
-  "Same_mathematical_meanings": "yes",
-  "Rationales": "In the left image, the notation 1 appears beside the left wedge at the common vertex. In the right image, the notation 1 appears beside the upper-left arc of the parallelogram. The unadorned number 1 serves as the local index of the marked angle in each diagram."
-}

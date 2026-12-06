@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The vertical y-axis. Right image: The vertical height axis labeled h in centimeters.",
-  "Mathematical_type": "Left image: direction Right image: direction",
-  "Mathematical_meanings": "Left image: The arrow marks the increasing y-coordinate direction. Right image: The arrow marks the direction of increasing height coordinate h.",
-  "Same_mathematical_meanings": "yes",
-  "Rationales": "The left image shows the upward arrow above the radical label on the y-axis, and the right image shows the upward arrow on the axis labeled h (cm). In both images, the arrowhead at the positive end of the vertical axis points toward increasing ordinate values."
-}

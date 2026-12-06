@@ -1,7 +1,7 @@
 {
-  "Binding": "Left image: The base x in the first term of the circle equation x² + y² = 25. Right image: The base x in the cubic function's term −x².",
-  "Mathematical_type": "Left image: exponent Right image: exponent",
-  "Mathematical_meanings": "Left image: The variable x is squared in the equation defining the circle. Right image: The variable x is squared in the quadratic term of the cubic expression.",
-  "Same_mathematical_meanings": "yes",
-  "Rationales": "In the left image, the notation x² appears in the first term of the circle equation. In the right image, the notation x² appears in the middle term of y = x³ − x² − x. The raised numeral applies the same operation, squaring, to the displayed base in each formula."
+  "Binding": "Left image: The base rim of cone AOB. Right image: The red cubic graph labeled y₁ = x³.",
+  "Mathematical_type": "Left image: boundary. Right image: function.",
+  "Mathematical_meanings": "Left image: The arc depicts the hidden rear part of the cone base rim. Right image: The dashed red curve plots the cubic function y₁ = x³.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left image shows the dashed arc between the sides near the bottom of the cone, where the dashed arc depicts the far portion of a circular contour in a three-dimensional view. The right image shows the dashed red S-shaped curve to the right of the solid blue curve, where the dashed curve plots the function’s output against its input."
 }

@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The orientation of the routes extending from A. Right image: The vertical coordinate axis through the circle center.",
+  "Mathematical_type": "Left image: direction. Right image: direction.",
+  "Mathematical_meanings": "Left image: The arrow gives compass north for the diagram. Right image: The arrow indicates the positive vertical-coordinate direction.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left image shows the arrow under North to the left of the route segments, where the upward arrow under the north label gives the compass reference for interpreting bearings. The right image shows the upward arrow at the top of the thin vertical axis through the circle center, where the arrowhead at the positive end of the vertical axis points toward increasing ordinate values."
+}

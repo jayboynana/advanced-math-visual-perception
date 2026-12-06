@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The marked angle below the horizontal line at the left crossing. Right image: The marked angle at A between the horizontal rightward ray and ray AB.",
-  "Mathematical_type": "Left image: angle identifier Right image: angle identifier",
-  "Mathematical_meanings": "Left image: 1 names the marked left angle. Right image: 1 names the marked angle at A.",
-  "Same_mathematical_meanings": "yes",
-  "Rationales": "In the left image, the notation 1 appears under the horizontal line at the left intersection. In the right image, the notation 1 appears beside the arc at A below the transversal. The unadorned number 1 serves as the local index of the marked angle in each diagram."
-}

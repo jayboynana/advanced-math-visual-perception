@@ -1,7 +1,7 @@
 {
-  "Binding": "Left image: The full horizontal span between the outer projections. Right image: The vertical coordinate axis.",
-  "Mathematical_type": "Left image: length Right image: coordinate axis",
-  "Mathematical_meanings": "Left image: y denotes the unknown length of the full horizontal span between the outer projections. Right image: y names the vertical coordinate axis.",
+  "Binding": "Left image: The angle at A between AB and AC. Right image: The vertical segment from the base to horizontal chord CD of the arch.",
+  "Mathematical_type": "Left image: angle. Right image: length.",
+  "Mathematical_meanings": "Left image: 150° measures angle BAC. Right image: 150 m gives the height of horizontal segment CD above the base.",
   "Same_mathematical_meanings": "no",
-  "Rationales": "On the left, y denotes the unknown length of the full horizontal span between the outer projections. On the right, y names the vertical coordinate axis."
+  "Rationales": "The left image shows the number 150° accompanies the full arc at A extending from AC to AB. In the right image, the notation 150 m appears inside the parabola beside the shorter vertical dimension arrow. The left number represents an angle measure. The right number represents a length."
 }

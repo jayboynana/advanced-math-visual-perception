@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The first parenthesized matrix. Right image: The three-row decimal matrix.",
-  "Mathematical_type": "Left image: matrix Right image: matrix",
-  "Mathematical_meanings": "Left image: A names the first parenthesized matrix. Right image: A names the three-row decimal matrix.",
-  "Same_mathematical_meanings": "yes",
-  "Rationales": "On the left, A names the first parenthesized matrix. On the right, A names the three-row decimal matrix. Both uses have the role of matrix name."
-}

@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The left sloping side of the triangle. Right image: The intersection of sets A and B.",
-  "Mathematical_type": "Left image: length Right image: set element",
-  "Mathematical_meanings": "Left image: 5 ft measures the left slanted side of the triangle. Right image: 5 is an element common to sets A and B.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "In the left image, the notation 5 ft appears beside the left slanted side. In the right image, the notation 5 appears inside the overlap of circles A and B. The left number represents a length. The right number represents a member of a set."
-}

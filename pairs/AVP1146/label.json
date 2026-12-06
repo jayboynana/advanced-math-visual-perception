@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: Segment BE and base AC at E. Right image: Segment GO and line XY at G.",
-  "Mathematical_type": "Left image: perpendicularity Right image: perpendicularity",
-  "Mathematical_meanings": "Left image: BE is perpendicular to AC. Right image: GO meets the segment XY at 90 degrees.",
-  "Same_mathematical_meanings": "yes",
-  "Rationales": "The left image shows the square at E where BE drops to AC, and the right image shows the square at G beside segment GO. In both images, the square at the junction marks a 90° angle between the indicated lines or segments."
-}

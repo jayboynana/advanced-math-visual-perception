@@ -1,7 +1,7 @@
 {
-  "Binding": "Left image: The angle at A between the northward ray and ray AP. Right image: The upper orange peak on the oscillating curve.",
-  "Mathematical_type": "Left image: angle Right image: coordinate",
-  "Mathematical_meanings": "Left image: 45° measures the angle between ray AP and the northward ray at A. Right image: π/4 is the x-coordinate of the upper orange peak.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "The left notation is inside the arc at A, where it measures an angle of 45°. The right notation is the first component of the marked peak’s coordinate pair, where it gives x = π/4. Converting 45° gives π/4 radians, while the two diagrams assign these equal numbers to different mathematical quantities."
+  "Binding": "Left image: The base x − 3 in the power under the square root. Right image: The base x in the term 2x² of the first formula.",
+  "Mathematical_type": "Left image: exponent. Right image: exponent.",
+  "Mathematical_meanings": "Left image: The difference x − 3 is squared under the radical. Right image: The variable x is squared in the first branch expression.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "In the left image, the notation (x − 3)² appears within the radical in the formula above the semicircle. In the right image, the notation x^2 appears in the first branch formula with coefficient 2. The raised numeral applies the same operation, squaring, to the displayed base in each formula."
 }

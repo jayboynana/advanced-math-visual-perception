@@ -5,28 +5,28 @@
 
 ## Visual feature
 
-The fraction 1/5 (left) and the decimal 0.2 (right).
+The signed expression −(1/2)π in both images.
 
 ## Visible evidence
 
-Left image: The numerical part 1/5 in the label 1/5 cm beside the radius arrow inside the circle. Right image: The first component, 0.2, of the black point's coordinate label (0.2,0.98) on the circle.
+Left image: The first component of the lower-left orange point's coordinate label (−(1/2)π,2.4). Right image: The first component of the orange point's coordinate label (−(1/2)π,3.3), near the vertical axis.
 
 ## Binding
 
-Left image: The arrowed radius from the circle's center to its circumference. Right image: The marked point on the unit circle.
+Left image: The lower orange point at the trough of the curve. Right image: The orange point on the dashed horizontal guide.
 
 ## Mathematical type
 
-Left image: length Right image: coordinate
+Left image: coordinate. Right image: coordinate.
 
 ## Mathematical meanings
 
-Left image: The radius is 1/5 cm long. Right image: The marked point has x-coordinate 0.2.
+Left image: The marked point has x-coordinate −π/2. Right image: −π/2 is the x-coordinate of the orange point on the dashed horizontal guide.
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-The left 1/5 is followed by cm and lies next to the arrow from the circle’s center to its rim. The right 0.2 is the first entry of the marked point’s coordinate pair. The digits express equal real numbers and refer to different quantities.
+The left image shows the first component of the lower-left orange point's coordinate label (−(1/2)π,2.4). The right image shows the first component of the orange point's coordinate label (−(1/2)π,3.3), near the vertical axis. The notation sets the same horizontal coordinate value in both.

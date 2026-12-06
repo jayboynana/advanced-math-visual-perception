@@ -5,28 +5,28 @@
 
 ## Visual feature
 
-A small square at the junction of two lines.
+A right-pointing arrowhead on a horizontal line.
 
 ## Visible evidence
 
-Left image: The small magenta square where the vertical segment below A meets the horizontal axis. Right image: The small black square where the dashed segment BC meets the base at C.
+Left image: The right-pointing arrowhead at the end of the uppermost horizontal dimension line y. Right image: The right-pointing arrowhead on the t-axis beyond the tick labeled 90.
 
 ## Binding
 
-Left image: The vertical segment down from A and the horizontal x-axis. Right image: Segment BC and base AD at C.
+Left image: The right-hand end of the upper horizontal dimension line y. Right image: The positive end of the horizontal t-axis.
 
 ## Mathematical type
 
-Left image: perpendicularity Right image: perpendicularity
+Left image: endpoint. Right image: direction.
 
 ## Mathematical meanings
 
-Left image: It indicates that the vertical line from A to the horizontal axis is perpendicular to that axis, forming a right angle. Right image: It indicates that BC is perpendicular to the base AD, forming a right angle at C.
+Left image: The right-pointing arrowhead marks the right endpoint of the horizontal span y. Right image: The arrowhead on the horizontal axis indicates the direction of increasing t.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-On the left, the small square is where the segment descending from A meets the x-axis. On the right, it is where BC meets AD. Each square asserts the same perpendicularity relation between its two bound segments.
+The left image shows the right-pointing arrowhead at the end of the uppermost horizontal dimension line y, where the arrowhead sets one endpoint of the horizontal span measured by the dimension line. The right image shows the right-pointing arrowhead on the t-axis beyond the tick labeled 90, where the arrowhead on the labeled coordinate axis shows the direction of increasing values.

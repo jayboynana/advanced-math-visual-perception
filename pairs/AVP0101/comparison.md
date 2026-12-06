@@ -1,32 +1,32 @@
-# AVP0101 — Numeric representation and conversion
+# AVP0101 — Geometric markers
 
-![Left image](left.jpg)
+![Left image](left.png)
 ![Right image](right.png)
 
 ## Visual feature
 
-The notations 45° (left) and π/4 (right).
+A vertical dashed line.
 
 ## Visible evidence
 
-Left image: The notation 45° appears between the north direction and the line from A to M. Right image: The notation π/4 appears beside the arc at the origin.
+Left image: The vertical dashed leg below the airplane. Right image: The vertical dashed projection below the left portion of the horizontal line.
 
 ## Binding
 
-Left image: The angle at A between the northward ray and ray AM. Right image: The angle at the origin between the positive x-axis and ray OA.
+Left image: The airplane's position and its projection on the lower horizontal reference line. Right image: The end of the slanted route and its north–south projection to the east–west reference line.
 
 ## Mathematical type
 
-Left image: angle Right image: angle
+Left image: length. Right image: length.
 
 ## Mathematical meanings
 
-Left image: 45° measures the indicated angle at A. Right image: π/4 radians measures the angle at the origin between the positive horizontal ray and OA.
+Left image: The line represents the vertical separation from the airplane to the lower horizontal reference. Right image: The dashed line represents the southward distance component of the plotted route.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-The left 45° lies between the northward ray and AM at A. The right π/4 is next to the arc at the origin. They give equal angle measures after converting radians to degrees.
+The left dashed segment drops from the airplane to the lower horizontal reference, giving its height. The right dashed segment is part of the north-oriented plan view and gives the southward component of the route. Both express lengths. One describes elevation and the other describes planar displacement.

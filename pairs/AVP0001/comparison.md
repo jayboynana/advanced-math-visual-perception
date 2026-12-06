@@ -17,7 +17,7 @@ Left image: The angle at the origin between the positive x-axis and ray OA. Righ
 
 ## Mathematical type
 
-Left image: angle Right image: angle
+Left image: angle. Right image: angle.
 
 ## Mathematical meanings
 

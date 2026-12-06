@@ -1,0 +1,92 @@
+{
+  "pair_id": "AVP0789",
+  "schema_version": "0.10.1",
+  "language": "en",
+  "authoring_id": "v10_1_AVP0789",
+  "condition": "symbolic_roles",
+  "condition_name": "Mathematical roles of symbols",
+  "subcondition": "point_vs_set_name",
+  "type_class": "different type",
+  "semantic_relation": "different_meaning",
+  "annotation_status": "ai_visually_reviewed_draft",
+  "target_count": 1,
+  "target": {
+    "visual_information": "The uppercase letter A.",
+    "left_evidence": "A at the upper-left corner of the rectangle.",
+    "right_evidence": "A at the label inside the larger green circle.",
+    "left_meaning": "A identifies the upper-left corner of the rectangle.",
+    "right_meaning": "A names the set inside the larger green circle, including its overlap with B.",
+    "same_meaning": false,
+    "reason": "On the left, A identifies the upper-left corner of the rectangle. On the right, A names the set inside the larger green circle, including its overlap with B.",
+    "left_binding": "The upper-left corner of the rectangle.",
+    "right_binding": "The set inside the larger green circle, including its overlap with B.",
+    "left_type": "point",
+    "right_type": "set"
+  },
+  "left": {
+    "dataset": "DynaMath",
+    "source_revision": "bc7fcd1ae58caa445d61f6dc0c241b0bb8a7f4c6",
+    "config": "default",
+    "split": "sample_variant1",
+    "problem_index": "281",
+    "sample_index": "281",
+    "problem_version": "sample_variant1",
+    "source_subject": "plane geometry",
+    "source_metadata": {
+      "subject": "plane geometry",
+      "knowledge_level": "high school"
+    },
+    "original_relative_path": "image/image281.png",
+    "sha256": "b93a430a42a30fb0e218a554679928f00fa3027e423ef4a597f908f0918f476f",
+    "width": 980,
+    "height": 639,
+    "original_image_modified": false,
+    "image_type": "geometry",
+    "image_path": "pairs/AVP0789/left.png"
+  },
+  "right": {
+    "dataset": "DynaMath",
+    "source_revision": "bc7fcd1ae58caa445d61f6dc0c241b0bb8a7f4c6",
+    "config": "default",
+    "split": "sample_variant1",
+    "problem_index": "121",
+    "sample_index": "121",
+    "problem_version": "sample_variant1",
+    "source_subject": "algebra",
+    "source_metadata": {
+      "subject": "algebra",
+      "knowledge_level": "high school"
+    },
+    "original_relative_path": "image/image121.png",
+    "sha256": "19d06ad1b5b6b37669e57010cec0807786e45da22da15fed29e3fc19f0eb6f51",
+    "width": 600,
+    "height": 600,
+    "original_image_modified": false,
+    "image_type": "set_diagram",
+    "image_path": "pairs/AVP0789/right.png"
+  },
+  "views": {
+    "type": "type/different type/AVP0789",
+    "condition": "condition/symbolic_roles/AVP0789"
+  },
+  "label": {
+    "Binding": "Left image: The upper-left corner of the rectangle. Right image: The set inside the larger green circle, including its overlap with B.",
+    "Mathematical_type": "Left image: point. Right image: set.",
+    "Mathematical_meanings": "Left image: A identifies the upper-left corner of the rectangle. Right image: A names the set inside the larger green circle, including its overlap with B.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "On the left, A identifies the upper-left corner of the rectangle. On the right, A names the set inside the larger green circle, including its overlap with B."
+  },
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The uppercase letter A.",
+  "quality_review": {
+    "status": "gpt_review_passed",
+    "reviewer": "GPT-6.2",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "occurrence_count": {
+      "left": 1,
+      "right": 1
+    },
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: A at the upper-left corner of the rectangle. Right image: A at the label inside the larger green circle.",
+    "eligible_for_strict_scoring": true
+  }
+}

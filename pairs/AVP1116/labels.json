@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The rear vertical edge at the left of the cube. Right image: The bend of the piecewise graph and its projection on the x-axis at 4.",
-  "Mathematical_type": "Left image: boundary Right image: coordinate projection",
-  "Mathematical_meanings": "Left image: The line depicts the cube's hidden vertical rear edge. Right image: The line projects the change in slope to x = 4.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "The left image shows the vertical dashed segment nearest the left face, where the dashed segment joins corners along an edge that is hidden in the solid view. The right image shows the vertical dashes descending from the bend to 4, where the vertical dashes link a plotted location to its value on the horizontal axis."
-}

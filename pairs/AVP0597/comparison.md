@@ -1,27 +1,27 @@
-# AVP0597 — Numeric representation and conversion
+# AVP0597 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
-![Right image](right.png)
+[Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/612_A.jpg`
 
 ## Visual feature
 
-The number 8.
+A region shaded with a single fill color.
 
 ## Visible evidence
 
-Left image: The notation 8 appears in the top-right cell of matrix A. Right image: The notation 8 appears above the shorter right part of the top edge.
+Left image: The gray half-plane to the right of the rising dashed boundary. Right image: The dark triangular patch crossing the lines of the square assembly.
 
 ## Binding
 
-Left image: Row 1, column 2 of matrix A. Right image: The right-hand portion of the triangle's top side.
+Left image: The half-plane on the shaded side of the rising dashed boundary line. Right image: The triangular subregion spanning the square assembly.
 
 ## Mathematical type
 
-Left image: matrix entry Right image: length
+Left image: region. Right image: region.
 
 ## Mathematical meanings
 
-Left image: 8 is the top-right entry of A. Right image: 8 labels the right part of the split triangle side.
+Left image: The shaded half-plane is the solution region of a strict linear inequality. Right image: The shading selects the area of the triangle drawn across the assembly.
 
 ## Same mathematical meanings
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the notation 8 appears in the top-right cell of matrix A. In the right image, the notation 8 appears above the shorter right part of the top edge. The left number represents a matrix entry. The right number represents a length.
+In the left image, the feature identifies the solution half-plane of a linear inequality, as shown by the gray half-plane to the right of the rising dashed boundary. In the right image, it identifies a bounded geometric region for an area calculation, as shown by the dark triangular patch crossing the lines of the square assembly.

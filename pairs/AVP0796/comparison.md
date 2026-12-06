@@ -1,27 +1,27 @@
 # AVP0796 — Mathematical roles of symbols
 
-![Left image](left.jpg)
+![Left image](left.png)
 ![Right image](right.png)
 
 ## Visual feature
 
-The lowercase letter b.
+The lowercase letter y.
 
 ## Visible evidence
 
-Left image: b at the final term in y = kx + b. Right image: b at the factor multiplying x inside the cosine argument.
+Left image: y at the label beside the longest vertical dimension arrow at the lighthouse. Right image: y at the top of the axis through the triangular region.
 
 ## Binding
 
-Left image: The graphed line with equation y = kx + b. Right image: The cosine function shown above the plot.
+Left image: The full vertical span from ground level to the top of the lighthouse. Right image: The vertical coordinate axis.
 
 ## Mathematical type
 
-Left image: parameter Right image: parameter
+Left image: length. Right image: coordinate axis.
 
 ## Mathematical meanings
 
-Left image: b gives the vertical intercept of the graphed line with equation y = kx + b. Right image: b scales the input and controls the period of the cosine function shown above the plot.
+Left image: y denotes the unknown length of the full vertical span from ground level to the top of the lighthouse. Right image: y names the vertical coordinate axis.
 
 ## Same mathematical meanings
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-On the left, b gives the vertical intercept of the graphed line with equation y = kx + b. On the right, b scales the input and controls the period of the cosine function shown above the plot. Both are in the parameter category, with different roles as vertical intercept parameter and input scale parameter.
+On the left, y denotes the unknown length of the full vertical span from ground level to the top of the lighthouse. On the right, y names the vertical coordinate axis.

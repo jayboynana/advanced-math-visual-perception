@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The function g with the vertex left of the vertical axis. Right image: The rear portion of the hemisphere’s circular base rim.",
+  "Mathematical_type": "Left image: function. Right image: boundary.",
+  "Mathematical_meanings": "Left image: The dashed trace is the graph of g. Right image: The dashed arc denotes the hidden part of the circular base rim of the hemisphere.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the feature plots a function distinguishable from the solid trace, as shown by the dashed magenta parabola labeled g, with a vertex left of the y-axis. In the right image, it shows the occluded part of a circular rim, as shown by the elliptical rear arc of the hemisphere’s base drawn with dashes."
+}

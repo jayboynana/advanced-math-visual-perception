@@ -1,0 +1,100 @@
+{
+  "pair_id": "AVP0542",
+  "schema_version": "0.10.1",
+  "language": "en",
+  "authoring_id": "v10_1_AVP0542",
+  "condition": "graphical_roles",
+  "condition_name": "Mathematical roles of graphical elements",
+  "subcondition": "horizontal_coordinate_axis",
+  "type_class": "different type",
+  "semantic_relation": "same_meaning",
+  "annotation_status": "ai_visually_reviewed_draft",
+  "target_count": 1,
+  "target": {
+    "visual_information": "The horizontal axis.",
+    "left_evidence": "The x-axis labeled with −π and π.",
+    "right_evidence": "The numbered horizontal line through A1 and A2.",
+    "left_meaning": "The axis measures the horizontal Cartesian input to the curve.",
+    "right_meaning": "The axis measures the horizontal coordinates of the ellipse vertices.",
+    "same_meaning": true,
+    "reason": "The left image shows the x-axis labeled with −π and π. The right image shows the numbered horizontal line through A1 and A2. Both axes give the first Cartesian coordinate of points in their respective plots.",
+    "left_binding": "The coordinate plane carrying the curve shown between −π and π.",
+    "right_binding": "The coordinate plane carrying the ellipse through A1 and A2.",
+    "left_type": "coordinate axis",
+    "right_type": "coordinate axis"
+  },
+  "left": {
+    "dataset": "VisioMath",
+    "source_revision": "4a912153e110001da261917902e1d3cc163b7c6a",
+    "config": "default",
+    "split": "benchmark",
+    "problem_index": "1187_A",
+    "sample_index": "1187",
+    "problem_version": "original",
+    "image_type": "function",
+    "source_subject": "Analytic Geometry",
+    "source_metadata": {
+      "upstream_question_index": 1187,
+      "image_role": "A"
+    },
+    "original_relative_path": "images/1187_A.jpg",
+    "sha256": "d33e435115b0b64a51f91ef81e4423b3f1e10cd51e77bc0329b1293ce2fb9941",
+    "width": 528,
+    "height": 271,
+    "original_image_modified": false,
+    "image_path": null,
+    "image_archive": {
+      "url": "https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip",
+      "member": "images/1187_A.jpg",
+      "start": 2042493,
+      "length": 7219,
+      "method": 8,
+      "media_type": "image/jpeg"
+    }
+  },
+  "right": {
+    "dataset": "DynaMath",
+    "source_revision": "bc7fcd1ae58caa445d61f6dc0c241b0bb8a7f4c6",
+    "config": "default",
+    "split": "sample_variant1",
+    "problem_index": "175",
+    "sample_index": "175",
+    "problem_version": "sample_variant1",
+    "source_subject": "analytic geometry",
+    "source_metadata": {
+      "subject": "analytic geometry",
+      "knowledge_level": "high school"
+    },
+    "original_relative_path": "image/image175.png",
+    "sha256": "4aa049999a62270422d8b77709c1434bc29738f8186c86dd13ae86ad33bbc8e0",
+    "width": 330,
+    "height": 328,
+    "original_image_modified": false,
+    "image_type": "geometry",
+    "image_path": "pairs/AVP0542/right.png"
+  },
+  "views": {
+    "type": "type/different type/AVP0542",
+    "condition": "condition/graphical_roles/AVP0542"
+  },
+  "label": {
+    "Binding": "Left image: The coordinate plane carrying the curve shown between −π and π. Right image: The coordinate plane carrying the ellipse through A1 and A2.",
+    "Mathematical_type": "Left image: coordinate axis. Right image: coordinate axis.",
+    "Mathematical_meanings": "Left image: The axis measures the horizontal Cartesian input to the curve. Right image: The axis measures the horizontal coordinates of the ellipse vertices.",
+    "Same_mathematical_meanings": "yes",
+    "Rationales": "The left image shows the x-axis labeled with −π and π. The right image shows the numbered horizontal line through A1 and A2. Both axes give the first Cartesian coordinate of points in their respective plots."
+  },
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The horizontal axis.",
+  "quality_review": {
+    "status": "gpt_review_passed",
+    "reviewer": "GPT-6.2",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "occurrence_count": {
+      "left": 1,
+      "right": 1
+    },
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The x-axis labeled with −π and π. Right image: The numbered horizontal line through A1 and A2.",
+    "eligible_for_strict_scoring": true
+  }
+}

@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The angle between due south from Sydney and the route to the plane. Right image: The sine function shown above the plot.",
-  "Mathematical_type": "Left image: angle Right image: parameter",
-  "Mathematical_meanings": "Left image: b denotes the unknown measure of the angle between due south from Sydney and the route to the plane. Right image: b scales the input and controls the period of the sine function shown above the plot.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "On the left, b denotes the unknown measure of the angle between due south from Sydney and the route to the plane. On the right, b scales the input and controls the period of the sine function shown above the plot."
-}

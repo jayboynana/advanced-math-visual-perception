@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The top interval of the piecewise graph. Right image: The S-versus-time graph between t = 2 and t = 4.",
+  "Mathematical_type": "Left image: function. Right image: function.",
+  "Mathematical_meanings": "Left image: The horizontal piece plots constant y during that interval. Right image: The graph segment plots constant S = 4 between those times.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the flat top of the piecewise graph above the horizontal axis, and the right image shows the flat graph segment from t = 2 to t = 4 at S = 4. In each context, the specified feature shows that the plotted output stays constant over an interval."
+}

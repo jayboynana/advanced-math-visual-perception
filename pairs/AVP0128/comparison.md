@@ -1,32 +1,32 @@
-# AVP0128 — Numeric representation and conversion
+# AVP0128 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
 ## Visual feature
 
-The raised numeral 2 in x².
+A dashed curve.
 
 ## Visible evidence
 
-Left image: The notation x² appears in the first term of the circle equation. Right image: The notation x² appears in the middle term of y = x³ − x² − x.
+Left image: The dashed arc between the sides near the bottom of the cone. Right image: The dashed red S-shaped curve to the right of the solid blue curve.
 
 ## Binding
 
-Left image: The base x in the first term of the circle equation x² + y² = 25. Right image: The base x in the cubic function's term −x².
+Left image: The base rim of cone AOB. Right image: The red cubic graph labeled y₁ = x³.
 
 ## Mathematical type
 
-Left image: exponent Right image: exponent
+Left image: boundary. Right image: function.
 
 ## Mathematical meanings
 
-Left image: The variable x is squared in the equation defining the circle. Right image: The variable x is squared in the quadratic term of the cubic expression.
+Left image: The arc depicts the hidden rear part of the cone base rim. Right image: The dashed red curve plots the cubic function y₁ = x³.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-In the left image, the notation x² appears in the first term of the circle equation. In the right image, the notation x² appears in the middle term of y = x³ − x² − x. The raised numeral applies the same operation, squaring, to the displayed base in each formula.
+The left image shows the dashed arc between the sides near the bottom of the cone, where the dashed arc depicts the far portion of a circular contour in a three-dimensional view. The right image shows the dashed red S-shaped curve to the right of the solid blue curve, where the dashed curve plots the function’s output against its input.

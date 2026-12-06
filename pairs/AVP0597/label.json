@@ -1,7 +1,7 @@
 {
-  "Binding": "Left image: Row 1, column 2 of matrix A. Right image: The right-hand portion of the triangle's top side.",
-  "Mathematical_type": "Left image: matrix entry Right image: length",
-  "Mathematical_meanings": "Left image: 8 is the top-right entry of A. Right image: 8 labels the right part of the split triangle side.",
+  "Binding": "Left image: The half-plane on the shaded side of the rising dashed boundary line. Right image: The triangular subregion spanning the square assembly.",
+  "Mathematical_type": "Left image: region. Right image: region.",
+  "Mathematical_meanings": "Left image: The shaded half-plane is the solution region of a strict linear inequality. Right image: The shading selects the area of the triangle drawn across the assembly.",
   "Same_mathematical_meanings": "no",
-  "Rationales": "In the left image, the notation 8 appears in the top-right cell of matrix A. In the right image, the notation 8 appears above the shorter right part of the top edge. The left number represents a matrix entry. The right number represents a length."
+  "Rationales": "In the left image, the feature identifies the solution half-plane of a linear inequality, as shown by the gray half-plane to the right of the rising dashed boundary. In the right image, it identifies a bounded geometric region for an area calculation, as shown by the dark triangular patch crossing the lines of the square assembly."
 }

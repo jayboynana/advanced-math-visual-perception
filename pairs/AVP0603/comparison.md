@@ -1,32 +1,32 @@
-# AVP0603 — Numeric representation and conversion
+# AVP0603 — Mathematical roles of graphical elements
 
-![Left image](left.jpg)
-![Right image](right.png)
+[Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/1567_A.jpg`
+[Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/1115_A.jpg`
 
 ## Visual feature
 
-The notations 40° (left) and 40 (right).
+A circular outline with an unfilled interior.
 
 ## Visible evidence
 
-Left image: The notation 40° appears beside the arc at A. Right image: The notation 40 appears at the top of the vertical scale.
+Left image: The hollow circle at the origin where the rising trace starts. Right image: The hollow circle at the lower right end of the short descending segment.
 
 ## Binding
 
-Left image: The angle at A between AB and AH. Right image: The highest labeled tick on the temperature axis of the monthly plot.
+Left image: The origin O at the start of the rising trace. Right image: The lower-right endpoint of the short descending portion of the graph.
 
 ## Mathematical type
 
-Left image: angle Right image: temperature
+Left image: point. Right image: point.
 
 ## Mathematical meanings
 
-Left image: 40° gives the angle at A between AB and AH. Right image: 40 is a tick value on the temperature axis.
+Left image: The hollow circle excludes the origin from the displayed graph. Right image: The hollow circle excludes the ordered pair at the right endpoint of the segment.
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-In the left image, the notation 40° appears beside the arc at A. In the right image, the notation 40 appears at the top of the vertical scale. The left number represents an angle measure. The right number represents a temperature.
+The left image shows the hollow circle at the origin where the rising trace starts. The right image shows the hollow circle at the lower right end of the short descending segment. Each hollow marker excludes its bound ordered pair from the plotted graph. The positions of the two excluded points belong to their respective bindings.

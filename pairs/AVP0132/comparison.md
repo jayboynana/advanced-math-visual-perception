@@ -1,32 +1,32 @@
-# AVP0132 — Numeric representation and conversion
+# AVP0132 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
 ## Visual feature
 
-The numeral 2 in the expressions x^2 and (x − 3)².
+A vertical dashed line.
 
 ## Visible evidence
 
-Left image: The notation x^2 appears in the graph title naming the blue trace. Right image: The notation (x − 3)² appears within the radical in the formula above the semicircle.
+Left image: The vertical dashed line through A and D. Right image: The orange dashed vertical line at x = 3.
 
 ## Binding
 
-Left image: The base x in the expression x² identified above the blue curve. Right image: The base x − 3 in the power under the square root.
+Left image: Triangle ABC along the line through apex A and point D on the base. Right image: The unbounded branches of the blue graph near x = 3.
 
 ## Mathematical type
 
-Left image: exponent Right image: exponent
+Left image: reflection axis. Right image: graph asymptote.
 
 ## Mathematical meanings
 
-Left image: The variable x is squared in the expression listed for the blue trace. Right image: The difference x − 3 is squared under the radical.
+Left image: The dashed line AD is the reflection axis of triangle ABC. Right image: The line marks the vertical asymptote at x = 3.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-In the left image, the notation x^2 appears in the graph title naming the blue trace. In the right image, the notation (x − 3)² appears within the radical in the formula above the semicircle. The raised numeral applies the same operation, squaring, to the displayed base in each formula.
+The left image shows the vertical dashed line through A and D, where the dashed line gives the line about which the figure is symmetric or is to be reflected. The right image shows the orange dashed vertical line at x = 3, where the dashed vertical line marks the input value that the graph’s nearby unbounded branches approach.

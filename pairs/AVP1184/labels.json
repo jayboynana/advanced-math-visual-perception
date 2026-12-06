@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The lower semicircular rim of the half-cylinder. Right image: The construction curve through vertex A and point P on side BC.",
-  "Mathematical_type": "Left image: boundary Right image: locus",
-  "Mathematical_meanings": "Left image: The dashed curve traces the hidden semicircular rim at the bottom of the half-cylinder. Right image: The dotted arc is an auxiliary locus through A that meets side BC at P.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "The left image shows the curved dashed portion of the lower outline. The dashed curve traces the hidden semicircular rim at the bottom of the half-cylinder. The right image shows the dotted arc crossing the triangle side near A and the base at P. The dotted arc is an auxiliary locus through A that meets side BC at P. The marked features serve different mathematical roles in their diagrams."
-}

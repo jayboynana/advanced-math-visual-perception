@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The left segment of the triangle’s base. Right image: The first marked position on the horizontal axis.",
+  "Mathematical_type": "Left image: length. Right image: coordinate.",
+  "Mathematical_meanings": "Left image: a denotes the unknown length of the left segment of the triangle’s base. Right image: a marks a reference input on the horizontal axis.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "On the left, a denotes the unknown length of the left segment of the triangle’s base. On the right, a marks a reference input on the horizontal axis."
+}

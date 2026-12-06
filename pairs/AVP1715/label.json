@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The full vertical span from ground level to the top of the lighthouse. Right image: The full horizontal span between the outer projections.",
-  "Mathematical_type": "Left image: length Right image: length",
-  "Mathematical_meanings": "Left image: y denotes the unknown length of the full vertical span from ground level to the top of the lighthouse. Right image: y denotes the unknown length of the full horizontal span between the outer projections.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "On the left, y denotes the unknown length of the full vertical span from ground level to the top of the lighthouse. On the right, y denotes the unknown length of the full horizontal span between the outer projections. Both are in the length category, with different roles as overall vertical height and overall horizontal width."
-}

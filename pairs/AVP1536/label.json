@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The input-output relation with a negative vertical intercept. Right image: Opposite vertices A and C of the parallelogram.",
-  "Mathematical_type": "Left image: function Right image: segment",
-  "Mathematical_meanings": "Left image: The straight graph represents a function with a negative slope and a negative vertical intercept. Right image: The segment is a diagonal between opposite vertices A and C.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "In the left image, the feature plots a negative-slope linear relationship, as shown by the straight line descending across the axes through a negative y-intercept. In the right image, it connects opposite vertices as a quadrilateral diagonal, as shown by the downward sloping segment AC inside the parallelogram."
-}

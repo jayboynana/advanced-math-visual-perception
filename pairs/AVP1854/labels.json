@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The lower-left endpoint of the blue segment on the grid. Right image: The angle above the upper horizontal line, to the right of the transversal.",
-  "Mathematical_type": "Left image: point Right image: angle identifier",
-  "Mathematical_meanings": "Left image: A identifies the lower-left endpoint of the blue segment on the grid. Right image: A identifies the angle above the upper horizontal line, to the right of the transversal.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "On the left, A identifies the lower-left endpoint of the blue segment on the grid. On the right, A identifies the angle above the upper horizontal line, to the right of the transversal."
-}

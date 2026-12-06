@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The base x in the term x² subtracted from 36. Right image: The base x − 2 in the formula of the right-hand branch.",
+  "Mathematical_type": "Left image: exponent. Right image: exponent.",
+  "Mathematical_meanings": "Left image: The variable x is squared in the term subtracted from 36. Right image: The expression x − 2 is squared for the right-hand branch.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "In the left image, the notation x² appears in the formula y = 36 − x². In the right image, the notation (x − 2)² appears next to the upper-right branch formula. The raised numeral applies the same operation, squaring, to the displayed base in each formula."
+}

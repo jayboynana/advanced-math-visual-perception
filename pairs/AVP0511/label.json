@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: Row 1, column 2 of matrix A. Right image: Segment AB, the hypotenuse of right triangle ADB.",
+  "Mathematical_type": "Left image: matrix entry. Right image: length.",
+  "Mathematical_meanings": "Left image: 6 is the top-right entry of A. Right image: 6 gives AB, the hypotenuse of right triangle ADB.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the notation 6 appears in the top-right cell of matrix A. In the right image, the notation 6 appears beside AB. The left number represents a matrix entry. The right number represents a length."
+}

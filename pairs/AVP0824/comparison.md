@@ -1,32 +1,32 @@
 # AVP0824 — Mathematical roles of symbols
 
-![Left image](left.png)
-![Right image](right.png)
+![Left image](left.jpg)
+![Right image](right.jpg)
 
 ## Visual feature
 
-The uppercase letter A.
+The uppercase letter O.
 
 ## Visible evidence
 
-Left image: A at the top of the left vertical side. Right image: A at the label before the leftmost of three matrices.
+Left image: O at the common endpoint of the segments to A and B. Right image: O at the dot at the common endpoint of the two rays.
 
 ## Binding
 
-Left image: The top of the left vertical side. Right image: The leftmost of three matrices.
+Left image: The center of the circle, the common endpoint of the segments to A and B. Right image: The center of the circle, the dot at the common endpoint of the two rays.
 
 ## Mathematical type
 
-Left image: point Right image: matrix
+Left image: point. Right image: point.
 
 ## Mathematical meanings
 
-Left image: A identifies the top of the left vertical side. Right image: A names the leftmost of three matrices.
+Left image: O names the center of the shown circle. Right image: O names the center of the shown circle.
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-On the left, A identifies the top of the left vertical side. On the right, A names the leftmost of three matrices.
+On the left, O names the center of the shown circle. On the right, O names the center of the shown circle. Both uses have the role of circle center name.

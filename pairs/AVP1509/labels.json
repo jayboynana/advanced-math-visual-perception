@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The time interval between the two rising portions of the graph. Right image: The lower pair of vertices of the outlined triangle.",
-  "Mathematical_type": "Left image: function Right image: segment",
-  "Mathematical_meanings": "Left image: The horizontal piece plots an interval of constant output. Right image: The horizontal segment is the base of the geometric triangle.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "In the left image, the feature shows that the plotted output stays constant over an interval, as shown by the small flat part between the rising pieces, above the t-axis. In the right image, it forms the horizontal base of a triangle, as shown by the horizontal line closing the bottom of the triangle."
-}

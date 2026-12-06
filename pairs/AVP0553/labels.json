@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The circle inscribed in the triangle and tangent to all three sides. Right image: The origin O at the start of the rising trace.",
+  "Mathematical_type": "Left image: circle. Right image: point.",
+  "Mathematical_meanings": "Left image: The outline is the incircle of the triangle. Right image: The hollow circle excludes the origin from the displayed graph.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the feature traces the circumference of a geometric circle, as shown by the circular outline touching the three sides of the triangle. In the right image, it marks a coordinate pair excluded from the graph, as shown by the hollow circle at the origin where the rising trace starts."
+}

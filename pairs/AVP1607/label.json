@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The rectangle with side lengths 1 yd and 2 yd. Right image: The triangular subregion spanning the square assembly.",
-  "Mathematical_type": "Left image: region Right image: region",
-  "Mathematical_meanings": "Left image: The shading designates the entire planar rectangle whose area is specified by its side lengths. Right image: The shading selects the area of the triangle drawn across the assembly.",
-  "Same_mathematical_meanings": "yes",
-  "Rationales": "The left image shows the orange interior of the rectangle labeled 1 yd by 2 yd, and the right image shows the dark triangular patch crossing the lines of the square assembly. In each context, the specified feature identifies a bounded geometric region for an area calculation."
-}

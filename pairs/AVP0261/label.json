@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The peak at t = 8 and its projection on the S-axis. Right image: The cuboid edge BC between the rear bottom vertices.",
+  "Mathematical_type": "Left image: coordinate projection. Right image: boundary.",
+  "Mathematical_meanings": "Left image: The dashed line projects the peak of the triangular plot to its ordinate S = 8. Right image: The line depicts the hidden back bottom edge BC of the cuboid.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left image shows the short dashed horizontal segment at the level marked 8, where the horizontal dashes run from the graph to the vertical axis to read its ordinate. The right image shows the dashed horizontal line joining B and C, where the dashed segment joins corners along an edge that is hidden in the solid view."
+}

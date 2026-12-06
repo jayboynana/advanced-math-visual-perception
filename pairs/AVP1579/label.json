@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The lower pair of vertices of the outlined triangle. Right image: The middle interval of the plot of y in meters against time in minutes.",
-  "Mathematical_type": "Left image: segment Right image: function",
-  "Mathematical_meanings": "Left image: The horizontal segment is a triangle side used as its base. Right image: The plotted horizontal segment shows that y, measured in meters, remains constant across the middle time interval.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "In the left image, the feature forms the horizontal base of a triangle, as shown by the long horizontal bottom edge of the outline. In the right image, it shows that the plotted output stays constant over an interval, as shown by the flat center of the three-piece trace at positive height."
-}

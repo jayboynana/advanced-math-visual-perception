@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The origin O at the start of the rising trace. Right image: The lower-right endpoint of the short descending portion of the graph.",
-  "Mathematical_type": "Left image: point Right image: point",
-  "Mathematical_meanings": "Left image: The hollow circle excludes the origin from the displayed graph. Right image: The hollow circle excludes the ordered pair at the right endpoint of the segment.",
-  "Same_mathematical_meanings": "yes",
-  "Rationales": "The left image shows the hollow circle at the origin where the rising trace starts. The right image shows the hollow circle at the lower right end of the short descending segment. Each hollow marker excludes its bound ordered pair from the plotted graph. The positions of the two excluded points belong to their respective bindings."
-}

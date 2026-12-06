@@ -1,32 +1,32 @@
-# AVP0315 — Mathematical roles of symbols
+# AVP0315 — Geometric markers
 
-![Left image](left.jpg)
-![Right image](right.jpg)
+![Left image](left.png)
+![Right image](right.png)
 
 ## Visual feature
 
-The uppercase letter O.
+A horizontal double-headed arrow.
 
 ## Visible evidence
 
-Left image: O at the center dot on the diameter AB. Right image: O at the common endpoint of the segments to A and B.
+Left image: The horizontal arrow labeled 3 cm above the four-vertex figure. Right image: The double-headed horizontal arrow labeled y above the geometry.
 
 ## Binding
 
-Left image: The center dot on the diameter AB. Right image: The center of the circle, the common endpoint of the segments to A and B.
+Left image: Horizontal diagonal BD. Right image: The full horizontal span y from the left upright edge to the far right of the construction.
 
 ## Mathematical type
 
-Left image: point Right image: point
+Left image: length. Right image: length.
 
 ## Mathematical meanings
 
-Left image: O names the center of the shown circle. Right image: O names the center of the shown circle.
+Left image: The double-headed arrow marks the length of diagonal BD. Right image: The double-headed arrow marks the full horizontal extent of the construction.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-On the left, O names the center of the shown circle. On the right, O names the center of the shown circle. Both uses have the role of circle center name.
+The left image shows the horizontal arrow labeled 3 cm above the four-vertex figure. The double-headed arrow marks the length of diagonal BD. The right image shows the double-headed horizontal arrow labeled y above the geometry. The double-headed arrow marks the full horizontal extent of the construction. The endpoints of the two arrows select different mathematical dimensions.

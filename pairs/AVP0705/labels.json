@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The middle interval of the graph of h against t. Right image: The bottom pair of vertices of the triangle with sloping sides labeled 7 and 12.",
+  "Mathematical_type": "Left image: function. Right image: segment.",
+  "Mathematical_meanings": "Left image: The graph segment shows that the plotted quantity h remains constant over the middle time interval. Right image: The horizontal segment is the base of a triangle.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the feature shows that the plotted output stays constant over an interval, as shown by the flat middle part of the h-versus-t trace. In the right image, it forms the horizontal base of a triangle, as shown by the unlabelled horizontal side of the triangular outline."
+}

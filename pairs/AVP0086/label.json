@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The left outer vertical side that sets the figure's overall height. Right image: Row 1, column 2 of matrix A.",
+  "Mathematical_type": "Left image: length. Right image: matrix entry.",
+  "Mathematical_meanings": "Left image: 8 gives the length of the figure’s outer vertical side. Right image: 8 is the top-right entry of A.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the notation 8 appears beside the left side of the diagram. In the right image, the notation 8 appears in the top-right cell of matrix A. The left number represents a length. The right number represents a matrix entry."
+}

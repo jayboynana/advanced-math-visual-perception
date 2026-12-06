@@ -1,27 +1,27 @@
-# AVP0621 — Numeric representation and conversion
+# AVP0621 — Mathematical roles of graphical elements
 
-![Left image](left.jpg)
+![Left image](left.png)
 ![Right image](right.png)
 
 ## Visual feature
 
-The number 8.
+A filled circular dot.
 
 ## Visible evidence
 
-Left image: The notation 8 appears beside the left side of the diagram. Right image: The notation 8 appears in the top-right cell of matrix A.
+Left image: The filled blue point above the open point along the smooth trace. Right image: The filled cyan point at (8, 6), at the right end of the trace.
 
 ## Binding
 
-Left image: The left outer vertical side that sets the figure's overall height. Right image: Row 1, column 2 of matrix A.
+Left image: The separately defined function point vertically above the open point on g. Right image: The right endpoint (8, 6) of the blue line segment.
 
 ## Mathematical type
 
-Left image: length Right image: matrix entry
+Left image: point. Right image: point.
 
 ## Mathematical meanings
 
-Left image: 8 gives the length of the figure’s outer vertical side. Right image: 8 is the top-right entry of A.
+Left image: The dot supplies the actual function value at the input whose smooth trace has a hole. Right image: The filled dot includes the coordinate (8, 6) at the end of the graph.
 
 ## Same mathematical meanings
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the notation 8 appears beside the left side of the diagram. In the right image, the notation 8 appears in the top-right cell of matrix A. The left number represents a length. The right number represents a matrix entry.
+In the left image, the feature provides an included value separate from the nearby trace at the same input, as shown by the filled blue point above the open point along the smooth trace. In the right image, it marks an endpoint included in the plotted branch, as shown by the filled cyan point at (8, 6), at the right end of the trace.

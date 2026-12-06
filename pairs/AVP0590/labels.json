@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The coordinate plane carrying the blue unit circle. Right image: The coordinate plane carrying the blue cubic-shaped curve.",
+  "Mathematical_type": "Left image: coordinate axis. Right image: coordinate axis.",
+  "Mathematical_meanings": "Left image: The axis gives the horizontal Cartesian coordinate. Right image: The axis measures horizontal Cartesian position for the function.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the horizontal axis running through the blue unit circle. The right image shows the x-axis through the flat section of the blue cubic-shaped curve. Both axes give the first Cartesian coordinate of points in their respective plots."
+}

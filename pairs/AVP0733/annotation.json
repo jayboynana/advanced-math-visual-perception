@@ -1,0 +1,108 @@
+{
+  "pair_id": "AVP0733",
+  "schema_version": "0.10.1",
+  "language": "en",
+  "authoring_id": "v10_1_AVP0733",
+  "condition": "graphical_roles",
+  "condition_name": "Mathematical roles of graphical elements",
+  "subcondition": "horizontal_dashed_line",
+  "type_class": "same type",
+  "semantic_relation": "different_meaning",
+  "annotation_status": "ai_visually_reviewed_draft",
+  "target_count": 1,
+  "target": {
+    "visual_information": "A horizontal dashed or dotted line.",
+    "left_evidence": "The dashed horizontal segment from 900 to the graph’s peak.",
+    "right_evidence": "The dashed horizontal segment joining the sloped graph to the y-axis at 12.",
+    "left_meaning": "The dashed line aligns the peak with its output value of 900.",
+    "right_meaning": "The dashed line reads off the output 12 at x = 5.",
+    "same_meaning": false,
+    "reason": "The left image shows the dashed horizontal segment from 900 to the graph’s peak. The right image shows the dashed horizontal segment joining the sloped graph to the y-axis at 12. The left horizontal reference aligns with y = 900, and the right horizontal reference aligns with y = 12. The two lines specify different vertical levels.",
+    "left_binding": "The peak of the piecewise-linear graph at output 900.",
+    "right_binding": "The point on the sloping graph at input 5 and output 12.",
+    "left_type": "coordinate projection",
+    "right_type": "coordinate projection"
+  },
+  "left": {
+    "dataset": "VisioMath",
+    "source_revision": "4a912153e110001da261917902e1d3cc163b7c6a",
+    "config": "default",
+    "split": "benchmark",
+    "problem_index": "446_A",
+    "sample_index": "446",
+    "problem_version": "original",
+    "image_type": "function",
+    "source_subject": "Analytic Geometry",
+    "source_metadata": {
+      "upstream_question_index": 446,
+      "image_role": "A"
+    },
+    "original_relative_path": "images/446_A.jpg",
+    "sha256": "99daea31e9879a4a8d2c92f85d8862ef01830fdfc15d6689627868ebe5be4e05",
+    "width": 176,
+    "height": 99,
+    "original_image_modified": false,
+    "image_path": null,
+    "image_archive": {
+      "url": "https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip",
+      "member": "images/446_A.jpg",
+      "start": 12461519,
+      "length": 2976,
+      "method": 8,
+      "media_type": "image/jpeg"
+    }
+  },
+  "right": {
+    "dataset": "VisioMath",
+    "source_revision": "4a912153e110001da261917902e1d3cc163b7c6a",
+    "config": "default",
+    "split": "benchmark",
+    "problem_index": "591_A",
+    "sample_index": "591",
+    "problem_version": "original",
+    "image_type": "function",
+    "source_subject": "Analytic Geometry",
+    "source_metadata": {
+      "upstream_question_index": 591,
+      "image_role": "A"
+    },
+    "original_relative_path": "images/591_A.jpg",
+    "sha256": "370d5095868dc075656d95c7c109a01d804cdcbf36011f933d2c759d8baccb40",
+    "width": 126,
+    "height": 118,
+    "original_image_modified": false,
+    "image_path": null,
+    "image_archive": {
+      "url": "https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip",
+      "member": "images/591_A.jpg",
+      "start": 13840369,
+      "length": 2563,
+      "method": 8,
+      "media_type": "image/jpeg"
+    }
+  },
+  "views": {
+    "type": "type/same type/AVP0733",
+    "condition": "condition/graphical_roles/AVP0733"
+  },
+  "label": {
+    "Binding": "Left image: The peak of the piecewise-linear graph at output 900. Right image: The point on the sloping graph at input 5 and output 12.",
+    "Mathematical_type": "Left image: coordinate projection. Right image: coordinate projection.",
+    "Mathematical_meanings": "Left image: The dashed line aligns the peak with its output value of 900. Right image: The dashed line reads off the output 12 at x = 5.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "The left image shows the dashed horizontal segment from 900 to the graph’s peak. The right image shows the dashed horizontal segment joining the sloped graph to the y-axis at 12. The left horizontal reference aligns with y = 900, and the right horizontal reference aligns with y = 12. The two lines specify different vertical levels."
+  },
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A horizontal dashed or dotted line.",
+  "quality_review": {
+    "status": "gpt_review_passed",
+    "reviewer": "GPT-6.2",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "occurrence_count": {
+      "left": 1,
+      "right": 1
+    },
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The dashed horizontal segment from 900 to the graph’s peak. Right image: The dashed horizontal segment joining the sloped graph to the y-axis at 12.",
+    "eligible_for_strict_scoring": true
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The proportional coordinate relation traced through the origin O. Right image: The input-output relation shown by the black line crossing the axes.",
+  "Mathematical_type": "Left image: function. Right image: function.",
+  "Mathematical_meanings": "Left image: The straight graph through the origin represents direct proportionality with a positive slope. Right image: The straight graph represents a function with a positive slope and crosses the vertical axis at y = 3.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left image shows the steep rising straight line through O. The right image shows the black straight line crossing the axes and rising to the right. The left graph meets the origin O, while the right graph meets the vertical axis at y = 3. The straight traces share a function type and encode different intercepts."
+}

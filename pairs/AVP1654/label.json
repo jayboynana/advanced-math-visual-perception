@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The rear horizontal edge of the cube’s bottom face. Right image: The trace’s plateau at height 78 cm² on the vertical scale.",
-  "Mathematical_type": "Left image: boundary Right image: coordinate projection",
-  "Mathematical_meanings": "Left image: The dashed horizontal line represents the hidden rear edge of the cube base. Right image: The dashed segment projects the plateau height of 78 onto the vertical axis.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "In the left image, the feature shows an occluded straight edge of the solid, as shown by the long horizontal dashed line at the rear of the cube’s bottom face. In the right image, it projects a selected feature of the graph onto its vertical-axis value, as shown by the horizontal dashed segment from 78 to the graph’s left plateau corner."
-}

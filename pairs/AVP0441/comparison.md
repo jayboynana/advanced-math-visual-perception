@@ -1,27 +1,27 @@
-# AVP0441 — Mathematical roles of graphical elements
+# AVP0441 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
 ## Visual feature
 
-A horizontal dashed or dotted line.
+The notations 3 (left) and 3 ft (right).
 
 ## Visible evidence
 
-Left image: The red dotted horizontal line through the 0.2 mark on the vertical scale. Right image: The magenta dashed horizontal line through the upper marked point.
+Left image: The notation 3 appears inside the absolute value bars in 2x − 3. Right image: The notation 3 ft appears under the short extension to the left of the altitude.
 
 ## Binding
 
-Left image: The level 1/N = 0.2 on the plotted coordinate plane. Right image: The midline at y = 1.2 halfway between the peaks and troughs of the wave.
+Left image: The expression 2x − 3 inside the absolute-value bars. Right image: The short horizontal base segment from the left tip to the altitude's foot on the parallelogram.
 
 ## Mathematical type
 
-Left image: reference line Right image: midline
+Left image: additive constant. Right image: length.
 
 ## Mathematical meanings
 
-Left image: The dotted line marks the comparison level 1/N = 0.2 across the plotted data. Right image: The horizontal guide indicates that the oscillation is centered on y = 1.2.
+Left image: 3 is the positive constant subtracted from 2x inside the absolute value. Right image: 3 ft measures the horizontal distance from the left tip to the foot of the altitude.
 
 ## Same mathematical meanings
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-The left image shows the red dotted horizontal line through the 0.2 mark on the vertical scale. The right image shows the magenta dashed horizontal line through the upper marked point. The left horizontal reference aligns with 1/N = 0.2, and the right horizontal reference aligns with y = 1.2. The two lines specify different vertical levels.
+In the left image, the notation 3 appears inside the absolute value bars in 2x − 3. In the right image, the notation 3 ft appears under the short extension to the left of the altitude. The left number represents an additive constant. The right number represents a length.

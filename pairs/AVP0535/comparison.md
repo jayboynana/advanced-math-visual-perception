@@ -1,32 +1,32 @@
-# AVP0535 — Numeric representation and conversion
+# AVP0535 — Mathematical roles of graphical elements
 
-![Left image](left.jpg)
-![Right image](right.jpg)
+[Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/322_A.jpg`
+[Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/285_A.jpg`
 
 ## Visual feature
 
-The notations 150° (left) and 150 m (right).
+A closed oval with a solid outline.
 
 ## Visible evidence
 
-Left image: The number 150° accompanies the full arc at A extending from AC to AB. Right image: The notation 150 m appears inside the parabola beside the shorter vertical dimension arrow.
+Left image: The continuous oval at the top of the short cylinder above the dashed contour. Right image: The continuous oval at the top of the squat cylinder.
 
 ## Binding
 
-Left image: The angle at A between AB and AC. Right image: The vertical segment from the base to horizontal chord CD of the arch.
+Left image: The rim of the short cylinder’s top circular face. Right image: The rim of the squat cylinder’s top circular face.
 
 ## Mathematical type
 
-Left image: angle Right image: length
+Left image: circle. Right image: circle.
 
 ## Mathematical meanings
 
-Left image: 150° measures angle BAC. Right image: 150 m gives the height of horizontal segment CD above the base.
+Left image: The oval depicts the upper circular rim in the drawing of the cylinder. Right image: The oval is the perspective drawing of the top circular rim.
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-The left image shows the number 150° accompanies the full arc at A extending from AC to AB. In the right image, the notation 150 m appears inside the parabola beside the shorter vertical dimension arrow. The left number represents an angle measure. The right number represents a length.
+The left image shows the continuous oval at the top of the short cylinder above the dashed contour, and the right image shows the continuous oval at the top of the squat cylinder. In each context, the specified feature shows a circular rim of a solid in perspective.

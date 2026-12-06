@@ -5,23 +5,23 @@
 
 ## Visual feature
 
-The signed expression −(1/2)π in both images.
+The raised numeral 2 on x in x².
 
 ## Visible evidence
 
-Left image: The first component of the lower-left orange point's coordinate label (−(1/2)π,2.4). Right image: The first component of the orange point's coordinate label (−(1/2)π,3.3), near the vertical axis.
+Left image: The exponent in f(x) = x². Right image: The exponent in the term −x² in the cubic formula.
 
 ## Binding
 
-Left image: The lower orange point at the trough of the curve. Right image: The orange point on the dashed horizontal guide.
+Left image: The base x in the plotted function f(x) = x². Right image: The base x in the cubic function's term −x².
 
 ## Mathematical type
 
-Left image: coordinate Right image: coordinate
+Left image: exponent. Right image: exponent.
 
 ## Mathematical meanings
 
-Left image: The marked point has x-coordinate −π/2. Right image: −π/2 is the x-coordinate of the orange point on the dashed horizontal guide.
+Left image: The exponent squares x in the quadratic function. Right image: The exponent squares x in the negative quadratic term of the cubic function.
 
 ## Same mathematical meanings
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-The left image shows the first component of the lower-left orange point's coordinate label (−(1/2)π,2.4). The right image shows the first component of the orange point's coordinate label (−(1/2)π,3.3), near the vertical axis. The notation sets the same horizontal coordinate value in both.
+The left image shows the exponent in f(x) = x². The right image shows the exponent in the term −x² in the cubic formula. The raised numeral applies the same operation, squaring, to the displayed base in each formula.

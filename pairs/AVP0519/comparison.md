@@ -1,32 +1,32 @@
 # AVP0519 — Numeric representation and conversion
 
-![Left image](left.jpg)
+![Left image](left.png)
 ![Right image](right.png)
 
 ## Visual feature
 
-The notations 12/5 (left) and 2.4 (right).
+The number 7.
 
 ## Visible evidence
 
-Left image: The notation 12/5 appears on the vertical axis beside the lower dashed guide. Right image: The notation 2.4 appears as the second coordinate of the lower orange point.
+Left image: The notation 7 appears beside the left side of the triangle. Right image: The notation 7 appears on the right of a + b = 7.
 
 ## Binding
 
-Left image: The right endpoint of the plotted line segment. Right image: The lower orange point marked at the trough.
+Left image: The left sloping side of the triangle. Right image: The sum a + b.
 
 ## Mathematical type
 
-Left image: coordinate Right image: coordinate
+Left image: length. Right image: expression value.
 
 ## Mathematical meanings
 
-Left image: 12/5 gives the y-coordinate of the segment’s right endpoint. Right image: 2.4 is the vertical coordinate at the marked trough.
+Left image: 7 gives the length of the left side. Right image: 7 is the value of the sum a + b.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-In the left image, the notation 12/5 appears on the vertical axis beside the lower dashed guide. In the right image, the notation 2.4 appears as the second coordinate of the lower orange point. 12/5 and 2.4 denote equal values, and both give a vertical coordinate.
+In the left image, the notation 7 appears beside the left side of the triangle. In the right image, the notation 7 appears on the right of a + b = 7. The left number represents a length. The right number represents the value of an expression.

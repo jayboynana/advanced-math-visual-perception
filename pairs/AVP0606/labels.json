@@ -1,7 +1,7 @@
 {
-  "Binding": "Left image: Segment TR, the right-hand part of chord PR. Right image: The positive time at which the plotted height returns to zero.",
-  "Mathematical_type": "Left image: length Right image: time",
-  "Mathematical_meanings": "Left image: 6 gives the length of the right part of chord PR. Right image: 6 s is the time at which the height returns to zero.",
+  "Binding": "Left image: Vertices C and B at the bottom of triangle ABC. Right image: The middle interval of the plot of y in meters against time in minutes.",
+  "Mathematical_type": "Left image: segment. Right image: function.",
+  "Mathematical_meanings": "Left image: The horizontal segment is the base CB of the triangle. Right image: The plotted horizontal segment shows that y, measured in meters, remains constant across the middle time interval.",
   "Same_mathematical_meanings": "no",
-  "Rationales": "In the left image, the notation 6 appears below TR in the circle. In the right image, the notation 6 appears below the right intercept. The left number represents a length. The right number represents a time."
+  "Rationales": "In the left image, the feature forms the horizontal base of a triangle, as shown by the side from C to B labeled 18. In the right image, it shows that the plotted output stays constant over an interval, as shown by the flat center of the three-piece trace at positive height."
 }

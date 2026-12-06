@@ -1,0 +1,96 @@
+{
+  "pair_id": "AVP0374",
+  "schema_version": "0.10.1",
+  "language": "en",
+  "authoring_id": "v10_1_AVP0374",
+  "condition": "numeric_representation",
+  "condition_name": "Numeric representation and conversion",
+  "subcondition": "scaled_radical_length",
+  "type_class": "same type",
+  "semantic_relation": "different_meaning",
+  "annotation_status": "ai_visually_reviewed_draft",
+  "target_count": 1,
+  "target": {
+    "visual_information": "The notations √3 (left) and 8√3 (right).",
+    "left_evidence": "The notation √3 appears left of AB.",
+    "right_evidence": "The notation 8√3 appears beside the upper slanted edge.",
+    "left_meaning": "√3 gives the vertical leg length AB.",
+    "right_meaning": "8√3 gives the hypotenuse length.",
+    "same_meaning": false,
+    "reason": "In the left image, the notation √3 appears left of AB. In the right image, the notation 8√3 appears beside the upper slanted edge. Both numbers specify a length. The radical multiplier changes the length value.",
+    "left_binding": "Segment AB, the vertical leg of triangle ABC.",
+    "right_binding": "The hypotenuse of the right triangle.",
+    "left_type": "length",
+    "right_type": "length"
+  },
+  "left": {
+    "dataset": "MathVerse",
+    "source_revision": "3bc86196678bad115a923d2851c6821dbe235939",
+    "config": "testmini",
+    "split": "testmini",
+    "problem_index": "369",
+    "sample_index": "1844",
+    "problem_version": "Vision Dominant",
+    "source_subject": "Plane Geometry",
+    "source_metadata": {
+      "split": "testmini",
+      "source": "Geo2D_collected",
+      "subject": "Plane Geometry",
+      "subfield": "Length"
+    },
+    "original_relative_path": "images_version_5/image_369.png",
+    "original_image_modified": false,
+    "image_type": "geometry",
+    "image_path": "pairs/AVP0374/left.png",
+    "sha256": "e5031eabb94610b56b4ea8fd9e381d24b62d547331026a258b0808a34b7ef148",
+    "width": 209,
+    "height": 235
+  },
+  "right": {
+    "dataset": "MathVerse",
+    "source_revision": "3bc86196678bad115a923d2851c6821dbe235939",
+    "config": "testmini",
+    "split": "testmini",
+    "problem_index": "372",
+    "sample_index": "1859",
+    "problem_version": "Vision Dominant",
+    "source_subject": "Plane Geometry",
+    "source_metadata": {
+      "split": "testmini",
+      "source": "Geo2D_collected",
+      "subject": "Plane Geometry",
+      "subfield": "Angle"
+    },
+    "original_relative_path": "images_version_5/image_372.png",
+    "original_image_modified": false,
+    "image_type": "geometry",
+    "image_path": "pairs/AVP0374/right.png",
+    "sha256": "6bf583f188c0ae7356cb9e591a00e69cbb68bc5718e6c83e69eb9658253d33ed",
+    "width": 297,
+    "height": 181
+  },
+  "views": {
+    "type": "type/same type/AVP0374",
+    "condition": "condition/numeric_representation/AVP0374"
+  },
+  "label": {
+    "Binding": "Left image: Segment AB, the vertical leg of triangle ABC. Right image: The hypotenuse of the right triangle.",
+    "Mathematical_type": "Left image: length. Right image: length.",
+    "Mathematical_meanings": "Left image: √3 gives the vertical leg length AB. Right image: 8√3 gives the hypotenuse length.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "In the left image, the notation √3 appears left of AB. In the right image, the notation 8√3 appears beside the upper slanted edge. Both numbers specify a length. The radical multiplier changes the length value."
+  },
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The notations √3 (left) and 8√3 (right).",
+  "quality_review": {
+    "status": "gpt_review_passed",
+    "reviewer": "GPT-6.2",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "occurrence_count": {
+      "left": 1,
+      "right": 1
+    },
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The notation √3 appears left of AB. Right image: The notation 8√3 appears beside the upper slanted edge.",
+    "eligible_for_strict_scoring": true
+  }
+}

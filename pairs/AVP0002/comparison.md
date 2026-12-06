@@ -17,7 +17,7 @@ Left image: The angle at the circle's center between the negative x-axis and the
 
 ## Mathematical type
 
-Left image: angle Right image: angle
+Left image: angle. Right image: angle.
 
 ## Mathematical meanings
 

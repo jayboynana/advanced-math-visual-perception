@@ -1,7 +1,7 @@
 {
-  "Binding": "Left image: The base x in the expression x² identified above the blue curve. Right image: The base x − 3 in the power under the square root.",
-  "Mathematical_type": "Left image: exponent Right image: exponent",
-  "Mathematical_meanings": "Left image: The variable x is squared in the expression listed for the blue trace. Right image: The difference x − 3 is squared under the radical.",
-  "Same_mathematical_meanings": "yes",
-  "Rationales": "In the left image, the notation x^2 appears in the graph title naming the blue trace. In the right image, the notation (x − 3)² appears within the radical in the formula above the semicircle. The raised numeral applies the same operation, squaring, to the displayed base in each formula."
+  "Binding": "Left image: Triangle ABC along the line through apex A and point D on the base. Right image: The unbounded branches of the blue graph near x = 3.",
+  "Mathematical_type": "Left image: reflection axis. Right image: graph asymptote.",
+  "Mathematical_meanings": "Left image: The dashed line AD is the reflection axis of triangle ABC. Right image: The line marks the vertical asymptote at x = 3.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left image shows the vertical dashed line through A and D, where the dashed line gives the line about which the figure is symmetric or is to be reflected. The right image shows the orange dashed vertical line at x = 3, where the dashed vertical line marks the input value that the graph’s nearby unbounded branches approach."
 }

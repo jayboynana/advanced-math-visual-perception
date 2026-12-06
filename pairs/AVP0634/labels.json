@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The polygonal part of the outer figure outside the unshaded triangular cutout. Right image: The central region of the square outside the four corner sectors.",
+  "Mathematical_type": "Left image: region. Right image: region.",
+  "Mathematical_meanings": "Left image: The shading selects the planar area left after removing the white triangular cutout. Right image: The shading selects the central area left outside the four corner sectors.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the single dark polygonal patch sharing the right side of the outer figure. The right image shows the pale blue central patch between four quarter-circle arcs in the square. Each fill selects the part of an outer region remaining after the unshaded pieces inside it are removed."
+}

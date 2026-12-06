@@ -1,0 +1,108 @@
+{
+  "pair_id": "AVP0100",
+  "schema_version": "0.10.1",
+  "language": "en",
+  "authoring_id": "v10_1_AVP0100",
+  "condition": "graphical_roles",
+  "condition_name": "Mathematical roles of graphical elements",
+  "subcondition": "ascending_straight_line",
+  "type_class": "different type",
+  "semantic_relation": "different_meaning",
+  "annotation_status": "ai_visually_reviewed_draft",
+  "target_count": 1,
+  "target": {
+    "visual_information": "A solid straight line sloping upward from left to right.",
+    "left_evidence": "The rising diagonal crossing the x-axis left of O.",
+    "right_evidence": "The rising straight line inside the rectangle.",
+    "left_meaning": "The straight graph represents a function with a positive slope and a positive vertical intercept.",
+    "right_meaning": "The straight segment is the diagonal connecting the lower-left and upper-right corners.",
+    "same_meaning": false,
+    "reason": "In the left image, the feature plots a positive-slope linear relationship, as shown by the rising diagonal crossing the x-axis left of O. In the right image, it connects opposite vertices as a quadrilateral diagonal, as shown by the rising straight line inside the rectangle.",
+    "left_binding": "The Cartesian input-output relation traced by the steep oblique line.",
+    "right_binding": "The lower-left and upper-right vertices of the rectangle.",
+    "left_type": "function",
+    "right_type": "segment"
+  },
+  "left": {
+    "dataset": "VisioMath",
+    "source_revision": "4a912153e110001da261917902e1d3cc163b7c6a",
+    "config": "default",
+    "split": "benchmark",
+    "problem_index": "1022_A",
+    "sample_index": "1022",
+    "problem_version": "original",
+    "image_type": "function",
+    "source_subject": "Analytic Geometry",
+    "source_metadata": {
+      "upstream_question_index": 1022,
+      "image_role": "A"
+    },
+    "original_relative_path": "images/1022_A.jpg",
+    "sha256": "aa9bd4584cccb28d21fa9740b5c9aaca676fa927d0e2bbb69d2c3b32f29a7fea",
+    "width": 106,
+    "height": 112,
+    "original_image_modified": false,
+    "image_path": null,
+    "image_archive": {
+      "url": "https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip",
+      "member": "images/1022_A.jpg",
+      "start": 227675,
+      "length": 1696,
+      "method": 8,
+      "media_type": "image/jpeg"
+    }
+  },
+  "right": {
+    "dataset": "VisioMath",
+    "source_revision": "4a912153e110001da261917902e1d3cc163b7c6a",
+    "config": "default",
+    "split": "benchmark",
+    "problem_index": "1336_A",
+    "sample_index": "1336",
+    "problem_version": "original",
+    "image_type": "geometry",
+    "source_subject": "Solid Geometry",
+    "source_metadata": {
+      "upstream_question_index": 1336,
+      "image_role": "A"
+    },
+    "original_relative_path": "images/1336_A.jpg",
+    "sha256": "80e2f6802f39390a2abd08fff3b32aff8be89c7b9d1ea5322405ac67b7146445",
+    "width": 143,
+    "height": 95,
+    "original_image_modified": false,
+    "image_path": null,
+    "image_archive": {
+      "url": "https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip",
+      "member": "images/1336_A.jpg",
+      "start": 3764333,
+      "length": 1603,
+      "method": 8,
+      "media_type": "image/jpeg"
+    }
+  },
+  "views": {
+    "type": "type/different type/AVP0100",
+    "condition": "condition/graphical_roles/AVP0100"
+  },
+  "label": {
+    "Binding": "Left image: The Cartesian input-output relation traced by the steep oblique line. Right image: The lower-left and upper-right vertices of the rectangle.",
+    "Mathematical_type": "Left image: function. Right image: segment.",
+    "Mathematical_meanings": "Left image: The straight graph represents a function with a positive slope and a positive vertical intercept. Right image: The straight segment is the diagonal connecting the lower-left and upper-right corners.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "In the left image, the feature plots a positive-slope linear relationship, as shown by the rising diagonal crossing the x-axis left of O. In the right image, it connects opposite vertices as a quadrilateral diagonal, as shown by the rising straight line inside the rectangle."
+  },
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A solid straight line sloping upward from left to right.",
+  "quality_review": {
+    "status": "gpt_review_passed",
+    "reviewer": "GPT-6.2",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "occurrence_count": {
+      "left": 1,
+      "right": 1
+    },
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The rising diagonal crossing the x-axis left of O. Right image: The rising straight line inside the rectangle.",
+    "eligible_for_strict_scoring": true
+  }
+}

@@ -1,7 +1,7 @@
 {
-  "Binding": "Left image: The upper-right angle between the vertical leg labeled x and the hypotenuse. Right image: The central angle at C between radii CM and CN.",
-  "Mathematical_type": "Left image: angle Right image: angle",
-  "Mathematical_meanings": "Left image: 60° measures the angle at the top of the vertical leg x. Right image: 60° measures the indicated central angle.",
-  "Same_mathematical_meanings": "yes",
-  "Rationales": "In the left image, the notation 60° appears at the upper-right vertex of the printed triangle. In the right image, the notation 60° appears between radii CM and CN. Each number gives an angle measure of 60°."
+  "Binding": "Left image: The graph's peak and its projection on the t-axis at 8. Right image: Trapezoid ABCD and the line through H and G on its parallel bases.",
+  "Mathematical_type": "Left image: coordinate projection. Right image: reflection axis.",
+  "Mathematical_meanings": "Left image: The line projects the graph's peak to t = 8. Right image: The line is the given symmetry axis of the trapezoid.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left image shows the dashed line from the triangular graph's peak down to 8, where the vertical dashes link a plotted location to its value on the horizontal axis. The right image shows the vertical dashed line HG through both bases of the trapezoid, where the dashed line gives the line about which the figure is symmetric or is to be reflected."
 }

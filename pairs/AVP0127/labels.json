@@ -1,7 +1,7 @@
 {
-  "Binding": "Left image: The base x in the plotted function f(x) = x². Right image: The base x − 2 in the formula of the right-hand branch.",
-  "Mathematical_type": "Left image: exponent Right image: exponent",
-  "Mathematical_meanings": "Left image: The variable x is squared in the displayed function rule. Right image: The expression x − 2 is squared for the right-hand branch.",
+  "Binding": "Left image: The orientation of the broken route from A through B to C. Right image: The orientation of the segment diagram containing A, B, C, D, and E.",
+  "Mathematical_type": "Left image: direction. Right image: direction.",
+  "Mathematical_meanings": "Left image: The arrow sets the compass-direction reference for the route. Right image: The arrow sets compass north upward on the diagram.",
   "Same_mathematical_meanings": "yes",
-  "Rationales": "In the left image, the notation x² appears in the blue expression f(x) = x². In the right image, the notation (x − 2)² appears next to the upper-right branch formula. The raised numeral applies the same operation, squaring, to the displayed base in each formula."
+  "Rationales": "The left image shows the arrow to the left of the word North, above the right slanted line, and the right image shows the arrow under North beside the segment layout. In both images, the upward arrow under the north label gives the compass reference for interpreting bearings."
 }

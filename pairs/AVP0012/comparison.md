@@ -5,28 +5,28 @@
 
 ## Visual feature
 
-The raised numeral 2 on x in x².
+The labels 13 m (left) and 13 (right).
 
 ## Visible evidence
 
-Left image: The exponent in f(x) = x². Right image: The exponent in the term −x² in the cubic formula.
+Left image: The 13 in the label 13 m beside the quadrilateral's left vertical side. Right image: The second component, 13, of the upper orange point's coordinate label ((3/2)π,13).
 
 ## Binding
 
-Left image: The base x in the plotted function f(x) = x². Right image: The base x in the cubic function's term −x².
+Left image: The left edge of the quadrilateral. Right image: The higher orange point marked at the peak.
 
 ## Mathematical type
 
-Left image: exponent Right image: exponent
+Left image: length. Right image: coordinate.
 
 ## Mathematical meanings
 
-Left image: The exponent squares x in the quadratic function. Right image: The exponent squares x in the negative quadratic term of the cubic function.
+Left image: The quadrilateral’s left side is 13 m long. Right image: The function point has y-coordinate 13.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-The left image shows the exponent in f(x) = x². The right image shows the exponent in the term −x² in the cubic formula. The raised numeral applies the same operation, squaring, to the displayed base in each formula.
+The 13 m label on the left borders a side of the quadrilateral. The right 13 is the second entry next to the orange peak. One measures a side length and the other specifies a y-coordinate.

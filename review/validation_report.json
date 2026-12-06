@@ -1,6 +1,6 @@
 {
   "status": "passed",
-  "schema_version": "0.10.0",
+  "schema_version": "0.10.1",
   "pair_count": 1000,
   "verified_pair_folders": 3000,
   "verified_native_image_files": 6000,

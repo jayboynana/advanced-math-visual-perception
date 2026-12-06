@@ -1,29 +1,50 @@
 {
   "pair_id": "AVP0776",
-  "schema_version": "0.10.0",
+  "schema_version": "0.10.1",
   "language": "en",
-  "authoring_id": "v10_AVP0776",
+  "authoring_id": "v10_1_AVP0776",
   "condition": "symbolic_roles",
   "condition_name": "Mathematical roles of symbols",
-  "subcondition": "output_element_same",
-  "type_class": "same type",
-  "semantic_relation": "same_meaning",
+  "subcondition": "matrix_name_vs_output_element",
+  "type_class": "different type",
+  "semantic_relation": "different_meaning",
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
     "visual_information": "The uppercase letter A.",
-    "left_evidence": "A at the top element in the f(x) oval receiving an arrow from 2.",
-    "right_evidence": "A at the top element in the f(x) oval receiving arrows from 1 and 4.",
-    "left_meaning": "A identifies the top output element reached by the arrow from 2.",
-    "right_meaning": "A identifies the top output element reached by the arrows from 1 and 4.",
-    "same_meaning": true,
-    "reason": "On the left, A identifies the top output element reached by the arrow from 2. On the right, A identifies the top output element reached by the arrows from 1 and 4. Both uses have the role of output-set element name.",
-    "left_binding": "The top output element reached by the arrow from 2.",
-    "right_binding": "The top output element reached by the arrows from 1 and 4.",
-    "left_type": "set element",
+    "left_evidence": "A at the label before the 2 × 2 decimal matrix.",
+    "right_evidence": "A at the top element in the f(x) oval receiving an arrow from 2.",
+    "left_meaning": "A names the 2 × 2 decimal matrix.",
+    "right_meaning": "A identifies the top output element reached by the arrow from 2.",
+    "same_meaning": false,
+    "reason": "On the left, A names the 2 × 2 decimal matrix. On the right, A identifies the top output element reached by the arrow from 2.",
+    "left_binding": "The 2 × 2 decimal matrix.",
+    "right_binding": "The top output element reached by the arrow from 2.",
+    "left_type": "matrix",
     "right_type": "set element"
   },
   "left": {
+    "dataset": "DynaMath",
+    "source_revision": "bc7fcd1ae58caa445d61f6dc0c241b0bb8a7f4c6",
+    "config": "default",
+    "split": "sample_variant1",
+    "problem_index": "481",
+    "sample_index": "481",
+    "problem_version": "sample_variant1",
+    "source_subject": "algebra",
+    "source_metadata": {
+      "subject": "algebra",
+      "knowledge_level": "undergraduate"
+    },
+    "original_relative_path": "image/image481.png",
+    "sha256": "b630122824591eee82f5715809ef185ac1372f534f977da3f20c0d43e2052cc9",
+    "width": 322,
+    "height": 101,
+    "original_image_modified": false,
+    "image_type": "symbolic_expression",
+    "image_path": "pairs/AVP0776/left.png"
+  },
+  "right": {
     "dataset": "DynaMath",
     "source_revision": "bc7fcd1ae58caa445d61f6dc0c241b0bb8a7f4c6",
     "config": "default",
@@ -42,39 +63,18 @@
     "height": 400,
     "original_image_modified": false,
     "image_type": "mapping_diagram",
-    "image_path": "pairs/AVP0776/left.png"
-  },
-  "right": {
-    "dataset": "DynaMath",
-    "source_revision": "bc7fcd1ae58caa445d61f6dc0c241b0bb8a7f4c6",
-    "config": "default",
-    "split": "sample_variant1",
-    "problem_index": "90",
-    "sample_index": "90",
-    "problem_version": "sample_variant1",
-    "source_subject": "algebra",
-    "source_metadata": {
-      "subject": "algebra",
-      "knowledge_level": "undergraduate"
-    },
-    "original_relative_path": "image/image90.png",
-    "sha256": "f809062dd5a537c89aa61961456c3fcf7aca4fb78b6642c3d865cccf1e430c25",
-    "width": 400,
-    "height": 400,
-    "original_image_modified": false,
-    "image_type": "mapping_diagram",
     "image_path": "pairs/AVP0776/right.png"
   },
   "views": {
-    "type": "type/same type/AVP0776",
+    "type": "type/different type/AVP0776",
     "condition": "condition/symbolic_roles/AVP0776"
   },
   "label": {
-    "Binding": "Left image: The top output element reached by the arrow from 2. Right image: The top output element reached by the arrows from 1 and 4.",
-    "Mathematical_type": "Left image: set element Right image: set element",
-    "Mathematical_meanings": "Left image: A identifies the top output element reached by the arrow from 2. Right image: A identifies the top output element reached by the arrows from 1 and 4.",
-    "Same_mathematical_meanings": "yes",
-    "Rationales": "On the left, A identifies the top output element reached by the arrow from 2. On the right, A identifies the top output element reached by the arrows from 1 and 4. Both uses have the role of output-set element name."
+    "Binding": "Left image: The 2 × 2 decimal matrix. Right image: The top output element reached by the arrow from 2.",
+    "Mathematical_type": "Left image: matrix. Right image: set element.",
+    "Mathematical_meanings": "Left image: A names the 2 × 2 decimal matrix. Right image: A identifies the top output element reached by the arrow from 2.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "On the left, A names the 2 × 2 decimal matrix. On the right, A identifies the top output element reached by the arrow from 2."
   },
   "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The uppercase letter A.",
   "quality_review": {
@@ -86,7 +86,7 @@
       "right": 1
     },
     "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
-    "finding": "Left image: A at the top element in the f(x) oval receiving an arrow from 2. Right image: A at the top element in the f(x) oval receiving arrows from 1 and 4.",
+    "finding": "Left image: A at the label before the 2 × 2 decimal matrix. Right image: A at the top element in the f(x) oval receiving an arrow from 2.",
     "eligible_for_strict_scoring": true
   }
 }

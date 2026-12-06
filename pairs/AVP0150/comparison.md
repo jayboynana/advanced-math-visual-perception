@@ -1,32 +1,32 @@
-# AVP0150 — Numeric representation and conversion
+# AVP0150 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.jpg)
 
 ## Visual feature
 
-The standalone number 2.
+A circular arc.
 
 ## Visible evidence
 
-Left image: The notation 2 appears beside the arc at the intersection with line a. Right image: The notation 2 appears at the upper crossing beside the arc above line a.
+Left image: The upper curved outline above the 52.72 cm dimension arrow. Right image: The arc edge of the gray wedge at D.
 
 ## Binding
 
-Left image: The angle below line a along side AC of the triangle. Right image: The angle above line a where it meets BC, to the right of BC.
+Left image: The semicircular figure above the diameter marked 52.72 cm. Right image: The angle CDE at D.
 
 ## Mathematical type
 
-Left image: angle identifier Right image: angle identifier
+Left image: boundary. Right image: angle.
 
 ## Mathematical meanings
 
-Left image: 2 identifies the angle below line a where it meets the triangle’s side AC. Right image: 2 names the angle marked at that crossing.
+Left image: The arc is the semicircular boundary above the diameter. Right image: The arc marks the 110-degree angle CDE.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-In the left image, the notation 2 appears beside the arc at the intersection with line a. In the right image, the notation 2 appears at the upper crossing beside the arc above line a. The unadorned number 2 serves as the local index of the marked angle in each diagram.
+The left image shows the upper curved outline above the 52.72 cm dimension arrow, where the curve runs between the ends of the diameter and traces the semicircle’s outer boundary. The right image shows the arc edge of the gray wedge at D, where the arc marks the vertex angle between its two enclosing rays or sides.

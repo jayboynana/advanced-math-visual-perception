@@ -1,27 +1,27 @@
-# AVP0548 — Numeric representation and conversion
+# AVP0548 — Mathematical roles of graphical elements
 
-![Left image](left.png)
+[Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/16_A.jpg`
 ![Right image](right.png)
 
 ## Visual feature
 
-The number 73.
+A smooth U-shaped curve.
 
 ## Visible evidence
 
-Left image: The notation 73 appears inside the green Grade 3 sector. Right image: The notation 73 appears in the Student A row and Science column.
+Left image: The U-shaped trace with its lowest point where the curve touches the horizontal axis at x = −1. Right image: The U-shaped trace with its lowest point at the origin.
 
 ## Binding
 
-Left image: The group of students in Grade 3. Right image: Student A's science result.
+Left image: The function traced by the curve touching the horizontal axis at x = −1. Right image: The function traced by the narrower blue U-shaped curve.
 
 ## Mathematical type
 
-Left image: count Right image: score
+Left image: function. Right image: function.
 
 ## Mathematical meanings
 
-Left image: 73 is the count of Grade 3 students. Right image: 73 is Student A's science score.
+Left image: The trace plots a function whose minimum is where the curve touches the horizontal axis at x = −1. Right image: The trace plots a function whose minimum is at the origin.
 
 ## Same mathematical meanings
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the notation 73 appears inside the green Grade 3 sector. In the right image, the notation 73 appears in the Student A row and Science column. The left number represents a count. The right number represents a score.
+The left image shows the U-shaped trace with its lowest point where the curve touches the horizontal axis at x = −1. The right image shows the U-shaped trace with its lowest point at the origin. Their lowest points occupy different coordinates, so the curves encode different input-to-output assignments.

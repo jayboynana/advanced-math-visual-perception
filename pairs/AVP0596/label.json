@@ -1,7 +1,7 @@
 {
-  "Binding": "Left image: The base x in the term 2x² of the first formula. Right image: The base x in the term −2x² of the first formula.",
-  "Mathematical_type": "Left image: exponent Right image: exponent",
-  "Mathematical_meanings": "Left image: The variable x is squared in the first branch expression. Right image: The variable x is squared in the first branch expression.",
+  "Binding": "Left image: Opposite vertices A and B of the square. Right image: Opposite vertices A and C of the parallelogram.",
+  "Mathematical_type": "Left image: segment. Right image: segment.",
+  "Mathematical_meanings": "Left image: The segment is the diagonal joining opposite square vertices. Right image: The segment is a diagonal between opposite vertices A and C.",
   "Same_mathematical_meanings": "yes",
-  "Rationales": "In the left image, the notation x^2 appears in the first branch formula with coefficient 2. In the right image, the notation x^2 appears in the first branch formula with coefficient −2. The raised numeral applies the same operation, squaring, to the displayed base in each formula."
+  "Rationales": "The left image shows the descending segment joining A to B within the square, and the right image shows the downward sloping segment AC inside the parallelogram. In each context, the specified feature connects opposite vertices as a quadrilateral diagonal."
 }

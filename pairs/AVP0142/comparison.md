@@ -1,32 +1,32 @@
-# AVP0142 — Numeric representation and conversion
+# AVP0142 — Geometric markers
 
-![Left image](left.png)
+[Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/1571_A.jpg`
 ![Right image](right.png)
 
 ## Visual feature
 
-The number π.
+A vertical dashed line.
 
 ## Visible evidence
 
-Left image: The notation π appears on the positive horizontal axis below the right region. Right image: The notation π appears at the horizontal-axis tick between π/2 and 3π/2.
+Left image: The vertical dashed segment descending from the right endpoint to 4. Right image: The dashed line through the height label 5 dm.
 
 ## Binding
 
-Left image: The positive horizontal-axis tick beneath the region labeled R₂. Right image: The tick at the first positive integer multiple of π on the horizontal axis.
+Left image: The curve's right endpoint and its projection onto the x-axis at 4. Right image: The apex of the triangle and its projection on the lower side labeled 8 dm.
 
 ## Mathematical type
 
-Left image: coordinate Right image: coordinate
+Left image: coordinate projection. Right image: length.
 
 ## Mathematical meanings
 
-Left image: π gives the horizontal coordinate at that tick. Right image: π gives the horizontal coordinate at that tick.
+Left image: The line projects the rightmost endpoint to x = 4. Right image: The line represents the perpendicular altitude to the triangle base.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-In the left image, the notation π appears on the positive horizontal axis below the right region. In the right image, the notation π appears at the horizontal-axis tick between π/2 and 3π/2. The notation sets the same horizontal coordinate value in both.
+The left image shows the vertical dashed segment descending from the right endpoint to 4, where the vertical dashes link a plotted location to its value on the horizontal axis. The right image shows the dashed line through the height label 5 dm, where the vertical dashes trace a perpendicular separation from a point or side to the horizontal reference.

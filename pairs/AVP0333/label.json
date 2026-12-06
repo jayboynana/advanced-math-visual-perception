@@ -1,7 +1,7 @@
 {
-  "Binding": "Left image: The cubic function f(x) = x³. Right image: The exponential function f(x) = 2ˣ.",
-  "Mathematical_type": "Left image: function Right image: function",
-  "Mathematical_meanings": "Left image: f names the cubic function f(x) = x³. Right image: f names the exponential function f(x) = 2ˣ.",
-  "Same_mathematical_meanings": "yes",
-  "Rationales": "On the left, f names the cubic function f(x) = x³. On the right, f names the exponential function f(x) = 2ˣ. Both uses have the role of function name."
+  "Binding": "Left image: The rim of the shaded lower circular base of the cylinder. Right image: The construction curve through vertex A and point P on side BC.",
+  "Mathematical_type": "Left image: boundary. Right image: locus.",
+  "Mathematical_meanings": "Left image: The arc depicts the hidden rear part of the cylinder's base rim. Right image: The dotted arc is an auxiliary locus through A that meets side BC at P.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left image shows the dashed back arc of the gray lower oval. The arc depicts the hidden rear part of the cylinder's base rim. The right image shows the dotted arc crossing the triangle side near A and the base at P. The dotted arc is an auxiliary locus through A that meets side BC at P. The marked features serve different mathematical roles in their diagrams."
 }

@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The central angle between the two radii bounding the gray sector. Right image: The interior angle at T between TS and TQ.",
-  "Mathematical_type": "Left image: angle Right image: angle",
-  "Mathematical_meanings": "Left image: 120° measures the central angle of the gray sector. Right image: 120° measures the marked interior angle at T.",
-  "Same_mathematical_meanings": "yes",
-  "Rationales": "In the left image, the notation 120° appears inside the circle below the shaded wedge. In the right image, the notation 120° appears inside the upper-left vertex T. Each number gives an angle measure of 120°."
-}

@@ -1,7 +1,7 @@
 {
-  "Binding": "Left image: The endpoint of the cumulative percentage scale of the Pareto chart. Right image: The shaded region to the left of the vertical line at x = 1.",
-  "Mathematical_type": "Left image: percentage Right image: area",
-  "Mathematical_meanings": "Left image: 100 sets the 100 percent point on the cumulative scale. Right image: 100 gives the numerical area of the left shaded region.",
+  "Binding": "Left image: The circle through E, F and G. Right image: The meeting point of the two curved branches on the vertical axis.",
+  "Mathematical_type": "Left image: circle. Right image: point.",
+  "Mathematical_meanings": "Left image: The outline is the circumference containing E, F and G. Right image: The hollow circle leaves the meeting point of the traces excluded.",
   "Same_mathematical_meanings": "no",
-  "Rationales": "In the left image, the notation 100 appears at the top of the right vertical axis. In the right image, the notation 100 appears in the annotation area = 100 next to the left shaded region. The left number represents a cumulative percentage. The right number represents an area."
+  "Rationales": "In the left image, the feature traces the circumference of a geometric circle, as shown by the large circular outline through E, F and G. In the right image, it marks a coordinate pair excluded from the graph, as shown by the hollow circle on the vertical axis between the two curved branches."
 }

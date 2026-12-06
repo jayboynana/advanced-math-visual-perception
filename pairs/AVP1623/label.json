@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The segment of the graph at y = 3 up to x = 4. Right image: The two endpoints of the side labeled a.",
-  "Mathematical_type": "Left image: function Right image: segment",
-  "Mathematical_meanings": "Left image: The horizontal piece gives a constant output of 3 up to the corner at x = 4. Right image: The horizontal segment is the designated base of the triangle.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "In the left image, the feature shows that the plotted output stays constant over an interval, as shown by the flat part of the trace at y = 3 before the rising portion. In the right image, it forms the horizontal base of a triangle, as shown by the bottom side marked a."
-}

@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The angle at C between CA and CB. Right image: The lower horizontal base of the trapezoid.",
-  "Mathematical_type": "Left image: angle Right image: length",
-  "Mathematical_meanings": "Left image: 53° measures the marked angle between CA and CB. Right image: 53 ft gives the lower base length.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "In the left image, the notation 53° appears beside the arc at C. In the right image, the notation 53 ft appears below the trapezoid. The left number represents an angle measure. The right number represents a length."
-}

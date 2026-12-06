@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The intersection of the x- and h-axes. Right image: The point at the coordinate origin marked by an open circle.",
-  "Mathematical_type": "Left image: point Right image: point",
-  "Mathematical_meanings": "Left image: O names the coordinate origin where the x- and h-axes meet. Right image: O names the coordinate origin, the point at the coordinate origin marked by an open circle.",
-  "Same_mathematical_meanings": "yes",
-  "Rationales": "On the left, O names the coordinate origin where the x- and h-axes meet. On the right, O names the coordinate origin, the point at the coordinate origin marked by an open circle. Both uses have the role of coordinate origin name."
-}

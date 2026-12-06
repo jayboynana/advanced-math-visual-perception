@@ -1,32 +1,32 @@
-# AVP0585 — Numeric representation and conversion
+# AVP0585 — Mathematical roles of graphical elements
 
-![Left image](left.jpg)
-![Right image](right.jpg)
+[Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/483_A.jpg`
+[Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/1168_A.jpg`
 
 ## Visual feature
 
-The standalone number 2.
+A solid straight line sloping downward from left to right.
 
 ## Visible evidence
 
-Left image: The notation 2 appears beside the arc above the line intersection. Right image: The notation 2 appears right of the lower crossing.
+Left image: The straight line descending across the axes through a negative y-intercept. Right image: The descending segment joining opposite corners of the rectangle.
 
 ## Binding
 
-Left image: The upper angle formed by the two intersecting lines. Right image: The marked angle just above the lower parallel line at the crossing.
+Left image: The input-output relation with a negative vertical intercept. Right image: The upper-left and lower-right corners of the rectangle.
 
 ## Mathematical type
 
-Left image: angle identifier Right image: angle identifier
+Left image: function. Right image: segment.
 
 ## Mathematical meanings
 
-Left image: 2 names the marked upper vertical angle. Right image: 2 names the marked angle above the lower horizontal line.
+Left image: The straight graph represents a function with a negative slope and a negative vertical intercept. Right image: The segment is a diagonal within the rectangle.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-In the left image, the notation 2 appears beside the arc above the line intersection. In the right image, the notation 2 appears right of the lower crossing. The unadorned number 2 serves as the local index of the marked angle in each diagram.
+In the left image, the feature plots a negative-slope linear relationship, as shown by the straight line descending across the axes through a negative y-intercept. In the right image, it connects opposite vertices as a quadrilateral diagonal, as shown by the descending segment joining opposite corners of the rectangle.

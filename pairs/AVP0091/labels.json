@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The top output element reached by the arrow from 2. Right image: The top output element reached by the arrows from 1 and 4.",
+  "Mathematical_type": "Left image: set element. Right image: set element.",
+  "Mathematical_meanings": "Left image: A identifies the top output element reached by the arrow from 2. Right image: A identifies the top output element reached by the arrows from 1 and 4.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "On the left, A identifies the top output element reached by the arrow from 2. On the right, A identifies the top output element reached by the arrows from 1 and 4. Both uses have the role of output-set element name."
+}

@@ -1,0 +1,105 @@
+{
+  "pair_id": "AVP0964",
+  "schema_version": "0.10.1",
+  "language": "en",
+  "authoring_id": "v10_1_AVP0964",
+  "condition": "symbolic_roles",
+  "condition_name": "Mathematical roles of symbols",
+  "subcondition": "angle_vs_vertical_axis",
+  "type_class": "same type",
+  "semantic_relation": "different_meaning",
+  "annotation_status": "ai_visually_reviewed_draft",
+  "target_count": 1,
+  "target": {
+    "visual_information": "The lowercase letter y.",
+    "left_evidence": "y at the y° label at the upper vertex of the right triangle.",
+    "right_evidence": "y at the top of the vertical axis on the hyperbola diagram.",
+    "left_meaning": "y denotes the unknown measure of the upper acute angle of the right triangle.",
+    "right_meaning": "y names the vertical coordinate axis.",
+    "same_meaning": false,
+    "reason": "On the left, y denotes the unknown measure of the upper acute angle of the right triangle. On the right, y names the vertical coordinate axis.",
+    "left_binding": "The upper acute angle of the right triangle.",
+    "right_binding": "The vertical coordinate axis.",
+    "left_type": "angle",
+    "right_type": "coordinate axis"
+  },
+  "left": {
+    "dataset": "MathVista",
+    "source_revision": "2b6ad69445fbb5695c9b165475e8decdbeb97747",
+    "config": "default",
+    "split": "testmini",
+    "problem_index": "386",
+    "sample_index": "386",
+    "problem_version": "original",
+    "image_type": "geometry",
+    "source_subject": "math-targeted-vqa",
+    "source_metadata": {
+      "category": "math-targeted-vqa",
+      "context": "geometry diagram",
+      "grade": "high school",
+      "img_height": 247,
+      "img_width": 164,
+      "language": "english",
+      "skills": [
+        "geometry reasoning",
+        "algebraic reasoning"
+      ],
+      "source": "Geometry3K",
+      "split": "testmini",
+      "task": "geometry problem solving"
+    },
+    "original_relative_path": "images/386.jpg",
+    "sha256": "09520717c4c2b7d85b9fd820cea449b248424b70094030b30d76450c215e67f4",
+    "width": 164,
+    "height": 247,
+    "original_image_modified": false,
+    "image_path": "pairs/AVP0964/left.png"
+  },
+  "right": {
+    "dataset": "MathVerse",
+    "source_revision": "3bc86196678bad115a923d2851c6821dbe235939",
+    "config": "testmini",
+    "split": "testmini",
+    "problem_index": "438",
+    "sample_index": "2189",
+    "problem_version": "Vision Dominant",
+    "source_subject": "Plane Geometry",
+    "source_metadata": {
+      "split": "testmini",
+      "source": "Geo2D_collected",
+      "subject": "Plane Geometry",
+      "subfield": "Analytic"
+    },
+    "original_relative_path": "images_version_5/image_438.png",
+    "original_image_modified": false,
+    "image_type": "geometry",
+    "image_path": "pairs/AVP0964/right.png",
+    "sha256": "2d7780a090731e19e70f38111301ebc582c6fb612c7c20606f76ead962daab04",
+    "width": 581,
+    "height": 441
+  },
+  "views": {
+    "type": "type/same type/AVP0964",
+    "condition": "condition/symbolic_roles/AVP0964"
+  },
+  "label": {
+    "Binding": "Left image: The upper acute angle of the right triangle. Right image: The vertical coordinate axis.",
+    "Mathematical_type": "Left image: angle. Right image: coordinate axis.",
+    "Mathematical_meanings": "Left image: y denotes the unknown measure of the upper acute angle of the right triangle. Right image: y names the vertical coordinate axis.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "On the left, y denotes the unknown measure of the upper acute angle of the right triangle. On the right, y names the vertical coordinate axis."
+  },
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The lowercase letter y.",
+  "quality_review": {
+    "status": "gpt_review_passed",
+    "reviewer": "GPT-6.2",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "occurrence_count": {
+      "left": 1,
+      "right": 1
+    },
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: y at the y° label at the upper vertex of the right triangle. Right image: y at the top of the vertical axis on the hyperbola diagram.",
+    "eligible_for_strict_scoring": true
+  }
+}

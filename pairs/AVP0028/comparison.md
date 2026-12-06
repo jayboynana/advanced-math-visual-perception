@@ -1,32 +1,32 @@
-# AVP0028 — Geometric markers
+# AVP0028 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.png)
 
 ## Visual feature
 
-A shaded wedge.
+The lowercase letter x.
 
 ## Visible evidence
 
-Left image: The red wedge at A between the two rays. Right image: The purple wedge at the sector vertex.
+Left image: x at the wedge between the base and slanted side at C. Right image: x at the label below the right triangle’s base.
 
 ## Binding
 
-Left image: The angle at A between AP and the north ray. Right image: The central angle between the two radii of the sector.
+Left image: The angle between the horizontal base and slanted side at C. Right image: The horizontal leg of the right triangle.
 
 ## Mathematical type
 
-Left image: angle Right image: angle
+Left image: angle. Right image: length.
 
 ## Mathematical meanings
 
-Left image: The wedge marks the angle between the two rays at A, measuring 45°. Right image: The wedge marks the angle between the two radii of the sector, measuring 36°.
+Left image: x denotes the unknown measure of the angle between the horizontal base and slanted side at C. Right image: x denotes the unknown length of the horizontal leg of the right triangle.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-The left image shows the red wedge at A between the two rays. The wedge marks the angle between the two rays at A, measuring 45°. The right image shows the purple wedge at the sector vertex. The wedge marks the angle between the two radii of the sector, measuring 36°. The target plays the same mathematical role in both diagrams.
+On the left, x denotes the unknown measure of the angle between the horizontal base and slanted side at C. On the right, x denotes the unknown length of the horizontal leg of the right triangle.

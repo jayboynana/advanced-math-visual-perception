@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The horizontal leg of the right triangle. Right image: The quadratic function written above the plot.",
+  "Mathematical_type": "Left image: length. Right image: variable.",
+  "Mathematical_meanings": "Left image: y denotes the unknown length of the horizontal leg of the right triangle. Right image: y denotes the dependent output of the quadratic function written above the plot.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "On the left, y denotes the unknown length of the horizontal leg of the right triangle. On the right, y denotes the dependent output of the quadratic function written above the plot."
+}

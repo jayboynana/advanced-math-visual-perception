@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The lower angle formed by the two intersecting lines. Right image: The interior angle at the lower-right vertex of the parallelogram.",
-  "Mathematical_type": "Left image: angle identifier Right image: angle identifier",
-  "Mathematical_meanings": "Left image: 2 names the lower vertical angle. Right image: 2 names the marked lower-right angle.",
-  "Same_mathematical_meanings": "yes",
-  "Rationales": "In the left image, the notation 2 appears next to the arc below the crossing. In the right image, the notation 2 appears beside the lower-right arc of the parallelogram. The unadorned number 2 serves as the local index of the marked angle in each diagram."
-}

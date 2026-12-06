@@ -1,7 +1,7 @@
 {
-  "Binding": "Left image: The interior angle at C of triangle ABC. Right image: The bottom edge of the quadrilateral.",
-  "Mathematical_type": "Left image: angle Right image: length",
-  "Mathematical_meanings": "Left image: 21° measures the angle at C. Right image: 21 m measures the bottom edge.",
+  "Binding": "Left image: The apex angle of the outer triangle, labeled 1. Right image: The semicircular region above the dashed diameter.",
+  "Mathematical_type": "Left image: angle. Right image: boundary.",
+  "Mathematical_meanings": "Left image: The arc identifies the triangle apex angle labeled 1. Right image: The arc bounds the semicircular region enclosing the rectangle.",
   "Same_mathematical_meanings": "no",
-  "Rationales": "In the left image, the notation 21° appears near the lower-right angle at C. In the right image, the notation 21 m appears below the quadrilateral. The left number represents an angle measure. The right number represents a length."
+  "Rationales": "The left image shows the short curved mark just inside the orange apex, where the arc marks the vertex angle between its two enclosing rays or sides. The right image shows the large semicircular outline with a dashed diameter, where the curve runs between the ends of the diameter and traces the semicircle’s outer boundary."
 }

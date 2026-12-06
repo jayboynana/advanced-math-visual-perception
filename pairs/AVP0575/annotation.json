@@ -1,0 +1,102 @@
+{
+  "pair_id": "AVP0575",
+  "schema_version": "0.10.1",
+  "language": "en",
+  "authoring_id": "v10_1_AVP0575",
+  "condition": "graphical_roles",
+  "condition_name": "Mathematical roles of graphical elements",
+  "subcondition": "ascending_straight_line",
+  "type_class": "different type",
+  "semantic_relation": "different_meaning",
+  "annotation_status": "ai_visually_reviewed_draft",
+  "target_count": 1,
+  "target": {
+    "visual_information": "A solid straight line sloping upward from left to right.",
+    "left_evidence": "The rising straight line inside the rectangle.",
+    "right_evidence": "The cyan rising straight trace with y-intercept −1.",
+    "left_meaning": "The straight segment is the diagonal connecting the lower-left and upper-right corners.",
+    "right_meaning": "The straight graph represents a function with a positive slope and crosses the vertical axis at y = −1.",
+    "same_meaning": false,
+    "reason": "In the left image, the feature connects opposite vertices as a quadrilateral diagonal, as shown by the rising straight line inside the rectangle. In the right image, it plots a positive-slope linear relationship, as shown by the cyan rising straight trace with y-intercept −1.",
+    "left_binding": "The lower-left and upper-right vertices of the rectangle.",
+    "right_binding": "The input-output relation shown by the cyan line crossing the vertical axis at −1.",
+    "left_type": "segment",
+    "right_type": "function"
+  },
+  "left": {
+    "dataset": "VisioMath",
+    "source_revision": "4a912153e110001da261917902e1d3cc163b7c6a",
+    "config": "default",
+    "split": "benchmark",
+    "problem_index": "1336_A",
+    "sample_index": "1336",
+    "problem_version": "original",
+    "image_type": "geometry",
+    "source_subject": "Solid Geometry",
+    "source_metadata": {
+      "upstream_question_index": 1336,
+      "image_role": "A"
+    },
+    "original_relative_path": "images/1336_A.jpg",
+    "sha256": "80e2f6802f39390a2abd08fff3b32aff8be89c7b9d1ea5322405ac67b7146445",
+    "width": 143,
+    "height": 95,
+    "original_image_modified": false,
+    "image_path": null,
+    "image_archive": {
+      "url": "https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip",
+      "member": "images/1336_A.jpg",
+      "start": 3764333,
+      "length": 1603,
+      "method": 8,
+      "media_type": "image/jpeg"
+    }
+  },
+  "right": {
+    "dataset": "MathVerse",
+    "source_revision": "3bc86196678bad115a923d2851c6821dbe235939",
+    "config": "testmini",
+    "split": "testmini",
+    "problem_index": "592",
+    "sample_index": "2959",
+    "problem_version": "Vision Dominant",
+    "source_subject": "Functions",
+    "source_metadata": {
+      "split": "testmini",
+      "source": "Functions_collected",
+      "subject": "Functions",
+      "subfield": "Property"
+    },
+    "original_relative_path": "images_version_5/image_592.png",
+    "original_image_modified": false,
+    "image_type": "function",
+    "image_path": "pairs/AVP0575/right.png",
+    "sha256": "76365ff3dd77ec1cba4e727035a4c870123c6b28b48e62a2008f6721fac8e6e5",
+    "width": 290,
+    "height": 292
+  },
+  "views": {
+    "type": "type/different type/AVP0575",
+    "condition": "condition/graphical_roles/AVP0575"
+  },
+  "label": {
+    "Binding": "Left image: The lower-left and upper-right vertices of the rectangle. Right image: The input-output relation shown by the cyan line crossing the vertical axis at −1.",
+    "Mathematical_type": "Left image: segment. Right image: function.",
+    "Mathematical_meanings": "Left image: The straight segment is the diagonal connecting the lower-left and upper-right corners. Right image: The straight graph represents a function with a positive slope and crosses the vertical axis at y = −1.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "In the left image, the feature connects opposite vertices as a quadrilateral diagonal, as shown by the rising straight line inside the rectangle. In the right image, it plots a positive-slope linear relationship, as shown by the cyan rising straight trace with y-intercept −1."
+  },
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A solid straight line sloping upward from left to right.",
+  "quality_review": {
+    "status": "gpt_review_passed",
+    "reviewer": "GPT-6.2",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "occurrence_count": {
+      "left": 1,
+      "right": 1
+    },
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The rising straight line inside the rectangle. Right image: The cyan rising straight trace with y-intercept −1.",
+    "eligible_for_strict_scoring": true
+  }
+}

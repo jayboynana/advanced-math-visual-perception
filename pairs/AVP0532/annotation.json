@@ -1,82 +1,84 @@
 {
   "pair_id": "AVP0532",
-  "schema_version": "0.10.0",
+  "schema_version": "0.10.1",
   "language": "en",
-  "authoring_id": "v10_AVP0532",
-  "condition": "numeric_representation",
-  "condition_name": "Numeric representation and conversion",
-  "subcondition": "same_intersection_element",
+  "authoring_id": "v10_1_AVP0532",
+  "condition": "graphical_roles",
+  "condition_name": "Mathematical roles of graphical elements",
+  "subcondition": "filled_point",
   "type_class": "same type",
-  "semantic_relation": "same_meaning",
+  "semantic_relation": "different_meaning",
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "The number 2.",
-    "left_evidence": "The notation 2 appears at the top of the overlap.",
-    "right_evidence": "The notation 2 appears inside the overlap of circles A and B.",
-    "left_meaning": "2 is an element common to sets A and B.",
-    "right_meaning": "2 is an element common to sets A and B.",
-    "same_meaning": true,
-    "reason": "In both Venn diagrams, 2 is inside the overlap of A and B. Its placement makes 2 a member of A ∩ B in each.",
-    "left_binding": "The intersection of sets A and B.",
-    "right_binding": "The intersection of sets A and B.",
-    "left_type": "set element",
-    "right_type": "set element"
+    "visual_information": "A filled circular dot.",
+    "left_evidence": "The filled red point at x = 1, above the hollow point on the curve.",
+    "right_evidence": "The filled cyan point at (−5, 2), where the curve ends on the left.",
+    "left_meaning": "The filled point assigns the function value 5 at x = 1, where the curve has an open point at y = −4.",
+    "right_meaning": "The dot includes the left endpoint (−5, 2) in the function graph.",
+    "same_meaning": false,
+    "reason": "In the left image, the feature provides an included value separate from the nearby trace at the same input, as shown by the filled red point at x = 1, above the hollow point on the curve. In the right image, it marks an endpoint included in the plotted branch, as shown by the filled cyan point at (−5, 2), where the curve ends on the left.",
+    "left_binding": "The separately defined function point (1, 5).",
+    "right_binding": "The left endpoint (−5, 2) of the blue graph.",
+    "left_type": "point",
+    "right_type": "point"
   },
   "left": {
     "dataset": "DynaMath",
     "source_revision": "bc7fcd1ae58caa445d61f6dc0c241b0bb8a7f4c6",
     "config": "default",
     "split": "sample_variant1",
-    "problem_index": "470",
-    "sample_index": "470",
+    "problem_index": "143",
+    "sample_index": "143",
     "problem_version": "sample_variant1",
-    "source_subject": "algebra",
+    "source_subject": "analytic geometry",
     "source_metadata": {
-      "subject": "algebra",
-      "knowledge_level": "high school"
+      "subject": "analytic geometry",
+      "knowledge_level": "undergraduate"
     },
-    "original_relative_path": "image/image470.png",
-    "sha256": "794b7c723d24aae5d0a35f4ddd13b5fd9869f4da72d5712133fc1223daa2178b",
-    "width": 407,
-    "height": 333,
+    "original_relative_path": "image/image143.png",
+    "sha256": "77edd6e4aa784bf641b41d3a5f854947565699def563122f66a836121a706b0c",
+    "width": 515,
+    "height": 389,
     "original_image_modified": false,
-    "image_type": "set_diagram",
+    "image_type": "function",
     "image_path": "pairs/AVP0532/left.png"
   },
   "right": {
-    "dataset": "DynaMath",
-    "source_revision": "bc7fcd1ae58caa445d61f6dc0c241b0bb8a7f4c6",
-    "config": "default",
-    "split": "sample_variant1",
-    "problem_index": "469",
-    "sample_index": "469",
-    "problem_version": "sample_variant1",
-    "source_subject": "algebra",
+    "dataset": "MathVerse",
+    "source_revision": "3bc86196678bad115a923d2851c6821dbe235939",
+    "config": "testmini",
+    "split": "testmini",
+    "problem_index": "484",
+    "sample_index": "2419",
+    "problem_version": "Vision Dominant",
+    "source_subject": "Functions",
     "source_metadata": {
-      "subject": "algebra",
-      "knowledge_level": "high school"
+      "split": "testmini",
+      "source": "Functions_collected",
+      "subject": "Functions",
+      "subfield": "Property"
     },
-    "original_relative_path": "image/image469.png",
-    "sha256": "2b8863315a9098dae7ffcbb20d92183d58a70f44e7af6ea5fe7fe89294b2cbdc",
-    "width": 407,
-    "height": 324,
+    "original_relative_path": "images_version_5/image_484.png",
     "original_image_modified": false,
-    "image_type": "set_diagram",
-    "image_path": "pairs/AVP0532/right.png"
+    "image_type": "function",
+    "image_path": "pairs/AVP0532/right.png",
+    "sha256": "5844c98a000daf3806a1c699045613c63c06ebbe30edba41f4327d3f6d6af7e8",
+    "width": 461,
+    "height": 465
   },
   "views": {
     "type": "type/same type/AVP0532",
-    "condition": "condition/numeric_representation/AVP0532"
+    "condition": "condition/graphical_roles/AVP0532"
   },
   "label": {
-    "Binding": "Left image: The intersection of sets A and B. Right image: The intersection of sets A and B.",
-    "Mathematical_type": "Left image: set element Right image: set element",
-    "Mathematical_meanings": "Left image: 2 is an element common to sets A and B. Right image: 2 is an element common to sets A and B.",
-    "Same_mathematical_meanings": "yes",
-    "Rationales": "In both Venn diagrams, 2 is inside the overlap of A and B. Its placement makes 2 a member of A ∩ B in each."
+    "Binding": "Left image: The separately defined function point (1, 5). Right image: The left endpoint (−5, 2) of the blue graph.",
+    "Mathematical_type": "Left image: point. Right image: point.",
+    "Mathematical_meanings": "Left image: The filled point assigns the function value 5 at x = 1, where the curve has an open point at y = −4. Right image: The dot includes the left endpoint (−5, 2) in the function graph.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "In the left image, the feature provides an included value separate from the nearby trace at the same input, as shown by the filled red point at x = 1, above the hollow point on the curve. In the right image, it marks an endpoint included in the plotted branch, as shown by the filled cyan point at (−5, 2), where the curve ends on the left."
   },
-  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The number 2.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A filled circular dot.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
@@ -86,7 +88,7 @@
       "right": 1
     },
     "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
-    "finding": "Left image: The notation 2 appears at the top of the overlap. Right image: The notation 2 appears inside the overlap of circles A and B.",
+    "finding": "Left image: The filled red point at x = 1, above the hollow point on the curve. Right image: The filled cyan point at (−5, 2), where the curve ends on the left.",
     "eligible_for_strict_scoring": true
   }
 }

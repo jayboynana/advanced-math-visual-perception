@@ -1,27 +1,27 @@
-# AVP0032 — Geometric markers
+# AVP0032 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
 ## Visual feature
 
-A small square at the junction of two lines.
+The number 60°.
 
 ## Visible evidence
 
-Left image: The small light-purple square between AB and BC at B. Right image: The small blue square inside the upper-left corner of the green triangle.
+Left image: The notation 60° appears at the upper-right vertex of the printed triangle. Right image: The notation 60° appears between radii CM and CN.
 
 ## Binding
 
-Left image: Sides AB and BC at B. Right image: The left vertical and top horizontal sides of the green triangle.
+Left image: The upper-right angle between the vertical leg labeled x and the hypotenuse. Right image: The central angle at C between radii CM and CN.
 
 ## Mathematical type
 
-Left image: perpendicularity Right image: perpendicularity
+Left image: angle. Right image: angle.
 
 ## Mathematical meanings
 
-Left image: It indicates that AB is perpendicular to BC, forming a right angle at B. Right image: It indicates that the left vertical side is perpendicular to the upper horizontal side, forming a right angle at the upper-left vertex.
+Left image: 60° measures the angle at the top of the vertical leg x. Right image: 60° measures the indicated central angle.
 
 ## Same mathematical meanings
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-The left image shows the small light-purple square between AB and BC at B, and the right image shows the small blue square inside the upper-left corner of the green triangle. In both images, the square at the junction marks a 90° angle between the indicated lines or segments.
+In the left image, the notation 60° appears at the upper-right vertex of the printed triangle. In the right image, the notation 60° appears between radii CM and CN. Each number gives an angle measure of 60°.

@@ -1,32 +1,32 @@
-# AVP0451 — Mathematical roles of graphical elements
+# AVP0451 — Numeric representation and conversion
 
 ![Left image](left.jpg)
 ![Right image](right.png)
 
 ## Visual feature
 
-A dashed curve.
+The number 60°.
 
 ## Visible evidence
 
-Left image: The dashed curved arc at the back of the cone base. Right image: The magenta dashed downward-opening curve labeled g.
+Left image: The notation 60° appears at the left vertex beside the angle arc. Right image: The notation 60° appears beside the lower-right acute angle.
 
 ## Binding
 
-Left image: The rear portion of the circular base rim on the cone at the right. Right image: The downward-opening function g with the marked point (2, −4).
+Left image: The acute angle at the left end of the triangle's horizontal hypotenuse. Right image: The interior angle at the right end of the triangle's horizontal base.
 
 ## Mathematical type
 
-Left image: boundary Right image: function
+Left image: angle. Right image: angle.
 
 ## Mathematical meanings
 
-Left image: A hidden portion of the circular base edge in a three-dimensional cone drawing. Right image: The graph of a second function, distinguished by dash style.
+Left image: 60° measures the acute angle at that vertex. Right image: 60° measures the marked angle at the right base vertex.
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-In the left image, the feature shows the occluded part of a circular rim, as shown by the dashed curved arc at the back of the cone base. In the right image, it plots a function distinguishable from the solid trace, as shown by the magenta dashed downward-opening curve labeled g.
+In the left image, the notation 60° appears at the left vertex beside the angle arc. In the right image, the notation 60° appears beside the lower-right acute angle. Each number gives an angle measure of 60°.

@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The horizontal coordinate axis. Right image: The horizontal coordinate axis.",
+  "Mathematical_type": "Left image: coordinate axis. Right image: coordinate axis.",
+  "Mathematical_meanings": "Left image: x names the horizontal coordinate axis. Right image: x names the horizontal coordinate axis.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "On the left, x names the horizontal coordinate axis. On the right, x names the horizontal coordinate axis. Both uses have the role of horizontal coordinate axis name."
+}

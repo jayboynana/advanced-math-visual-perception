@@ -1,0 +1,103 @@
+{
+  "pair_id": "AVP0385",
+  "schema_version": "0.10.1",
+  "language": "en",
+  "authoring_id": "v10_1_AVP0385",
+  "condition": "numeric_representation",
+  "condition_name": "Numeric representation and conversion",
+  "subcondition": "numeral_role_difference",
+  "type_class": "different type",
+  "semantic_relation": "different_meaning",
+  "annotation_status": "ai_visually_reviewed_draft",
+  "target_count": 1,
+  "target": {
+    "visual_information": "The notations 4 (left) and 4 ft (right).",
+    "left_evidence": "The notation 4 appears in 4x by chord TY.",
+    "right_evidence": "The notation 4 ft appears beside the upper-left slanted edge of the prism.",
+    "left_meaning": "4 multiplies x to give chord length TY.",
+    "right_meaning": "4 ft gives the prism depth.",
+    "same_meaning": false,
+    "reason": "In the left image, the notation 4 appears in 4x by chord TY. In the right image, the notation 4 ft appears beside the upper-left slanted edge of the prism. The left number represents a multiplicative coefficient. The right number represents a length.",
+    "left_binding": "Variable x in the expression 4x for chord TY.",
+    "right_binding": "The top edge running front to back on the rectangular prism.",
+    "left_type": "coefficient",
+    "right_type": "length"
+  },
+  "left": {
+    "dataset": "MathVista",
+    "source_revision": "2b6ad69445fbb5695c9b165475e8decdbeb97747",
+    "config": "default",
+    "split": "testmini",
+    "problem_index": "283",
+    "sample_index": "283",
+    "problem_version": "original",
+    "image_type": "geometry",
+    "source_subject": "math-targeted-vqa",
+    "source_metadata": {
+      "category": "math-targeted-vqa",
+      "context": "geometry diagram",
+      "grade": "high school",
+      "img_height": 416,
+      "img_width": 559,
+      "language": "english",
+      "skills": [
+        "geometry reasoning",
+        "algebraic reasoning"
+      ],
+      "source": "Geometry3K",
+      "split": "testmini",
+      "task": "geometry problem solving"
+    },
+    "original_relative_path": "images/283.jpg",
+    "sha256": "9de293335d92359fe2610442a97462071b79ff59bd70efecfcdb4ff6b3214103",
+    "width": 559,
+    "height": 416,
+    "original_image_modified": false,
+    "image_path": "pairs/AVP0385/left.png"
+  },
+  "right": {
+    "dataset": "DynaMath",
+    "source_revision": "bc7fcd1ae58caa445d61f6dc0c241b0bb8a7f4c6",
+    "config": "default",
+    "split": "sample_variant1",
+    "problem_index": "74",
+    "sample_index": "74",
+    "problem_version": "sample_variant1",
+    "source_subject": "solid geometry",
+    "source_metadata": {
+      "subject": "solid geometry",
+      "knowledge_level": "high school"
+    },
+    "original_relative_path": "image/image74.png",
+    "sha256": "f70e12c3d682c3b038527309dd78b285c6ba7fbe38b209978353cd274e95643a",
+    "width": 400,
+    "height": 400,
+    "original_image_modified": false,
+    "image_type": "solid_geometry",
+    "image_path": "pairs/AVP0385/right.png"
+  },
+  "views": {
+    "type": "type/different type/AVP0385",
+    "condition": "condition/numeric_representation/AVP0385"
+  },
+  "label": {
+    "Binding": "Left image: Variable x in the expression 4x for chord TY. Right image: The top edge running front to back on the rectangular prism.",
+    "Mathematical_type": "Left image: coefficient. Right image: length.",
+    "Mathematical_meanings": "Left image: 4 multiplies x to give chord length TY. Right image: 4 ft gives the prism depth.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "In the left image, the notation 4 appears in 4x by chord TY. In the right image, the notation 4 ft appears beside the upper-left slanted edge of the prism. The left number represents a multiplicative coefficient. The right number represents a length."
+  },
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The notations 4 (left) and 4 ft (right).",
+  "quality_review": {
+    "status": "gpt_review_passed",
+    "reviewer": "GPT-6.2",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "occurrence_count": {
+      "left": 1,
+      "right": 1
+    },
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The notation 4 appears in 4x by chord TY. Right image: The notation 4 ft appears beside the upper-left slanted edge of the prism.",
+    "eligible_for_strict_scoring": true
+  }
+}

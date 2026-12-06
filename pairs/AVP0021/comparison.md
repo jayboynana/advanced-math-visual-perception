@@ -1,27 +1,27 @@
-# AVP0021 — Numeric representation and conversion
+# AVP0021 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
 ## Visual feature
 
-The number −3 as a complete entry inside parentheses in each image.
+A small square where a vertical segment meets the horizontal base.
 
 ## Visible evidence
 
-Left image: The second component, −3, of the lower hyperbola vertex's label (−1,−3). Right image: The second component, −3, of the upper orange point's label (−2,−3).
+Left image: The square at F between BF and the horizontal base. Right image: The square at E between CE and the horizontal base AB.
 
 ## Binding
 
-Left image: The lower vertex of the hyperbola. Right image: The upper orange point marked at a local maximum of the oscillating curve.
+Left image: Segment BF and base DC at F. Right image: Segments CE and AB at E.
 
 ## Mathematical type
 
-Left image: coordinate Right image: coordinate
+Left image: perpendicularity. Right image: perpendicularity.
 
 ## Mathematical meanings
 
-Left image: The marked hyperbola vertex has y-coordinate −3. Right image: The orange point on the oscillating curve has y-coordinate −3.
+Left image: BF is perpendicular to the horizontal base at F. Right image: CE is perpendicular to AB at E.
 
 ## Same mathematical meanings
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-The left image shows the second component, −3, of the lower hyperbola vertex's label (−1,−3). The right image shows the second component, −3, of the upper orange point's label (−2,−3). The notation sets the same vertical coordinate value in both.
+The left image shows the square at F between BF and the horizontal base, and the right image shows the square at E between CE and the horizontal base AB. In both images, the square at the junction marks a 90° angle between the indicated lines or segments.

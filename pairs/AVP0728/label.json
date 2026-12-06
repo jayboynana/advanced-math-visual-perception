@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The equilateral triangle with sides labeled 3 cm. Right image: The angle at A between the vertical north ray and ray AP.",
+  "Mathematical_type": "Left image: region. Right image: angle.",
+  "Mathematical_meanings": "Left image: The shading designates the entire area inside the equilateral triangle. Right image: The shading highlights the angle between the northward ray and ray AP.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the feature identifies a bounded geometric region for an area calculation, as shown by the cyan triangle with three 3 cm side labels. In the right image, it highlights the angle between the two rays, as shown by the red wedge beside 45° at A."
+}

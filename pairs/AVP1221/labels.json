@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The orientation of the route diagram containing A, B, and D. Right image: The vertical height axis labeled h in centimeters.",
-  "Mathematical_type": "Left image: direction Right image: direction",
-  "Mathematical_meanings": "Left image: The arrow sets the reference direction for north. Right image: The arrow marks the direction of increasing height coordinate h.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "The left image shows the arrow under North near the right side, where the upward arrow under the north label gives the compass reference for interpreting bearings. The right image shows the upward arrow on the axis labeled h (cm), where the arrowhead at the positive end of the vertical axis points toward increasing ordinate values."
-}

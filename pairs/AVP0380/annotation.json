@@ -1,0 +1,108 @@
+{
+  "pair_id": "AVP0380",
+  "schema_version": "0.10.1",
+  "language": "en",
+  "authoring_id": "v10_1_AVP0380",
+  "condition": "numeric_representation",
+  "condition_name": "Numeric representation and conversion",
+  "subcondition": "numeral_role_difference",
+  "type_class": "different type",
+  "semantic_relation": "different_meaning",
+  "annotation_status": "ai_visually_reviewed_draft",
+  "target_count": 1,
+  "target": {
+    "visual_information": "The number 4.",
+    "left_evidence": "The notation 4 appears in 4x next to RQ.",
+    "right_evidence": "The notation 4 appears to the right of the rectangle in the cylinder net.",
+    "left_meaning": "4 multiplies x to give the length of RQ.",
+    "right_meaning": "4 gives the height of the lateral rectangle.",
+    "same_meaning": false,
+    "reason": "In the left image, the notation 4 appears in 4x next to RQ. In the right image, the notation 4 appears to the right of the rectangle in the cylinder net. The left number represents a multiplicative coefficient. The right number represents a length.",
+    "left_binding": "The x term in the expression 4x for side RQ.",
+    "right_binding": "The short vertical edge of the rectangle in the cylinder net.",
+    "left_type": "coefficient",
+    "right_type": "length"
+  },
+  "left": {
+    "dataset": "MathVista",
+    "source_revision": "2b6ad69445fbb5695c9b165475e8decdbeb97747",
+    "config": "default",
+    "split": "testmini",
+    "problem_index": "176",
+    "sample_index": "176",
+    "problem_version": "original",
+    "image_type": "geometry",
+    "source_subject": "math-targeted-vqa",
+    "source_metadata": {
+      "category": "math-targeted-vqa",
+      "context": "geometry diagram",
+      "grade": "high school",
+      "img_height": 292,
+      "img_width": 305,
+      "language": "english",
+      "skills": [
+        "geometry reasoning",
+        "algebraic reasoning"
+      ],
+      "source": "Geometry3K",
+      "split": "testmini",
+      "task": "geometry problem solving"
+    },
+    "original_relative_path": "images/176.jpg",
+    "sha256": "1ae00a0f7c88ea8e93d32757e5ba738207da909d2ffa3a31cb058b811a4feb8a",
+    "width": 305,
+    "height": 292,
+    "original_image_modified": false,
+    "image_path": "pairs/AVP0380/left.png"
+  },
+  "right": {
+    "dataset": "MV-MATH",
+    "source_revision": "b22144b7d9315ce30c7ee8ce1bbaaa7b52fa8674",
+    "config": "official_json",
+    "split": "benchmark",
+    "problem_index": "552_1",
+    "sample_index": "552_1",
+    "problem_version": "original",
+    "source_subject": "Solid Geometry",
+    "source_metadata": {
+      "problem_id": 552,
+      "subject": "Solid Geometry",
+      "grade": "Junior",
+      "difficulty": "Low",
+      "image_relavance": "0",
+      "answer_type": "choice",
+      "image_index": 1
+    },
+    "image_type": "solid_geometry",
+    "original_relative_path": "images/batch33-2024_06_14_b54d0ec2e6cec62ab166g_0090_1.jpg",
+    "sha256": "c6c28a688470db49c296f5c274a15bc0615614643dc5709264f840e2c6dc226d",
+    "width": 186,
+    "height": 228,
+    "original_image_modified": false,
+    "image_path": "pairs/AVP0380/right.jpg"
+  },
+  "views": {
+    "type": "type/different type/AVP0380",
+    "condition": "condition/numeric_representation/AVP0380"
+  },
+  "label": {
+    "Binding": "Left image: The x term in the expression 4x for side RQ. Right image: The short vertical edge of the rectangle in the cylinder net.",
+    "Mathematical_type": "Left image: coefficient. Right image: length.",
+    "Mathematical_meanings": "Left image: 4 multiplies x to give the length of RQ. Right image: 4 gives the height of the lateral rectangle.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "In the left image, the notation 4 appears in 4x next to RQ. In the right image, the notation 4 appears to the right of the rectangle in the cylinder net. The left number represents a multiplicative coefficient. The right number represents a length."
+  },
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The number 4.",
+  "quality_review": {
+    "status": "gpt_review_passed",
+    "reviewer": "GPT-6.2",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "occurrence_count": {
+      "left": 1,
+      "right": 1
+    },
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The notation 4 appears in 4x next to RQ. Right image: The notation 4 appears to the right of the rectangle in the cylinder net.",
+    "eligible_for_strict_scoring": true
+  }
+}

@@ -1,7 +1,7 @@
 {
-  "Binding": "Left image: The pair of opposite rectangle vertices (−6, −1) and (10, 5). Right image: The slanted edge of the shaded solution region.",
-  "Mathematical_type": "Left image: segment Right image: boundary",
-  "Mathematical_meanings": "Left image: It is an auxiliary diagonal connecting a pair of opposite vertices of the rectangle. Right image: The dashed line is the boundary that separates the shaded solution half-plane from the unshaded half-plane.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "The left image shows the rising red dashed diagonal from (−6, −1) to (10, 5), where the dashes join opposite vertices and trace a diagonal inside the rectangle. The right image shows the rising black dashed line separating the shaded and unshaded half-planes, where the dashed line separates the shaded solution half-plane from the unshaded side."
+  "Binding": "Left image: The angle below line a along side AC of the triangle. Right image: The angle above line a where it meets BC, to the right of BC.",
+  "Mathematical_type": "Left image: angle identifier. Right image: angle identifier.",
+  "Mathematical_meanings": "Left image: 2 identifies the angle below line a where it meets the triangle’s side AC. Right image: 2 names the angle marked at that crossing.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "In the left image, the notation 2 appears beside the arc at the intersection with line a. In the right image, the notation 2 appears at the upper crossing beside the arc above line a. The unadorned number 2 serves as the local index of the marked angle in each diagram."
 }

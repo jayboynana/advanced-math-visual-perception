@@ -1,0 +1,102 @@
+{
+  "pair_id": "AVP0759",
+  "schema_version": "0.10.1",
+  "language": "en",
+  "authoring_id": "v10_1_AVP0759",
+  "condition": "graphical_roles",
+  "condition_name": "Mathematical roles of graphical elements",
+  "subcondition": "horizontal_dashed_line",
+  "type_class": "different type",
+  "semantic_relation": "different_meaning",
+  "annotation_status": "ai_visually_reviewed_draft",
+  "target_count": 1,
+  "target": {
+    "visual_information": "A horizontal dashed or dotted line.",
+    "left_evidence": "The magenta dashed horizontal line at 35.",
+    "right_evidence": "The horizontal dashed line at the bottom back of the rectangular box.",
+    "left_meaning": "The horizontal guide indicates that the oscillation is centered on H = 35.",
+    "right_meaning": "The dashed horizontal line depicts the hidden back edge of the box base.",
+    "same_meaning": false,
+    "reason": "In the left image, the feature marks a fixed output level for comparison, as shown by the magenta dashed horizontal line at 35. In the right image, it shows an occluded straight edge of the solid, as shown by the horizontal dashed line at the bottom back of the rectangular box.",
+    "left_binding": "The midline at H = 35 halfway between the peaks and troughs of the wave.",
+    "right_binding": "The rear horizontal edge of the rectangular solid’s bottom face.",
+    "left_type": "midline",
+    "right_type": "boundary"
+  },
+  "left": {
+    "dataset": "MathVerse",
+    "source_revision": "3bc86196678bad115a923d2851c6821dbe235939",
+    "config": "testmini",
+    "split": "testmini",
+    "problem_index": "548",
+    "sample_index": "2739",
+    "problem_version": "Vision Dominant",
+    "source_subject": "Functions",
+    "source_metadata": {
+      "split": "testmini",
+      "source": "Functions_collected",
+      "subject": "Functions",
+      "subfield": "Applied"
+    },
+    "original_relative_path": "images_version_5/image_548.png",
+    "original_image_modified": false,
+    "image_type": "function",
+    "image_path": "pairs/AVP0759/left.png",
+    "sha256": "c4370ad4e74cb37b40f18c64f1f7ce984a58575c1dac3543db79415174212794",
+    "width": 291,
+    "height": 299
+  },
+  "right": {
+    "dataset": "VisioMath",
+    "source_revision": "4a912153e110001da261917902e1d3cc163b7c6a",
+    "config": "default",
+    "split": "benchmark",
+    "problem_index": "505_A",
+    "sample_index": "505",
+    "problem_version": "original",
+    "image_type": "solid_geometry",
+    "source_subject": "Solid Geometry",
+    "source_metadata": {
+      "upstream_question_index": 505,
+      "image_role": "A"
+    },
+    "original_relative_path": "images/505_A.jpg",
+    "sha256": "5fb4cdc7d8b05812fe8f58efce91c3e8f10c8eb9463abb44b356016f18a825be",
+    "width": 121,
+    "height": 106,
+    "original_image_modified": false,
+    "image_path": null,
+    "image_archive": {
+      "url": "https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip",
+      "member": "images/505_A.jpg",
+      "start": 13041341,
+      "length": 2464,
+      "method": 8,
+      "media_type": "image/jpeg"
+    }
+  },
+  "views": {
+    "type": "type/different type/AVP0759",
+    "condition": "condition/graphical_roles/AVP0759"
+  },
+  "label": {
+    "Binding": "Left image: The midline at H = 35 halfway between the peaks and troughs of the wave. Right image: The rear horizontal edge of the rectangular solid’s bottom face.",
+    "Mathematical_type": "Left image: midline. Right image: boundary.",
+    "Mathematical_meanings": "Left image: The horizontal guide indicates that the oscillation is centered on H = 35. Right image: The dashed horizontal line depicts the hidden back edge of the box base.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "In the left image, the feature marks a fixed output level for comparison, as shown by the magenta dashed horizontal line at 35. In the right image, it shows an occluded straight edge of the solid, as shown by the horizontal dashed line at the bottom back of the rectangular box."
+  },
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A horizontal dashed or dotted line.",
+  "quality_review": {
+    "status": "gpt_review_passed",
+    "reviewer": "GPT-6.2",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "occurrence_count": {
+      "left": 1,
+      "right": 1
+    },
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The magenta dashed horizontal line at 35. Right image: The horizontal dashed line at the bottom back of the rectangular box.",
+    "eligible_for_strict_scoring": true
+  }
+}

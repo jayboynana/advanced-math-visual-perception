@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The set inside the left red circle, including its overlap with B. Right image: The top output element reached by the arrows from 1 and 4.",
-  "Mathematical_type": "Left image: set Right image: set element",
-  "Mathematical_meanings": "Left image: A names the set inside the left red circle, including its overlap with B. Right image: A identifies the top output element reached by the arrows from 1 and 4.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "On the left, A names the set inside the left red circle, including its overlap with B. On the right, A identifies the top output element reached by the arrows from 1 and 4."
-}

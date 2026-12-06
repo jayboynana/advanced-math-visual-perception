@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The indicated tick on the horizontal axis of the graph. Right image: The lower orange point at the trough of the curve.",
-  "Mathematical_type": "Left image: coordinate Right image: coordinate",
-  "Mathematical_meanings": "Left image: −π/2 is the horizontal input coordinate at that tick. Right image: −π/2 is the horizontal coordinate of the marked trough.",
-  "Same_mathematical_meanings": "yes",
-  "Rationales": "In the left image, the notation −π/2 appears at the first labeled tick to the left of the origin. In the right image, the notation −(1/2)π appears inside the label by the lower orange point. −π/2 and −(1/2)π denote equal values, and both give a horizontal coordinate."
-}

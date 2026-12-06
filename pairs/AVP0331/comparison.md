@@ -1,32 +1,32 @@
-# AVP0331 — Mathematical roles of symbols
+# AVP0331 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
 ## Visual feature
 
-The lowercase letter f.
+A horizontal double-headed arrow.
 
 ## Visible evidence
 
-Left image: f(x) = |2x − 3| + 1 beside the V-shaped graph Right image: f(x) = x² above the parabola
+Left image: The horizontal double-headed arrow at the bottom. Right image: The magenta arrow joining the first two peaks, above the t-axis.
 
 ## Binding
 
-Left image: The absolute-value function f(x) = |2x − 3| + 1. Right image: The quadratic function graphed as a parabola.
+Left image: Segment AB joining the outer extremities of the two circles. Right image: The interval from the first crest at t = 5 to the second at t = 15.
 
 ## Mathematical type
 
-Left image: function Right image: function
+Left image: length. Right image: period.
 
 ## Mathematical meanings
 
-Left image: f names the absolute-value function f(x) = |2x − 3| + 1. Right image: f names the quadratic function graphed as a parabola.
+Left image: The double-headed arrow marks the combined horizontal extent of the two circles. Right image: The arrow gives one period of the graph, from t = 5 to t = 15.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-On the left, f names the absolute-value function f(x) = |2x − 3| + 1. On the right, f names the quadratic function graphed as a parabola. Both uses have the role of function name.
+The left image shows the horizontal double-headed arrow at the bottom. The double-headed arrow marks the combined horizontal extent of the two circles. The right image shows the magenta arrow joining the first two peaks, above the t-axis. The arrow gives one period of the graph, from t = 5 to t = 15. The physical dimension and the interval for one repetition are different quantities.

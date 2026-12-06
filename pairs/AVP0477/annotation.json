@@ -1,0 +1,108 @@
+{
+  "pair_id": "AVP0477",
+  "schema_version": "0.10.1",
+  "language": "en",
+  "authoring_id": "v10_1_AVP0477",
+  "condition": "numeric_representation",
+  "condition_name": "Numeric representation and conversion",
+  "subcondition": "numeral_role_difference",
+  "type_class": "different type",
+  "semantic_relation": "different_meaning",
+  "annotation_status": "ai_visually_reviewed_draft",
+  "target_count": 1,
+  "target": {
+    "visual_information": "The number 10.",
+    "left_evidence": "The notation 10 appears inside the upper-left sector of the spinner.",
+    "right_evidence": "The notation 10 appears next to the external part of the lower slanted segment.",
+    "left_meaning": "10 labels one possible spinner outcome.",
+    "right_meaning": "10 gives the length of the exterior secant segment.",
+    "same_meaning": false,
+    "reason": "In the left image, the notation 10 appears inside the upper-left sector of the spinner. In the right image, the notation 10 appears next to the external part of the lower slanted segment. The left number represents a possible outcome on the spinner. The right number represents a length.",
+    "left_binding": "The spinner sector with outcome 10.",
+    "right_binding": "The part of secant LM from L to the closer intersection with the circle.",
+    "left_type": "outcome identifier",
+    "right_type": "length"
+  },
+  "left": {
+    "dataset": "MV-MATH",
+    "source_revision": "b22144b7d9315ce30c7ee8ce1bbaaa7b52fa8674",
+    "config": "official_json",
+    "split": "benchmark",
+    "problem_index": "510_1",
+    "sample_index": "510_1",
+    "problem_version": "original",
+    "source_subject": "Statistics",
+    "source_metadata": {
+      "problem_id": 510,
+      "subject": "Statistics",
+      "grade": "Junior",
+      "difficulty": "Medium",
+      "image_relavance": "1",
+      "answer_type": "choice",
+      "image_index": 1
+    },
+    "image_type": "statistical_chart",
+    "original_relative_path": "images/batch32-2024_06_14_1c0b16b6a4661c2e717dg_0005_1.jpg",
+    "sha256": "e6b3996d96691d41d500bfc205ddd664bca537092715134549348a3dd2658d1a",
+    "width": 348,
+    "height": 343,
+    "original_image_modified": false,
+    "image_path": "pairs/AVP0477/left.jpg"
+  },
+  "right": {
+    "dataset": "MathVista",
+    "source_revision": "2b6ad69445fbb5695c9b165475e8decdbeb97747",
+    "config": "default",
+    "split": "testmini",
+    "problem_index": "114",
+    "sample_index": "114",
+    "problem_version": "original",
+    "image_type": "geometry",
+    "source_subject": "math-targeted-vqa",
+    "source_metadata": {
+      "category": "math-targeted-vqa",
+      "context": "geometry diagram",
+      "grade": "high school",
+      "img_height": 273,
+      "img_width": 347,
+      "language": "english",
+      "skills": [
+        "geometry reasoning",
+        "algebraic reasoning"
+      ],
+      "source": "Geometry3K",
+      "split": "testmini",
+      "task": "geometry problem solving"
+    },
+    "original_relative_path": "images/114.jpg",
+    "sha256": "bfcd7a02296aa64ee692e5387c507540d3b6b34574835571a45bfb8cb1b52eec",
+    "width": 347,
+    "height": 273,
+    "original_image_modified": false,
+    "image_path": "pairs/AVP0477/right.png"
+  },
+  "views": {
+    "type": "type/different type/AVP0477",
+    "condition": "condition/numeric_representation/AVP0477"
+  },
+  "label": {
+    "Binding": "Left image: The spinner sector with outcome 10. Right image: The part of secant LM from L to the closer intersection with the circle.",
+    "Mathematical_type": "Left image: outcome identifier. Right image: length.",
+    "Mathematical_meanings": "Left image: 10 labels one possible spinner outcome. Right image: 10 gives the length of the exterior secant segment.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "In the left image, the notation 10 appears inside the upper-left sector of the spinner. In the right image, the notation 10 appears next to the external part of the lower slanted segment. The left number represents a possible outcome on the spinner. The right number represents a length."
+  },
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The number 10.",
+  "quality_review": {
+    "status": "gpt_review_passed",
+    "reviewer": "GPT-6.2",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "occurrence_count": {
+      "left": 1,
+      "right": 1
+    },
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The notation 10 appears inside the upper-left sector of the spinner. Right image: The notation 10 appears next to the external part of the lower slanted segment.",
+    "eligible_for_strict_scoring": true
+  }
+}

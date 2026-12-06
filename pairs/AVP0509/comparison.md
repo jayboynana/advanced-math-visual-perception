@@ -1,32 +1,32 @@
 # AVP0509 — Numeric representation and conversion
 
-![Left image](left.png)
+![Left image](left.jpg)
 ![Right image](right.png)
 
 ## Visual feature
 
-The number 120°.
+The number 15.
 
 ## Visible evidence
 
-Left image: The notation 120° appears beside the arc at the sector vertex. Right image: The notation 120° appears inside the circle below the shaded wedge.
+Left image: The notation 15 appears on the y₁-axis at the level of the plateau. Right image: The notation 15 appears beside PN.
 
 ## Binding
 
-Left image: The central angle between the two radii bounding the outlined sector. Right image: The central angle between the two radii bounding the gray sector.
+Left image: The flat portion of the graph between the two sloping segments. Right image: Segment PN, the vertical leg.
 
 ## Mathematical type
 
-Left image: angle Right image: angle
+Left image: coordinate. Right image: length.
 
 ## Mathematical meanings
 
-Left image: 120° gives the angle between the sector radii. Right image: 120° measures the central angle of the gray sector.
+Left image: 15 is the constant output along the graph’s flat segment. Right image: 15 gives the length of the vertical leg PN.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-In the left image, the notation 120° appears beside the arc at the sector vertex. In the right image, the notation 120° appears inside the circle below the shaded wedge. Each number gives an angle measure of 120°.
+In the left image, the notation 15 appears on the y₁-axis at the level of the plateau. In the right image, the notation 15 appears beside PN. The left number represents a vertical coordinate. The right number represents a length.

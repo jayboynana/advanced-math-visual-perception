@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The upper-left vertex of the trapezoid. Right image: The 4 × 4 decimal matrix.",
+  "Mathematical_type": "Left image: point. Right image: matrix.",
+  "Mathematical_meanings": "Left image: A identifies the upper-left vertex of the trapezoid. Right image: A names the 4 × 4 decimal matrix.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "On the left, A identifies the upper-left vertex of the trapezoid. On the right, A names the 4 × 4 decimal matrix."
+}

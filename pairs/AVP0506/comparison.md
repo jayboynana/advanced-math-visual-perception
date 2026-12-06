@@ -5,23 +5,23 @@
 
 ## Visual feature
 
-The number 30°.
+The standalone number 2.
 
 ## Visible evidence
 
-Left image: The number 30° is written in the arc between the westward ray from the school and the ray toward the mall. Right image: The number 30° is written next to the arc between AB and AH at A.
+Left image: The notation 2 appears beside the arc above line b. Right image: The notation 2 appears beside the right wedge at the common vertex.
 
 ## Binding
 
-Left image: The angle at the school between the westward horizontal ray and the ray from the school to the mall. Right image: The angle at A between AB and AH.
+Left image: The angle above line b and to the left of the transversal c. Right image: The right marked angle between the ray that slopes upward to the left and the rightward ray.
 
 ## Mathematical type
 
-Left image: angle Right image: angle
+Left image: angle identifier. Right image: angle identifier.
 
 ## Mathematical meanings
 
-Left image: 30° measures the indicated angle south of west. Right image: 30° gives the measure of the angle between AB and AH.
+Left image: 2 names the marked angle at the lower intersection. Right image: 2 names the right marked angle.
 
 ## Same mathematical meanings
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-The left 30° lies between the westward reference and the school-to-mall ray. The right 30° lies in the angle between AB and AH at A. Each number measures the opening of its marked angle as 30°.
+In the left image, the notation 2 appears beside the arc above line b. In the right image, the notation 2 appears beside the right wedge at the common vertex. The unadorned number 2 serves as the local index of the marked angle in each diagram.

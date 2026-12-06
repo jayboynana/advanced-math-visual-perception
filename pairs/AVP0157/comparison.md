@@ -1,27 +1,27 @@
-# AVP0157 — Numeric representation and conversion
+# AVP0157 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
 ## Visual feature
 
-The number 0.5.
+An upward-pointing arrow on a vertical line.
 
 ## Visible evidence
 
-Left image: The notation 0.5 appears in g(x) = 0.5ˣ. Right image: The notation 0.5 appears at the vertical-axis tick midway above the x-axis.
+Left image: The arrow under North near the right side. Right image: The upward arrow at the top of the thin vertical axis through the circle center.
 
 ## Binding
 
-Left image: The exponential power 0.5ˣ in the formula for g(x). Right image: The vertical-axis tick between the horizontal axis and the top labeled tick.
+Left image: The orientation of the route diagram containing A, B, and D. Right image: The vertical coordinate axis through the circle center.
 
 ## Mathematical type
 
-Left image: exponential base Right image: coordinate
+Left image: direction. Right image: direction.
 
 ## Mathematical meanings
 
-Left image: 0.5 is the base raised to x in the exponential function. Right image: 0.5 is a vertical-axis coordinate.
+Left image: The arrow sets the reference direction for north. Right image: The arrow indicates the positive vertical-coordinate direction.
 
 ## Same mathematical meanings
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the notation 0.5 appears in g(x) = 0.5ˣ. In the right image, the notation 0.5 appears at the vertical-axis tick midway above the x-axis. The left number represents an exponential base. The right number represents a vertical coordinate.
+The left image shows the arrow under North near the right side, where the upward arrow under the north label gives the compass reference for interpreting bearings. The right image shows the upward arrow at the top of the thin vertical axis through the circle center, where the arrowhead at the positive end of the vertical axis points toward increasing ordinate values.

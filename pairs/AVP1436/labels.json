@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The coordinate relation whose horizontal intercept is right of O. Right image: The lower-left and upper-right vertices of the rectangle.",
-  "Mathematical_type": "Left image: function Right image: segment",
-  "Mathematical_meanings": "Left image: The straight graph represents a function with a positive slope and a negative vertical intercept. Right image: The straight segment is the diagonal connecting the lower-left and upper-right corners.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "In the left image, the feature plots a positive-slope linear relationship, as shown by the shallow rising diagonal crossing the x-axis to the right of O. In the right image, it connects opposite vertices as a quadrilateral diagonal, as shown by the rising straight line inside the rectangle."
-}

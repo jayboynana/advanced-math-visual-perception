@@ -1,7 +1,7 @@
 {
-  "Binding": "Left image: Student B's math result. Right image: The angle formed between the interior segment and the ray along BC toward C, at the segment's foot on BC.",
-  "Mathematical_type": "Left image: score Right image: angle",
-  "Mathematical_meanings": "Left image: 78 is Student B's math score. Right image: 78° measures the angle between the interior segment and the portion of the base that leads toward C.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "In the left image, the notation 78 appears in the Student B row and Math column. In the right image, the number 78° appears beside the arc at the interior segment’s foot on BC. The left number represents a score. The right number represents an angle measure."
+  "Binding": "Left image: The S-versus-time graph on t = 4 to t = 8. Right image: The interval of the S-versus-time trace between the rising and falling pieces.",
+  "Mathematical_type": "Left image: function. Right image: function.",
+  "Mathematical_meanings": "Left image: The horizontal piece plots constant area S = 16 over that time interval. Right image: The horizontal piece plots constant S over a time interval.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the flat top of the plotted trace between t = 4 and t = 8, at S = 16, and the right image shows the horizontal piece between the rising and falling parts of the plotted trace. In each context, the specified feature shows that the plotted output stays constant over an interval."
 }

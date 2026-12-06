@@ -1,32 +1,32 @@
-# AVP0019 — Numeric representation and conversion
+# AVP0019 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
 ## Visual feature
 
-The decimal labels 8.5 (left) and −8.5 (right).
+A small square at the junction of two lines.
 
 ## Visible evidence
 
-Left image: The label 8.5 beside the short side on the left of the triangle. Right image: The second component, −8.5, of the lower orange point's coordinate label ((3/4)π,−8.5).
+Left image: The small magenta square where the vertical segment below A meets the horizontal axis. Right image: The small black square where the dashed segment BC meets the base at C.
 
 ## Binding
 
-Left image: The left sloping leg leading to the right-angle marker of triangle P. Right image: The lower orange point at the trough of the oscillating curve.
+Left image: The vertical segment down from A and the horizontal x-axis. Right image: Segment BC and base AD at C.
 
 ## Mathematical type
 
-Left image: length Right image: coordinate
+Left image: perpendicularity. Right image: perpendicularity.
 
 ## Mathematical meanings
 
-Left image: 8.5 gives the length of the left leg of the right triangle. Right image: The function's trough point has negative y-coordinate −8.5.
+Left image: It indicates that the vertical line from A to the horizontal axis is perpendicular to that axis, forming a right angle. Right image: It indicates that BC is perpendicular to the base AD, forming a right angle at C.
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-The label beside the left triangle side gives its positive length, 8.5. The second component of the right trough’s coordinate pair is −8.5. Their signed values and their mathematical types differ.
+On the left, the small square is where the segment descending from A meets the x-axis. On the right, it is where BC meets AD. Each square asserts the same perpendicularity relation between its two bound segments.

@@ -1,32 +1,32 @@
-# AVP0029 — Geometric markers
+# AVP0029 — Mathematical roles of symbols
 
 ![Left image](left.png)
 ![Right image](right.png)
 
 ## Visual feature
 
-A small square where a vertical segment meets the horizontal base.
+The lowercase letter y.
 
 ## Visible evidence
 
-Left image: The square at F between BF and the horizontal base. Right image: The square at E between CE and the horizontal base AB.
+Left image: y at the wedge between BA and BC. Right image: y at the label beside the longest vertical dimension arrow at the lighthouse.
 
 ## Binding
 
-Left image: Segment BF and base DC at F. Right image: Segments CE and AB at E.
+Left image: The angle ABC. Right image: The full vertical span from ground level to the top of the lighthouse.
 
 ## Mathematical type
 
-Left image: perpendicularity Right image: perpendicularity
+Left image: angle. Right image: length.
 
 ## Mathematical meanings
 
-Left image: BF is perpendicular to the horizontal base at F. Right image: CE is perpendicular to AB at E.
+Left image: y denotes the unknown measure of the angle ABC. Right image: y denotes the unknown length of the full vertical span from ground level to the top of the lighthouse.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-The left image shows the square at F between BF and the horizontal base, and the right image shows the square at E between CE and the horizontal base AB. In both images, the square at the junction marks a 90° angle between the indicated lines or segments.
+On the left, y denotes the unknown measure of the angle ABC. On the right, y denotes the unknown length of the full vertical span from ground level to the top of the lighthouse.

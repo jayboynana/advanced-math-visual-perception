@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The angle at O between the downward vertical ray and OA. Right image: The diamond-shaped quadrilateral divided by two diagonals.",
-  "Mathematical_type": "Left image: angle Right image: region",
-  "Mathematical_meanings": "Left image: The shading highlights the angle between the downward reference direction and OA. Right image: The shading designates the entire area of the diamond-shaped quadrilateral.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "In the left image, the feature highlights the angle between the two rays, as shown by the cyan wedge next to 32° at O. In the right image, it identifies a bounded geometric region for an area calculation, as shown by the blue interior of the diamond divided by two magenta diagonals."
-}

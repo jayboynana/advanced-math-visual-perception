@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The lower leg of the right triangle. Right image: The cosine function shown above the plot.",
+  "Mathematical_type": "Left image: length. Right image: variable.",
+  "Mathematical_meanings": "Left image: x denotes the unknown length of the lower leg of the right triangle. Right image: x denotes the independent input of the cosine function shown above the plot.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "On the left, x denotes the unknown length of the lower leg of the right triangle. On the right, x denotes the independent input of the cosine function shown above the plot."
+}

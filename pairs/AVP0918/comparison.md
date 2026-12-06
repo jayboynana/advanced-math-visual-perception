@@ -1,0 +1,32 @@
+# AVP0918 — Mathematical roles of symbols
+
+![Left image](left.png)
+![Right image](right.jpg)
+
+## Visual feature
+
+The lowercase letter x.
+
+## Visible evidence
+
+Left image: x at the right end of the horizontal axis passing through a circle. Right image: x at the right arrow on the horizontal axis through the open circle.
+
+## Binding
+
+Left image: The horizontal coordinate axis. Right image: The horizontal coordinate axis.
+
+## Mathematical type
+
+Left image: coordinate axis. Right image: coordinate axis.
+
+## Mathematical meanings
+
+Left image: x names the horizontal coordinate axis. Right image: x names the horizontal coordinate axis.
+
+## Same mathematical meanings
+
+yes
+
+## Rationales
+
+On the left, x names the horizontal coordinate axis. On the right, x names the horizontal coordinate axis. Both uses have the role of horizontal coordinate axis name.

@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The upper-left corner of the rectangle. Right image: The blue state node with a self-loop.",
-  "Mathematical_type": "Left image: point Right image: state",
-  "Mathematical_meanings": "Left image: A identifies the upper-left corner of the rectangle. Right image: A names the blue state node with a self-loop.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "On the left, A identifies the upper-left corner of the rectangle. On the right, A names the blue state node with a self-loop."
-}

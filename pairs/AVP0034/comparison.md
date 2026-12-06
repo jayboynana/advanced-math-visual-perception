@@ -1,27 +1,27 @@
-# AVP0034 — Geometric markers
+# AVP0034 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
 ## Visual feature
 
-A purple shaded wedge.
+The number 38°.
 
 ## Visible evidence
 
-Left image: The purple wedge at O beside the a° annotation. Right image: The purple wedge between BA and BC at B beside the 35° annotation.
+Left image: The notation 38° appears beside the diagonal near the bottom-left vertex. Right image: The notation 38° appears beside the cyan wedge at A.
 
 ## Binding
 
-Left image: The angle at O between the north ray and the line to the clearing. Right image: The angle at B between BA and BC.
+Left image: The angle at Y between YW and YX. Right image: The angle at A between the eastward ray and ray AC.
 
 ## Mathematical type
 
-Left image: angle Right image: angle
+Left image: angle. Right image: angle.
 
 ## Mathematical meanings
 
-Left image: The shaded angle arc identifies the angle being discussed between the two sides at O. Right image: The shaded angle arc identifies the angle being discussed between the two sides at B.
+Left image: 38° measures the angle at Y between YW and YX. Right image: 38° measures the angle between the eastward ray and AC.
 
 ## Same mathematical meanings
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-The left image shows the purple wedge at O beside the a° annotation. The shaded angle arc identifies the angle being discussed between the two sides at O. The right image shows the purple wedge between BA and BC at B beside the 35° annotation. The shaded angle arc identifies the angle being discussed between the two sides at B. The target plays the same mathematical role in both diagrams.
+In the left image, the notation 38° appears beside the diagonal near the bottom-left vertex. In the right image, the notation 38° appears beside the cyan wedge at A. Each number gives an angle measure of 38°.

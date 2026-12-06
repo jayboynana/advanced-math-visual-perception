@@ -1,0 +1,102 @@
+{
+  "pair_id": "AVP0658",
+  "schema_version": "0.10.1",
+  "language": "en",
+  "authoring_id": "v10_1_AVP0658",
+  "condition": "graphical_roles",
+  "condition_name": "Mathematical roles of graphical elements",
+  "subcondition": "ascending_straight_line",
+  "type_class": "same type",
+  "semantic_relation": "different_meaning",
+  "annotation_status": "ai_visually_reviewed_draft",
+  "target_count": 1,
+  "target": {
+    "visual_information": "A solid straight line sloping upward from left to right.",
+    "left_evidence": "The steep rising straight line through O.",
+    "right_evidence": "The black straight line crossing the axes and rising to the right.",
+    "left_meaning": "The straight graph through the origin represents direct proportionality with a positive slope.",
+    "right_meaning": "The straight graph represents a function with a positive slope and crosses the vertical axis at y = 3.",
+    "same_meaning": false,
+    "reason": "The left image shows the steep rising straight line through O. The right image shows the black straight line crossing the axes and rising to the right. The left graph meets the origin O, while the right graph meets the vertical axis at y = 3. The straight traces share a function type and encode different intercepts.",
+    "left_binding": "The proportional coordinate relation traced through the origin O.",
+    "right_binding": "The input-output relation shown by the black line crossing the axes.",
+    "left_type": "function",
+    "right_type": "function"
+  },
+  "left": {
+    "dataset": "VisioMath",
+    "source_revision": "4a912153e110001da261917902e1d3cc163b7c6a",
+    "config": "default",
+    "split": "benchmark",
+    "problem_index": "538_A",
+    "sample_index": "538",
+    "problem_version": "original",
+    "image_type": "function",
+    "source_subject": "Analytic Geometry",
+    "source_metadata": {
+      "upstream_question_index": 538,
+      "image_role": "A"
+    },
+    "original_relative_path": "images/538_A.jpg",
+    "sha256": "bf463503c4544f79e0d332d7b6f3f9074e98c3212f2db7a3e4778080877bd879",
+    "width": 126,
+    "height": 146,
+    "original_image_modified": false,
+    "image_path": null,
+    "image_archive": {
+      "url": "https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip",
+      "member": "images/538_A.jpg",
+      "start": 13340226,
+      "length": 1981,
+      "method": 8,
+      "media_type": "image/jpeg"
+    }
+  },
+  "right": {
+    "dataset": "MathVerse",
+    "source_revision": "3bc86196678bad115a923d2851c6821dbe235939",
+    "config": "testmini",
+    "split": "testmini",
+    "problem_index": "507",
+    "sample_index": "2534",
+    "problem_version": "Vision Dominant",
+    "source_subject": "Functions",
+    "source_metadata": {
+      "split": "testmini",
+      "source": "Functions_collected",
+      "subject": "Functions",
+      "subfield": "Expression"
+    },
+    "original_relative_path": "images_version_5/image_507.png",
+    "original_image_modified": false,
+    "image_type": "function",
+    "image_path": "pairs/AVP0658/right.png",
+    "sha256": "80428d02fc6a5585ce727e1d1717ccd3c4fea159c4f2139cd62a36052437f57e",
+    "width": 583,
+    "height": 504
+  },
+  "views": {
+    "type": "type/same type/AVP0658",
+    "condition": "condition/graphical_roles/AVP0658"
+  },
+  "label": {
+    "Binding": "Left image: The proportional coordinate relation traced through the origin O. Right image: The input-output relation shown by the black line crossing the axes.",
+    "Mathematical_type": "Left image: function. Right image: function.",
+    "Mathematical_meanings": "Left image: The straight graph through the origin represents direct proportionality with a positive slope. Right image: The straight graph represents a function with a positive slope and crosses the vertical axis at y = 3.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "The left image shows the steep rising straight line through O. The right image shows the black straight line crossing the axes and rising to the right. The left graph meets the origin O, while the right graph meets the vertical axis at y = 3. The straight traces share a function type and encode different intercepts."
+  },
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A solid straight line sloping upward from left to right.",
+  "quality_review": {
+    "status": "gpt_review_passed",
+    "reviewer": "GPT-6.2",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "occurrence_count": {
+      "left": 1,
+      "right": 1
+    },
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The steep rising straight line through O. Right image: The black straight line crossing the axes and rising to the right.",
+    "eligible_for_strict_scoring": true
+  }
+}

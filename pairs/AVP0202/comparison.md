@@ -1,32 +1,32 @@
 # AVP0202 — Geometric markers
 
 ![Left image](left.jpg)
-![Right image](right.jpg)
+![Right image](right.png)
 
 ## Visual feature
 
-A small square at the junction of two lines.
+A circular arc.
 
 ## Visible evidence
 
-Left image: The square at B between the vertical side and the horizontal base. Right image: The tilted square at the crossing of the two inner diagonals.
+Left image: The large semicircular outline with a dashed diameter. Right image: The arc just below the top vertex of the pentagon.
 
 ## Binding
 
-Left image: Sides AB and BC at B. Right image: Segments UC and VM at their crossing.
+Left image: The semicircular region above the dashed diameter. Right image: Interior angle 2 at the top vertex of the pentagon.
 
 ## Mathematical type
 
-Left image: perpendicularity Right image: perpendicularity
+Left image: boundary. Right image: angle.
 
 ## Mathematical meanings
 
-Left image: AB is perpendicular to BC. Right image: UC and VM are perpendicular.
+Left image: The arc bounds the semicircular region enclosing the rectangle. Right image: The arc marks the interior angle labeled 2.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-The left image shows the square at B between the vertical side and the horizontal base, and the right image shows the tilted square at the crossing of the two inner diagonals. In both images, the square at the junction marks a 90° angle between the indicated lines or segments.
+The left image shows the large semicircular outline with a dashed diameter, where the curve runs between the ends of the diameter and traces the semicircle’s outer boundary. The right image shows the arc just below the top vertex of the pentagon, where the arc marks the vertex angle between its two enclosing rays or sides.

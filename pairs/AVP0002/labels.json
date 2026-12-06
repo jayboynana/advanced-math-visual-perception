@@ -1,6 +1,6 @@
 {
   "Binding": "Left image: The angle at the circle's center between the negative x-axis and the radius to A. Right image: The angle at A between the tangent ray AB and the secant ray AC.",
-  "Mathematical_type": "Left image: angle Right image: angle",
+  "Mathematical_type": "Left image: angle. Right image: angle.",
   "Mathematical_meanings": "Left image: The local angle at the circle's center measures π/5 radians. Right image: The local angle at A measures 36 degrees.",
   "Same_mathematical_meanings": "yes",
   "Rationales": "The left π/5 is beside the angle arc at the circle’s center. The right 36° is inside the angle at A between AB and AC. Multiplying π/5 radians by 180°/π gives 36°, so the two angle measures agree."

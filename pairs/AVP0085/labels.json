@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The diameter of the large left semicircle marked D. Right image: The upper endpoint of the plotted line segment.",
+  "Mathematical_type": "Left image: length. Right image: coordinate.",
+  "Mathematical_meanings": "Left image: 8 is the diameter indicated by D. Right image: 8 is the horizontal coordinate of the line segment's upper endpoint.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the notation 8 appears at the left in D = 8. In the right image, the notation 8 appears beneath the vertical dashed projection. The left number represents a length. The right number represents a horizontal coordinate."
+}

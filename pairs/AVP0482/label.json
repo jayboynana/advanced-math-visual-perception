@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The vertical edge at the front left of the rectangular prism. Right image: The upper vertex of the hyperbola.",
+  "Mathematical_type": "Left image: length. Right image: coordinate.",
+  "Mathematical_meanings": "Left image: 3 ft gives the vertical height of the rectangular prism. Right image: 3 is the vertical coordinate of the upper hyperbola vertex.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the notation 3 ft appears beside the left vertical edge. In the right image, the notation 3 appears as the second component of the upper vertex label (−1, 3). The left number represents a length. The right number represents a vertical coordinate."
+}

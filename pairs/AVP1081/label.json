@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The start of the plateau at x = 4 and its projection on the y-axis. Right image: The peak at (100, 200) and its projection on the y-axis.",
-  "Mathematical_type": "Left image: coordinate projection Right image: coordinate projection",
-  "Mathematical_meanings": "Left image: The dashed line projects the start of the plateau onto the level y = 6 + 2√3. Right image: It gives the ordinate 200 of the peak.",
-  "Same_mathematical_meanings": "yes",
-  "Rationales": "The left image shows the short horizontal dashed line leaving the y-axis at the radical expression, and the right image shows the horizontal dashes starting at the y-axis label 200. In both images, the horizontal dashes run from the graph to the vertical axis to read its ordinate."
-}

@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The function graphed as the cyan parabola y = 5x − x². Right image: The absolute-value function f(x) = |2x − 3| + 1.",
-  "Mathematical_type": "Left image: function Right image: function",
-  "Mathematical_meanings": "Left image: f names the function graphed as the cyan parabola y = 5x − x². Right image: f names the absolute-value function f(x) = |2x − 3| + 1.",
-  "Same_mathematical_meanings": "yes",
-  "Rationales": "On the left, f names the function graphed as the cyan parabola y = 5x − x². On the right, f names the absolute-value function f(x) = |2x − 3| + 1. Both uses have the role of function name."
-}

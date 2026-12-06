@@ -1,0 +1,99 @@
+{
+  "pair_id": "AVP0054",
+  "schema_version": "0.10.1",
+  "language": "en",
+  "authoring_id": "v10_1_AVP0054",
+  "condition": "numeric_representation",
+  "condition_name": "Numeric representation and conversion",
+  "subcondition": "radian_degree_same_angle",
+  "type_class": "same type",
+  "semantic_relation": "same_meaning",
+  "annotation_status": "ai_visually_reviewed_draft",
+  "target_count": 1,
+  "target": {
+    "visual_information": "The notations 45° (left) and π/4 (right).",
+    "left_evidence": "The notation 45° appears beside the angle arc at B.",
+    "right_evidence": "The notation π/4 appears beside the arc at the origin.",
+    "left_meaning": "45° measures the angle between BA and BH.",
+    "right_meaning": "π/4 radians measures the angle at the origin between the positive horizontal ray and OA.",
+    "same_meaning": true,
+    "reason": "The left 45° is placed next to the arc at B. The right π/4 is next to the arc at the origin. They are equal angle measures after converting radians to degrees.",
+    "left_binding": "The angle at B between BA and BH.",
+    "right_binding": "The angle at the origin between the positive x-axis and ray OA.",
+    "left_type": "angle",
+    "right_type": "angle"
+  },
+  "left": {
+    "dataset": "MV-MATH",
+    "source_revision": "b22144b7d9315ce30c7ee8ce1bbaaa7b52fa8674",
+    "config": "official_json",
+    "split": "benchmark",
+    "problem_index": "1854_2",
+    "sample_index": "1854_2",
+    "problem_version": "original",
+    "source_subject": "Analytic Geometry",
+    "source_metadata": {
+      "problem_id": 1854,
+      "subject": "Analytic Geometry",
+      "grade": "Senior",
+      "difficulty": "Medium",
+      "image_relavance": "1",
+      "answer_type": "single-step",
+      "image_index": 2
+    },
+    "image_type": "geometry",
+    "original_relative_path": "images/batch29-2024_06_14_198169e355ab3da4787bg_0086_2.jpg",
+    "sha256": "4ed0604c7fc7a666562bea67f60ba7b8c96bbcd73b1f89865ccbda57815cdd73",
+    "width": 365,
+    "height": 326,
+    "original_image_modified": false,
+    "image_path": "pairs/AVP0054/left.jpg"
+  },
+  "right": {
+    "dataset": "MathVerse",
+    "source_revision": "3bc86196678bad115a923d2851c6821dbe235939",
+    "config": "testmini",
+    "split": "testmini",
+    "problem_index": "439",
+    "sample_index": "2194",
+    "problem_version": "Vision Dominant",
+    "source_subject": "Plane Geometry",
+    "source_metadata": {
+      "split": "testmini",
+      "source": "Geo2D_collected",
+      "subject": "Plane Geometry",
+      "subfield": "Analytic"
+    },
+    "original_relative_path": "images_version_5/image_439.png",
+    "original_image_modified": false,
+    "image_type": "geometry",
+    "image_path": "pairs/AVP0054/right.png",
+    "sha256": "23fafaf74b08d6d9e8b5c4b65e3feb3bb19e7c8444d49be70c26bd196a824056",
+    "width": 254,
+    "height": 259
+  },
+  "views": {
+    "type": "type/same type/AVP0054",
+    "condition": "condition/numeric_representation/AVP0054"
+  },
+  "label": {
+    "Binding": "Left image: The angle at B between BA and BH. Right image: The angle at the origin between the positive x-axis and ray OA.",
+    "Mathematical_type": "Left image: angle. Right image: angle.",
+    "Mathematical_meanings": "Left image: 45° measures the angle between BA and BH. Right image: π/4 radians measures the angle at the origin between the positive horizontal ray and OA.",
+    "Same_mathematical_meanings": "yes",
+    "Rationales": "The left 45° is placed next to the arc at B. The right π/4 is next to the arc at the origin. They are equal angle measures after converting radians to degrees."
+  },
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The notations 45° (left) and π/4 (right).",
+  "quality_review": {
+    "status": "gpt_review_passed",
+    "reviewer": "GPT-6.2",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "occurrence_count": {
+      "left": 1,
+      "right": 1
+    },
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The notation 45° appears beside the angle arc at B. Right image: The notation π/4 appears beside the arc at the origin.",
+    "eligible_for_strict_scoring": true
+  }
+}

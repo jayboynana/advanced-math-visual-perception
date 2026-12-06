@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The three-row decimal matrix. Right image: The leftmost of three matrices.",
+  "Mathematical_type": "Left image: matrix. Right image: matrix.",
+  "Mathematical_meanings": "Left image: A names the three-row decimal matrix. Right image: A names the leftmost of three matrices.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "On the left, A names the three-row decimal matrix. On the right, A names the leftmost of three matrices. Both uses have the role of matrix name."
+}

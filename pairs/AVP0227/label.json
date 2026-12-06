@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: Segment BE and base AD at E. Right image: Segment CF and side DE at F.",
+  "Mathematical_type": "Left image: perpendicularity. Right image: perpendicularity.",
+  "Mathematical_meanings": "Left image: BE is perpendicular to the horizontal base AD. Right image: CF is perpendicular to DE.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the square at E at the base of the segment labeled 8, and the right image shows the tilted square at F where CF meets the side DE. In both images, the square at the junction marks a 90° angle between the indicated lines or segments."
+}

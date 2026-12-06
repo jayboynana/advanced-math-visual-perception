@@ -1,32 +1,32 @@
-# AVP0555 — Numeric representation and conversion
+# AVP0555 — Mathematical roles of graphical elements
 
-![Left image](left.jpg)
+![Left image](left.png)
 ![Right image](right.png)
 
 ## Visual feature
 
-The number 3.
+The horizontal axis.
 
 ## Visible evidence
 
-Left image: The notation 3 appears inside the right-hand sector of the spinner. Right image: The notation 3 appears at the top of the B-only region.
+Left image: The rightward x-axis through O, A and B. Right image: The x-axis through the flat section of the blue cubic-shaped curve.
 
 ## Binding
 
-Left image: The spinner sector with outcome 3. Right image: The part of set B outside set A.
+Left image: The coordinate plane carrying the circle through A and B. Right image: The coordinate plane carrying the blue cubic-shaped curve.
 
 ## Mathematical type
 
-Left image: outcome identifier Right image: set element
+Left image: coordinate axis. Right image: coordinate axis.
 
 ## Mathematical meanings
 
-Left image: 3 labels one possible spinner outcome. Right image: 3 belongs to B only.
+Left image: The axis serves as the horizontal Cartesian reference through the circle’s center. Right image: The axis measures horizontal Cartesian position for the function.
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-In the left image, the notation 3 appears inside the right-hand sector of the spinner. In the right image, the notation 3 appears at the top of the B-only region. The left number represents a possible outcome on the spinner. The right number represents a member of a set.
+The left image shows the rightward x-axis through O, A and B. The right image shows the x-axis through the flat section of the blue cubic-shaped curve. Both axes give the first Cartesian coordinate of points in their respective plots.

@@ -5,23 +5,23 @@
 
 ## Visual feature
 
-The lowercase letter a.
+The uppercase letter A.
 
 ## Visible evidence
 
-Left image: a at the label beneath the left endpoint of the curve. Right image: a at the factor before cos in the formula above the graph.
+Left image: A at the upper-left corner of the rectangle. Right image: A at the label inside the blue node with a loop.
 
 ## Binding
 
-Left image: The curve’s left endpoint on the horizontal axis. Right image: The cosine function shown above the plot.
+Left image: The upper-left corner of the rectangle. Right image: The blue state node with a self-loop.
 
 ## Mathematical type
 
-Left image: coordinate Right image: parameter
+Left image: point. Right image: state.
 
 ## Mathematical meanings
 
-Left image: a gives the x-coordinate of the left endpoint of the plotted trace. Right image: a sets the vertical scale of the cosine function shown above the plot, with amplitude |a|.
+Left image: A identifies the upper-left corner of the rectangle. Right image: A names the blue state node with a self-loop.
 
 ## Same mathematical meanings
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-On the left, a gives the x-coordinate of the left endpoint of the plotted trace. On the right, a sets the vertical scale of the cosine function shown above the plot, with amplitude |a|.
+On the left, A identifies the upper-left corner of the rectangle. On the right, A names the blue state node with a self-loop.

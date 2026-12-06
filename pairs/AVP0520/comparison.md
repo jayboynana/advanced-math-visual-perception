@@ -1,32 +1,32 @@
 # AVP0520 — Numeric representation and conversion
 
 ![Left image](left.png)
-![Right image](right.jpg)
+![Right image](right.png)
 
 ## Visual feature
 
-The numeral 3 written without a minus sign.
+The number 5.
 
 ## Visible evidence
 
-Left image: The number 3 is the first component of the marked peak label (3, 2). Right image: The notation 3 appears on the x-axis beneath the first vertical guide.
+Left image: The notation 5 appears as the first entry of the orange point label (5, 2, 1). Right image: The notation 5 appears beside diagonal BC.
 
 ## Binding
 
-Left image: The right-hand peak of the piecewise-linear graph. Right image: The left endpoint of the plotted segment.
+Left image: The orange point in the three-dimensional coordinate plot. Right image: Segment BC, the hypotenuse of triangle ABC.
 
 ## Mathematical type
 
-Left image: coordinate Right image: coordinate
+Left image: coordinate. Right image: length.
 
 ## Mathematical meanings
 
-Left image: The x-coordinate of the right-hand peak is 3. Right image: 3 is the horizontal coordinate of the segment's left endpoint.
+Left image: 5 gives the first coordinate of the orange point. Right image: 5 measures BC, the hypotenuse of right triangle ABC.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-In the left image, the number 3 is the first component of the marked peak label (3, 2). In the right image, the notation 3 appears on the x-axis beneath the first vertical guide. The notation sets the same horizontal coordinate value in both.
+In the left image, the notation 5 appears as the first entry of the orange point label (5, 2, 1). In the right image, the notation 5 appears beside diagonal BC. The left number represents a horizontal coordinate. The right number represents a length.

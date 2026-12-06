@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The upper-left corner of the rectangle. Right image: The set inside the larger green circle, including its overlap with B.",
+  "Mathematical_type": "Left image: point. Right image: set.",
+  "Mathematical_meanings": "Left image: A identifies the upper-left corner of the rectangle. Right image: A names the set inside the larger green circle, including its overlap with B.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "On the left, A identifies the upper-left corner of the rectangle. On the right, A names the set inside the larger green circle, including its overlap with B."
+}

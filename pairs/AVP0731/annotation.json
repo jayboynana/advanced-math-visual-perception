@@ -1,0 +1,108 @@
+{
+  "pair_id": "AVP0731",
+  "schema_version": "0.10.1",
+  "language": "en",
+  "authoring_id": "v10_1_AVP0731",
+  "condition": "graphical_roles",
+  "condition_name": "Mathematical roles of graphical elements",
+  "subcondition": "horizontal_dashed_line",
+  "type_class": "same type",
+  "semantic_relation": "different_meaning",
+  "annotation_status": "ai_visually_reviewed_draft",
+  "target_count": 1,
+  "target": {
+    "visual_information": "A horizontal dashed or dotted line.",
+    "left_evidence": "The dashed horizontal segment from S = 2 to the junction of the curved and sloping pieces.",
+    "right_evidence": "The horizontal dashed segment from the vertical-axis label 6 + 2√3 to the left corner of the plateau.",
+    "left_meaning": "The dashed line aligns the junction with its output of 2.",
+    "right_meaning": "The dashed line identifies the output level of the flat segment.",
+    "same_meaning": false,
+    "reason": "The left image shows the dashed horizontal segment from S = 2 to the junction of the curved and sloping pieces. The right image shows the horizontal dashed segment from the vertical-axis label 6 + 2√3 to the left corner of the plateau. The left horizontal reference aligns with S = 2, and the right horizontal reference aligns with y = 6 + 2√3. The two lines specify different vertical levels.",
+    "left_binding": "The junction between the curved and straight portions at output S = 2.",
+    "right_binding": "The graph’s plateau at y = 6 + 2√3.",
+    "left_type": "coordinate projection",
+    "right_type": "coordinate projection"
+  },
+  "left": {
+    "dataset": "VisioMath",
+    "source_revision": "4a912153e110001da261917902e1d3cc163b7c6a",
+    "config": "default",
+    "split": "benchmark",
+    "problem_index": "1291_A",
+    "sample_index": "1291",
+    "problem_version": "original",
+    "image_type": "function",
+    "source_subject": "Analytic Geometry",
+    "source_metadata": {
+      "upstream_question_index": 1291,
+      "image_role": "A"
+    },
+    "original_relative_path": "images/1291_A.jpg",
+    "sha256": "dcc500600fb95b39f685a8bdf2a8f9b8e9252d9b375e38fac43be57b2f3b812b",
+    "width": 142,
+    "height": 120,
+    "original_image_modified": false,
+    "image_path": null,
+    "image_archive": {
+      "url": "https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip",
+      "member": "images/1291_A.jpg",
+      "start": 3192159,
+      "length": 2579,
+      "method": 8,
+      "media_type": "image/jpeg"
+    }
+  },
+  "right": {
+    "dataset": "VisioMath",
+    "source_revision": "4a912153e110001da261917902e1d3cc163b7c6a",
+    "config": "default",
+    "split": "benchmark",
+    "problem_index": "1703_A",
+    "sample_index": "1703",
+    "problem_version": "original",
+    "image_type": "function",
+    "source_subject": "Metric Geometry",
+    "source_metadata": {
+      "upstream_question_index": 1703,
+      "image_role": "A"
+    },
+    "original_relative_path": "images/1703_A.jpg",
+    "sha256": "e69536301353195c474dfb71c7dac1a72662c3614d81350bbdfc58c308532366",
+    "width": 510,
+    "height": 354,
+    "original_image_modified": false,
+    "image_path": null,
+    "image_archive": {
+      "url": "https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip",
+      "member": "images/1703_A.jpg",
+      "start": 8370041,
+      "length": 10394,
+      "method": 8,
+      "media_type": "image/jpeg"
+    }
+  },
+  "views": {
+    "type": "type/same type/AVP0731",
+    "condition": "condition/graphical_roles/AVP0731"
+  },
+  "label": {
+    "Binding": "Left image: The junction between the curved and straight portions at output S = 2. Right image: The graph’s plateau at y = 6 + 2√3.",
+    "Mathematical_type": "Left image: coordinate projection. Right image: coordinate projection.",
+    "Mathematical_meanings": "Left image: The dashed line aligns the junction with its output of 2. Right image: The dashed line identifies the output level of the flat segment.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "The left image shows the dashed horizontal segment from S = 2 to the junction of the curved and sloping pieces. The right image shows the horizontal dashed segment from the vertical-axis label 6 + 2√3 to the left corner of the plateau. The left horizontal reference aligns with S = 2, and the right horizontal reference aligns with y = 6 + 2√3. The two lines specify different vertical levels."
+  },
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A horizontal dashed or dotted line.",
+  "quality_review": {
+    "status": "gpt_review_passed",
+    "reviewer": "GPT-6.2",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "occurrence_count": {
+      "left": 1,
+      "right": 1
+    },
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The dashed horizontal segment from S = 2 to the junction of the curved and sloping pieces. Right image: The horizontal dashed segment from the vertical-axis label 6 + 2√3 to the left corner of the plateau.",
+    "eligible_for_strict_scoring": true
+  }
+}

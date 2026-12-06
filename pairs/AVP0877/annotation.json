@@ -1,0 +1,105 @@
+{
+  "pair_id": "AVP0877",
+  "schema_version": "0.10.1",
+  "language": "en",
+  "authoring_id": "v10_1_AVP0877",
+  "condition": "symbolic_roles",
+  "condition_name": "Mathematical roles of symbols",
+  "subcondition": "angle_vs_length",
+  "type_class": "same type",
+  "semantic_relation": "different_meaning",
+  "annotation_status": "ai_visually_reviewed_draft",
+  "target_count": 1,
+  "target": {
+    "visual_information": "The lowercase letter x.",
+    "left_evidence": "x at the wedge between dotted BD and diagonal BC.",
+    "right_evidence": "x at the label beneath the segment from Q′ to Q.",
+    "left_meaning": "x denotes the unknown measure of the angle DBC.",
+    "right_meaning": "x denotes the unknown length of the horizontal segment Q′Q.",
+    "same_meaning": false,
+    "reason": "On the left, x denotes the unknown measure of the angle DBC. On the right, x denotes the unknown length of the horizontal segment Q′Q.",
+    "left_binding": "The angle DBC.",
+    "right_binding": "The horizontal segment Q′Q.",
+    "left_type": "angle",
+    "right_type": "length"
+  },
+  "left": {
+    "dataset": "MathVerse",
+    "source_revision": "3bc86196678bad115a923d2851c6821dbe235939",
+    "config": "testmini",
+    "split": "testmini",
+    "problem_index": "349",
+    "sample_index": "1744",
+    "problem_version": "Vision Dominant",
+    "source_subject": "Plane Geometry",
+    "source_metadata": {
+      "split": "testmini",
+      "source": "Geo2D_collected",
+      "subject": "Plane Geometry",
+      "subfield": "Angle"
+    },
+    "original_relative_path": "images_version_5/image_349.png",
+    "original_image_modified": false,
+    "image_type": "geometry",
+    "image_path": "pairs/AVP0877/left.png",
+    "sha256": "a2c284843ff486e48ee39f96bd4eb03735b0ca8937bfa37ad0ada5c5eab3fab9",
+    "width": 162,
+    "height": 246
+  },
+  "right": {
+    "dataset": "MathVista",
+    "source_revision": "2b6ad69445fbb5695c9b165475e8decdbeb97747",
+    "config": "default",
+    "split": "testmini",
+    "problem_index": "206",
+    "sample_index": "206",
+    "problem_version": "original",
+    "image_type": "geometry",
+    "source_subject": "math-targeted-vqa",
+    "source_metadata": {
+      "category": "math-targeted-vqa",
+      "context": "geometry diagram",
+      "grade": "high school",
+      "img_height": 611,
+      "img_width": 731,
+      "language": "english",
+      "skills": [
+        "geometry reasoning",
+        "algebraic reasoning"
+      ],
+      "source": "Geometry3K",
+      "split": "testmini",
+      "task": "geometry problem solving"
+    },
+    "original_relative_path": "images/206.jpg",
+    "sha256": "614dd5581b7e1aef15d61f58ac72179121c80a6b0fea0614e0c3704cb4383f1e",
+    "width": 731,
+    "height": 611,
+    "original_image_modified": false,
+    "image_path": "pairs/AVP0877/right.png"
+  },
+  "views": {
+    "type": "type/same type/AVP0877",
+    "condition": "condition/symbolic_roles/AVP0877"
+  },
+  "label": {
+    "Binding": "Left image: The angle DBC. Right image: The horizontal segment Q′Q.",
+    "Mathematical_type": "Left image: angle. Right image: length.",
+    "Mathematical_meanings": "Left image: x denotes the unknown measure of the angle DBC. Right image: x denotes the unknown length of the horizontal segment Q′Q.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "On the left, x denotes the unknown measure of the angle DBC. On the right, x denotes the unknown length of the horizontal segment Q′Q."
+  },
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The lowercase letter x.",
+  "quality_review": {
+    "status": "gpt_review_passed",
+    "reviewer": "GPT-6.2",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "occurrence_count": {
+      "left": 1,
+      "right": 1
+    },
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: x at the wedge between dotted BD and diagonal BC. Right image: x at the label beneath the segment from Q′ to Q.",
+    "eligible_for_strict_scoring": true
+  }
+}

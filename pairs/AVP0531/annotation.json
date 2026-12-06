@@ -1,82 +1,98 @@
 {
   "pair_id": "AVP0531",
-  "schema_version": "0.10.0",
+  "schema_version": "0.10.1",
   "language": "en",
-  "authoring_id": "v10_AVP0531",
-  "condition": "numeric_representation",
-  "condition_name": "Numeric representation and conversion",
-  "subcondition": "same_exponent",
+  "authoring_id": "v10_1_AVP0531",
+  "condition": "graphical_roles",
+  "condition_name": "Mathematical roles of graphical elements",
+  "subcondition": "descending_straight_line",
   "type_class": "same type",
-  "semantic_relation": "same_meaning",
+  "semantic_relation": "different_meaning",
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "The numeral 2 in x^2.",
-    "left_evidence": "The notation x^2 appears in the formula for the branch with x < 1.",
-    "right_evidence": "The notation x^2 appears in the first branch formula with coefficient −2.",
-    "left_meaning": "The variable x is raised to the second power in the first branch formula.",
-    "right_meaning": "The variable x is squared in the first branch expression.",
-    "same_meaning": true,
-    "reason": "In the left image, the notation x^2 appears in the formula for the branch with x < 1. In the right image, the notation x^2 appears in the first branch formula with coefficient −2. The raised numeral applies the same operation, squaring, to the displayed base in each formula.",
-    "left_binding": "The base x in the first formula y = −x².",
-    "right_binding": "The base x in the term −2x² of the first formula.",
-    "left_type": "exponent",
-    "right_type": "exponent"
+    "visual_information": "A solid straight line sloping downward from left to right.",
+    "left_evidence": "The straight trace descending from upper left to lower right through the axes.",
+    "right_evidence": "The straight line descending across the axes through a negative y-intercept.",
+    "left_meaning": "The straight graph represents a function with a negative slope and a positive vertical intercept.",
+    "right_meaning": "The straight graph represents a function with a negative slope and a negative vertical intercept.",
+    "same_meaning": false,
+    "reason": "The left image shows the straight trace descending from upper left to lower right through the axes. The right image shows the straight line descending across the axes through a negative y-intercept. The left graph meets the vertical axis above the origin, while the right graph meets the vertical axis below the origin. The straight traces share a function type and encode different intercepts.",
+    "left_binding": "The input-output relation traced by the line across both axes.",
+    "right_binding": "The input-output relation with a negative vertical intercept.",
+    "left_type": "function",
+    "right_type": "function"
   },
   "left": {
-    "dataset": "DynaMath",
-    "source_revision": "bc7fcd1ae58caa445d61f6dc0c241b0bb8a7f4c6",
+    "dataset": "VisioMath",
+    "source_revision": "4a912153e110001da261917902e1d3cc163b7c6a",
     "config": "default",
-    "split": "sample_variant1",
-    "problem_index": "86",
-    "sample_index": "86",
-    "problem_version": "sample_variant1",
-    "source_subject": "analytic geometry",
-    "source_metadata": {
-      "subject": "analytic geometry",
-      "knowledge_level": "undergraduate"
-    },
-    "original_relative_path": "image/image86.png",
-    "sha256": "05b8883ab0bdaeb2fb83bddb8e251e5ec174758c5aed1061c8f510e51bba8479",
-    "width": 533,
-    "height": 445,
-    "original_image_modified": false,
+    "split": "benchmark",
+    "problem_index": "643_A",
+    "sample_index": "643",
+    "problem_version": "original",
     "image_type": "function",
-    "image_path": "pairs/AVP0531/left.png"
+    "source_subject": "Analytic Geometry",
+    "source_metadata": {
+      "upstream_question_index": 643,
+      "image_role": "A"
+    },
+    "original_relative_path": "images/643_A.jpg",
+    "sha256": "5b00df322ee38efa862030f4c7033b20c9c3fe3869aee05e8f7ab74b10d8852c",
+    "width": 99,
+    "height": 85,
+    "original_image_modified": false,
+    "image_path": null,
+    "image_archive": {
+      "url": "https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip",
+      "member": "images/643_A.jpg",
+      "start": 14331647,
+      "length": 1326,
+      "method": 8,
+      "media_type": "image/jpeg"
+    }
   },
   "right": {
-    "dataset": "DynaMath",
-    "source_revision": "bc7fcd1ae58caa445d61f6dc0c241b0bb8a7f4c6",
+    "dataset": "VisioMath",
+    "source_revision": "4a912153e110001da261917902e1d3cc163b7c6a",
     "config": "default",
-    "split": "sample_variant1",
-    "problem_index": "87",
-    "sample_index": "87",
-    "problem_version": "sample_variant1",
-    "source_subject": "analytic geometry",
-    "source_metadata": {
-      "subject": "analytic geometry",
-      "knowledge_level": "undergraduate"
-    },
-    "original_relative_path": "image/image87.png",
-    "sha256": "13f15dd21b8e6c93063ba920b69ade0146aeb43e6269c20e442fbbe4a6164f65",
-    "width": 533,
-    "height": 445,
-    "original_image_modified": false,
+    "split": "benchmark",
+    "problem_index": "483_A",
+    "sample_index": "483",
+    "problem_version": "original",
     "image_type": "function",
-    "image_path": "pairs/AVP0531/right.png"
+    "source_subject": "Analytic Geometry",
+    "source_metadata": {
+      "upstream_question_index": 483,
+      "image_role": "A"
+    },
+    "original_relative_path": "images/483_A.jpg",
+    "sha256": "57d6955f0bd02037840d768b0ecf21ff99d0cf5502cab9387878bffacc83c1ed",
+    "width": 116,
+    "height": 108,
+    "original_image_modified": false,
+    "image_path": null,
+    "image_archive": {
+      "url": "https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip",
+      "member": "images/483_A.jpg",
+      "start": 12836911,
+      "length": 1780,
+      "method": 8,
+      "media_type": "image/jpeg"
+    }
   },
   "views": {
     "type": "type/same type/AVP0531",
-    "condition": "condition/numeric_representation/AVP0531"
+    "condition": "condition/graphical_roles/AVP0531"
   },
   "label": {
-    "Binding": "Left image: The base x in the first formula y = −x². Right image: The base x in the term −2x² of the first formula.",
-    "Mathematical_type": "Left image: exponent Right image: exponent",
-    "Mathematical_meanings": "Left image: The variable x is raised to the second power in the first branch formula. Right image: The variable x is squared in the first branch expression.",
-    "Same_mathematical_meanings": "yes",
-    "Rationales": "In the left image, the notation x^2 appears in the formula for the branch with x < 1. In the right image, the notation x^2 appears in the first branch formula with coefficient −2. The raised numeral applies the same operation, squaring, to the displayed base in each formula."
+    "Binding": "Left image: The input-output relation traced by the line across both axes. Right image: The input-output relation with a negative vertical intercept.",
+    "Mathematical_type": "Left image: function. Right image: function.",
+    "Mathematical_meanings": "Left image: The straight graph represents a function with a negative slope and a positive vertical intercept. Right image: The straight graph represents a function with a negative slope and a negative vertical intercept.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "The left image shows the straight trace descending from upper left to lower right through the axes. The right image shows the straight line descending across the axes through a negative y-intercept. The left graph meets the vertical axis above the origin, while the right graph meets the vertical axis below the origin. The straight traces share a function type and encode different intercepts."
   },
-  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The numeral 2 in x^2.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A solid straight line sloping downward from left to right.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
@@ -86,7 +102,7 @@
       "right": 1
     },
     "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
-    "finding": "Left image: The notation x^2 appears in the formula for the branch with x < 1. Right image: The notation x^2 appears in the first branch formula with coefficient −2.",
+    "finding": "Left image: The straight trace descending from upper left to lower right through the axes. Right image: The straight line descending across the axes through a negative y-intercept.",
     "eligible_for_strict_scoring": true
   }
 }

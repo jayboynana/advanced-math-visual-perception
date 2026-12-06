@@ -1,27 +1,27 @@
-# AVP0130 — Numeric representation and conversion
+# AVP0130 — Geometric markers
 
 ![Left image](left.png)
-![Right image](right.png)
+[Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/380_A.jpg`
 
 ## Visual feature
 
-The raised numeral 3 in x³.
+A dashed curve on the left and a dotted curve on the right.
 
 ## Visible evidence
 
-Left image: The notation x³ appears in the blue formula f(x) = x³. Right image: The notation x³ appears in the leading term of y = x³ − x² − x.
+Left image: The dashed arc passing through B, D and A inside the larger circle. Right image: The dotted arc crossing the triangle side near A and the base at P.
 
 ## Binding
 
-Left image: The base x in the function rule f(x) = x³. Right image: The base x in the leading term x³ of the cubic function.
+Left image: The curved path from B through D to A inside the larger circle. Right image: The construction curve through vertex A and point P on side BC.
 
 ## Mathematical type
 
-Left image: exponent Right image: exponent
+Left image: locus. Right image: locus.
 
 ## Mathematical meanings
 
-Left image: The variable x is cubed in the displayed function rule. Right image: The variable x is cubed in the leading term of the cubic expression.
+Left image: The dashed arc is an auxiliary curved path through B, D, and A inside the larger circle. Right image: The dotted arc is an auxiliary locus through A that meets side BC at P.
 
 ## Same mathematical meanings
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-In the left image, the notation x³ appears in the blue formula f(x) = x³. In the right image, the notation x³ appears in the leading term of y = x³ − x² − x. The raised numeral applies the same operation, cubing, to the displayed base in each formula.
+The left image shows the dashed arc passing through B, D and A inside the larger circle. The dashed arc is an auxiliary curved path through B, D, and A inside the larger circle. The right image shows the dotted arc crossing the triangle side near A and the base at P. The dotted arc is an auxiliary locus through A that meets side BC at P. Both curves mark auxiliary loci through points of a planar construction.

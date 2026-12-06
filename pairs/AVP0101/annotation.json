@@ -1,95 +1,86 @@
 {
   "pair_id": "AVP0101",
-  "schema_version": "0.10.0",
+  "schema_version": "0.10.1",
   "language": "en",
-  "authoring_id": "v10_AVP0101",
-  "condition": "numeric_representation",
-  "condition_name": "Numeric representation and conversion",
-  "subcondition": "radian_degree_same_angle",
+  "authoring_id": "v10_1_AVP0101",
+  "condition": "geometric_markers",
+  "condition_name": "Geometric markers",
+  "subcondition": "vertical_dashed_line_perpendicular_height",
   "type_class": "same type",
-  "semantic_relation": "same_meaning",
+  "semantic_relation": "different_meaning",
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "The notations 45° (left) and π/4 (right).",
-    "left_evidence": "The notation 45° appears between the north direction and the line from A to M.",
-    "right_evidence": "The notation π/4 appears beside the arc at the origin.",
-    "left_meaning": "45° measures the indicated angle at A.",
-    "right_meaning": "π/4 radians measures the angle at the origin between the positive horizontal ray and OA.",
-    "same_meaning": true,
-    "reason": "The left 45° lies between the northward ray and AM at A. The right π/4 is next to the arc at the origin. They give equal angle measures after converting radians to degrees.",
-    "left_binding": "The angle at A between the northward ray and ray AM.",
-    "right_binding": "The angle at the origin between the positive x-axis and ray OA.",
-    "left_type": "angle",
-    "right_type": "angle"
+    "visual_information": "A vertical dashed line.",
+    "left_evidence": "The vertical dashed leg below the airplane.",
+    "right_evidence": "The vertical dashed projection below the left portion of the horizontal line.",
+    "left_meaning": "The line represents the vertical separation from the airplane to the lower horizontal reference.",
+    "right_meaning": "The dashed line represents the southward distance component of the plotted route.",
+    "same_meaning": false,
+    "reason": "The left dashed segment drops from the airplane to the lower horizontal reference, giving its height. The right dashed segment is part of the north-oriented plan view and gives the southward component of the route. Both express lengths. One describes elevation and the other describes planar displacement.",
+    "left_binding": "The airplane's position and its projection on the lower horizontal reference line.",
+    "right_binding": "The end of the slanted route and its north–south projection to the east–west reference line.",
+    "left_type": "length",
+    "right_type": "length"
   },
   "left": {
-    "dataset": "MathVista",
-    "source_revision": "2b6ad69445fbb5695c9b165475e8decdbeb97747",
-    "config": "default",
-    "split": "testmini",
-    "problem_index": "587",
-    "sample_index": "587",
-    "problem_version": "original",
-    "image_type": "geometry",
-    "source_subject": "math-targeted-vqa",
-    "source_metadata": {
-      "category": "math-targeted-vqa",
-      "context": "geometry diagram",
-      "grade": "high school",
-      "img_height": 124,
-      "img_width": 144,
-      "language": "english",
-      "skills": [
-        "geometry reasoning",
-        "algebraic reasoning"
-      ],
-      "source": "UniGeo",
-      "split": "testmini",
-      "task": "geometry problem solving"
-    },
-    "original_relative_path": "images/587.jpg",
-    "sha256": "5996305bb3a93e8dc19fd315aa015d91f531fab50fd38524a442720698ceeb69",
-    "width": 144,
-    "height": 124,
-    "original_image_modified": false,
-    "image_path": "pairs/AVP0101/left.jpg"
-  },
-  "right": {
     "dataset": "MathVerse",
     "source_revision": "3bc86196678bad115a923d2851c6821dbe235939",
     "config": "testmini",
     "split": "testmini",
-    "problem_index": "439",
-    "sample_index": "2194",
+    "problem_index": "365",
+    "sample_index": "1824",
     "problem_version": "Vision Dominant",
     "source_subject": "Plane Geometry",
     "source_metadata": {
       "split": "testmini",
       "source": "Geo2D_collected",
       "subject": "Plane Geometry",
-      "subfield": "Analytic"
+      "subfield": "Angle"
     },
-    "original_relative_path": "images_version_5/image_439.png",
+    "original_relative_path": "images_version_5/image_365.png",
+    "original_image_modified": false,
+    "image_type": "geometry",
+    "image_path": "pairs/AVP0101/left.png",
+    "sha256": "2a02911745dec6a69c756a29d3d77a7c9d3848e08866c3bebd38223dc1b8b32c",
+    "width": 419,
+    "height": 210
+  },
+  "right": {
+    "dataset": "MathVerse",
+    "source_revision": "3bc86196678bad115a923d2851c6821dbe235939",
+    "config": "testmini",
+    "split": "testmini",
+    "problem_index": "345",
+    "sample_index": "1724",
+    "problem_version": "Vision Dominant",
+    "source_subject": "Plane Geometry",
+    "source_metadata": {
+      "split": "testmini",
+      "source": "Geo2D_collected",
+      "subject": "Plane Geometry",
+      "subfield": "Applied"
+    },
+    "original_relative_path": "images_version_5/image_345.png",
     "original_image_modified": false,
     "image_type": "geometry",
     "image_path": "pairs/AVP0101/right.png",
-    "sha256": "23fafaf74b08d6d9e8b5c4b65e3feb3bb19e7c8444d49be70c26bd196a824056",
-    "width": 254,
-    "height": 259
+    "sha256": "586b4a377a1b5eb7eb394367ee1aa42f4f556f88707c0afbbe16233c3b10c5c3",
+    "width": 290,
+    "height": 316
   },
   "views": {
     "type": "type/same type/AVP0101",
-    "condition": "condition/numeric_representation/AVP0101"
+    "condition": "condition/geometric_markers/AVP0101"
   },
   "label": {
-    "Binding": "Left image: The angle at A between the northward ray and ray AM. Right image: The angle at the origin between the positive x-axis and ray OA.",
-    "Mathematical_type": "Left image: angle Right image: angle",
-    "Mathematical_meanings": "Left image: 45° measures the indicated angle at A. Right image: π/4 radians measures the angle at the origin between the positive horizontal ray and OA.",
-    "Same_mathematical_meanings": "yes",
-    "Rationales": "The left 45° lies between the northward ray and AM at A. The right π/4 is next to the arc at the origin. They give equal angle measures after converting radians to degrees."
+    "Binding": "Left image: The airplane's position and its projection on the lower horizontal reference line. Right image: The end of the slanted route and its north–south projection to the east–west reference line.",
+    "Mathematical_type": "Left image: length. Right image: length.",
+    "Mathematical_meanings": "Left image: The line represents the vertical separation from the airplane to the lower horizontal reference. Right image: The dashed line represents the southward distance component of the plotted route.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "The left dashed segment drops from the airplane to the lower horizontal reference, giving its height. The right dashed segment is part of the north-oriented plan view and gives the southward component of the route. Both express lengths. One describes elevation and the other describes planar displacement."
   },
-  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The notations 45° (left) and π/4 (right).",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A vertical dashed line.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
@@ -99,7 +90,7 @@
       "right": 1
     },
     "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
-    "finding": "Left image: The notation 45° appears between the north direction and the line from A to M. Right image: The notation π/4 appears beside the arc at the origin.",
+    "finding": "Left image: The vertical dashed leg below the airplane. Right image: The vertical dashed projection below the left portion of the horizontal line.",
     "eligible_for_strict_scoring": true
   }
 }

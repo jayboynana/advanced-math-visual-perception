@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: Points E and F on opposite bases of the parallelogram. Right image: The cube's rear vertical edge above the junction of three dashed edges.",
-  "Mathematical_type": "Left image: length Right image: boundary",
-  "Mathematical_meanings": "Left image: The line represents the perpendicular height between the parallelogram bases. Right image: The line depicts the cube's hidden vertical edge.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "The left image shows the vertical dashed segment EF in the parallelogram, where the vertical dashes trace a perpendicular separation from a point or side to the horizontal reference. The right image shows the dashed vertical segment within the cube outline, where the dashed segment joins corners along an edge that is hidden in the solid view."
-}

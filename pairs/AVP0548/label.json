@@ -1,7 +1,7 @@
 {
-  "Binding": "Left image: The group of students in Grade 3. Right image: Student A's science result.",
-  "Mathematical_type": "Left image: count Right image: score",
-  "Mathematical_meanings": "Left image: 73 is the count of Grade 3 students. Right image: 73 is Student A's science score.",
+  "Binding": "Left image: The function traced by the curve touching the horizontal axis at x = −1. Right image: The function traced by the narrower blue U-shaped curve.",
+  "Mathematical_type": "Left image: function. Right image: function.",
+  "Mathematical_meanings": "Left image: The trace plots a function whose minimum is where the curve touches the horizontal axis at x = −1. Right image: The trace plots a function whose minimum is at the origin.",
   "Same_mathematical_meanings": "no",
-  "Rationales": "In the left image, the notation 73 appears inside the green Grade 3 sector. In the right image, the notation 73 appears in the Student A row and Science column. The left number represents a count. The right number represents a score."
+  "Rationales": "The left image shows the U-shaped trace with its lowest point where the curve touches the horizontal axis at x = −1. The right image shows the U-shaped trace with its lowest point at the origin. Their lowest points occupy different coordinates, so the curves encode different input-to-output assignments."
 }

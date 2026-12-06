@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The intersection of sets A and B. Right image: The intersection of sets A and B.",
+  "Mathematical_type": "Left image: set element. Right image: set element.",
+  "Mathematical_meanings": "Left image: 2 is an element common to sets A and B. Right image: 2 is an element common to sets A and B.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "In both Venn diagrams, 2 is inside the overlap of A and B. Its placement makes 2 a member of A ∩ B in each."
+}

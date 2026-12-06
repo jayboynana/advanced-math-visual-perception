@@ -1,27 +1,27 @@
-# AVP0127 — Numeric representation and conversion
+# AVP0127 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
 ## Visual feature
 
-The raised numeral 2 in the expressions x² and (x − 2)².
+An upward-pointing arrow on a vertical line.
 
 ## Visible evidence
 
-Left image: The notation x² appears in the blue expression f(x) = x². Right image: The notation (x − 2)² appears next to the upper-right branch formula.
+Left image: The arrow to the left of the word North, above the right slanted line. Right image: The arrow under North beside the segment layout.
 
 ## Binding
 
-Left image: The base x in the plotted function f(x) = x². Right image: The base x − 2 in the formula of the right-hand branch.
+Left image: The orientation of the broken route from A through B to C. Right image: The orientation of the segment diagram containing A, B, C, D, and E.
 
 ## Mathematical type
 
-Left image: exponent Right image: exponent
+Left image: direction. Right image: direction.
 
 ## Mathematical meanings
 
-Left image: The variable x is squared in the displayed function rule. Right image: The expression x − 2 is squared for the right-hand branch.
+Left image: The arrow sets the compass-direction reference for the route. Right image: The arrow sets compass north upward on the diagram.
 
 ## Same mathematical meanings
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-In the left image, the notation x² appears in the blue expression f(x) = x². In the right image, the notation (x − 2)² appears next to the upper-right branch formula. The raised numeral applies the same operation, squaring, to the displayed base in each formula.
+The left image shows the arrow to the left of the word North, above the right slanted line, and the right image shows the arrow under North beside the segment layout. In both images, the upward arrow under the north label gives the compass reference for interpreting bearings.

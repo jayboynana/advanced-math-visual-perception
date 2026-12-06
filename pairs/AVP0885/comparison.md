@@ -1,0 +1,32 @@
+# AVP0885 — Mathematical roles of symbols
+
+![Left image](left.png)
+![Right image](right.png)
+
+## Visual feature
+
+The uppercase letter A.
+
+## Visible evidence
+
+Left image: A at the upper-left corner of the square. Right image: A at the top element in the f(x) oval receiving an arrow from 2.
+
+## Binding
+
+Left image: The upper-left corner of the square. Right image: The top output element reached by the arrow from 2.
+
+## Mathematical type
+
+Left image: point. Right image: set element.
+
+## Mathematical meanings
+
+Left image: A identifies the upper-left corner of the square. Right image: A identifies the top output element reached by the arrow from 2.
+
+## Same mathematical meanings
+
+no
+
+## Rationales
+
+On the left, A identifies the upper-left corner of the square. On the right, A identifies the top output element reached by the arrow from 2.

@@ -1,0 +1,105 @@
+{
+  "pair_id": "AVP0031",
+  "schema_version": "0.10.1",
+  "language": "en",
+  "authoring_id": "v10_1_AVP0031",
+  "condition": "numeric_representation",
+  "condition_name": "Numeric representation and conversion",
+  "subcondition": "radian_degree_same_angle",
+  "type_class": "same type",
+  "semantic_relation": "same_meaning",
+  "annotation_status": "ai_visually_reviewed_draft",
+  "target_count": 1,
+  "target": {
+    "visual_information": "The notations 45° (left) and π/4 (right).",
+    "left_evidence": "The notation 45° appears between the north direction and the line from A to M.",
+    "right_evidence": "The notation π/4 appears beside the arc at the origin.",
+    "left_meaning": "45° measures the indicated angle at A.",
+    "right_meaning": "π/4 radians measures the angle at the origin between the positive horizontal ray and OA.",
+    "same_meaning": true,
+    "reason": "The left 45° lies between the northward ray and AM at A. The right π/4 is next to the arc at the origin. They give equal angle measures after converting radians to degrees.",
+    "left_binding": "The angle at A between the northward ray and ray AM.",
+    "right_binding": "The angle at the origin between the positive x-axis and ray OA.",
+    "left_type": "angle",
+    "right_type": "angle"
+  },
+  "left": {
+    "dataset": "MathVista",
+    "source_revision": "2b6ad69445fbb5695c9b165475e8decdbeb97747",
+    "config": "default",
+    "split": "testmini",
+    "problem_index": "587",
+    "sample_index": "587",
+    "problem_version": "original",
+    "image_type": "geometry",
+    "source_subject": "math-targeted-vqa",
+    "source_metadata": {
+      "category": "math-targeted-vqa",
+      "context": "geometry diagram",
+      "grade": "high school",
+      "img_height": 124,
+      "img_width": 144,
+      "language": "english",
+      "skills": [
+        "geometry reasoning",
+        "algebraic reasoning"
+      ],
+      "source": "UniGeo",
+      "split": "testmini",
+      "task": "geometry problem solving"
+    },
+    "original_relative_path": "images/587.jpg",
+    "sha256": "5996305bb3a93e8dc19fd315aa015d91f531fab50fd38524a442720698ceeb69",
+    "width": 144,
+    "height": 124,
+    "original_image_modified": false,
+    "image_path": "pairs/AVP0031/left.jpg"
+  },
+  "right": {
+    "dataset": "MathVerse",
+    "source_revision": "3bc86196678bad115a923d2851c6821dbe235939",
+    "config": "testmini",
+    "split": "testmini",
+    "problem_index": "439",
+    "sample_index": "2194",
+    "problem_version": "Vision Dominant",
+    "source_subject": "Plane Geometry",
+    "source_metadata": {
+      "split": "testmini",
+      "source": "Geo2D_collected",
+      "subject": "Plane Geometry",
+      "subfield": "Analytic"
+    },
+    "original_relative_path": "images_version_5/image_439.png",
+    "original_image_modified": false,
+    "image_type": "geometry",
+    "image_path": "pairs/AVP0031/right.png",
+    "sha256": "23fafaf74b08d6d9e8b5c4b65e3feb3bb19e7c8444d49be70c26bd196a824056",
+    "width": 254,
+    "height": 259
+  },
+  "views": {
+    "type": "type/same type/AVP0031",
+    "condition": "condition/numeric_representation/AVP0031"
+  },
+  "label": {
+    "Binding": "Left image: The angle at A between the northward ray and ray AM. Right image: The angle at the origin between the positive x-axis and ray OA.",
+    "Mathematical_type": "Left image: angle. Right image: angle.",
+    "Mathematical_meanings": "Left image: 45° measures the indicated angle at A. Right image: π/4 radians measures the angle at the origin between the positive horizontal ray and OA.",
+    "Same_mathematical_meanings": "yes",
+    "Rationales": "The left 45° lies between the northward ray and AM at A. The right π/4 is next to the arc at the origin. They give equal angle measures after converting radians to degrees."
+  },
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The notations 45° (left) and π/4 (right).",
+  "quality_review": {
+    "status": "gpt_review_passed",
+    "reviewer": "GPT-6.2",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "occurrence_count": {
+      "left": 1,
+      "right": 1
+    },
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The notation 45° appears between the north direction and the line from A to M. Right image: The notation π/4 appears beside the arc at the origin.",
+    "eligible_for_strict_scoring": true
+  }
+}

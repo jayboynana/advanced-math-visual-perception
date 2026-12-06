@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The point on the curve aligned with both dashed guides. Right image: The indicated tick on the parabola's horizontal axis.",
-  "Mathematical_type": "Left image: coordinate Right image: coordinate",
-  "Mathematical_meanings": "Left image: 1 is the horizontal coordinate of the point indicated by the guide. Right image: 1 is the horizontal coordinate of the indicated tick.",
-  "Same_mathematical_meanings": "yes",
-  "Rationales": "In the left image, the notation 1 appears below the vertical projection of a point on the right branch. In the right image, the notation 1 appears below the positive x-axis tick. The notation sets the same horizontal coordinate value in both."
-}

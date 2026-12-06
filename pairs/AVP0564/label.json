@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The rectangle with side lengths 1 yd and 2 yd. Right image: The points on or above the curve labeled f.",
+  "Mathematical_type": "Left image: region. Right image: region.",
+  "Mathematical_meanings": "Left image: The shading designates the entire planar rectangle whose area is specified by its side lengths. Right image: The shaded region is the epigraph, the set of points with vertical coordinate at least f(x).",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the feature identifies a bounded geometric region for an area calculation, as shown by the orange interior of the rectangle labeled 1 yd by 2 yd. In the right image, it identifies the coordinate pairs in the epigraph of a function, as shown by the gray region above the curve labeled f and marked epi f."
+}

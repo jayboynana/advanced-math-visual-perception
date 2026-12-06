@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The trough labeled (1, 1.5) on the cyan function graph. Right image: The endpoint at x = 1 of the blue curved branch.",
+  "Mathematical_type": "Left image: point. Right image: point.",
+  "Mathematical_meanings": "Left image: The dot highlights a particular local minimum on the continuing function curve. Right image: The dot includes the endpoint of the branch defined for x ≥ 1.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the feature highlights a particular point along a continuing function graph, as shown by the orange point labeled (1, 1.5) near the bottom of a wave. In the right image, it marks an endpoint included in the plotted branch, as shown by the filled blue point at the start of the right-hand branch."
+}

@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The full horizontal span between the outer projections. Right image: The quadratic function written above the plot.",
-  "Mathematical_type": "Left image: length Right image: variable",
-  "Mathematical_meanings": "Left image: y denotes the unknown length of the full horizontal span between the outer projections. Right image: y denotes the dependent output of the quadratic function written above the plot.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "On the left, y denotes the unknown length of the full horizontal span between the outer projections. On the right, y denotes the dependent output of the quadratic function written above the plot."
-}

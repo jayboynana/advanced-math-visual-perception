@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: Row 1, column 1 of matrix A. Right image: The expression 5x − 0.5 for side BC.",
-  "Mathematical_type": "Left image: matrix entry Right image: additive constant",
-  "Mathematical_meanings": "Left image: −0.5 is the top-left entry of A. Right image: The additive constant of the length expression 5x − 0.5 is −0.5.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "The left notation is printed in the first row and first column of matrix A. The right notation is the constant term in the expression for BC. Their signed values agree, while their mathematical roles differ."
-}

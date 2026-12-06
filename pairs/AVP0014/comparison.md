@@ -5,23 +5,23 @@
 
 ## Visual feature
 
-The decimal 1.5 in both images.
+The expressions 2π (left) and −2π (right).
 
 ## Visible evidence
 
-Left image: The label 1.5 beside the vertical height bracket next to the person in the center. Right image: The second component, 1.5, of the orange trough point's coordinate label (1,1.5).
+Left image: The 2π in the label 2π cm above arc JK. Right image: The first component, −2π, of the upper-left peak point's coordinate label (−2π,9.8).
 
 ## Binding
 
-Left image: The short vertical interval from the ground up to the dashed sloping line at the middle vertical guide. Right image: The orange point on the trough of the curve.
+Left image: Arc JK of the sector. Right image: The orange point marked at the peak on the left side of the graph.
 
 ## Mathematical type
 
-Left image: length Right image: coordinate
+Left image: length. Right image: coordinate.
 
 ## Mathematical meanings
 
-Left image: 1.5 gives the height of the vertical interval beneath the dashed line at the middle guide. Right image: The orange point has y-coordinate 1.5.
+Left image: Arc JK is 2π cm long. Right image: The peak point has x-coordinate −2π.
 
 ## Same mathematical meanings
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-The left image shows the label 1.5 beside the vertical height bracket next to the person in the center. The right image shows the second component, 1.5, of the orange trough point's coordinate label (1,1.5). The left number represents a length. The right number represents a vertical coordinate.
+The positive 2π beside arc JK is part of the length label 2π cm. The right label’s first entry gives x = −2π at the marked peak. The types and signed values both differ.

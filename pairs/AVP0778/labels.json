@@ -1,7 +1,7 @@
 {
-  "Binding": "Left image: The set inside the left red circle, including its overlap with B. Right image: The set inside the left red circle, including its overlap with B.",
-  "Mathematical_type": "Left image: set Right image: set",
-  "Mathematical_meanings": "Left image: A names the set inside the left red circle, including its overlap with B. Right image: A names the set inside the left red circle, including its overlap with B.",
-  "Same_mathematical_meanings": "yes",
-  "Rationales": "On the left, A names the set inside the left red circle, including its overlap with B. On the right, A names the set inside the left red circle, including its overlap with B. Both uses have the role of set name."
+  "Binding": "Left image: The line segment’s left endpoint projected to the horizontal axis. Right image: The cosine function shown above the plot.",
+  "Mathematical_type": "Left image: coordinate. Right image: parameter.",
+  "Mathematical_meanings": "Left image: a gives the x-coordinate of the left endpoint of the plotted trace. Right image: a sets the vertical scale of the cosine function shown above the plot, with amplitude |a|.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "On the left, a gives the x-coordinate of the left endpoint of the plotted trace. On the right, a sets the vertical scale of the cosine function shown above the plot, with amplitude |a|."
 }

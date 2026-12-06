@@ -5,23 +5,23 @@
 
 ## Visual feature
 
-The number 48°.
+The number 30°.
 
 ## Visible evidence
 
-Left image: The notation 48° appears next to the purple wedge at B. Right image: The notation 48° appears next to the arc at the top of the triangle.
+Left image: The notation 30° appears beside the upper-right corner. Right image: The number 30° is written next to the arc between AB and AH at A.
 
 ## Binding
 
-Left image: The angle at B between the westward ray and ray BC. Right image: The triangle's interior angle at its top vertex between the sides labeled a and c.
+Left image: The acute angle between the two sides meeting at the right tip of triangle P. Right image: The angle at A between AB and AH.
 
 ## Mathematical type
 
-Left image: angle Right image: angle
+Left image: angle. Right image: angle.
 
 ## Mathematical meanings
 
-Left image: 48° measures the bearing offset between the westward horizontal ray and BC. Right image: 48° measures the interior angle at the top vertex.
+Left image: 30° measures the acute angle at that corner. Right image: 30° gives the measure of the angle between AB and AH.
 
 ## Same mathematical meanings
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-In the left image, the notation 48° appears next to the purple wedge at B. In the right image, the notation 48° appears next to the arc at the top of the triangle. Each number gives an angle measure of 48°.
+In the left image, the notation 30° appears beside the upper-right corner. In the right image, the number 30° is written next to the arc between AB and AH at A. Each number gives an angle measure of 30°.

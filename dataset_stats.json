@@ -1,10 +1,10 @@
 {
-  "schema_version": "0.10.0",
+  "schema_version": "0.10.1",
   "language": "en",
   "pair_count": 1000,
   "target_count": 1000,
   "targets_per_pair": 1,
-  "preserved_pair_count": 999,
+  "preserved_pair_count": 1000,
   "unique_problem_count": 511,
   "unique_image_hash_count": 511,
   "unique_decoded_image_count": 511,
@@ -134,7 +134,7 @@
   "max_decoded_image_reuse": 12,
   "annotation_status": "ai_visually_reviewed_draft",
   "split": "pilot_unsplit",
-  "revised_source_pair_count": 1,
+  "revised_source_pair_count": 0,
   "mathematical_type_counts": {
     "additive constant": 9,
     "angle": 193,
@@ -251,5 +251,7 @@
       "segment": 48
     }
   },
-  "changed_meaning_judgments": 67
+  "previous_release": "0.10.0",
+  "changed_meaning_judgments": 0,
+  "renumbered_pairs": 996
 }

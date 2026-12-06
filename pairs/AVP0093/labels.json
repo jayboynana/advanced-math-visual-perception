@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The common endpoint of the two rays at the marked angle. Right image: The common intersection of the horizontal and sloping lines.",
+  "Mathematical_type": "Left image: point. Right image: point.",
+  "Mathematical_meanings": "Left image: O identifies the common endpoint of the two rays at the marked angle. Right image: O identifies the common intersection of the horizontal and sloping lines.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "On the left, O identifies the common endpoint of the two rays at the marked angle. On the right, O identifies the common intersection of the horizontal and sloping lines. Both uses have the role of point name."
+}

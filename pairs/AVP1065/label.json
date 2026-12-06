@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The horizontal diagonal of the rhombus. Right image: The base segment BC.",
-  "Mathematical_type": "Left image: length Right image: length",
-  "Mathematical_meanings": "Left image: The double-headed arrow marks the length of the rhombus’s horizontal diagonal. Right image: The double-headed arrow marks the length of base BC.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "The left image shows the lower horizontal arrow labeled 2x. The double-headed arrow marks the length of the rhombus’s horizontal diagonal. The right image shows the double-headed horizontal arrow beneath the triangle. The double-headed arrow marks the length of base BC. The endpoints of the two arrows select different mathematical dimensions."
-}

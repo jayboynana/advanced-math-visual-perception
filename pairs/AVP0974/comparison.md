@@ -1,0 +1,32 @@
+# AVP0974 — Mathematical roles of symbols
+
+![Left image](left.png)
+![Right image](right.jpg)
+
+## Visual feature
+
+The uppercase letter O.
+
+## Visible evidence
+
+Left image: O at the center dot along AC. Right image: O at the center dot on the diameter AB.
+
+## Binding
+
+Left image: The center dot along AC. Right image: The center dot on the diameter AB.
+
+## Mathematical type
+
+Left image: point. Right image: point.
+
+## Mathematical meanings
+
+Left image: O names the center of the shown circle. Right image: O names the center of the shown circle.
+
+## Same mathematical meanings
+
+yes
+
+## Rationales
+
+On the left, O names the center of the shown circle. On the right, O names the center of the shown circle. Both uses have the role of circle center name.

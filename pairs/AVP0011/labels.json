@@ -1,7 +1,7 @@
 {
-  "Binding": "Left image: The exponential term 4ˣ in the function rule. Right image: The linear equation y = 4 − x.",
-  "Mathematical_type": "Left image: exponential base Right image: additive constant",
-  "Mathematical_meanings": "Left image: 4 is the base raised to the power x in the exponential function. Right image: The linear function expression has constant term 4.",
+  "Binding": "Left image: The short vertical interval from the ground up to the dashed sloping line at the middle vertical guide. Right image: The orange point on the trough of the curve.",
+  "Mathematical_type": "Left image: length. Right image: coordinate.",
+  "Mathematical_meanings": "Left image: 1.5 gives the height of the vertical interval beneath the dashed line at the middle guide. Right image: The orange point has y-coordinate 1.5.",
   "Same_mathematical_meanings": "no",
-  "Rationales": "The left image shows the 4 in the equation y=4^x beside the curve. The right image shows the 4 in the equation y=4−x beside the straight line. The left number represents an exponential base. The right number represents an additive constant."
+  "Rationales": "The left image shows the label 1.5 beside the vertical height bracket next to the person in the center. The right image shows the second component, 1.5, of the orange trough point's coordinate label (1,1.5). The left number represents a length. The right number represents a vertical coordinate."
 }

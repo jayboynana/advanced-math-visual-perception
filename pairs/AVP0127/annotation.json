@@ -1,102 +1,82 @@
 {
   "pair_id": "AVP0127",
-  "schema_version": "0.10.0",
+  "schema_version": "0.10.1",
   "language": "en",
-  "authoring_id": "v10_AVP0127",
-  "condition": "numeric_representation",
-  "condition_name": "Numeric representation and conversion",
-  "subcondition": "same_exponent",
+  "authoring_id": "v10_1_AVP0127",
+  "condition": "geometric_markers",
+  "condition_name": "Geometric markers",
+  "subcondition": "vertical_upward_arrow_north_reference",
   "type_class": "same type",
   "semantic_relation": "same_meaning",
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "The raised numeral 2 in the expressions x² and (x − 2)².",
-    "left_evidence": "The notation x² appears in the blue expression f(x) = x².",
-    "right_evidence": "The notation (x − 2)² appears next to the upper-right branch formula.",
-    "left_meaning": "The variable x is squared in the displayed function rule.",
-    "right_meaning": "The expression x − 2 is squared for the right-hand branch.",
+    "visual_information": "An upward-pointing arrow on a vertical line.",
+    "left_evidence": "The arrow to the left of the word North, above the right slanted line.",
+    "right_evidence": "The arrow under North beside the segment layout.",
+    "left_meaning": "The arrow sets the compass-direction reference for the route.",
+    "right_meaning": "The arrow sets compass north upward on the diagram.",
     "same_meaning": true,
-    "reason": "In the left image, the notation x² appears in the blue expression f(x) = x². In the right image, the notation (x − 2)² appears next to the upper-right branch formula. The raised numeral applies the same operation, squaring, to the displayed base in each formula.",
-    "left_binding": "The base x in the plotted function f(x) = x².",
-    "right_binding": "The base x − 2 in the formula of the right-hand branch.",
-    "left_type": "exponent",
-    "right_type": "exponent"
+    "reason": "The left image shows the arrow to the left of the word North, above the right slanted line, and the right image shows the arrow under North beside the segment layout. In both images, the upward arrow under the north label gives the compass reference for interpreting bearings.",
+    "left_binding": "The orientation of the broken route from A through B to C.",
+    "right_binding": "The orientation of the segment diagram containing A, B, C, D, and E.",
+    "left_type": "direction",
+    "right_type": "direction"
   },
   "left": {
-    "dataset": "MathVista",
-    "source_revision": "2b6ad69445fbb5695c9b165475e8decdbeb97747",
+    "dataset": "We-Math",
+    "source_revision": "527c44d4d94c4e3c7c98157460146a8b18c8420a",
     "config": "default",
     "split": "testmini",
-    "problem_index": "137",
-    "sample_index": "137",
-    "problem_version": "original",
-    "image_type": "function",
-    "source_subject": "math-targeted-vqa",
+    "problem_index": "43",
+    "sample_index": "43",
+    "problem_version": "2steps_1",
+    "image_type": "geometry",
+    "source_subject": "Determining the Positions of Objects Based on Direction, Angle, and Distance",
     "source_metadata": {
-      "category": "math-targeted-vqa",
-      "context": "function plot",
-      "grade": "college",
-      "img_height": 291,
-      "img_width": 258,
-      "language": "english",
-      "skills": [
-        "algebraic reasoning"
-      ],
-      "source": "FunctionQA",
-      "split": "testmini",
-      "task": "textbook question answering"
+      "upstream_group_id": "2steps_43",
+      "step_variant": "2steps_1"
     },
-    "original_relative_path": "images/137.jpg",
-    "sha256": "067c75c4e566c56b6ceb4c2486a962f7924274caf10b939ead86ca9d3b6a143f",
-    "width": 258,
-    "height": 291,
+    "original_relative_path": "43-1.png",
+    "sha256": "05f2f4cc29f82dcef07f2ccf20b75a4bdab609b6ec12f7e134c97c0c12b2103b",
+    "width": 510,
+    "height": 317,
     "original_image_modified": false,
     "image_path": "pairs/AVP0127/left.png"
   },
   "right": {
-    "dataset": "MathVista",
-    "source_revision": "2b6ad69445fbb5695c9b165475e8decdbeb97747",
+    "dataset": "We-Math",
+    "source_revision": "527c44d4d94c4e3c7c98157460146a8b18c8420a",
     "config": "default",
     "split": "testmini",
-    "problem_index": "156",
-    "sample_index": "156",
-    "problem_version": "original",
-    "image_type": "function",
-    "source_subject": "math-targeted-vqa",
+    "problem_index": "768",
+    "sample_index": "768",
+    "problem_version": "2steps_multi",
+    "image_type": "geometry",
+    "source_subject": "Left-Right Position;Observing Figures",
     "source_metadata": {
-      "category": "math-targeted-vqa",
-      "context": "function plot",
-      "grade": "college",
-      "img_height": 291,
-      "img_width": 327,
-      "language": "english",
-      "skills": [
-        "algebraic reasoning"
-      ],
-      "source": "FunctionQA",
-      "split": "testmini",
-      "task": "textbook question answering"
+      "upstream_group_id": "2steps_48",
+      "step_variant": "2steps_multi"
     },
-    "original_relative_path": "images/156.jpg",
-    "sha256": "9e9332fb5421241d3ddd5b371ebf4be51ebf2dd99050213ca139437292761f13",
-    "width": 327,
-    "height": 291,
+    "original_relative_path": "48-multi.png",
+    "sha256": "62519a78d87c9e8a946c9a187d47834b62ddde909df435a014f86012628b4ee4",
+    "width": 256,
+    "height": 346,
     "original_image_modified": false,
     "image_path": "pairs/AVP0127/right.png"
   },
   "views": {
     "type": "type/same type/AVP0127",
-    "condition": "condition/numeric_representation/AVP0127"
+    "condition": "condition/geometric_markers/AVP0127"
   },
   "label": {
-    "Binding": "Left image: The base x in the plotted function f(x) = x². Right image: The base x − 2 in the formula of the right-hand branch.",
-    "Mathematical_type": "Left image: exponent Right image: exponent",
-    "Mathematical_meanings": "Left image: The variable x is squared in the displayed function rule. Right image: The expression x − 2 is squared for the right-hand branch.",
+    "Binding": "Left image: The orientation of the broken route from A through B to C. Right image: The orientation of the segment diagram containing A, B, C, D, and E.",
+    "Mathematical_type": "Left image: direction. Right image: direction.",
+    "Mathematical_meanings": "Left image: The arrow sets the compass-direction reference for the route. Right image: The arrow sets compass north upward on the diagram.",
     "Same_mathematical_meanings": "yes",
-    "Rationales": "In the left image, the notation x² appears in the blue expression f(x) = x². In the right image, the notation (x − 2)² appears next to the upper-right branch formula. The raised numeral applies the same operation, squaring, to the displayed base in each formula."
+    "Rationales": "The left image shows the arrow to the left of the word North, above the right slanted line, and the right image shows the arrow under North beside the segment layout. In both images, the upward arrow under the north label gives the compass reference for interpreting bearings."
   },
-  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The raised numeral 2 in the expressions x² and (x − 2)².",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: An upward-pointing arrow on a vertical line.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
@@ -106,7 +86,7 @@
       "right": 1
     },
     "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
-    "finding": "Left image: The notation x² appears in the blue expression f(x) = x². Right image: The notation (x − 2)² appears next to the upper-right branch formula.",
+    "finding": "Left image: The arrow to the left of the word North, above the right slanted line. Right image: The arrow under North beside the segment layout.",
     "eligible_for_strict_scoring": true
   }
 }

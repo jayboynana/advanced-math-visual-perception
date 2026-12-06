@@ -1,27 +1,27 @@
-# AVP0043 — Geometric markers
+# AVP0043 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
 ## Visual feature
 
-A right-pointing arrowhead on a horizontal line.
+The notations 21° (left) and 21 m (right).
 
 ## Visible evidence
 
-Left image: The right-pointing arrowhead at the end of the uppermost horizontal dimension line y. Right image: The right-pointing arrowhead on the t-axis beyond the tick labeled 90.
+Left image: The notation 21° appears near the lower-right angle at C. Right image: The notation 21 m appears below the quadrilateral.
 
 ## Binding
 
-Left image: The right-hand end of the upper horizontal dimension line y. Right image: The positive end of the horizontal t-axis.
+Left image: The interior angle at C of triangle ABC. Right image: The bottom edge of the quadrilateral.
 
 ## Mathematical type
 
-Left image: endpoint Right image: direction
+Left image: angle. Right image: length.
 
 ## Mathematical meanings
 
-Left image: The right-pointing arrowhead marks the right endpoint of the horizontal span y. Right image: The arrowhead on the horizontal axis indicates the direction of increasing t.
+Left image: 21° measures the angle at C. Right image: 21 m measures the bottom edge.
 
 ## Same mathematical meanings
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-The left image shows the right-pointing arrowhead at the end of the uppermost horizontal dimension line y, where the arrowhead sets one endpoint of the horizontal span measured by the dimension line. The right image shows the right-pointing arrowhead on the t-axis beyond the tick labeled 90, where the arrowhead on the labeled coordinate axis shows the direction of increasing values.
+In the left image, the notation 21° appears near the lower-right angle at C. In the right image, the notation 21 m appears below the quadrilateral. The left number represents an angle measure. The right number represents a length.

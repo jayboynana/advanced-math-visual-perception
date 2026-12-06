@@ -1,0 +1,104 @@
+{
+  "pair_id": "AVP0284",
+  "schema_version": "0.10.1",
+  "language": "en",
+  "authoring_id": "v10_1_AVP0284",
+  "condition": "geometric_markers",
+  "condition_name": "Geometric markers",
+  "subcondition": "dashed_curve_hidden_rim_vs_construction_arc",
+  "type_class": "different type",
+  "semantic_relation": "different_meaning",
+  "annotation_status": "ai_visually_reviewed_draft",
+  "target_count": 1,
+  "target": {
+    "visual_information": "A dashed curve on the left and a dotted curve on the right.",
+    "left_evidence": "The curved dashed portion of the lower outline.",
+    "right_evidence": "The dotted arc crossing the triangle side near A and the base at P.",
+    "left_meaning": "The dashed curve traces the hidden semicircular rim at the bottom of the half-cylinder.",
+    "right_meaning": "The dotted arc is an auxiliary locus through A that meets side BC at P.",
+    "same_meaning": false,
+    "reason": "The left image shows the curved dashed portion of the lower outline. The dashed curve traces the hidden semicircular rim at the bottom of the half-cylinder. The right image shows the dotted arc crossing the triangle side near A and the base at P. The dotted arc is an auxiliary locus through A that meets side BC at P. The marked features serve different mathematical roles in their diagrams.",
+    "left_binding": "The lower semicircular rim of the half-cylinder.",
+    "right_binding": "The construction curve through vertex A and point P on side BC.",
+    "left_type": "boundary",
+    "right_type": "locus"
+  },
+  "left": {
+    "dataset": "MathVision",
+    "source_revision": "2837ddb3f13abaf6b3997c12d80753e5470bd46a",
+    "config": "default",
+    "split": "test",
+    "problem_index": "2965",
+    "sample_index": "2965",
+    "problem_version": "original",
+    "image_type": "solid_geometry",
+    "source_subject": "solid geometry",
+    "source_metadata": {
+      "id": "2965",
+      "question": "The solid shown was formed by cutting a right circular cylinder in half. If the base has a radius of 6 cm and the height is 10 cm, what is the total surface area, in terms of $\\pi$, of the solid? <image1>",
+      "options": [],
+      "image": "images/2965.jpg",
+      "level": 2,
+      "subject": "solid geometry"
+    },
+    "original_relative_path": "images/2965.jpg",
+    "sha256": "d8570a70faf0d1f095a64d082d8468ccdd1750335383cb28ad50bcc3bf21fa7c",
+    "width": 2520,
+    "height": 5489,
+    "original_image_modified": false,
+    "image_path": "pairs/AVP0284/left.jpg"
+  },
+  "right": {
+    "dataset": "VisioMath",
+    "source_revision": "4a912153e110001da261917902e1d3cc163b7c6a",
+    "config": "default",
+    "split": "benchmark",
+    "problem_index": "380_A",
+    "sample_index": "380",
+    "problem_version": "original",
+    "image_type": "geometry",
+    "source_subject": "Descriptive Geometry",
+    "source_metadata": {
+      "upstream_question_index": 380,
+      "image_role": "A"
+    },
+    "original_relative_path": "images/380_A.jpg",
+    "sha256": "76c23d51bab5b5c3971afe198cb13b0aaeec454e6f37082e1f172263e6ceb1da",
+    "width": 191,
+    "height": 103,
+    "original_image_modified": false,
+    "image_path": null,
+    "image_archive": {
+      "url": "https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip",
+      "member": "images/380_A.jpg",
+      "start": 11859707,
+      "length": 2240,
+      "method": 8,
+      "media_type": "image/jpeg"
+    }
+  },
+  "views": {
+    "type": "type/different type/AVP0284",
+    "condition": "condition/geometric_markers/AVP0284"
+  },
+  "label": {
+    "Binding": "Left image: The lower semicircular rim of the half-cylinder. Right image: The construction curve through vertex A and point P on side BC.",
+    "Mathematical_type": "Left image: boundary. Right image: locus.",
+    "Mathematical_meanings": "Left image: The dashed curve traces the hidden semicircular rim at the bottom of the half-cylinder. Right image: The dotted arc is an auxiliary locus through A that meets side BC at P.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "The left image shows the curved dashed portion of the lower outline. The dashed curve traces the hidden semicircular rim at the bottom of the half-cylinder. The right image shows the dotted arc crossing the triangle side near A and the base at P. The dotted arc is an auxiliary locus through A that meets side BC at P. The marked features serve different mathematical roles in their diagrams."
+  },
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A dashed curve on the left and a dotted curve on the right.",
+  "quality_review": {
+    "status": "gpt_review_passed",
+    "reviewer": "GPT-6.2",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "occurrence_count": {
+      "left": 1,
+      "right": 1
+    },
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The curved dashed portion of the lower outline. Right image: The dotted arc crossing the triangle side near A and the base at P.",
+    "eligible_for_strict_scoring": true
+  }
+}

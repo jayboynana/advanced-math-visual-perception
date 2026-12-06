@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The upper-left vertex of the parallelogram. Right image: The angle above the upper horizontal line, to the right of the transversal.",
+  "Mathematical_type": "Left image: point. Right image: angle identifier.",
+  "Mathematical_meanings": "Left image: A identifies the upper-left vertex of the parallelogram. Right image: A identifies the angle above the upper horizontal line, to the right of the transversal.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "On the left, A identifies the upper-left vertex of the parallelogram. On the right, A identifies the angle above the upper horizontal line, to the right of the transversal."
+}

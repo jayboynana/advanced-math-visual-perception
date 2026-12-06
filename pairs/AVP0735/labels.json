@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The hidden portion of the circular rim at the cylinder’s right end. Right image: The downward-opening function g with the marked point (2, −4).",
+  "Mathematical_type": "Left image: boundary. Right image: function.",
+  "Mathematical_meanings": "Left image: The dashed arc represents the hidden portion of the rim of the cylinder’s right end. Right image: The dashed trace is the graph of g with a marked point at (2, −4).",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the feature shows the occluded part of a circular rim, as shown by the dashed arc on the back half of the right cylinder end. In the right image, it plots a function distinguishable from the solid trace, as shown by the dashed magenta downward-opening parabola labeled g."
+}

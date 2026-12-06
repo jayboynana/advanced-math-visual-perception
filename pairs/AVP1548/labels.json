@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The unit circle passing through A, B and C. Right image: The circle through E, F and G.",
-  "Mathematical_type": "Left image: circle Right image: circle",
-  "Mathematical_meanings": "Left image: The outline represents a unit-circle locus carrying the labeled points A, B, and C. Right image: The outline represents the circle carrying the three points of the inscribed angle FEG.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "The left image shows the cyan circle with A, B and C marked on it. The right image shows the large circular outline through E, F and G. The left outline represents a unit-circle locus carrying the labeled points A, B, and C, and the right outline represents the circle carrying the three points of the inscribed angle FEG."
-}

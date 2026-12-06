@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: Segment JK, the triangle's hypotenuse. Right image: The part of set A outside set B.",
+  "Mathematical_type": "Left image: length. Right image: set element.",
+  "Mathematical_meanings": "Left image: 14 is the length of the hypotenuse JK. Right image: 14 belongs to A only.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the notation 14 appears beside JK. In the right image, the notation 14 appears inside circle A outside the overlap. The left number represents a length. The right number represents a member of a set."
+}

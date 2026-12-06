@@ -1,32 +1,32 @@
 # AVP0264 — Geometric markers
 
-![Left image](left.jpg)
+![Left image](left.png)
 ![Right image](right.png)
 
 ## Visual feature
 
-An upward-pointing arrow on a vertical line.
+A horizontal double-headed arrow.
 
 ## Visible evidence
 
-Left image: The upward arrow above Q on the line labeled y. Right image: The upward arrow at the top of the thin vertical axis through the circle center.
+Left image: The horizontal arrow at the top labeled 3 cm. Right image: The double-headed arrow below BC, labeled 4 cm.
 
 ## Binding
 
-Left image: The vertical y-axis through Q. Right image: The vertical coordinate axis through the circle center.
+Left image: Horizontal diagonal BD. Right image: The base segment BC.
 
 ## Mathematical type
 
-Left image: direction Right image: direction
+Left image: length. Right image: length.
 
 ## Mathematical meanings
 
-Left image: The arrow indicates the positive direction of the y-axis. Right image: The arrow indicates the positive vertical-coordinate direction.
+Left image: The double-headed arrow marks the length of diagonal BD. Right image: The double-headed arrow marks the length of base BC.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-The left image shows the upward arrow above Q on the line labeled y, and the right image shows the upward arrow at the top of the thin vertical axis through the circle center. In both images, the arrowhead at the positive end of the vertical axis points toward increasing ordinate values.
+The left image shows the horizontal arrow at the top labeled 3 cm. The double-headed arrow marks the length of diagonal BD. The right image shows the double-headed arrow below BC, labeled 4 cm. The double-headed arrow marks the length of base BC. The endpoints of the two arrows select different mathematical dimensions.

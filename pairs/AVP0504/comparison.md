@@ -1,27 +1,27 @@
 # AVP0504 — Numeric representation and conversion
 
 ![Left image](left.png)
-![Right image](right.jpg)
+![Right image](right.png)
 
 ## Visual feature
 
-The number 40°.
+The numeral 2 in the expressions x² and x^2.
 
 ## Visible evidence
 
-Left image: The notation 40° appears next to the shaded wedge at the sector vertex. Right image: The notation 40° appears beside the arc at O.
+Left image: The notation x² appears in the formula y = 36 − x². Right image: The notation x^2 appears in the first branch formula with coefficient 2.
 
 ## Binding
 
-Left image: The angle at the left vertex of the sector between its two radii. Right image: The angle at O between rays OD and OC.
+Left image: The base x in the term x² subtracted from 36. Right image: The base x in the term 2x² of the first formula.
 
 ## Mathematical type
 
-Left image: angle Right image: angle
+Left image: exponent. Right image: exponent.
 
 ## Mathematical meanings
 
-Left image: 40° measures the angle between the sector radii. Right image: 40° measures the angle at O formed by rays OD and OC.
+Left image: The variable x is squared in the term subtracted from 36. Right image: The variable x is squared in the first branch expression.
 
 ## Same mathematical meanings
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-In the left image, the notation 40° appears next to the shaded wedge at the sector vertex. In the right image, the notation 40° appears beside the arc at O. Each number gives an angle measure of 40°.
+In the left image, the notation x² appears in the formula y = 36 − x². In the right image, the notation x^2 appears in the first branch formula with coefficient 2. The raised numeral applies the same operation, squaring, to the displayed base in each formula.

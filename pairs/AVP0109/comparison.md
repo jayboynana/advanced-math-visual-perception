@@ -1,27 +1,27 @@
-# AVP0109 — Numeric representation and conversion
+# AVP0109 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
 ## Visual feature
 
-The number 38°.
+A circular arc.
 
 ## Visible evidence
 
-Left image: The notation 38° appears beside the diagonal near the bottom-left vertex. Right image: The notation 38° appears beside the cyan wedge at A.
+Left image: The arc edge of the shaded wedge at the town O. Right image: The arc edge of the red wedge at A.
 
 ## Binding
 
-Left image: The angle at Y between YW and YX. Right image: The angle at A between the eastward ray and ray AC.
+Left image: The angle at the town O between north and the route to the clearing. Right image: The angle at A between AP and the north ray.
 
 ## Mathematical type
 
-Left image: angle Right image: angle
+Left image: angle. Right image: angle.
 
 ## Mathematical meanings
 
-Left image: 38° measures the angle at Y between YW and YX. Right image: 38° measures the angle between the eastward ray and AC.
+Left image: The arc marks the angle between the northerly direction and the direction toward the clearing. Right image: The arc marks the 45-degree angle between AP and the north ray.
 
 ## Same mathematical meanings
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-In the left image, the notation 38° appears beside the diagonal near the bottom-left vertex. In the right image, the notation 38° appears beside the cyan wedge at A. Each number gives an angle measure of 38°.
+The left image shows the arc edge of the shaded wedge at the town O, and the right image shows the arc edge of the red wedge at A. In both images, the arc marks the vertex angle between its two enclosing rays or sides.

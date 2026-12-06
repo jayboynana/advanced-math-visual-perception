@@ -1,32 +1,32 @@
-# AVP0024 — Numeric representation and conversion
+# AVP0024 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
 ## Visual feature
 
-The notations 36° (left) and 36 (right).
+A small square where a vertical line meets a horizontal line.
 
 ## Visible evidence
 
-Left image: The 36 in the angle label 36° at A in the lower-left part of the image. Right image: The 36 in the equation y=36−x² beside the parabola.
+Left image: The small unfilled square at the upper intersection of lines ℓ and k. Right image: The unfilled square where the downward projection reaches the x-axis left of the origin.
 
 ## Binding
 
-Left image: The angle at A between the tangent ray AB and the secant ray AC. Right image: The formula 36 − x² for the parabola.
+Left image: Lines k and ℓ at their upper intersection. Right image: The vertical projection from the blue point and the horizontal x-axis at x = −4.
 
 ## Mathematical type
 
-Left image: angle Right image: additive constant
+Left image: perpendicularity. Right image: perpendicularity.
 
 ## Mathematical meanings
 
-Left image: The marked angle measures 36 degrees. Right image: The quadratic function expression has constant term 36.
+Left image: It indicates that k is perpendicular to ℓ. Right image: The square marks the perpendicular meeting of the blue point’s vertical projection and the x-axis.
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-The left image shows the 36 in the angle label 36° at A in the lower-left part of the image. The right image shows the 36 in the equation y=36−x² beside the parabola. The left number represents an angle measure. The right number represents an additive constant.
+The left image shows the small unfilled square at the upper intersection of lines ℓ and k, and the right image shows the unfilled square where the downward projection reaches the x-axis left of the origin. In both images, the square at the junction marks a 90° angle between the indicated lines or segments.

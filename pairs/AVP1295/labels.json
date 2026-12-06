@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The interior angle at M between MJ and ML. Right image: The full horizontal span between the two points where the arch meets its base.",
-  "Mathematical_type": "Left image: angle Right image: length",
-  "Mathematical_meanings": "Left image: 80° measures the angle between MJ and ML. Right image: 80 m gives the span between the parabola's two base points.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "In the left image, the notation 80° appears beside the lower-left vertex M. In the right image, the notation 80 m appears beneath the horizontal dimension arrow. The left number represents an angle measure. The right number represents a length."
-}

@@ -1,0 +1,32 @@
+# AVP0444 — Numeric representation and conversion
+
+![Left image](left.jpg)
+![Right image](right.png)
+
+## Visual feature
+
+The number 30°.
+
+## Visible evidence
+
+Left image: The number 30° is written in the arc between the westward ray from the school and the ray toward the mall. Right image: The notation 30° appears beside the wedge at the right tip.
+
+## Binding
+
+Left image: The angle at the school between the westward horizontal ray and the ray from the school to the mall. Right image: The acute angle between the bottom edge and the upper sloping edge at the right tip.
+
+## Mathematical type
+
+Left image: angle. Right image: angle.
+
+## Mathematical meanings
+
+Left image: 30° measures the indicated angle south of west. Right image: 30° measures the acute angle at the right tip.
+
+## Same mathematical meanings
+
+yes
+
+## Rationales
+
+In the left image, the number 30° is written in the arc between the westward ray from the school and the ray toward the mall. In the right image, the notation 30° appears beside the wedge at the right tip. Each number gives an angle measure of 30°.

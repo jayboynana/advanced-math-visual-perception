@@ -1,27 +1,27 @@
-# AVP0893 — Mathematical roles of graphical elements
+# AVP0893 — Mathematical roles of symbols
 
-![Left image](left.jpg)
-[Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/59_A.jpg`
+![Left image](left.png)
+![Right image](right.png)
 
 ## Visual feature
 
-A dashed or dotted curve.
+The uppercase letter A.
 
 ## Visible evidence
 
-Left image: The curved dashed arc at the rear of the cone base. Right image: The dashed arc on the back half of the right cylinder end.
+Left image: A at the label before the 2 × 2 decimal matrix. Right image: A at the label before the leftmost of three matrices.
 
 ## Binding
 
-Left image: The rear portion of the circular base rim on the cone at the right. Right image: The hidden portion of the circular rim at the cylinder’s right end.
+Left image: The 2 × 2 decimal matrix. Right image: The leftmost of three matrices.
 
 ## Mathematical type
 
-Left image: boundary Right image: boundary
+Left image: matrix. Right image: matrix.
 
 ## Mathematical meanings
 
-Left image: The dashed arc draws the hidden part of the circular cone base. Right image: The dashed arc represents the hidden portion of the rim of the cylinder’s right end.
+Left image: A names the 2 × 2 decimal matrix. Right image: A names the leftmost of three matrices.
 
 ## Same mathematical meanings
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-The left image shows the curved dashed arc at the rear of the cone base, and the right image shows the dashed arc on the back half of the right cylinder end. In each context, the specified feature shows the occluded part of a circular rim.
+On the left, A names the 2 × 2 decimal matrix. On the right, A names the leftmost of three matrices. Both uses have the role of matrix name.

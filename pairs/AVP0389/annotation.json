@@ -1,0 +1,104 @@
+{
+  "pair_id": "AVP0389",
+  "schema_version": "0.10.1",
+  "language": "en",
+  "authoring_id": "v10_1_AVP0389",
+  "condition": "numeric_representation",
+  "condition_name": "Numeric representation and conversion",
+  "subcondition": "same_exponent",
+  "type_class": "same type",
+  "semantic_relation": "same_meaning",
+  "annotation_status": "ai_visually_reviewed_draft",
+  "target_count": 1,
+  "target": {
+    "visual_information": "The raised numeral 2 in x².",
+    "left_evidence": "The notation x² appears in the blue expression f(x) = x².",
+    "right_evidence": "The notation x² appears in the formula y = 36 − x².",
+    "left_meaning": "The variable x is squared in the displayed function rule.",
+    "right_meaning": "The variable x is squared in the term subtracted from 36.",
+    "same_meaning": true,
+    "reason": "In the left image, the notation x² appears in the blue expression f(x) = x². In the right image, the notation x² appears in the formula y = 36 − x². The raised numeral applies the same operation, squaring, to the displayed base in each formula.",
+    "left_binding": "The base x in the plotted function f(x) = x².",
+    "right_binding": "The base x in the term x² subtracted from 36.",
+    "left_type": "exponent",
+    "right_type": "exponent"
+  },
+  "left": {
+    "dataset": "MathVista",
+    "source_revision": "2b6ad69445fbb5695c9b165475e8decdbeb97747",
+    "config": "default",
+    "split": "testmini",
+    "problem_index": "137",
+    "sample_index": "137",
+    "problem_version": "original",
+    "image_type": "function",
+    "source_subject": "math-targeted-vqa",
+    "source_metadata": {
+      "category": "math-targeted-vqa",
+      "context": "function plot",
+      "grade": "college",
+      "img_height": 291,
+      "img_width": 258,
+      "language": "english",
+      "skills": [
+        "algebraic reasoning"
+      ],
+      "source": "FunctionQA",
+      "split": "testmini",
+      "task": "textbook question answering"
+    },
+    "original_relative_path": "images/137.jpg",
+    "sha256": "067c75c4e566c56b6ceb4c2486a962f7924274caf10b939ead86ca9d3b6a143f",
+    "width": 258,
+    "height": 291,
+    "original_image_modified": false,
+    "image_path": "pairs/AVP0389/left.png"
+  },
+  "right": {
+    "dataset": "MathVerse",
+    "source_revision": "3bc86196678bad115a923d2851c6821dbe235939",
+    "config": "testmini",
+    "split": "testmini",
+    "problem_index": "600",
+    "sample_index": "2999",
+    "problem_version": "Vision Dominant",
+    "source_subject": "Functions",
+    "source_metadata": {
+      "split": "testmini",
+      "source": "Functions_collected",
+      "subject": "Functions",
+      "subfield": "Expression"
+    },
+    "original_relative_path": "images_version_5/image_600.png",
+    "original_image_modified": false,
+    "image_type": "function",
+    "image_path": "pairs/AVP0389/right.png",
+    "sha256": "c8646403da405ab70b067bacb6471a061668d051e2c99d5ab8284e72b9602bc8",
+    "width": 1678,
+    "height": 1189
+  },
+  "views": {
+    "type": "type/same type/AVP0389",
+    "condition": "condition/numeric_representation/AVP0389"
+  },
+  "label": {
+    "Binding": "Left image: The base x in the plotted function f(x) = x². Right image: The base x in the term x² subtracted from 36.",
+    "Mathematical_type": "Left image: exponent. Right image: exponent.",
+    "Mathematical_meanings": "Left image: The variable x is squared in the displayed function rule. Right image: The variable x is squared in the term subtracted from 36.",
+    "Same_mathematical_meanings": "yes",
+    "Rationales": "In the left image, the notation x² appears in the blue expression f(x) = x². In the right image, the notation x² appears in the formula y = 36 − x². The raised numeral applies the same operation, squaring, to the displayed base in each formula."
+  },
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The raised numeral 2 in x².",
+  "quality_review": {
+    "status": "gpt_review_passed",
+    "reviewer": "GPT-6.2",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "occurrence_count": {
+      "left": 1,
+      "right": 1
+    },
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The notation x² appears in the blue expression f(x) = x². Right image: The notation x² appears in the formula y = 36 − x².",
+    "eligible_for_strict_scoring": true
+  }
+}

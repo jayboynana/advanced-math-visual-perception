@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The 27° angle formed by the two radii at the right-hand vertex. Right image: The trapezoid with bases labeled 41 ft and 53 ft.",
+  "Mathematical_type": "Left image: angle. Right image: region.",
+  "Mathematical_meanings": "Left image: The shading highlights the 27° central angle between the radii. Right image: The shading designates the interior area of the trapezoid.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the feature highlights the angle between the two rays, as shown by the lavender wedge at the right-hand junction of the two radii. In the right image, it identifies a bounded geometric region for an area calculation, as shown by the pale green quadrilateral with bases labeled 41 ft and 53 ft."
+}

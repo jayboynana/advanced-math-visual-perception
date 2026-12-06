@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The upper vertex of the inscribed quadrilateral. Right image: The middle black point on the horizontal ray.",
-  "Mathematical_type": "Left image: point Right image: point",
-  "Mathematical_meanings": "Left image: A identifies the upper vertex of the inscribed quadrilateral. Right image: A identifies the middle black point on the horizontal ray.",
-  "Same_mathematical_meanings": "yes",
-  "Rationales": "On the left, A identifies the upper vertex of the inscribed quadrilateral. On the right, A identifies the middle black point on the horizontal ray. Both uses have the role of point name."
-}

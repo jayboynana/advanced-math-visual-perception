@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The position (1, 4) on the red curve, above the filled point at the same input. Right image: The origin O at the start of the rising trace.",
+  "Mathematical_type": "Left image: point. Right image: point.",
+  "Mathematical_meanings": "Left image: The hollow circle marks a hole in the plotted curve. Right image: The hollow circle excludes the origin from the displayed graph.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the hollow circle on the red trace at x = 1, above the corresponding filled point. The right image shows the hollow circle at the origin where the rising trace starts. Each hollow marker excludes its bound ordered pair from the plotted graph. The positions of the two excluded points belong to their respective bindings."
+}

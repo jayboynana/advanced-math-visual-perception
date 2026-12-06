@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The vertical segment TR. Right image: The circle with vertical diameter JL.",
+  "Mathematical_type": "Left image: length. Right image: length.",
+  "Mathematical_meanings": "Left image: x denotes the unknown length of the vertical segment TR. Right image: x denotes the unknown diameter of the circle with vertical diameter JL.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "On the left, x denotes the unknown length of the vertical segment TR. On the right, x denotes the unknown diameter of the circle with vertical diameter JL. Both are in the length category, with different roles as length of part of a triangle leg and circle diameter."
+}

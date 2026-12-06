@@ -1,27 +1,27 @@
-# AVP0537 — Numeric representation and conversion
+# AVP0537 — Mathematical roles of graphical elements
 
-![Left image](left.jpg)
+![Left image](left.png)
 ![Right image](right.png)
 
 ## Visual feature
 
-The notations 40° (left) and 40 (right).
+A region shaded with a single fill color.
 
 ## Visible evidence
 
-Left image: The notation 40° appears beside the arc at O. Right image: The notation 40 appears at the top of the vertical scale.
+Left image: The pale blue patch between the semicircle and the arc inside the square. Right image: The red wedge at M between MP and MS.
 
 ## Binding
 
-Left image: The angle at O between rays OD and OC. Right image: The highest labeled tick on the temperature axis of the monthly plot.
+Left image: The region inside the larger arc and outside the semicircle in the square. Right image: The angle at M between ray MP and the southward ray MS.
 
 ## Mathematical type
 
-Left image: angle Right image: temperature
+Left image: region. Right image: angle.
 
 ## Mathematical meanings
 
-Left image: 40° measures the angle at O formed by rays OD and OC. Right image: 40 is a tick value on the temperature axis.
+Left image: The shading selects the area inside the arc and outside the semicircle within the square. Right image: The shading highlights the 50° angle between MP and MS.
 
 ## Same mathematical meanings
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the notation 40° appears beside the arc at O. In the right image, the notation 40 appears at the top of the vertical scale. The left number represents an angle measure. The right number represents a temperature.
+In the left image, the feature identifies a bounded geometric region for an area calculation, as shown by the pale blue patch between the semicircle and the arc inside the square. In the right image, it highlights the angle between the two rays, as shown by the red wedge at M between MP and MS.

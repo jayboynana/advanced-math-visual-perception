@@ -5,23 +5,23 @@
 
 ## Visual feature
 
-The expressions π/4 (left) and (1/4)π (right).
+The decimal labels 8.5 (left) and −8.5 (right).
 
 ## Visible evidence
 
-Left image: The angle label π/4 at the origin. Right image: The first component, (1/4)π, of the upper orange point's coordinate label ((1/4)π,−2.2).
+Left image: The label 8.5 beside the short side on the left of the triangle. Right image: The second component, −8.5, of the lower orange point's coordinate label ((3/4)π,−8.5).
 
 ## Binding
 
-Left image: The angle at the origin between the positive x-axis and ray OA. Right image: The upper orange peak on the oscillating curve.
+Left image: The left sloping leg leading to the right-angle marker of triangle P. Right image: The lower orange point at the trough of the oscillating curve.
 
 ## Mathematical type
 
-Left image: angle Right image: coordinate
+Left image: length. Right image: coordinate.
 
 ## Mathematical meanings
 
-Left image: π/4 radians measures the angle from the positive x-axis to ray OA. Right image: π/4 is the x-coordinate of the upper orange peak.
+Left image: 8.5 gives the length of the left leg of the right triangle. Right image: The function's trough point has negative y-coordinate −8.5.
 
 ## Same mathematical meanings
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-The left notation is next to an angle arc, while the right notation is the first component of a plotted coordinate pair. The fractional layouts represent the same number, but the arc denotes angular magnitude and the coordinate pair gives a horizontal position.
+The label beside the left triangle side gives its positive length, 8.5. The second component of the right trough’s coordinate pair is −8.5. Their signed values and their mathematical types differ.

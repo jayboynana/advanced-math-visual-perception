@@ -1,32 +1,32 @@
-# AVP0056 — Mathematical roles of symbols
+# AVP0056 — Numeric representation and conversion
 
-![Left image](left.png)
+![Left image](left.jpg)
 ![Right image](right.png)
 
 ## Visual feature
 
-The lowercase letter y.
+The number 53°.
 
 ## Visible evidence
 
-Left image: y at the wedge between BA and BC. Right image: y at the label beside the longest vertical dimension arrow at the lighthouse.
+Left image: The notation 53° appears beside the arc at C. Right image: The notation 53° appears beside the purple wedge at B.
 
 ## Binding
 
-Left image: The angle ABC. Right image: The full vertical span from ground level to the top of the lighthouse.
+Left image: The angle at C between CA and CB. Right image: The angle at B between the westward ray and ray BC.
 
 ## Mathematical type
 
-Left image: angle Right image: length
+Left image: angle. Right image: angle.
 
 ## Mathematical meanings
 
-Left image: y denotes the unknown measure of the angle ABC. Right image: y denotes the unknown length of the full vertical span from ground level to the top of the lighthouse.
+Left image: 53° measures the marked angle between CA and CB. Right image: 53° measures the angle between the westward ray and BC.
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-On the left, y denotes the unknown measure of the angle ABC. On the right, y denotes the unknown length of the full vertical span from ground level to the top of the lighthouse.
+In the left image, the notation 53° appears beside the arc at C. In the right image, the notation 53° appears beside the purple wedge at B. Each number gives an angle measure of 53°.

@@ -1,0 +1,97 @@
+{
+  "pair_id": "AVP0085",
+  "schema_version": "0.10.1",
+  "language": "en",
+  "authoring_id": "v10_1_AVP0085",
+  "condition": "numeric_representation",
+  "condition_name": "Numeric representation and conversion",
+  "subcondition": "numeral_role_difference",
+  "type_class": "different type",
+  "semantic_relation": "different_meaning",
+  "annotation_status": "ai_visually_reviewed_draft",
+  "target_count": 1,
+  "target": {
+    "visual_information": "The number 8.",
+    "left_evidence": "The notation 8 appears at the left in D = 8.",
+    "right_evidence": "The notation 8 appears beneath the vertical dashed projection.",
+    "left_meaning": "8 is the diameter indicated by D.",
+    "right_meaning": "8 is the horizontal coordinate of the line segment's upper endpoint.",
+    "same_meaning": false,
+    "reason": "In the left image, the notation 8 appears at the left in D = 8. In the right image, the notation 8 appears beneath the vertical dashed projection. The left number represents a length. The right number represents a horizontal coordinate.",
+    "left_binding": "The diameter of the large left semicircle marked D.",
+    "right_binding": "The upper endpoint of the plotted line segment.",
+    "left_type": "length",
+    "right_type": "coordinate"
+  },
+  "left": {
+    "dataset": "DynaMath",
+    "source_revision": "bc7fcd1ae58caa445d61f6dc0c241b0bb8a7f4c6",
+    "config": "default",
+    "split": "sample_variant1",
+    "problem_index": "190",
+    "sample_index": "190",
+    "problem_version": "sample_variant1",
+    "source_subject": "plane geometry",
+    "source_metadata": {
+      "subject": "plane geometry",
+      "knowledge_level": "high school"
+    },
+    "original_relative_path": "image/image190.png",
+    "sha256": "845271d53dfdbd4a76fd926b2e0fdc314effe02f93c32ca8cbb4d07c09f6d648",
+    "width": 400,
+    "height": 400,
+    "original_image_modified": false,
+    "image_type": "geometry",
+    "image_path": "pairs/AVP0085/left.png"
+  },
+  "right": {
+    "dataset": "MV-MATH",
+    "source_revision": "b22144b7d9315ce30c7ee8ce1bbaaa7b52fa8674",
+    "config": "official_json",
+    "split": "benchmark",
+    "problem_index": "103_1",
+    "sample_index": "103_1",
+    "problem_version": "original",
+    "source_subject": "Statistics",
+    "source_metadata": {
+      "problem_id": 103,
+      "subject": "Statistics",
+      "grade": "Senior",
+      "difficulty": "Medium",
+      "image_relavance": "0",
+      "answer_type": "choice",
+      "image_index": 1
+    },
+    "image_type": "function",
+    "original_relative_path": "images/batch13-2024_06_15_8ff8ea6aee1f816a0b95g_0091_1.jpg",
+    "sha256": "d916f9a11a2b7fcb202f71d02a809e7c31ca2f70d87c9548dd605802fc0d4c7a",
+    "width": 331,
+    "height": 266,
+    "original_image_modified": false,
+    "image_path": "pairs/AVP0085/right.jpg"
+  },
+  "views": {
+    "type": "type/different type/AVP0085",
+    "condition": "condition/numeric_representation/AVP0085"
+  },
+  "label": {
+    "Binding": "Left image: The diameter of the large left semicircle marked D. Right image: The upper endpoint of the plotted line segment.",
+    "Mathematical_type": "Left image: length. Right image: coordinate.",
+    "Mathematical_meanings": "Left image: 8 is the diameter indicated by D. Right image: 8 is the horizontal coordinate of the line segment's upper endpoint.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "In the left image, the notation 8 appears at the left in D = 8. In the right image, the notation 8 appears beneath the vertical dashed projection. The left number represents a length. The right number represents a horizontal coordinate."
+  },
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The number 8.",
+  "quality_review": {
+    "status": "gpt_review_passed",
+    "reviewer": "GPT-6.2",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "occurrence_count": {
+      "left": 1,
+      "right": 1
+    },
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The notation 8 appears at the left in D = 8. Right image: The notation 8 appears beneath the vertical dashed projection.",
+    "eligible_for_strict_scoring": true
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "pair_id": "AVP0480",
+  "schema_version": "0.10.1",
+  "language": "en",
+  "authoring_id": "v10_1_AVP0480",
+  "condition": "numeric_representation",
+  "condition_name": "Numeric representation and conversion",
+  "subcondition": "same_angle_measure",
+  "type_class": "same type",
+  "semantic_relation": "same_meaning",
+  "annotation_status": "ai_visually_reviewed_draft",
+  "target_count": 1,
+  "target": {
+    "visual_information": "The number 30°.",
+    "left_evidence": "The number 30° is written next to the arc between AB and AH at A.",
+    "right_evidence": "The notation 30° appears beside the wedge at A.",
+    "left_meaning": "30° gives the measure of the angle between AB and AH.",
+    "right_meaning": "30° measures the angle from the baseline toward the top of the tree at the farther observation point.",
+    "same_meaning": true,
+    "reason": "In the left image, the number 30° is written next to the arc between AB and AH at A. In the right image, the notation 30° appears beside the wedge at A. Each number gives an angle measure of 30°.",
+    "left_binding": "The angle at A between AB and AH.",
+    "right_binding": "The angle of elevation at A between the horizontal baseline and the line of sight to treetop C.",
+    "left_type": "angle",
+    "right_type": "angle"
+  },
+  "left": {
+    "dataset": "MV-MATH",
+    "source_revision": "b22144b7d9315ce30c7ee8ce1bbaaa7b52fa8674",
+    "config": "official_json",
+    "split": "benchmark",
+    "problem_index": "1874_2",
+    "sample_index": "1874_2",
+    "problem_version": "original",
+    "source_subject": "Metric Geometry",
+    "source_metadata": {
+      "problem_id": 1874,
+      "subject": "Metric Geometry",
+      "grade": "Junior",
+      "difficulty": "Medium",
+      "image_relavance": "1",
+      "answer_type": "single-step",
+      "image_index": 2
+    },
+    "image_type": "geometry",
+    "original_relative_path": "images/batch29-2024_06_14_2b988f01d3dfec88a9c4g_0038_2.jpg",
+    "sha256": "a0a7b348674a37e175eac3f4f810fd1c28b1b697aab5dc845499bb0c72a22b40",
+    "width": 551,
+    "height": 337,
+    "original_image_modified": false,
+    "image_path": "pairs/AVP0480/left.jpg"
+  },
+  "right": {
+    "dataset": "MathVista",
+    "source_revision": "2b6ad69445fbb5695c9b165475e8decdbeb97747",
+    "config": "default",
+    "split": "testmini",
+    "problem_index": "523",
+    "sample_index": "523",
+    "problem_version": "original",
+    "image_type": "geometry",
+    "source_subject": "math-targeted-vqa",
+    "source_metadata": {
+      "category": "math-targeted-vqa",
+      "context": "geometry diagram",
+      "grade": "high school",
+      "img_height": 179,
+      "img_width": 285,
+      "language": "english",
+      "skills": [
+        "geometry reasoning",
+        "algebraic reasoning"
+      ],
+      "source": "UniGeo",
+      "split": "testmini",
+      "task": "geometry problem solving"
+    },
+    "original_relative_path": "images/523.jpg",
+    "sha256": "2a6e9b87c4e152dda6c6a0aaca204867a8788f6e0fb1e890e2fa1c9ac22bfc74",
+    "width": 285,
+    "height": 179,
+    "original_image_modified": false,
+    "image_path": "pairs/AVP0480/right.jpg"
+  },
+  "views": {
+    "type": "type/same type/AVP0480",
+    "condition": "condition/numeric_representation/AVP0480"
+  },
+  "label": {
+    "Binding": "Left image: The angle at A between AB and AH. Right image: The angle of elevation at A between the horizontal baseline and the line of sight to treetop C.",
+    "Mathematical_type": "Left image: angle. Right image: angle.",
+    "Mathematical_meanings": "Left image: 30° gives the measure of the angle between AB and AH. Right image: 30° measures the angle from the baseline toward the top of the tree at the farther observation point.",
+    "Same_mathematical_meanings": "yes",
+    "Rationales": "In the left image, the number 30° is written next to the arc between AB and AH at A. In the right image, the notation 30° appears beside the wedge at A. Each number gives an angle measure of 30°."
+  },
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The number 30°.",
+  "quality_review": {
+    "status": "gpt_review_passed",
+    "reviewer": "GPT-6.2",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "occurrence_count": {
+      "left": 1,
+      "right": 1
+    },
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The number 30° is written next to the arc between AB and AH at A. Right image: The notation 30° appears beside the wedge at A.",
+    "eligible_for_strict_scoring": true
+  }
+}

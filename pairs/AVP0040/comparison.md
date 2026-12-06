@@ -1,32 +1,32 @@
-# AVP0040 — Geometric markers
+# AVP0040 — Numeric representation and conversion
 
 ![Left image](left.png)
-![Right image](right.png)
+![Right image](right.jpg)
 
 ## Visual feature
 
-An upward-sloping dashed straight line.
+The standalone number 2.
 
 ## Visible evidence
 
-Left image: The rising red dashed diagonal from (−6, −1) to (10, 5). Right image: The rising black dashed line separating the shaded and unshaded half-planes.
+Left image: The notation 2 appears beside the arc at the intersection with line a. Right image: The notation 2 appears at the upper crossing beside the arc above line a.
 
 ## Binding
 
-Left image: The pair of opposite rectangle vertices (−6, −1) and (10, 5). Right image: The slanted edge of the shaded solution region.
+Left image: The angle below line a along side AC of the triangle. Right image: The angle above line a where it meets BC, to the right of BC.
 
 ## Mathematical type
 
-Left image: segment Right image: boundary
+Left image: angle identifier. Right image: angle identifier.
 
 ## Mathematical meanings
 
-Left image: It is an auxiliary diagonal connecting a pair of opposite vertices of the rectangle. Right image: The dashed line is the boundary that separates the shaded solution half-plane from the unshaded half-plane.
+Left image: 2 identifies the angle below line a where it meets the triangle’s side AC. Right image: 2 names the angle marked at that crossing.
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-The left image shows the rising red dashed diagonal from (−6, −1) to (10, 5), where the dashes join opposite vertices and trace a diagonal inside the rectangle. The right image shows the rising black dashed line separating the shaded and unshaded half-planes, where the dashed line separates the shaded solution half-plane from the unshaded side.
+In the left image, the notation 2 appears beside the arc at the intersection with line a. In the right image, the notation 2 appears at the upper crossing beside the arc above line a. The unadorned number 2 serves as the local index of the marked angle in each diagram.

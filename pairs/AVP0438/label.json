@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The orange point in the three-dimensional coordinate plot. Right image: Segment SQ on the lower horizontal side of triangle PRQ.",
+  "Mathematical_type": "Left image: coordinate. Right image: length.",
+  "Mathematical_meanings": "Left image: 5 gives the first coordinate of the orange point. Right image: 5 gives the lower segment length SQ.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the notation 5 appears as the first entry of the orange point label (5, 2, 1). In the right image, the notation 5 appears below SQ. The left number represents a horizontal coordinate. The right number represents a length."
+}

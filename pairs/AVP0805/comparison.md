@@ -1,0 +1,32 @@
+# AVP0805 — Mathematical roles of symbols
+
+![Left image](left.png)
+![Right image](right.png)
+
+## Visual feature
+
+The lowercase letter f.
+
+## Visible evidence
+
+Left image: f at the label beside the cyan parabola. Right image: f at the f in the exponential formula.
+
+## Binding
+
+Left image: The function graphed as the cyan parabola y = 5x − x². Right image: The exponential function f(x) = 2ˣ.
+
+## Mathematical type
+
+Left image: function. Right image: function.
+
+## Mathematical meanings
+
+Left image: f names the function graphed as the cyan parabola y = 5x − x². Right image: f names the exponential function f(x) = 2ˣ.
+
+## Same mathematical meanings
+
+yes
+
+## Rationales
+
+On the left, f names the function graphed as the cyan parabola y = 5x − x². On the right, f names the exponential function f(x) = 2ˣ. Both uses have the role of function name.

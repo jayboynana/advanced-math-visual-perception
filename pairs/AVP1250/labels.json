@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: Row 1, column 2 of matrix A. Right image: Row 2, column 2 of matrix A.",
-  "Mathematical_type": "Left image: matrix entry Right image: matrix entry",
-  "Mathematical_meanings": "Left image: −2 is the top-right entry of A. Right image: 2 is the bottom-right entry of A.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "In the left image, the notation −2 appears in the top-right cell of matrix A. In the right image, the notation 2 appears in the bottom-right cell of matrix A. Each number is a matrix entry, and the entries have opposite signs."
-}

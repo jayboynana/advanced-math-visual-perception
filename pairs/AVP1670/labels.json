@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The right endpoint of the horizontal leg. Right image: The smaller tilted square region attached to the triangle.",
-  "Mathematical_type": "Left image: point Right image: region",
-  "Mathematical_meanings": "Left image: B identifies the right endpoint of the horizontal leg. Right image: B names the smaller tilted square region attached to the triangle.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "On the left, B identifies the right endpoint of the horizontal leg. On the right, B names the smaller tilted square region attached to the triangle."
-}

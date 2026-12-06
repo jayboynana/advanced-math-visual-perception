@@ -1,0 +1,96 @@
+{
+  "pair_id": "AVP0815",
+  "schema_version": "0.10.1",
+  "language": "en",
+  "authoring_id": "v10_1_AVP0815",
+  "condition": "symbolic_roles",
+  "condition_name": "Mathematical roles of symbols",
+  "subcondition": "length_same",
+  "type_class": "same type",
+  "semantic_relation": "different_meaning",
+  "annotation_status": "ai_visually_reviewed_draft",
+  "target_count": 1,
+  "target": {
+    "visual_information": "The lowercase letter y.",
+    "left_evidence": "y at the label beside the longest vertical dimension arrow at the lighthouse.",
+    "right_evidence": "y at the label on the bottom arrow spanning the full width.",
+    "left_meaning": "y denotes the unknown length of the full vertical span from ground level to the top of the lighthouse.",
+    "right_meaning": "y denotes the unknown length of the full horizontal span between the outer projections.",
+    "same_meaning": false,
+    "reason": "On the left, y denotes the unknown length of the full vertical span from ground level to the top of the lighthouse. On the right, y denotes the unknown length of the full horizontal span between the outer projections. Both are in the length category, with different roles as overall vertical height and overall horizontal width.",
+    "left_binding": "The full vertical span from ground level to the top of the lighthouse.",
+    "right_binding": "The full horizontal span between the outer projections.",
+    "left_type": "length",
+    "right_type": "length"
+  },
+  "left": {
+    "dataset": "MathVerse",
+    "source_revision": "3bc86196678bad115a923d2851c6821dbe235939",
+    "config": "testmini",
+    "split": "testmini",
+    "problem_index": "366",
+    "sample_index": "1829",
+    "problem_version": "Vision Dominant",
+    "source_subject": "Plane Geometry",
+    "source_metadata": {
+      "split": "testmini",
+      "source": "Geo2D_collected",
+      "subject": "Plane Geometry",
+      "subfield": "Applied"
+    },
+    "original_relative_path": "images_version_5/image_366.png",
+    "original_image_modified": false,
+    "image_type": "geometry",
+    "image_path": "pairs/AVP0815/left.png",
+    "sha256": "f1340605db234a42009b547cce8d64ff9476457a1f71b7ab8879f59625ae21e7",
+    "width": 322,
+    "height": 296
+  },
+  "right": {
+    "dataset": "MathVerse",
+    "source_revision": "3bc86196678bad115a923d2851c6821dbe235939",
+    "config": "testmini",
+    "split": "testmini",
+    "problem_index": "358",
+    "sample_index": "1789",
+    "problem_version": "Vision Dominant",
+    "source_subject": "Plane Geometry",
+    "source_metadata": {
+      "split": "testmini",
+      "source": "Geo2D_collected",
+      "subject": "Plane Geometry",
+      "subfield": "Length"
+    },
+    "original_relative_path": "images_version_5/image_358.png",
+    "original_image_modified": false,
+    "image_type": "geometry",
+    "image_path": "pairs/AVP0815/right.png",
+    "sha256": "d1f3f04ff55352a0669c69d313ea380616babd052f8b5c9fe0ccd4870741b4d7",
+    "width": 324,
+    "height": 310
+  },
+  "views": {
+    "type": "type/same type/AVP0815",
+    "condition": "condition/symbolic_roles/AVP0815"
+  },
+  "label": {
+    "Binding": "Left image: The full vertical span from ground level to the top of the lighthouse. Right image: The full horizontal span between the outer projections.",
+    "Mathematical_type": "Left image: length. Right image: length.",
+    "Mathematical_meanings": "Left image: y denotes the unknown length of the full vertical span from ground level to the top of the lighthouse. Right image: y denotes the unknown length of the full horizontal span between the outer projections.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "On the left, y denotes the unknown length of the full vertical span from ground level to the top of the lighthouse. On the right, y denotes the unknown length of the full horizontal span between the outer projections. Both are in the length category, with different roles as overall vertical height and overall horizontal width."
+  },
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The lowercase letter y.",
+  "quality_review": {
+    "status": "gpt_review_passed",
+    "reviewer": "GPT-6.2",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "occurrence_count": {
+      "left": 1,
+      "right": 1
+    },
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: y at the label beside the longest vertical dimension arrow at the lighthouse. Right image: y at the label on the bottom arrow spanning the full width.",
+    "eligible_for_strict_scoring": true
+  }
+}

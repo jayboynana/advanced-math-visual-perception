@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The first bracketed matrix. Right image: The top output element reached by the arrow from 2.",
-  "Mathematical_type": "Left image: matrix Right image: set element",
-  "Mathematical_meanings": "Left image: A names the first bracketed matrix. Right image: A identifies the top output element reached by the arrow from 2.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "On the left, A names the first bracketed matrix. On the right, A identifies the top output element reached by the arrow from 2."
-}

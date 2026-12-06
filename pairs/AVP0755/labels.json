@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The two endpoints of the side labeled a. Right image: The two acute-angle vertices of the right triangle, joined by the bottom side.",
+  "Mathematical_type": "Left image: segment. Right image: segment.",
+  "Mathematical_meanings": "Left image: The horizontal segment is the designated base of the triangle. Right image: The horizontal segment forms the lower side of the triangle, opposite the right-angle marker at the upper vertex. It is the triangle’s hypotenuse.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left image shows the bottom side marked a. The right image shows the bottom blue side joining the two lower vertices. The right segment is opposite the marked right angle, so it serves as the hypotenuse. The left segment serves as the lower side of its triangle."
+}

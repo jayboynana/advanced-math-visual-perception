@@ -1,27 +1,27 @@
 # AVP0008 — Numeric representation and conversion
 
 ![Left image](left.png)
-![Right image](right.png)
+![Right image](right.jpg)
 
 ## Visual feature
 
-The decimal 1.2 in both images.
+The number 4 in both images.
 
 ## Visible evidence
 
-Left image: The first component, 1.2, of the orange peak point's coordinate label (1.2,5.5). Right image: The second component, 1.2, of the orange point's coordinate label (2π/3,1.2).
+Left image: The 4 in the equation y=4^x beside the curve. Right image: The 4 in the equation y=4−x beside the straight line.
 
 ## Binding
 
-Left image: The marked orange peak of the curve. Right image: The orange point on the dashed horizontal guide.
+Left image: The exponential term 4ˣ in the function rule. Right image: The linear equation y = 4 − x.
 
 ## Mathematical type
 
-Left image: coordinate Right image: coordinate
+Left image: exponential base. Right image: additive constant.
 
 ## Mathematical meanings
 
-Left image: The orange peak point has x-coordinate 1.2. Right image: The corresponding orange point has y-coordinate 1.2.
+Left image: 4 is the base raised to the power x in the exponential function. Right image: The linear function expression has constant term 4.
 
 ## Same mathematical meanings
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-The left 1.2 is the first entry of the orange peak’s coordinate pair. The right 1.2 is the second entry of the indicated point’s pair. The two entries are coordinates with equal numbers but along different axes.
+The left image shows the 4 in the equation y=4^x beside the curve. The right image shows the 4 in the equation y=4−x beside the straight line. The left number represents an exponential base. The right number represents an additive constant.

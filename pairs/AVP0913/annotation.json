@@ -1,0 +1,99 @@
+{
+  "pair_id": "AVP0913",
+  "schema_version": "0.10.1",
+  "language": "en",
+  "authoring_id": "v10_1_AVP0913",
+  "condition": "symbolic_roles",
+  "condition_name": "Mathematical roles of symbols",
+  "subcondition": "circle_center_same",
+  "type_class": "same type",
+  "semantic_relation": "same_meaning",
+  "annotation_status": "ai_visually_reviewed_draft",
+  "target_count": 1,
+  "target": {
+    "visual_information": "The uppercase letter O.",
+    "left_evidence": "O at the center dot along AC.",
+    "right_evidence": "O at the dot on the line through the middle of the circle.",
+    "left_meaning": "O names the center of the shown circle.",
+    "right_meaning": "O names the center of the shown circle.",
+    "same_meaning": true,
+    "reason": "On the left, O names the center of the shown circle. On the right, O names the center of the shown circle. Both uses have the role of circle center name.",
+    "left_binding": "The center dot along AC.",
+    "right_binding": "The center of the circle, the dot on the line through the middle of the circle.",
+    "left_type": "point",
+    "right_type": "point"
+  },
+  "left": {
+    "dataset": "MathVerse",
+    "source_revision": "3bc86196678bad115a923d2851c6821dbe235939",
+    "config": "testmini",
+    "split": "testmini",
+    "problem_index": "4",
+    "sample_index": "19",
+    "problem_version": "Vision Dominant",
+    "source_subject": "Plane Geometry",
+    "source_metadata": {
+      "split": "testmini",
+      "source": "GeoQA",
+      "subject": "Plane Geometry",
+      "subfield": "Angle"
+    },
+    "original_relative_path": "images_version_5/image_4.png",
+    "original_image_modified": false,
+    "image_type": "geometry",
+    "image_path": "pairs/AVP0913/left.png",
+    "sha256": "b6ac8b6724c9574d587e72c5a6414c1e35871f0afffab2911903bf2e7d989dca",
+    "width": 301,
+    "height": 231
+  },
+  "right": {
+    "dataset": "MV-MATH",
+    "source_revision": "b22144b7d9315ce30c7ee8ce1bbaaa7b52fa8674",
+    "config": "official_json",
+    "split": "benchmark",
+    "problem_index": "219_1",
+    "sample_index": "219_1",
+    "problem_version": "original",
+    "source_subject": "Metric Geometry",
+    "source_metadata": {
+      "problem_id": 219,
+      "subject": "Metric Geometry",
+      "grade": "Junior",
+      "difficulty": "Medium",
+      "image_relavance": "0",
+      "answer_type": "choice",
+      "image_index": 1
+    },
+    "image_type": "geometry",
+    "original_relative_path": "images/batch19-2024_05_24_b0b9f062b2d178a3a8f6g_0044_1.jpg",
+    "sha256": "08df38bbcdac59b1a4c7a0842c52588ab7c4d69780f4947952b82203a9709eac",
+    "width": 283,
+    "height": 197,
+    "original_image_modified": false,
+    "image_path": "pairs/AVP0913/right.jpg"
+  },
+  "views": {
+    "type": "type/same type/AVP0913",
+    "condition": "condition/symbolic_roles/AVP0913"
+  },
+  "label": {
+    "Binding": "Left image: The center dot along AC. Right image: The center of the circle, the dot on the line through the middle of the circle.",
+    "Mathematical_type": "Left image: point. Right image: point.",
+    "Mathematical_meanings": "Left image: O names the center of the shown circle. Right image: O names the center of the shown circle.",
+    "Same_mathematical_meanings": "yes",
+    "Rationales": "On the left, O names the center of the shown circle. On the right, O names the center of the shown circle. Both uses have the role of circle center name."
+  },
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The uppercase letter O.",
+  "quality_review": {
+    "status": "gpt_review_passed",
+    "reviewer": "GPT-6.2",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "occurrence_count": {
+      "left": 1,
+      "right": 1
+    },
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: O at the center dot along AC. Right image: O at the dot on the line through the middle of the circle.",
+    "eligible_for_strict_scoring": true
+  }
+}

@@ -1,87 +1,90 @@
 {
   "pair_id": "AVP0624",
-  "schema_version": "0.10.0",
+  "schema_version": "0.10.1",
   "language": "en",
-  "authoring_id": "v10_AVP0624",
-  "condition": "numeric_representation",
-  "condition_name": "Numeric representation and conversion",
-  "subcondition": "numeral_role_difference",
-  "type_class": "different type",
+  "authoring_id": "v10_1_AVP0624",
+  "condition": "graphical_roles",
+  "condition_name": "Mathematical roles of graphical elements",
+  "subcondition": "u_shaped_curve",
+  "type_class": "same type",
   "semantic_relation": "different_meaning",
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "The notations 6 ft (left) and 6 (right).",
-    "left_evidence": "The notation 6 ft appears beside the left slanted side.",
-    "right_evidence": "The notation 6 appears below the right intercept.",
-    "left_meaning": "6 ft measures the slanted side.",
-    "right_meaning": "6 s is the time at which the height returns to zero.",
+    "visual_information": "A smooth U-shaped curve.",
+    "left_evidence": "The U-shaped trace with its lowest point at the origin.",
+    "right_evidence": "The U-shaped trace with its lowest point where the curve touches the horizontal axis at x = −1.",
+    "left_meaning": "The trace plots a function whose minimum is at the origin.",
+    "right_meaning": "The trace plots a function whose minimum is where the curve touches the horizontal axis at x = −1.",
     "same_meaning": false,
-    "reason": "In the left image, the notation 6 ft appears beside the left slanted side. In the right image, the notation 6 appears below the right intercept. The left number represents a length. The right number represents a time.",
-    "left_binding": "The left sloping side of the parallelogram.",
-    "right_binding": "The positive time at which the plotted height returns to zero.",
-    "left_type": "length",
-    "right_type": "time"
+    "reason": "The left image shows the U-shaped trace with its lowest point at the origin. The right image shows the U-shaped trace with its lowest point where the curve touches the horizontal axis at x = −1. Their lowest points occupy different coordinates, so the curves encode different input-to-output assignments.",
+    "left_binding": "The function traced by the purple curve with its minimum at the origin.",
+    "right_binding": "The function traced by the curve touching the horizontal axis at x = −1.",
+    "left_type": "function",
+    "right_type": "function"
   },
   "left": {
     "dataset": "DynaMath",
     "source_revision": "bc7fcd1ae58caa445d61f6dc0c241b0bb8a7f4c6",
     "config": "default",
     "split": "sample_variant1",
-    "problem_index": "41",
-    "sample_index": "41",
+    "problem_index": "52",
+    "sample_index": "52",
     "problem_version": "sample_variant1",
-    "source_subject": "plane geometry",
+    "source_subject": "analytic geometry",
     "source_metadata": {
-      "subject": "plane geometry",
-      "knowledge_level": "high school"
+      "subject": "analytic geometry",
+      "knowledge_level": "undergraduate"
     },
-    "original_relative_path": "image/image41.png",
-    "sha256": "78116ff3641142051903ed0779fcf30b5a30bd8bf62551c32c9a718da23072fd",
-    "width": 330,
-    "height": 328,
+    "original_relative_path": "image/image52.png",
+    "sha256": "8243bb7b95e297b79aaae970e20e8dc671c63c8a53e9a69b8d17620446e3520a",
+    "width": 640,
+    "height": 480,
     "original_image_modified": false,
-    "image_type": "geometry",
+    "image_type": "function",
     "image_path": "pairs/AVP0624/left.png"
   },
   "right": {
-    "dataset": "MV-MATH",
-    "source_revision": "b22144b7d9315ce30c7ee8ce1bbaaa7b52fa8674",
-    "config": "official_json",
+    "dataset": "VisioMath",
+    "source_revision": "4a912153e110001da261917902e1d3cc163b7c6a",
+    "config": "default",
     "split": "benchmark",
-    "problem_index": "624_1",
-    "sample_index": "624_1",
+    "problem_index": "16_A",
+    "sample_index": "16",
     "problem_version": "original",
-    "source_subject": "Algebra",
-    "source_metadata": {
-      "problem_id": 624,
-      "subject": "Algebra",
-      "grade": "Senior",
-      "difficulty": "Medium",
-      "image_relavance": "0",
-      "answer_type": "choice",
-      "image_index": 1
-    },
     "image_type": "function",
-    "original_relative_path": "images/batch8-2024_06_14_39f616e1ffa2dea341d7g_0005_1.jpg",
-    "sha256": "1ff681577ca43b541486c805cb6d0804fef421ad2cba9997815ba605e7af7380",
-    "width": 271,
-    "height": 277,
+    "source_subject": "Analytic Geometry",
+    "source_metadata": {
+      "upstream_question_index": 16,
+      "image_role": "A"
+    },
+    "original_relative_path": "images/16_A.jpg",
+    "sha256": "abb049e6f6ea9a3f30a1119ad53a9f40db76b9c58b44a33a3bda4f4cd6ba97ef",
+    "width": 145,
+    "height": 129,
     "original_image_modified": false,
-    "image_path": "pairs/AVP0624/right.jpg"
+    "image_path": null,
+    "image_archive": {
+      "url": "https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip",
+      "member": "images/16_A.jpg",
+      "start": 7068003,
+      "length": 2186,
+      "method": 8,
+      "media_type": "image/jpeg"
+    }
   },
   "views": {
-    "type": "type/different type/AVP0624",
-    "condition": "condition/numeric_representation/AVP0624"
+    "type": "type/same type/AVP0624",
+    "condition": "condition/graphical_roles/AVP0624"
   },
   "label": {
-    "Binding": "Left image: The left sloping side of the parallelogram. Right image: The positive time at which the plotted height returns to zero.",
-    "Mathematical_type": "Left image: length Right image: time",
-    "Mathematical_meanings": "Left image: 6 ft measures the slanted side. Right image: 6 s is the time at which the height returns to zero.",
+    "Binding": "Left image: The function traced by the purple curve with its minimum at the origin. Right image: The function traced by the curve touching the horizontal axis at x = −1.",
+    "Mathematical_type": "Left image: function. Right image: function.",
+    "Mathematical_meanings": "Left image: The trace plots a function whose minimum is at the origin. Right image: The trace plots a function whose minimum is where the curve touches the horizontal axis at x = −1.",
     "Same_mathematical_meanings": "no",
-    "Rationales": "In the left image, the notation 6 ft appears beside the left slanted side. In the right image, the notation 6 appears below the right intercept. The left number represents a length. The right number represents a time."
+    "Rationales": "The left image shows the U-shaped trace with its lowest point at the origin. The right image shows the U-shaped trace with its lowest point where the curve touches the horizontal axis at x = −1. Their lowest points occupy different coordinates, so the curves encode different input-to-output assignments."
   },
-  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The notations 6 ft (left) and 6 (right).",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A smooth U-shaped curve.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
@@ -91,7 +94,7 @@
       "right": 1
     },
     "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
-    "finding": "Left image: The notation 6 ft appears beside the left slanted side. Right image: The notation 6 appears below the right intercept.",
+    "finding": "Left image: The U-shaped trace with its lowest point at the origin. Right image: The U-shaped trace with its lowest point where the curve touches the horizontal axis at x = −1.",
     "eligible_for_strict_scoring": true
   }
 }

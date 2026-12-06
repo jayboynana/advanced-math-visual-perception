@@ -5,28 +5,28 @@
 
 ## Visual feature
 
-The expressions 45° (left) and (1/4)π (right).
+The numeral 2 in the expressions (x − 3)² and x^2.
 
 ## Visible evidence
 
-Left image: The single 45° label inside the red angle at A. Right image: The (1/4)π expression as the first component of the upper orange point annotation.
+Left image: The notation (x − 3)² appears within the radical in the formula above the semicircle. Right image: The notation x^2 appears in the first branch formula with coefficient 2.
 
 ## Binding
 
-Left image: The angle at A between the northward ray and ray AP. Right image: The upper orange peak on the oscillating curve.
+Left image: The base x − 3 in the power under the square root. Right image: The base x in the term 2x² of the first formula.
 
 ## Mathematical type
 
-Left image: angle Right image: coordinate
+Left image: exponent. Right image: exponent.
 
 ## Mathematical meanings
 
-Left image: 45° measures the angle between ray AP and the northward ray at A. Right image: π/4 is the x-coordinate of the upper orange peak.
+Left image: The difference x − 3 is squared under the radical. Right image: The variable x is squared in the first branch expression.
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-The left notation is inside the arc at A, where it measures an angle of 45°. The right notation is the first component of the marked peak’s coordinate pair, where it gives x = π/4. Converting 45° gives π/4 radians, while the two diagrams assign these equal numbers to different mathematical quantities.
+In the left image, the notation (x − 3)² appears within the radical in the formula above the semicircle. In the right image, the notation x^2 appears in the first branch formula with coefficient 2. The raised numeral applies the same operation, squaring, to the displayed base in each formula.

@@ -1,27 +1,27 @@
-# AVP0579 — Numeric representation and conversion
+# AVP0579 — Mathematical roles of graphical elements
 
-![Left image](left.jpg)
-![Right image](right.jpg)
+![Left image](left.png)
+[Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/643_A.jpg`
 
 ## Visual feature
 
-The number 8.
+A solid straight line sloping downward from left to right.
 
 ## Visible evidence
 
-Left image: The notation 8 appears by the right slanted edge. Right image: The notation 8 appears beneath the vertical dashed projection.
+Left image: The green line through the marked point near (−1, 0). Right image: The straight trace descending from upper left to lower right through the axes.
 
 ## Binding
 
-Left image: The triangle's right sloping side. Right image: The upper endpoint of the plotted line segment.
+Left image: The input-output relation traced by the green line through the highlighted intercept. Right image: The input-output relation traced by the line across both axes.
 
 ## Mathematical type
 
-Left image: length Right image: coordinate
+Left image: function. Right image: function.
 
 ## Mathematical meanings
 
-Left image: 8 is the right slanted side length of the triangle. Right image: 8 is the horizontal coordinate of the line segment's upper endpoint.
+Left image: The straight graph represents a function with a negative slope and a negative vertical intercept. Right image: The straight graph represents a function with a negative slope and a positive vertical intercept.
 
 ## Same mathematical meanings
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the notation 8 appears by the right slanted edge. In the right image, the notation 8 appears beneath the vertical dashed projection. The left number represents a length. The right number represents a horizontal coordinate.
+The left image shows the green line through the marked point near (−1, 0). The right image shows the straight trace descending from upper left to lower right through the axes. The left graph meets the vertical axis below the origin, while the right graph meets the vertical axis above the origin. The straight traces share a function type and encode different intercepts.

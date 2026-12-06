@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The angle between due south from Sydney and the route to the plane. Right image: The line segment’s right endpoint projected to the horizontal axis.",
+  "Mathematical_type": "Left image: angle. Right image: coordinate.",
+  "Mathematical_meanings": "Left image: b denotes the unknown measure of the angle between due south from Sydney and the route to the plane. Right image: b gives the x-coordinate of the right endpoint of the plotted trace.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "On the left, b denotes the unknown measure of the angle between due south from Sydney and the route to the plane. On the right, b gives the x-coordinate of the right endpoint of the plotted trace."
+}

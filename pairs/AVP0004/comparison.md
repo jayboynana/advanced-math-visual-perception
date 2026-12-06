@@ -17,7 +17,7 @@ Left image: Segment AB, the vertical leg of triangle ABC. Right image: The verti
 
 ## Mathematical type
 
-Left image: length Right image: length
+Left image: length. Right image: length.
 
 ## Mathematical meanings
 

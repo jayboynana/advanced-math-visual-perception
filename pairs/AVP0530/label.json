@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The part of the parallelogram outside the circular cutout. Right image: The angle at O between the downward vertical ray and OA.",
+  "Mathematical_type": "Left image: region. Right image: angle.",
+  "Mathematical_meanings": "Left image: The shading selects the area of the parallelogram after removing the disk. Right image: The shading highlights the angle between the downward reference direction and OA.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the feature identifies a bounded geometric region for an area calculation, as shown by the gray parallelogram interior surrounding the white circular cutout. In the right image, it highlights the angle between the two rays, as shown by the cyan wedge next to 32° at O."
+}

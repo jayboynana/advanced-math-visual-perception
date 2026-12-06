@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The top interval of the piecewise y-versus-x trace. Right image: The middle interval of the plot of y in meters against time in minutes.",
-  "Mathematical_type": "Left image: function Right image: function",
-  "Mathematical_meanings": "Left image: The graph segment gives an interval of constant positive output. Right image: The plotted horizontal segment shows that y, measured in meters, remains constant across the middle time interval.",
-  "Same_mathematical_meanings": "yes",
-  "Rationales": "The left image shows the flat top of the plotted piecewise trace, and the right image shows the flat center of the three-piece trace at positive height. In each context, the specified feature shows that the plotted output stays constant over an interval."
-}

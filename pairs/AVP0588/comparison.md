@@ -1,32 +1,32 @@
-# AVP0588 — Numeric representation and conversion
+# AVP0588 — Mathematical roles of graphical elements
 
-![Left image](left.jpg)
-![Right image](right.jpg)
+![Left image](left.png)
+![Right image](right.png)
 
 ## Visual feature
 
-The standalone number 2.
+A smooth U-shaped curve.
 
 ## Visible evidence
 
-Left image: The notation 2 appears above the arc to the right of the ray. Right image: The notation 2 appears next to the lower intersection arc.
+Left image: The U-shaped trace with its lowest point near (10, −10). Right image: The U-shaped trace with its lowest point at the origin.
 
 ## Binding
 
-Left image: The right marked angle between the sloped ray and rightward horizontal ray at their common vertex. Right image: The marked angle just above the lower of the two near-horizontal lines.
+Left image: The function f traced by the dark-blue curve with its minimum near x = 10. Right image: The function traced by the narrower blue U-shaped curve.
 
 ## Mathematical type
 
-Left image: angle identifier Right image: angle identifier
+Left image: function. Right image: function.
 
 ## Mathematical meanings
 
-Left image: 2 names the right marked angle at the vertex. Right image: 2 names the lower marked angle.
+Left image: The trace plots a function whose minimum is near (10, −10). Right image: The trace plots a function whose minimum is at the origin.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-In the left image, the notation 2 appears above the arc to the right of the ray. In the right image, the notation 2 appears next to the lower intersection arc. The unadorned number 2 serves as the local index of the marked angle in each diagram.
+The left image shows the U-shaped trace with its lowest point near (10, −10). The right image shows the U-shaped trace with its lowest point at the origin. Their lowest points occupy different coordinates, so the curves encode different input-to-output assignments.

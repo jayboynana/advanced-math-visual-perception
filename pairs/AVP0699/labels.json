@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The function labeled y₁ = x³. Right image: The rear portion of the cylinder’s lower circular rim.",
+  "Mathematical_type": "Left image: function. Right image: boundary.",
+  "Mathematical_meanings": "Left image: The dashed trace is the graph of the cubic labeled y₁ = x³, distinguished from the neighboring solid curve. Right image: The dashed arc shows the hidden part of the cylinder’s circular bottom rim.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the feature plots a function distinguishable from the solid trace, as shown by the red dashed increasing cubic-shaped curve to the right of the blue trace. In the right image, it shows the occluded part of a circular rim, as shown by the dashed arc at the rear of the lower cylinder rim."
+}

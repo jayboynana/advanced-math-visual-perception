@@ -1,27 +1,27 @@
 # AVP0046 — Geometric markers
 
-![Left image](left.png)
+![Left image](left.jpg)
 ![Right image](right.png)
 
 ## Visual feature
 
-An upward-opening dashed curve.
+A dashed curve.
 
 ## Visible evidence
 
-Left image: The upward-opening dashed arc from A to B in the left inner circle. Right image: The upward-opening dashed magenta curve to the left of the cyan graph.
+Left image: The dashed curved rear portion of the cone base. Right image: The dashed magenta parabola labeled g.
 
 ## Binding
 
-Left image: The left inner circle between A and B. Right image: The magenta parabola labeled g.
+Left image: The circular base rim of the cone in the right-hand drawing. Right image: The magenta parabola labeled g.
 
 ## Mathematical type
 
-Left image: boundary Right image: function
+Left image: boundary. Right image: function.
 
 ## Mathematical meanings
 
-Left image: The upward-opening dashed arc is the lower half of the circumference of the left inner circle. Right image: It represents the graph of function g, distinguishing it from the cyan solid graph of function f.
+Left image: The arc traces the hidden portion of the circular base rim. Right image: The curve traces the graph of function g.
 
 ## Same mathematical meanings
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-The left image shows the upward-opening dashed arc from A to B in the left inner circle, where the upward-opening dashes form the lower semicircle of an inner circle. The right image shows the upward-opening dashed magenta curve to the left of the cyan graph, where the dashed curve plots the function’s output against its input.
+The left curve continues the rear part of the cone’s base rim, so the dashes indicate an occluded boundary. The right curve is the plotted parabola g, with its dashes distinguishing it from the solid trace. The boundary of a solid and the graph of a function have different mathematical roles.

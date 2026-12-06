@@ -1,27 +1,27 @@
-# AVP0035 — Geometric markers
+# AVP0035 — Numeric representation and conversion
 
 ![Left image](left.png)
 ![Right image](right.png)
 
 ## Visual feature
 
-A small square where a vertical line meets a horizontal line.
+The raised numeral 2 in the expressions x² and (x − 2)².
 
 ## Visible evidence
 
-Left image: The small unfilled square at the upper intersection of lines ℓ and k. Right image: The unfilled square where the downward projection reaches the x-axis left of the origin.
+Left image: The notation x² appears in the blue expression f(x) = x². Right image: The notation (x − 2)² appears next to the upper-right branch formula.
 
 ## Binding
 
-Left image: Lines k and ℓ at their upper intersection. Right image: The vertical projection from the blue point and the horizontal x-axis at x = −4.
+Left image: The base x in the plotted function f(x) = x². Right image: The base x − 2 in the formula of the right-hand branch.
 
 ## Mathematical type
 
-Left image: perpendicularity Right image: perpendicularity
+Left image: exponent. Right image: exponent.
 
 ## Mathematical meanings
 
-Left image: It indicates that k is perpendicular to ℓ. Right image: The square marks the perpendicular meeting of the blue point’s vertical projection and the x-axis.
+Left image: The variable x is squared in the displayed function rule. Right image: The expression x − 2 is squared for the right-hand branch.
 
 ## Same mathematical meanings
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-The left image shows the small unfilled square at the upper intersection of lines ℓ and k, and the right image shows the unfilled square where the downward projection reaches the x-axis left of the origin. In both images, the square at the junction marks a 90° angle between the indicated lines or segments.
+In the left image, the notation x² appears in the blue expression f(x) = x². In the right image, the notation (x − 2)² appears next to the upper-right branch formula. The raised numeral applies the same operation, squaring, to the displayed base in each formula.

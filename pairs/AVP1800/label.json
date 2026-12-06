@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The first marked position on the horizontal axis. Right image: The sine function shown above the plot.",
-  "Mathematical_type": "Left image: coordinate Right image: parameter",
-  "Mathematical_meanings": "Left image: a marks a reference input on the horizontal axis. Right image: a sets the vertical scale of the sine function shown above the plot, with amplitude |a|.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "On the left, a marks a reference input on the horizontal axis. On the right, a sets the vertical scale of the sine function shown above the plot, with amplitude |a|."
-}

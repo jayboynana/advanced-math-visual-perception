@@ -1,0 +1,97 @@
+{
+  "pair_id": "AVP0068",
+  "schema_version": "0.10.1",
+  "language": "en",
+  "authoring_id": "v10_1_AVP0068",
+  "condition": "numeric_representation",
+  "condition_name": "Numeric representation and conversion",
+  "subcondition": "numeral_role_difference",
+  "type_class": "different type",
+  "semantic_relation": "different_meaning",
+  "annotation_status": "ai_visually_reviewed_draft",
+  "target_count": 1,
+  "target": {
+    "visual_information": "The notations 40° (left) and 40 (right).",
+    "left_evidence": "The notation 40° appears beside the arc at O.",
+    "right_evidence": "The notation 40 appears at the top of the vertical scale.",
+    "left_meaning": "40° measures the angle at O formed by rays OD and OC.",
+    "right_meaning": "40 is a tick value on the temperature axis.",
+    "same_meaning": false,
+    "reason": "In the left image, the notation 40° appears beside the arc at O. In the right image, the notation 40 appears at the top of the vertical scale. The left number represents an angle measure. The right number represents a temperature.",
+    "left_binding": "The angle at O between rays OD and OC.",
+    "right_binding": "The highest labeled tick on the temperature axis of the monthly plot.",
+    "left_type": "angle",
+    "right_type": "temperature"
+  },
+  "left": {
+    "dataset": "MV-MATH",
+    "source_revision": "b22144b7d9315ce30c7ee8ce1bbaaa7b52fa8674",
+    "config": "official_json",
+    "split": "benchmark",
+    "problem_index": "1830_2",
+    "sample_index": "1830_2",
+    "problem_version": "original",
+    "source_subject": "Solid Geometry",
+    "source_metadata": {
+      "problem_id": 1830,
+      "subject": "Solid Geometry",
+      "grade": "Senior",
+      "difficulty": "High",
+      "image_relavance": "1",
+      "answer_type": "single-step",
+      "image_index": 2
+    },
+    "image_type": "geometry",
+    "original_relative_path": "images/batch28-2024_06_17_e04d978f06aca8cfd83cg_0064_2.jpg",
+    "sha256": "e98a2f05871b01ce826f39d8a7d2fe535a1bdda0926913e9c51ad2bdff646066",
+    "width": 554,
+    "height": 385,
+    "original_image_modified": false,
+    "image_path": "pairs/AVP0068/left.jpg"
+  },
+  "right": {
+    "dataset": "DynaMath",
+    "source_revision": "bc7fcd1ae58caa445d61f6dc0c241b0bb8a7f4c6",
+    "config": "default",
+    "split": "sample_variant1",
+    "problem_index": "380",
+    "sample_index": "380",
+    "problem_version": "sample_variant1",
+    "source_subject": "statistics",
+    "source_metadata": {
+      "subject": "statistics",
+      "knowledge_level": "high school"
+    },
+    "original_relative_path": "image/image380.png",
+    "sha256": "efe9b1f4a8910f8c11d02fa32c92b5cb68ac5c51e908d0e1c26379c40f045641",
+    "width": 640,
+    "height": 480,
+    "original_image_modified": false,
+    "image_type": "statistical_chart",
+    "image_path": "pairs/AVP0068/right.png"
+  },
+  "views": {
+    "type": "type/different type/AVP0068",
+    "condition": "condition/numeric_representation/AVP0068"
+  },
+  "label": {
+    "Binding": "Left image: The angle at O between rays OD and OC. Right image: The highest labeled tick on the temperature axis of the monthly plot.",
+    "Mathematical_type": "Left image: angle. Right image: temperature.",
+    "Mathematical_meanings": "Left image: 40° measures the angle at O formed by rays OD and OC. Right image: 40 is a tick value on the temperature axis.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "In the left image, the notation 40° appears beside the arc at O. In the right image, the notation 40 appears at the top of the vertical scale. The left number represents an angle measure. The right number represents a temperature."
+  },
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The notations 40° (left) and 40 (right).",
+  "quality_review": {
+    "status": "gpt_review_passed",
+    "reviewer": "GPT-6.2",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "occurrence_count": {
+      "left": 1,
+      "right": 1
+    },
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The notation 40° appears beside the arc at O. Right image: The notation 40 appears at the top of the vertical scale.",
+    "eligible_for_strict_scoring": true
+  }
+}

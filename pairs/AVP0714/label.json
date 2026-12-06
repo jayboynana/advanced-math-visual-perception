@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The interval of the s-versus-time plot between the descending and rising portions. Right image: The bottom pair of vertices of the right triangle.",
+  "Mathematical_type": "Left image: function. Right image: segment.",
+  "Mathematical_meanings": "Left image: The graph segment plots an interval of constant s between a decrease and an increase. Right image: The horizontal segment is the base of the right-triangle outline.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the feature shows that the plotted output stays constant over an interval, as shown by the horizontal portion at the bottom of the bent trace, above the t-axis. In the right image, it forms the horizontal base of a triangle, as shown by the lower horizontal edge of the three-sided outline."
+}

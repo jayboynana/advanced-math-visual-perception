@@ -1,7 +1,7 @@
 {
-  "Binding": "Left image: The right endpoint of the plotted segment. Right image: The orange point in the three-dimensional coordinate plot.",
-  "Mathematical_type": "Left image: coordinate Right image: coordinate",
-  "Mathematical_meanings": "Left image: 5 is the horizontal coordinate of the segment's right endpoint. Right image: 5 gives the first coordinate of the orange point.",
-  "Same_mathematical_meanings": "yes",
-  "Rationales": "In the left image, the notation 5 appears on the x-axis beneath the second vertical guide. In the right image, the notation 5 appears as the first entry of the orange point label (5, 2, 1). The notation sets the same horizontal coordinate value in both."
+  "Binding": "Left image: The rim of the cylinder’s top circular face. Right image: The planar locus through the four labeled vertices with B1 and B2 at y = ±1.",
+  "Mathematical_type": "Left image: circle. Right image: ellipse.",
+  "Mathematical_meanings": "Left image: The oval represents the circular rim of the upper face of a cylinder in perspective. Right image: The oval is the plane ellipse with a shorter vertical than horizontal semiaxis.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the feature shows a circular rim of a solid in perspective, as shown by the continuous oval at the upper end of the cylinder. In the right image, it traces a planar ellipse on coordinate axes, as shown by the closed curve through the four vertices, with B1 and B2 at y = 1 and −1."
 }

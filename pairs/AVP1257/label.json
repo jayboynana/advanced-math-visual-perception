@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The right-hand vertical side of the outer rectangle. Right image: The expression 2x − 3 inside the absolute-value bars.",
-  "Mathematical_type": "Left image: length Right image: additive constant",
-  "Mathematical_meanings": "Left image: 3 m is the height of the outer rectangle. Right image: 3 is the positive constant subtracted from 2x inside the absolute value.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "In the left image, the notation 3 m appears beside the outer rectangle's right edge. In the right image, the notation 3 appears inside the absolute value bars in 2x − 3. The left number represents a length. The right number represents an additive constant."
-}

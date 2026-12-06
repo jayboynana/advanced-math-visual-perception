@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The upper endpoint of the plotted line segment. Right image: The vertical segment labeled Pole 1.",
+  "Mathematical_type": "Left image: coordinate. Right image: length.",
+  "Mathematical_meanings": "Left image: 8 is the horizontal coordinate of the line segment's upper endpoint. Right image: 8 m gives the height of Pole 1.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the notation 8 appears beneath the vertical dashed projection. In the right image, the notation 8 m appears beside the nearer pole at B. The left number represents a horizontal coordinate. The right number represents a length."
+}

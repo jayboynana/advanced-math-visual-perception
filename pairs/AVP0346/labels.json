@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The triangle's interior angle at the left end of the base between side a and the base. Right image: The central angle at C between radii CM and CN.",
+  "Mathematical_type": "Left image: angle. Right image: angle.",
+  "Mathematical_meanings": "Left image: 60° measures the interior angle at the left base vertex. Right image: 60° measures the indicated central angle.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "In the left image, the notation 60° appears next to the arc at the left base vertex. In the right image, the notation 60° appears between radii CM and CN. Each number gives an angle measure of 60°."
+}

@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The planar locus through the four labeled vertices with A1 and A2 at x = ±4. Right image: The smaller upper rim of the truncated cone.",
-  "Mathematical_type": "Left image: ellipse Right image: circle",
-  "Mathematical_meanings": "Left image: The oval is the ellipse marked with semiaxes along the coordinate axes. Right image: The oval represents the smaller circular rim of the frustum in perspective.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "In the left image, the feature traces a planar ellipse on coordinate axes, as shown by the plane oval through A1 at x = 4 and A2 at x = −4. In the right image, it shows a circular rim of a solid in perspective, as shown by the solid upper oval of the truncated cone."
-}

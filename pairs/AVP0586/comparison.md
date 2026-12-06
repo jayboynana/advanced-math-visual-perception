@@ -1,27 +1,27 @@
-# AVP0586 — Numeric representation and conversion
+# AVP0586 — Mathematical roles of graphical elements
 
-![Left image](left.jpg)
-![Right image](right.jpg)
+![Left image](left.png)
+![Right image](right.png)
 
 ## Visual feature
 
-The standalone number 1.
+The horizontal axis.
 
 ## Visible evidence
 
-Left image: The notation 1 appears beside the left wedge at the common vertex. Right image: The notation 1 appears under the horizontal line at the left intersection.
+Left image: The horizontal line through C and A and the center of the unit circle. Right image: The numbered horizontal line touching the purple graph at its minimum.
 
 ## Binding
 
-Left image: The left marked angle between the leftward horizontal ray and the ray that slopes upward to the left. Right image: The marked angle below the horizontal line at the left crossing.
+Left image: The coordinate plane carrying the unit circle through C and A. Right image: The coordinate plane carrying the purple U-shaped graph.
 
 ## Mathematical type
 
-Left image: angle identifier Right image: angle identifier
+Left image: coordinate axis. Right image: coordinate axis.
 
 ## Mathematical meanings
 
-Left image: 1 names the left marked angle. Right image: 1 names the marked left angle.
+Left image: The axis is the horizontal coordinate reference for the geometry diagram. Right image: The horizontal axis gives the input coordinate of the curve.
 
 ## Same mathematical meanings
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-In the left image, the notation 1 appears beside the left wedge at the common vertex. In the right image, the notation 1 appears under the horizontal line at the left intersection. The unadorned number 1 serves as the local index of the marked angle in each diagram.
+The left image shows the horizontal line through C and A and the center of the unit circle. The right image shows the numbered horizontal line touching the purple graph at its minimum. Both axes give the first Cartesian coordinate of points in their respective plots.

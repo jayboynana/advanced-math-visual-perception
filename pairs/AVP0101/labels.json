@@ -1,7 +1,7 @@
 {
-  "Binding": "Left image: The angle at A between the northward ray and ray AM. Right image: The angle at the origin between the positive x-axis and ray OA.",
-  "Mathematical_type": "Left image: angle Right image: angle",
-  "Mathematical_meanings": "Left image: 45° measures the indicated angle at A. Right image: π/4 radians measures the angle at the origin between the positive horizontal ray and OA.",
-  "Same_mathematical_meanings": "yes",
-  "Rationales": "The left 45° lies between the northward ray and AM at A. The right π/4 is next to the arc at the origin. They give equal angle measures after converting radians to degrees."
+  "Binding": "Left image: The airplane's position and its projection on the lower horizontal reference line. Right image: The end of the slanted route and its north–south projection to the east–west reference line.",
+  "Mathematical_type": "Left image: length. Right image: length.",
+  "Mathematical_meanings": "Left image: The line represents the vertical separation from the airplane to the lower horizontal reference. Right image: The dashed line represents the southward distance component of the plotted route.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left dashed segment drops from the airplane to the lower horizontal reference, giving its height. The right dashed segment is part of the north-oriented plan view and gives the southward component of the route. Both express lengths. One describes elevation and the other describes planar displacement."
 }

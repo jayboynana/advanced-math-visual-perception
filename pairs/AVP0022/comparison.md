@@ -1,27 +1,27 @@
-# AVP0022 — Numeric representation and conversion
+# AVP0022 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
 ## Visual feature
 
-The number 3 as a complete entry inside parentheses in each image.
+A small square at the junction of two lines.
 
 ## Visible evidence
 
-Left image: The second component, 3, of the upper hyperbola vertex's label (−1,3). Right image: The second component, 3, of the magenta point's label (2,3).
+Left image: The small light-purple square between AB and BC at B. Right image: The small blue square inside the upper-left corner of the green triangle.
 
 ## Binding
 
-Left image: The upper vertex of the hyperbola. Right image: The marked red point on the dashed parabola g.
+Left image: Sides AB and BC at B. Right image: The left vertical and top horizontal sides of the green triangle.
 
 ## Mathematical type
 
-Left image: coordinate Right image: coordinate
+Left image: perpendicularity. Right image: perpendicularity.
 
 ## Mathematical meanings
 
-Left image: The marked hyperbola vertex has y-coordinate 3. Right image: 3 is the y-coordinate of the marked point on the dashed parabola g.
+Left image: It indicates that AB is perpendicular to BC, forming a right angle at B. Right image: It indicates that the left vertical side is perpendicular to the upper horizontal side, forming a right angle at the upper-left vertex.
 
 ## Same mathematical meanings
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-The left image shows the second component, 3, of the upper hyperbola vertex's label (−1,3). The right image shows the second component, 3, of the magenta point's label (2,3). The notation sets the same vertical coordinate value in both.
+The left image shows the small light-purple square between AB and BC at B, and the right image shows the small blue square inside the upper-left corner of the green triangle. In both images, the square at the junction marks a 90° angle between the indicated lines or segments.

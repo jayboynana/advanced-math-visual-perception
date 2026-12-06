@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The input-output relation with intercepts (1, 0) and (0, 1). Right image: The input-output relation with intercepts (1, 0) and (0, 2).",
-  "Mathematical_type": "Left image: function Right image: function",
-  "Mathematical_meanings": "Left image: The straight graph represents a function with a negative slope and crosses the vertical axis at y = 1. Right image: The straight graph represents a function with a negative slope and crosses the vertical axis at y = 2.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "The left image shows the falling line crossing each axis at its mark labeled 1. The right image shows the cyan falling line crossing the y-axis at 2 and x-axis at 1. The left graph meets the vertical axis at y = 1, while the right graph meets the vertical axis at y = 2. The straight traces share a function type and encode different intercepts."
-}

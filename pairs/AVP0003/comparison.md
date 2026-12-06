@@ -17,7 +17,7 @@ Left image: The triangle's interior angle at D between DA and DB. Right image: T
 
 ## Mathematical type
 
-Left image: angle Right image: angle
+Left image: angle. Right image: angle.
 
 ## Mathematical meanings
 

@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The tick between 4 and 8 on the horizontal axis of the logarithm graph. Right image: The labeled horizontal-axis tick reached by the blue point’s dashed vertical guide.",
+  "Mathematical_type": "Left image: coordinate. Right image: coordinate.",
+  "Mathematical_meanings": "Left image: 6 gives the horizontal-axis input at that tick. Right image: The blue point projects to x = −6 on the horizontal axis.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "Both labels are below ticks on the horizontal axes. The left label sets x = 6 to the right of the origin. The right label sets x = −6 to the left of the origin, where the blue point’s vertical guide meets the axis. Their horizontal coordinate values differ."
+}

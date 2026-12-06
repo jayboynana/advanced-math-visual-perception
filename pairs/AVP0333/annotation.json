@@ -1,102 +1,90 @@
 {
   "pair_id": "AVP0333",
-  "schema_version": "0.10.0",
+  "schema_version": "0.10.1",
   "language": "en",
-  "authoring_id": "v10_AVP0333",
-  "condition": "symbolic_roles",
-  "condition_name": "Mathematical roles of symbols",
-  "subcondition": "function_name_same",
-  "type_class": "same type",
-  "semantic_relation": "same_meaning",
+  "authoring_id": "v10_1_AVP0333",
+  "condition": "geometric_markers",
+  "condition_name": "Geometric markers",
+  "subcondition": "dashed_curve_hidden_rim_vs_construction_arc",
+  "type_class": "different type",
+  "semantic_relation": "different_meaning",
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "The lowercase letter f.",
-    "left_evidence": "f at the f in the formula f(x) = x³.",
-    "right_evidence": "f at the f in the exponential formula.",
-    "left_meaning": "f names the cubic function f(x) = x³.",
-    "right_meaning": "f names the exponential function f(x) = 2ˣ.",
-    "same_meaning": true,
-    "reason": "On the left, f names the cubic function f(x) = x³. On the right, f names the exponential function f(x) = 2ˣ. Both uses have the role of function name.",
-    "left_binding": "The cubic function f(x) = x³.",
-    "right_binding": "The exponential function f(x) = 2ˣ.",
-    "left_type": "function",
-    "right_type": "function"
+    "visual_information": "A dashed curve on the left and a dotted curve on the right.",
+    "left_evidence": "The dashed back arc of the gray lower oval.",
+    "right_evidence": "The dotted arc crossing the triangle side near A and the base at P.",
+    "left_meaning": "The arc depicts the hidden rear part of the cylinder's base rim.",
+    "right_meaning": "The dotted arc is an auxiliary locus through A that meets side BC at P.",
+    "same_meaning": false,
+    "reason": "The left image shows the dashed back arc of the gray lower oval. The arc depicts the hidden rear part of the cylinder's base rim. The right image shows the dotted arc crossing the triangle side near A and the base at P. The dotted arc is an auxiliary locus through A that meets side BC at P. The marked features serve different mathematical roles in their diagrams.",
+    "left_binding": "The rim of the shaded lower circular base of the cylinder.",
+    "right_binding": "The construction curve through vertex A and point P on side BC.",
+    "left_type": "boundary",
+    "right_type": "locus"
   },
   "left": {
-    "dataset": "MathVista",
-    "source_revision": "2b6ad69445fbb5695c9b165475e8decdbeb97747",
+    "dataset": "We-Math",
+    "source_revision": "527c44d4d94c4e3c7c98157460146a8b18c8420a",
     "config": "default",
     "split": "testmini",
-    "problem_index": "369",
-    "sample_index": "369",
-    "problem_version": "original",
-    "image_type": "function",
-    "source_subject": "math-targeted-vqa",
+    "problem_index": "1422",
+    "sample_index": "1422",
+    "problem_version": "3steps_3",
+    "image_type": "solid_geometry",
+    "source_subject": "Surface Area of Cylinders",
     "source_metadata": {
-      "category": "math-targeted-vqa",
-      "context": "function plot",
-      "grade": "college",
-      "img_height": 331,
-      "img_width": 266,
-      "language": "english",
-      "skills": [
-        "algebraic reasoning"
-      ],
-      "source": "FunctionQA",
-      "split": "testmini",
-      "task": "textbook question answering"
+      "upstream_group_id": "3stpes_12",
+      "step_variant": "3steps_3"
     },
-    "original_relative_path": "images/369.jpg",
-    "sha256": "9e8c48d50de0ddf0ebef050612e9a73d9ce81d3d54ace53fd5b9fa83a9d55f18",
-    "width": 266,
-    "height": 331,
+    "original_relative_path": "12-3.png",
+    "sha256": "5f1a256ae0180fb6dd7508b9774546d4de65ba1af07d3cbeabfa6cb266396458",
+    "width": 264,
+    "height": 208,
     "original_image_modified": false,
     "image_path": "pairs/AVP0333/left.png"
   },
   "right": {
-    "dataset": "MathVista",
-    "source_revision": "2b6ad69445fbb5695c9b165475e8decdbeb97747",
+    "dataset": "VisioMath",
+    "source_revision": "4a912153e110001da261917902e1d3cc163b7c6a",
     "config": "default",
-    "split": "testmini",
-    "problem_index": "619",
-    "sample_index": "619",
+    "split": "benchmark",
+    "problem_index": "380_A",
+    "sample_index": "380",
     "problem_version": "original",
-    "image_type": "function",
-    "source_subject": "math-targeted-vqa",
+    "image_type": "geometry",
+    "source_subject": "Descriptive Geometry",
     "source_metadata": {
-      "category": "math-targeted-vqa",
-      "context": "function plot",
-      "grade": "college",
-      "img_height": 666,
-      "img_width": 970,
-      "language": "english",
-      "skills": [
-        "algebraic reasoning"
-      ],
-      "source": "FunctionQA",
-      "split": "testmini",
-      "task": "textbook question answering"
+      "upstream_question_index": 380,
+      "image_role": "A"
     },
-    "original_relative_path": "images/619.jpg",
-    "sha256": "377213543c756f666b334801ce334c2477dbe65ed81a7556a9839ccc8ee1726d",
-    "width": 970,
-    "height": 666,
+    "original_relative_path": "images/380_A.jpg",
+    "sha256": "76c23d51bab5b5c3971afe198cb13b0aaeec454e6f37082e1f172263e6ceb1da",
+    "width": 191,
+    "height": 103,
     "original_image_modified": false,
-    "image_path": "pairs/AVP0333/right.png"
+    "image_path": null,
+    "image_archive": {
+      "url": "https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip",
+      "member": "images/380_A.jpg",
+      "start": 11859707,
+      "length": 2240,
+      "method": 8,
+      "media_type": "image/jpeg"
+    }
   },
   "views": {
-    "type": "type/same type/AVP0333",
-    "condition": "condition/symbolic_roles/AVP0333"
+    "type": "type/different type/AVP0333",
+    "condition": "condition/geometric_markers/AVP0333"
   },
   "label": {
-    "Binding": "Left image: The cubic function f(x) = x³. Right image: The exponential function f(x) = 2ˣ.",
-    "Mathematical_type": "Left image: function Right image: function",
-    "Mathematical_meanings": "Left image: f names the cubic function f(x) = x³. Right image: f names the exponential function f(x) = 2ˣ.",
-    "Same_mathematical_meanings": "yes",
-    "Rationales": "On the left, f names the cubic function f(x) = x³. On the right, f names the exponential function f(x) = 2ˣ. Both uses have the role of function name."
+    "Binding": "Left image: The rim of the shaded lower circular base of the cylinder. Right image: The construction curve through vertex A and point P on side BC.",
+    "Mathematical_type": "Left image: boundary. Right image: locus.",
+    "Mathematical_meanings": "Left image: The arc depicts the hidden rear part of the cylinder's base rim. Right image: The dotted arc is an auxiliary locus through A that meets side BC at P.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "The left image shows the dashed back arc of the gray lower oval. The arc depicts the hidden rear part of the cylinder's base rim. The right image shows the dotted arc crossing the triangle side near A and the base at P. The dotted arc is an auxiliary locus through A that meets side BC at P. The marked features serve different mathematical roles in their diagrams."
   },
-  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The lowercase letter f.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A dashed curve on the left and a dotted curve on the right.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
@@ -106,7 +94,7 @@
       "right": 1
     },
     "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
-    "finding": "Left image: f at the f in the formula f(x) = x³. Right image: f at the f in the exponential formula.",
+    "finding": "Left image: The dashed back arc of the gray lower oval. Right image: The dotted arc crossing the triangle side near A and the base at P.",
     "eligible_for_strict_scoring": true
   }
 }

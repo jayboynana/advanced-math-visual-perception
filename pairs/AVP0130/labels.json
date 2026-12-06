@@ -1,7 +1,7 @@
 {
-  "Binding": "Left image: The base x in the function rule f(x) = x³. Right image: The base x in the leading term x³ of the cubic function.",
-  "Mathematical_type": "Left image: exponent Right image: exponent",
-  "Mathematical_meanings": "Left image: The variable x is cubed in the displayed function rule. Right image: The variable x is cubed in the leading term of the cubic expression.",
+  "Binding": "Left image: The curved path from B through D to A inside the larger circle. Right image: The construction curve through vertex A and point P on side BC.",
+  "Mathematical_type": "Left image: locus. Right image: locus.",
+  "Mathematical_meanings": "Left image: The dashed arc is an auxiliary curved path through B, D, and A inside the larger circle. Right image: The dotted arc is an auxiliary locus through A that meets side BC at P.",
   "Same_mathematical_meanings": "yes",
-  "Rationales": "In the left image, the notation x³ appears in the blue formula f(x) = x³. In the right image, the notation x³ appears in the leading term of y = x³ − x² − x. The raised numeral applies the same operation, cubing, to the displayed base in each formula."
+  "Rationales": "The left image shows the dashed arc passing through B, D and A inside the larger circle. The dashed arc is an auxiliary curved path through B, D, and A inside the larger circle. The right image shows the dotted arc crossing the triangle side near A and the base at P. The dotted arc is an auxiliary locus through A that meets side BC at P. Both curves mark auxiliary loci through points of a planar construction."
 }

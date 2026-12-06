@@ -1,27 +1,27 @@
-# AVP0557 — Numeric representation and conversion
+# AVP0557 — Mathematical roles of graphical elements
 
-![Left image](left.png)
-![Right image](right.jpg)
+[Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/435_A.jpg`
+[Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/1095_A.jpg`
 
 ## Visual feature
 
-The numeral 3 written without a minus sign.
+A solid horizontal line segment other than an axis or gridline.
 
 ## Visible evidence
 
-Left image: The number 3 is the first component of the marked peak label (3, 2). Right image: The notation 3 appears beside the vertical dashed guide on the horizontal axis.
+Left image: The bottom side marked a. Right image: The lower horizontal edge of the three-sided outline.
 
 ## Binding
 
-Left image: The right-hand peak of the piecewise-linear graph. Right image: The vertical dashed guide for the jump in the plotted function.
+Left image: The two endpoints of the side labeled a. Right image: The bottom pair of vertices of the right triangle.
 
 ## Mathematical type
 
-Left image: coordinate Right image: coordinate
+Left image: segment. Right image: segment.
 
 ## Mathematical meanings
 
-Left image: The x-coordinate of the right-hand peak is 3. Right image: 3 sets the horizontal coordinate of the guide.
+Left image: The horizontal segment is the designated base of the triangle. Right image: The horizontal segment is the base of the right-triangle outline.
 
 ## Same mathematical meanings
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-In the left image, the number 3 is the first component of the marked peak label (3, 2). In the right image, the notation 3 appears beside the vertical dashed guide on the horizontal axis. The notation sets the same horizontal coordinate value in both.
+The left image shows the bottom side marked a, and the right image shows the lower horizontal edge of the three-sided outline. In each context, the specified feature forms the horizontal base of a triangle.

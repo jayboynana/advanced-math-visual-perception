@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The angle ABC. Right image: The full horizontal span between the outer projections.",
+  "Mathematical_type": "Left image: angle. Right image: length.",
+  "Mathematical_meanings": "Left image: y denotes the unknown measure of the angle ABC. Right image: y denotes the unknown length of the full horizontal span between the outer projections.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "On the left, y denotes the unknown measure of the angle ABC. On the right, y denotes the unknown length of the full horizontal span between the outer projections."
+}

@@ -1,0 +1,108 @@
+{
+  "pair_id": "AVP0181",
+  "schema_version": "0.10.1",
+  "language": "en",
+  "authoring_id": "v10_1_AVP0181",
+  "condition": "geometric_markers",
+  "condition_name": "Geometric markers",
+  "subcondition": "horizontal_dashed_line_ordinate_guide",
+  "type_class": "same type",
+  "semantic_relation": "same_meaning",
+  "annotation_status": "ai_visually_reviewed_draft",
+  "target_count": 1,
+  "target": {
+    "visual_information": "A horizontal dashed line.",
+    "left_evidence": "The short horizontal dashed line leaving the y-axis at the radical expression.",
+    "right_evidence": "The horizontal dashes starting at the y-axis label 200.",
+    "left_meaning": "The dashed line projects the start of the plateau onto the level y = 6 + 2√3.",
+    "right_meaning": "It gives the ordinate 200 of the peak.",
+    "same_meaning": true,
+    "reason": "The left image shows the short horizontal dashed line leaving the y-axis at the radical expression, and the right image shows the horizontal dashes starting at the y-axis label 200. In both images, the horizontal dashes run from the graph to the vertical axis to read its ordinate.",
+    "left_binding": "The start of the plateau at x = 4 and its projection on the y-axis.",
+    "right_binding": "The peak at (100, 200) and its projection on the y-axis.",
+    "left_type": "coordinate projection",
+    "right_type": "coordinate projection"
+  },
+  "left": {
+    "dataset": "VisioMath",
+    "source_revision": "4a912153e110001da261917902e1d3cc163b7c6a",
+    "config": "default",
+    "split": "benchmark",
+    "problem_index": "1703_A",
+    "sample_index": "1703",
+    "problem_version": "original",
+    "image_type": "function",
+    "source_subject": "Metric Geometry",
+    "source_metadata": {
+      "upstream_question_index": 1703,
+      "image_role": "A"
+    },
+    "original_relative_path": "images/1703_A.jpg",
+    "sha256": "e69536301353195c474dfb71c7dac1a72662c3614d81350bbdfc58c308532366",
+    "width": 510,
+    "height": 354,
+    "original_image_modified": false,
+    "image_path": null,
+    "image_archive": {
+      "url": "https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip",
+      "member": "images/1703_A.jpg",
+      "start": 8370041,
+      "length": 10394,
+      "method": 8,
+      "media_type": "image/jpeg"
+    }
+  },
+  "right": {
+    "dataset": "VisioMath",
+    "source_revision": "4a912153e110001da261917902e1d3cc163b7c6a",
+    "config": "default",
+    "split": "benchmark",
+    "problem_index": "1400_A",
+    "sample_index": "1400",
+    "problem_version": "original",
+    "image_type": "function",
+    "source_subject": "Analytic Geometry",
+    "source_metadata": {
+      "upstream_question_index": 1400,
+      "image_role": "A"
+    },
+    "original_relative_path": "images/1400_A.jpg",
+    "sha256": "07c70d4313cf5d34d0ba77773e203f26c899c628b16656e8cbf28a4e6569fa81",
+    "width": 110,
+    "height": 99,
+    "original_image_modified": false,
+    "image_path": null,
+    "image_archive": {
+      "url": "https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip",
+      "member": "images/1400_A.jpg",
+      "start": 4503316,
+      "length": 2738,
+      "method": 8,
+      "media_type": "image/jpeg"
+    }
+  },
+  "views": {
+    "type": "type/same type/AVP0181",
+    "condition": "condition/geometric_markers/AVP0181"
+  },
+  "label": {
+    "Binding": "Left image: The start of the plateau at x = 4 and its projection on the y-axis. Right image: The peak at (100, 200) and its projection on the y-axis.",
+    "Mathematical_type": "Left image: coordinate projection. Right image: coordinate projection.",
+    "Mathematical_meanings": "Left image: The dashed line projects the start of the plateau onto the level y = 6 + 2√3. Right image: It gives the ordinate 200 of the peak.",
+    "Same_mathematical_meanings": "yes",
+    "Rationales": "The left image shows the short horizontal dashed line leaving the y-axis at the radical expression, and the right image shows the horizontal dashes starting at the y-axis label 200. In both images, the horizontal dashes run from the graph to the vertical axis to read its ordinate."
+  },
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A horizontal dashed line.",
+  "quality_review": {
+    "status": "gpt_review_passed",
+    "reviewer": "GPT-6.2",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "occurrence_count": {
+      "left": 1,
+      "right": 1
+    },
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The short horizontal dashed line leaving the y-axis at the radical expression. Right image: The horizontal dashes starting at the y-axis label 200.",
+    "eligible_for_strict_scoring": true
+  }
+}

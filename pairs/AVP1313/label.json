@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The acute angle at the left end of the triangle's horizontal hypotenuse. Right image: The central angle at C between radii CM and CN.",
-  "Mathematical_type": "Left image: angle Right image: angle",
-  "Mathematical_meanings": "Left image: 60° measures the acute angle at that vertex. Right image: 60° measures the indicated central angle.",
-  "Same_mathematical_meanings": "yes",
-  "Rationales": "In the left image, the notation 60° appears at the left vertex beside the angle arc. In the right image, the notation 60° appears between radii CM and CN. Each number gives an angle measure of 60°."
-}

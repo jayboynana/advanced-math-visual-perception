@@ -1,32 +1,32 @@
-# AVP0526 — Numeric representation and conversion
+# AVP0526 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
 ## Visual feature
 
-The number −π.
+A circular outline with an unfilled interior.
 
 ## Visible evidence
 
-Left image: The notation −π appears at the negative tangent zero on the horizontal axis. Right image: The notation −π appears at the x-axis tick between −3π/2 and −π/2.
+Left image: The blue circle crossing the axes at unit distance from the origin. Right image: The single outer circle passing through all four corners of the tilted square.
 
 ## Binding
 
-Left image: The negative zero of the tangent curve at its crossing with the horizontal axis. Right image: The indicated tick on the horizontal axis of the graph.
+Left image: The circle centered at the origin with radius 1. Right image: The circle through the four vertices of the inscribed square.
 
 ## Mathematical type
 
-Left image: coordinate Right image: coordinate
+Left image: circle. Right image: circle.
 
 ## Mathematical meanings
 
-Left image: −π is the horizontal input coordinate θ of the tangent curve’s indicated negative zero. Right image: −π is the horizontal input coordinate at that tick.
+Left image: The outline represents a unit-circle locus defined by distance one from the coordinate origin. Right image: The outline represents the circumcircle of an inscribed square.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-In the left image, the notation −π appears at the negative tangent zero on the horizontal axis. In the right image, the notation −π appears at the x-axis tick between −3π/2 and −π/2. The notation sets the same horizontal coordinate value in both.
+The left image shows the blue circle crossing the axes at unit distance from the origin. The right image shows the single outer circle passing through all four corners of the tilted square. The left outline represents a unit-circle locus defined by distance one from the coordinate origin, and the right outline represents the circumcircle of an inscribed square.

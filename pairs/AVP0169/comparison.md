@@ -1,27 +1,27 @@
-# AVP0169 — Numeric representation and conversion
+# AVP0169 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
 ## Visual feature
 
-The notations 41 ft (left) and 41° (right).
+A dashed curve.
 
 ## Visible evidence
 
-Left image: The notation 41 ft appears above the trapezoid. Right image: The notation 41° appears beside the purple wedge at B.
+Left image: The dashed back curve bordering the shaded bottom oval. Right image: The dashed arc passing through B, D and A inside the larger circle.
 
 ## Binding
 
-Left image: The upper horizontal base of the trapezoid. Right image: The angle at B between the westward ray and ray BC.
+Left image: The rim of the shaded lower circular base of the cylinder. Right image: The curved path from B through D to A inside the larger circle.
 
 ## Mathematical type
 
-Left image: length Right image: angle
+Left image: boundary. Right image: locus.
 
 ## Mathematical meanings
 
-Left image: 41 ft gives the upper base length. Right image: 41° measures the angle between the westward ray and BC.
+Left image: The arc traces the hidden rear part of the cylinder base rim. Right image: The dashed arc is an auxiliary curved path through B, D, and A inside the larger circle.
 
 ## Same mathematical meanings
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the notation 41 ft appears above the trapezoid. In the right image, the notation 41° appears beside the purple wedge at B. The left number represents a length. The right number represents an angle measure.
+The left image shows the dashed back curve bordering the shaded bottom oval, where the dashed arc depicts the far portion of a circular contour in a three-dimensional view. The right image shows the dashed arc passing through B, D and A inside the larger circle, where the dashed arc draws an auxiliary path through marked points of the planar figure.

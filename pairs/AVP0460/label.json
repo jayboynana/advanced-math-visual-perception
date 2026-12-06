@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The angle between the rightward sloping ray and the horizontal ray at the common vertex. Right image: The left-hand marked angle where chords AD and BC intersect.",
+  "Mathematical_type": "Left image: angle identifier. Right image: angle identifier.",
+  "Mathematical_meanings": "Left image: 1 names the right-hand marked angle at the common vertex. Right image: 1 names the selected angle at the chord intersection.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "In the left image, the notation 1 appears right of the middle ray above the horizontal ray. In the right image, the notation 1 appears beside the lower-left arc at the chord intersection. The unadorned number 1 serves as the local index of the marked angle in each diagram."
+}

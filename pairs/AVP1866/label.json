@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The triangle’s left sloping side. Right image: The line segment’s left endpoint projected to the horizontal axis.",
-  "Mathematical_type": "Left image: length Right image: coordinate",
-  "Mathematical_meanings": "Left image: a denotes the unknown length of the triangle’s left sloping side. Right image: a gives the x-coordinate of the left endpoint of the plotted trace.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "On the left, a denotes the unknown length of the triangle’s left sloping side. On the right, a gives the x-coordinate of the left endpoint of the plotted trace."
-}

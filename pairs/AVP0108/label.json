@@ -1,7 +1,7 @@
 {
-  "Binding": "Left image: The angle at Z between the leftward horizontal ray and the sloping ray toward G. Right image: The angle at the narrow end of the sector between its two radii.",
-  "Mathematical_type": "Left image: angle Right image: angle",
-  "Mathematical_meanings": "Left image: 20° measures the marked angle where the long oblique line meets the baseline. Right image: 20° measures the angle between the two radii.",
-  "Same_mathematical_meanings": "yes",
-  "Rationales": "In the left image, the notation 20° appears at the tip of the curved annotation near Z. In the right image, the notation 20° appears next to the purple wedge at the sector vertex. Each number gives an angle measure of 20°."
+  "Binding": "Left image: The interval from the first crest at t = 1 to the second at t = 5. Right image: The horizontal rear edge of the top face of the cube.",
+  "Mathematical_type": "Left image: period. Right image: length.",
+  "Mathematical_meanings": "Left image: The arrow gives one period of the graph, from t = 1 to t = 5. Right image: The double-headed arrow marks the length of the rear edge of the cube’s top face.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left image shows the magenta arrow joining the first two peaks near y = 50. The arrow gives one period of the graph, from t = 1 to t = 5. The right image shows the front-facing horizontal arrow above the cube. The double-headed arrow marks the length of the rear edge of the cube’s top face. The physical dimension and the interval for one repetition are different quantities."
 }

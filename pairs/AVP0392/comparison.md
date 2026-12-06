@@ -1,32 +1,32 @@
-# AVP0392 — Mathematical roles of symbols
+# AVP0392 — Numeric representation and conversion
 
-![Left image](left.png)
-![Right image](right.png)
+![Left image](left.jpg)
+![Right image](right.jpg)
 
 ## Visual feature
 
-The lowercase letter b.
+The standalone number 2.
 
 ## Visible evidence
 
-Left image: b at the b° label at O beside the dashed flight segment. Right image: b at the label under the middle marked horizontal position.
+Left image: The notation 2 appears next to the arc below the crossing. Right image: The notation 2 appears beside the lower-right arc of the parallelogram.
 
 ## Binding
 
-Left image: The angle between due south from Sydney and the route to the plane. Right image: The middle marked position on the horizontal axis.
+Left image: The lower angle formed by the two intersecting lines. Right image: The interior angle at the lower-right vertex of the parallelogram.
 
 ## Mathematical type
 
-Left image: angle Right image: coordinate
+Left image: angle identifier. Right image: angle identifier.
 
 ## Mathematical meanings
 
-Left image: b denotes the unknown measure of the angle between due south from Sydney and the route to the plane. Right image: b marks a reference input on the horizontal axis.
+Left image: 2 names the lower vertical angle. Right image: 2 names the marked lower-right angle.
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-On the left, b denotes the unknown measure of the angle between due south from Sydney and the route to the plane. On the right, b marks a reference input on the horizontal axis.
+In the left image, the notation 2 appears next to the arc below the crossing. In the right image, the notation 2 appears beside the lower-right arc of the parallelogram. The unadorned number 2 serves as the local index of the marked angle in each diagram.

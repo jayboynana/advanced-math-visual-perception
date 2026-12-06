@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The rim of the cylinder’s top circular face. Right image: The rim of the cylinder’s top circular face.",
-  "Mathematical_type": "Left image: circle Right image: circle",
-  "Mathematical_meanings": "Left image: The oval depicts the upper circular rim in the drawing of the cylinder. Right image: The oval represents the top circular rim of the cylinder projected into the drawing.",
-  "Same_mathematical_meanings": "yes",
-  "Rationales": "The left image shows the fully drawn oval where the two side edges of the cylinder meet the top face, and the right image shows the closed outline of the visible cylinder top. In each context, the specified feature shows a circular rim of a solid in perspective."
-}

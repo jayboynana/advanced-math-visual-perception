@@ -1,32 +1,32 @@
-# AVP0583 — Numeric representation and conversion
+# AVP0583 — Mathematical roles of graphical elements
 
-![Left image](left.jpg)
-![Right image](right.jpg)
+[Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/223_A.jpg`
+![Right image](right.png)
 
 ## Visual feature
 
-The standalone number 2.
+A solid straight line sloping upward from left to right.
 
 ## Visible evidence
 
-Left image: The notation 2 appears beside the lower-right arc of the parallelogram. Right image: The notation 2 appears beside the right angle arc where the diagonals cross.
+Left image: The black straight line rising from the lower left to the upper right across the axes. Right image: The rising straight segment from A to C inside ABCD.
 
 ## Binding
 
-Left image: The interior angle at the lower-right vertex of the parallelogram. Right image: The right-hand angle where the two diagonals cross.
+Left image: The input-output relation traced by the oblique line across both axes. Right image: Opposite vertices A and C of quadrilateral ABCD.
 
 ## Mathematical type
 
-Left image: angle identifier Right image: angle identifier
+Left image: function. Right image: segment.
 
 ## Mathematical meanings
 
-Left image: 2 names the marked lower-right angle. Right image: 2 names the marked angle on the right of the crossing.
+Left image: The straight graph represents a function with a positive slope and a positive vertical intercept. Right image: The segment is a diagonal connecting opposite vertices of the quadrilateral.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-In the left image, the notation 2 appears beside the lower-right arc of the parallelogram. In the right image, the notation 2 appears beside the arc on the right where the diagonals cross. The unadorned number 2 serves as the local index of the marked angle in each diagram.
+In the left image, the feature plots a positive-slope linear relationship, as shown by the black straight line rising from the lower left to the upper right across the axes. In the right image, it connects opposite vertices as a quadrilateral diagonal, as shown by the rising straight segment from A to C inside ABCD.

@@ -1,7 +1,7 @@
 {
-  "Binding": "Left image: The base x in the plotted function f(x) = x². Right image: The base x in the cubic function's term −x².",
-  "Mathematical_type": "Left image: exponent Right image: exponent",
-  "Mathematical_meanings": "Left image: The exponent squares x in the quadratic function. Right image: The exponent squares x in the negative quadratic term of the cubic function.",
-  "Same_mathematical_meanings": "yes",
-  "Rationales": "The left image shows the exponent in f(x) = x². The right image shows the exponent in the term −x² in the cubic formula. The raised numeral applies the same operation, squaring, to the displayed base in each formula."
+  "Binding": "Left image: The left edge of the quadrilateral. Right image: The higher orange point marked at the peak.",
+  "Mathematical_type": "Left image: length. Right image: coordinate.",
+  "Mathematical_meanings": "Left image: The quadrilateral’s left side is 13 m long. Right image: The function point has y-coordinate 13.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The 13 m label on the left borders a side of the quadrilateral. The right 13 is the second entry next to the orange peak. One measures a side length and the other specifies a y-coordinate."
 }

@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: Segment AB, the vertical leg of triangle ABC. Right image: Segment BC, the triangle's bottom side.",
+  "Mathematical_type": "Left image: length. Right image: length.",
+  "Mathematical_meanings": "Left image: √3 gives the vertical leg length AB. Right image: 4√3 gives the lower side length BC.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the notation √3 appears left of AB. In the right image, the notation 4√3 appears below BC. Both numbers specify a length. The radical multiplier changes the length value."
+}

@@ -1,7 +1,7 @@
 {
-  "Binding": "Left image: The left edge of the quadrilateral. Right image: The higher orange point marked at the peak.",
-  "Mathematical_type": "Left image: length Right image: coordinate",
-  "Mathematical_meanings": "Left image: The quadrilateral’s left side is 13 m long. Right image: The function point has y-coordinate 13.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "The 13 m label on the left borders a side of the quadrilateral. The right 13 is the second entry next to the orange peak. One measures a side length and the other specifies a y-coordinate."
+  "Binding": "Left image: The upper vertex of the hyperbola. Right image: The marked red point on the dashed parabola g.",
+  "Mathematical_type": "Left image: coordinate. Right image: coordinate.",
+  "Mathematical_meanings": "Left image: The marked hyperbola vertex has y-coordinate 3. Right image: 3 is the y-coordinate of the marked point on the dashed parabola g.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the second component, 3, of the upper hyperbola vertex's label (−1,3). The right image shows the second component, 3, of the magenta point's label (2,3). The notation sets the same vertical coordinate value in both."
 }

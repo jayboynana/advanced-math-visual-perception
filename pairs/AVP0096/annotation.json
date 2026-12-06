@@ -1,0 +1,102 @@
+{
+  "pair_id": "AVP0096",
+  "schema_version": "0.10.1",
+  "language": "en",
+  "authoring_id": "v10_1_AVP0096",
+  "condition": "symbolic_roles",
+  "condition_name": "Mathematical roles of symbols",
+  "subcondition": "circle_center_vs_origin",
+  "type_class": "different type",
+  "semantic_relation": "different_meaning",
+  "annotation_status": "ai_visually_reviewed_draft",
+  "target_count": 1,
+  "target": {
+    "visual_information": "The uppercase letter O.",
+    "left_evidence": "O at the dot on the line through the middle of the circle.",
+    "right_evidence": "O at the label at the crossing of the axes to the right of the parabola’s vertex.",
+    "left_meaning": "O names the center of the shown circle.",
+    "right_meaning": "O names the coordinate origin, the point at the crossing of the axes to the right of the parabola’s vertex.",
+    "same_meaning": false,
+    "reason": "On the left, O names the center of the shown circle. On the right, O names the coordinate origin, the point at the crossing of the axes to the right of the parabola’s vertex. Both are in the point category, with different roles as circle center name and coordinate origin name.",
+    "left_binding": "The center of the circle, the dot on the line through the middle of the circle.",
+    "right_binding": "The point at the crossing of the axes to the right of the parabola’s vertex.",
+    "left_type": "point",
+    "right_type": "point"
+  },
+  "left": {
+    "dataset": "MV-MATH",
+    "source_revision": "b22144b7d9315ce30c7ee8ce1bbaaa7b52fa8674",
+    "config": "official_json",
+    "split": "benchmark",
+    "problem_index": "219_1",
+    "sample_index": "219_1",
+    "problem_version": "original",
+    "source_subject": "Metric Geometry",
+    "source_metadata": {
+      "problem_id": 219,
+      "subject": "Metric Geometry",
+      "grade": "Junior",
+      "difficulty": "Medium",
+      "image_relavance": "0",
+      "answer_type": "choice",
+      "image_index": 1
+    },
+    "image_type": "geometry",
+    "original_relative_path": "images/batch19-2024_05_24_b0b9f062b2d178a3a8f6g_0044_1.jpg",
+    "sha256": "08df38bbcdac59b1a4c7a0842c52588ab7c4d69780f4947952b82203a9709eac",
+    "width": 283,
+    "height": 197,
+    "original_image_modified": false,
+    "image_path": "pairs/AVP0096/left.jpg"
+  },
+  "right": {
+    "dataset": "MV-MATH",
+    "source_revision": "b22144b7d9315ce30c7ee8ce1bbaaa7b52fa8674",
+    "config": "official_json",
+    "split": "benchmark",
+    "problem_index": "634_1",
+    "sample_index": "634_1",
+    "problem_version": "original",
+    "source_subject": "Algebra",
+    "source_metadata": {
+      "problem_id": 634,
+      "subject": "Algebra",
+      "grade": "Senior",
+      "difficulty": "Medium",
+      "image_relavance": "0",
+      "answer_type": "choice",
+      "image_index": 1
+    },
+    "image_type": "function",
+    "original_relative_path": "images/batch8-2024_06_14_bba33c093999874a2a33g_0065_1.jpg",
+    "sha256": "b4a4abebf71b43b9782628a1407f4a78c131d9bceaeb4becc648407f25bb9b2c",
+    "width": 371,
+    "height": 392,
+    "original_image_modified": false,
+    "image_path": "pairs/AVP0096/right.jpg"
+  },
+  "views": {
+    "type": "type/different type/AVP0096",
+    "condition": "condition/symbolic_roles/AVP0096"
+  },
+  "label": {
+    "Binding": "Left image: The center of the circle, the dot on the line through the middle of the circle. Right image: The point at the crossing of the axes to the right of the parabola’s vertex.",
+    "Mathematical_type": "Left image: point. Right image: point.",
+    "Mathematical_meanings": "Left image: O names the center of the shown circle. Right image: O names the coordinate origin, the point at the crossing of the axes to the right of the parabola’s vertex.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "On the left, O names the center of the shown circle. On the right, O names the coordinate origin, the point at the crossing of the axes to the right of the parabola’s vertex. Both are in the point category, with different roles as circle center name and coordinate origin name."
+  },
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The uppercase letter O.",
+  "quality_review": {
+    "status": "gpt_review_passed",
+    "reviewer": "GPT-6.2",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "occurrence_count": {
+      "left": 1,
+      "right": 1
+    },
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: O at the dot on the line through the middle of the circle. Right image: O at the label at the crossing of the axes to the right of the parabola’s vertex.",
+    "eligible_for_strict_scoring": true
+  }
+}

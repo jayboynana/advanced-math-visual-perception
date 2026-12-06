@@ -1,0 +1,102 @@
+{
+  "pair_id": "AVP0076",
+  "schema_version": "0.10.1",
+  "language": "en",
+  "authoring_id": "v10_1_AVP0076",
+  "condition": "numeric_representation",
+  "condition_name": "Numeric representation and conversion",
+  "subcondition": "same_angle_index",
+  "type_class": "same type",
+  "semantic_relation": "same_meaning",
+  "annotation_status": "ai_visually_reviewed_draft",
+  "target_count": 1,
+  "target": {
+    "visual_information": "The standalone number 2.",
+    "left_evidence": "The notation 2 appears beside the lower-right arc of the parallelogram.",
+    "right_evidence": "The notation 2 appears beside the right angle arc where the diagonals cross.",
+    "left_meaning": "2 names the marked lower-right angle.",
+    "right_meaning": "2 names the marked angle on the right of the crossing.",
+    "same_meaning": true,
+    "reason": "In the left image, the notation 2 appears beside the lower-right arc of the parallelogram. In the right image, the notation 2 appears beside the arc on the right where the diagonals cross. The unadorned number 2 serves as the local index of the marked angle in each diagram.",
+    "left_binding": "The interior angle at the lower-right vertex of the parallelogram.",
+    "right_binding": "The right-hand angle where the two diagonals cross.",
+    "left_type": "angle identifier",
+    "right_type": "angle identifier"
+  },
+  "left": {
+    "dataset": "MV-MATH",
+    "source_revision": "b22144b7d9315ce30c7ee8ce1bbaaa7b52fa8674",
+    "config": "official_json",
+    "split": "benchmark",
+    "problem_index": "1027_1",
+    "sample_index": "1027_1",
+    "problem_version": "original",
+    "source_subject": "Metric Geometry",
+    "source_metadata": {
+      "problem_id": 1027,
+      "subject": "Metric Geometry",
+      "grade": "Junior",
+      "difficulty": "Medium",
+      "image_relavance": "0",
+      "answer_type": "choice",
+      "image_index": 1
+    },
+    "image_type": "geometry",
+    "original_relative_path": "images/batch10-2024_06_14_da259e8c8bb047f1aad6g_0031_1.jpg",
+    "sha256": "029bf99c9b4c4a380dd3ffcb3ed7c613024a2072a4d03b8fcb7103c9066a211a",
+    "width": 169,
+    "height": 105,
+    "original_image_modified": false,
+    "image_path": "pairs/AVP0076/left.jpg"
+  },
+  "right": {
+    "dataset": "MV-MATH",
+    "source_revision": "b22144b7d9315ce30c7ee8ce1bbaaa7b52fa8674",
+    "config": "official_json",
+    "split": "benchmark",
+    "problem_index": "214_1",
+    "sample_index": "214_1",
+    "problem_version": "original",
+    "source_subject": "Metric Geometry",
+    "source_metadata": {
+      "problem_id": 214,
+      "subject": "Metric Geometry",
+      "grade": "Junior",
+      "difficulty": "Medium",
+      "image_relavance": "0",
+      "answer_type": "choice",
+      "image_index": 1
+    },
+    "image_type": "geometry",
+    "original_relative_path": "images/batch19-2024_05_24_ab879b02decac11d39c7g_0014_1.jpg",
+    "sha256": "8ff718776c3a8a8e565b80ddb1ed20ad57e4a20672eed2eae877b0b57eb7b1b7",
+    "width": 491,
+    "height": 269,
+    "original_image_modified": false,
+    "image_path": "pairs/AVP0076/right.jpg"
+  },
+  "views": {
+    "type": "type/same type/AVP0076",
+    "condition": "condition/numeric_representation/AVP0076"
+  },
+  "label": {
+    "Binding": "Left image: The interior angle at the lower-right vertex of the parallelogram. Right image: The right-hand angle where the two diagonals cross.",
+    "Mathematical_type": "Left image: angle identifier. Right image: angle identifier.",
+    "Mathematical_meanings": "Left image: 2 names the marked lower-right angle. Right image: 2 names the marked angle on the right of the crossing.",
+    "Same_mathematical_meanings": "yes",
+    "Rationales": "In the left image, the notation 2 appears beside the lower-right arc of the parallelogram. In the right image, the notation 2 appears beside the arc on the right where the diagonals cross. The unadorned number 2 serves as the local index of the marked angle in each diagram."
+  },
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The standalone number 2.",
+  "quality_review": {
+    "status": "gpt_review_passed",
+    "reviewer": "GPT-6.2",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "occurrence_count": {
+      "left": 1,
+      "right": 1
+    },
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The notation 2 appears beside the lower-right arc of the parallelogram. Right image: The notation 2 appears beside the right angle arc where the diagonals cross.",
+    "eligible_for_strict_scoring": true
+  }
+}

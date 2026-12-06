@@ -1,6 +1,6 @@
 {
   "Binding": "Left image: Segment AB, the vertical leg of triangle ABC. Right image: The vertical leg of the right triangle.",
-  "Mathematical_type": "Left image: length Right image: length",
+  "Mathematical_type": "Left image: length. Right image: length.",
   "Mathematical_meanings": "Left image: √3 is the length of leg AB. Right image: 4√3 is the length of the vertical leg.",
   "Same_mathematical_meanings": "no",
   "Rationales": "The left label √3 and the right label 4√3 each measure the vertical leg of a right triangle. The right length is four times the left length."

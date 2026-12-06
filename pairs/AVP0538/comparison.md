@@ -1,32 +1,32 @@
-# AVP0538 — Numeric representation and conversion
+# AVP0538 — Mathematical roles of graphical elements
 
-![Left image](left.png)
-![Right image](right.jpg)
+[Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/1256_A.jpg`
+[Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/478_A.jpg`
 
 ## Visual feature
 
-The notations 78 (left) and 78° (right).
+A solid horizontal line segment other than an axis or gridline.
 
 ## Visible evidence
 
-Left image: The notation 78 appears in the Student B row and Math column. Right image: The number 78° appears beside the arc at the interior segment’s foot on BC.
+Left image: The flat top of the plotted trace between t = 4 and t = 8, at S = 16. Right image: The horizontal piece between the rising and falling parts of the plotted trace.
 
 ## Binding
 
-Left image: Student B's math result. Right image: The angle formed between the interior segment and the ray along BC toward C, at the segment's foot on BC.
+Left image: The S-versus-time graph on t = 4 to t = 8. Right image: The interval of the S-versus-time trace between the rising and falling pieces.
 
 ## Mathematical type
 
-Left image: score Right image: angle
+Left image: function. Right image: function.
 
 ## Mathematical meanings
 
-Left image: 78 is Student B's math score. Right image: 78° measures the angle between the interior segment and the portion of the base that leads toward C.
+Left image: The horizontal piece plots constant area S = 16 over that time interval. Right image: The horizontal piece plots constant S over a time interval.
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-In the left image, the notation 78 appears in the Student B row and Math column. In the right image, the number 78° appears beside the arc at the interior segment’s foot on BC. The left number represents a score. The right number represents an angle measure.
+The left image shows the flat top of the plotted trace between t = 4 and t = 8, at S = 16, and the right image shows the horizontal piece between the rising and falling parts of the plotted trace. In each context, the specified feature shows that the plotted output stays constant over an interval.

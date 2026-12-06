@@ -1,0 +1,100 @@
+{
+  "pair_id": "AVP0691",
+  "schema_version": "0.10.1",
+  "language": "en",
+  "authoring_id": "v10_1_AVP0691",
+  "condition": "graphical_roles",
+  "condition_name": "Mathematical roles of graphical elements",
+  "subcondition": "oval_outline",
+  "type_class": "different type",
+  "semantic_relation": "different_meaning",
+  "annotation_status": "ai_visually_reviewed_draft",
+  "target_count": 1,
+  "target": {
+    "visual_information": "A closed oval with a solid outline.",
+    "left_evidence": "The closed curve through A1, A2, B1 and B2.",
+    "right_evidence": "The continuous oval at the top of the short cylinder above the dashed contour.",
+    "left_meaning": "The oval is the plotted ellipse with horizontal semiaxis 5 and vertical semiaxis 3.",
+    "right_meaning": "The oval depicts the upper circular rim in the drawing of the cylinder.",
+    "same_meaning": false,
+    "reason": "In the left image, the feature traces a planar ellipse on coordinate axes, as shown by the closed curve through A1, A2, B1 and B2. In the right image, it shows a circular rim of a solid in perspective, as shown by the continuous oval at the top of the short cylinder above the dashed contour.",
+    "left_binding": "The planar locus through the four labeled vertices A1, A2, B1 and B2.",
+    "right_binding": "The rim of the short cylinder’s top circular face.",
+    "left_type": "ellipse",
+    "right_type": "circle"
+  },
+  "left": {
+    "dataset": "DynaMath",
+    "source_revision": "bc7fcd1ae58caa445d61f6dc0c241b0bb8a7f4c6",
+    "config": "default",
+    "split": "sample_variant1",
+    "problem_index": "175",
+    "sample_index": "175",
+    "problem_version": "sample_variant1",
+    "source_subject": "analytic geometry",
+    "source_metadata": {
+      "subject": "analytic geometry",
+      "knowledge_level": "high school"
+    },
+    "original_relative_path": "image/image175.png",
+    "sha256": "4aa049999a62270422d8b77709c1434bc29738f8186c86dd13ae86ad33bbc8e0",
+    "width": 330,
+    "height": 328,
+    "original_image_modified": false,
+    "image_type": "geometry",
+    "image_path": "pairs/AVP0691/left.png"
+  },
+  "right": {
+    "dataset": "VisioMath",
+    "source_revision": "4a912153e110001da261917902e1d3cc163b7c6a",
+    "config": "default",
+    "split": "benchmark",
+    "problem_index": "322_A",
+    "sample_index": "322",
+    "problem_version": "original",
+    "image_type": "solid_geometry",
+    "source_subject": "Solid Geometry",
+    "source_metadata": {
+      "upstream_question_index": 322,
+      "image_role": "A"
+    },
+    "original_relative_path": "images/322_A.jpg",
+    "sha256": "52f9ff3f8b6a7f31e6b4ba814e249667fb8bb7c09afb76364bffb789273f025f",
+    "width": 108,
+    "height": 58,
+    "original_image_modified": false,
+    "image_path": null,
+    "image_archive": {
+      "url": "https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip",
+      "member": "images/322_A.jpg",
+      "start": 11196087,
+      "length": 1847,
+      "method": 8,
+      "media_type": "image/jpeg"
+    }
+  },
+  "views": {
+    "type": "type/different type/AVP0691",
+    "condition": "condition/graphical_roles/AVP0691"
+  },
+  "label": {
+    "Binding": "Left image: The planar locus through the four labeled vertices A1, A2, B1 and B2. Right image: The rim of the short cylinder’s top circular face.",
+    "Mathematical_type": "Left image: ellipse. Right image: circle.",
+    "Mathematical_meanings": "Left image: The oval is the plotted ellipse with horizontal semiaxis 5 and vertical semiaxis 3. Right image: The oval depicts the upper circular rim in the drawing of the cylinder.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "In the left image, the feature traces a planar ellipse on coordinate axes, as shown by the closed curve through A1, A2, B1 and B2. In the right image, it shows a circular rim of a solid in perspective, as shown by the continuous oval at the top of the short cylinder above the dashed contour."
+  },
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A closed oval with a solid outline.",
+  "quality_review": {
+    "status": "gpt_review_passed",
+    "reviewer": "GPT-6.2",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "occurrence_count": {
+      "left": 1,
+      "right": 1
+    },
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The closed curve through A1, A2, B1 and B2. Right image: The continuous oval at the top of the short cylinder above the dashed contour.",
+    "eligible_for_strict_scoring": true
+  }
+}

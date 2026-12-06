@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: Segment BF and base DC at F. Right image: Sides AB and AC at A.",
+  "Mathematical_type": "Left image: perpendicularity. Right image: perpendicularity.",
+  "Mathematical_meanings": "Left image: BF is perpendicular to the horizontal base at F. Right image: AB and AC meet at a right angle at A.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the small outlined square at F beside the vertical segment BF, and the right image shows the tilted square between AB and AC inside the circle. In both images, the square at the junction marks a 90° angle between the indicated lines or segments."
+}

@@ -1,32 +1,32 @@
-# AVP0626 — Geometric markers
+# AVP0626 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
 ## Visual feature
 
-A small square at the junction of two lines.
+A filled circular dot.
 
 ## Visible evidence
 
-Left image: The small outlined square at F beside the vertical segment BF. Right image: The tilted square between AB and AC inside the circle.
+Left image: The orange point labeled (1.2, 5.5) at the curve’s peak. Right image: The filled cyan point at (−5, 2), where the curve ends on the left.
 
 ## Binding
 
-Left image: Segment BF and base DC at F. Right image: Sides AB and AC at A.
+Left image: The peak labeled (1.2, 5.5) on the cyan function graph. Right image: The left endpoint (−5, 2) of the blue graph.
 
 ## Mathematical type
 
-Left image: perpendicularity Right image: perpendicularity
+Left image: point. Right image: point.
 
 ## Mathematical meanings
 
-Left image: BF is perpendicular to the horizontal base at F. Right image: AB and AC meet at a right angle at A.
+Left image: The dot highlights a particular maximum on the continuing function curve. Right image: The dot includes the left endpoint (−5, 2) in the function graph.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-The left image shows the small outlined square at F beside the vertical segment BF, and the right image shows the tilted square between AB and AC inside the circle. In both images, the square at the junction marks a 90° angle between the indicated lines or segments.
+In the left image, the feature highlights a particular point along a continuing function graph, as shown by the orange point labeled (1.2, 5.5) at the curve’s peak. In the right image, it marks an endpoint included in the plotted branch, as shown by the filled cyan point at (−5, 2), where the curve ends on the left.

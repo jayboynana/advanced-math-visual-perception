@@ -5,28 +5,28 @@
 
 ## Visual feature
 
-The uppercase letter A.
+The lowercase letter a.
 
 ## Visible evidence
 
-Left image: A at the label under the left circle containing 5 and 10 in its exclusive region. Right image: A at the label under the left circle containing 4, 7 and 13 in its exclusive region.
+Left image: a at the label beneath the left dashed projection. Right image: a at the factor before cos in the formula above the graph.
 
 ## Binding
 
-Left image: The set inside the left red circle, including its overlap with B. Right image: The set inside the left red circle, including its overlap with B.
+Left image: The line segment’s left endpoint projected to the horizontal axis. Right image: The cosine function shown above the plot.
 
 ## Mathematical type
 
-Left image: set Right image: set
+Left image: coordinate. Right image: parameter.
 
 ## Mathematical meanings
 
-Left image: A names the set inside the left red circle, including its overlap with B. Right image: A names the set inside the left red circle, including its overlap with B.
+Left image: a gives the x-coordinate of the left endpoint of the plotted trace. Right image: a sets the vertical scale of the cosine function shown above the plot, with amplitude |a|.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-On the left, A names the set inside the left red circle, including its overlap with B. On the right, A names the set inside the left red circle, including its overlap with B. Both uses have the role of set name.
+On the left, a gives the x-coordinate of the left endpoint of the plotted trace. On the right, a sets the vertical scale of the cosine function shown above the plot, with amplitude |a|.

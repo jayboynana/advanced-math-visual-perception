@@ -1,7 +1,7 @@
 # AVP0788 — Mathematical roles of symbols
 
-![Left image](left.jpg)
-![Right image](right.png)
+![Left image](left.png)
+![Right image](right.jpg)
 
 ## Visual feature
 
@@ -9,19 +9,19 @@ The uppercase letter O.
 
 ## Visible evidence
 
-Left image: O at the common endpoint of the two rays at the marked angle. Right image: O at the common intersection of the horizontal and sloping lines.
+Left image: O at the center point where the three radii meet. Right image: O at the dot at the common endpoint of the two rays.
 
 ## Binding
 
-Left image: The common endpoint of the two rays at the marked angle. Right image: The common intersection of the horizontal and sloping lines.
+Left image: The center point where the three radii meet. Right image: The center of the circle, the dot at the common endpoint of the two rays.
 
 ## Mathematical type
 
-Left image: point Right image: point
+Left image: point. Right image: point.
 
 ## Mathematical meanings
 
-Left image: O identifies the common endpoint of the two rays at the marked angle. Right image: O identifies the common intersection of the horizontal and sloping lines.
+Left image: O names the center of the shown circle. Right image: O names the center of the shown circle.
 
 ## Same mathematical meanings
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-On the left, O identifies the common endpoint of the two rays at the marked angle. On the right, O identifies the common intersection of the horizontal and sloping lines. Both uses have the role of point name.
+On the left, O names the center of the shown circle. On the right, O names the center of the shown circle. Both uses have the role of circle center name.

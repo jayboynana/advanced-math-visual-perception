@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The planar locus through the four labeled vertices A1, A2, B1 and B2. Right image: The rim of the short cylinder’s top circular face.",
-  "Mathematical_type": "Left image: ellipse Right image: circle",
-  "Mathematical_meanings": "Left image: The oval is the plotted ellipse with horizontal semiaxis 5 and vertical semiaxis 3. Right image: The oval depicts the upper circular rim in the drawing of the cylinder.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "In the left image, the feature traces a planar ellipse on coordinate axes, as shown by the closed curve through A1, A2, B1 and B2. In the right image, it shows a circular rim of a solid in perspective, as shown by the continuous oval at the top of the short cylinder above the dashed contour."
-}

@@ -1,0 +1,102 @@
+{
+  "pair_id": "AVP0230",
+  "schema_version": "0.10.1",
+  "language": "en",
+  "authoring_id": "v10_1_AVP0230",
+  "condition": "geometric_markers",
+  "condition_name": "Geometric markers",
+  "subcondition": "dashed_curve_function_trace_vs_construction_arc",
+  "type_class": "different type",
+  "semantic_relation": "different_meaning",
+  "annotation_status": "ai_visually_reviewed_draft",
+  "target_count": 1,
+  "target": {
+    "visual_information": "A dashed curve on the left and a dotted curve on the right.",
+    "left_evidence": "The dashed magenta upward-opening curve g.",
+    "right_evidence": "The dotted arc crossing the triangle side near A and the base at P.",
+    "left_meaning": "The curve is the graph of the function g, distinguished from the solid graph f.",
+    "right_meaning": "The dotted arc is an auxiliary locus through A that meets side BC at P.",
+    "same_meaning": false,
+    "reason": "The left image shows the dashed magenta upward-opening curve g. The curve is the graph of the function g, distinguished from the solid graph f. The right image shows the dotted arc crossing the triangle side near A and the base at P. The dotted arc is an auxiliary locus through A that meets side BC at P. The marked features serve different mathematical roles in their diagrams.",
+    "left_binding": "The magenta parabola labeled g.",
+    "right_binding": "The construction curve through vertex A and point P on side BC.",
+    "left_type": "function",
+    "right_type": "locus"
+  },
+  "left": {
+    "dataset": "MathVerse",
+    "source_revision": "3bc86196678bad115a923d2851c6821dbe235939",
+    "config": "testmini",
+    "split": "testmini",
+    "problem_index": "568",
+    "sample_index": "2839",
+    "problem_version": "Vision Dominant",
+    "source_subject": "Functions",
+    "source_metadata": {
+      "split": "testmini",
+      "source": "Functions_collected",
+      "subject": "Functions",
+      "subfield": "Expression"
+    },
+    "original_relative_path": "images_version_5/image_568.png",
+    "original_image_modified": false,
+    "image_type": "function",
+    "image_path": "pairs/AVP0230/left.png",
+    "sha256": "1e3d232a22ba56d79145624e739075e15e878702f0840253466e0972869cea37",
+    "width": 276,
+    "height": 282
+  },
+  "right": {
+    "dataset": "VisioMath",
+    "source_revision": "4a912153e110001da261917902e1d3cc163b7c6a",
+    "config": "default",
+    "split": "benchmark",
+    "problem_index": "380_A",
+    "sample_index": "380",
+    "problem_version": "original",
+    "image_type": "geometry",
+    "source_subject": "Descriptive Geometry",
+    "source_metadata": {
+      "upstream_question_index": 380,
+      "image_role": "A"
+    },
+    "original_relative_path": "images/380_A.jpg",
+    "sha256": "76c23d51bab5b5c3971afe198cb13b0aaeec454e6f37082e1f172263e6ceb1da",
+    "width": 191,
+    "height": 103,
+    "original_image_modified": false,
+    "image_path": null,
+    "image_archive": {
+      "url": "https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip",
+      "member": "images/380_A.jpg",
+      "start": 11859707,
+      "length": 2240,
+      "method": 8,
+      "media_type": "image/jpeg"
+    }
+  },
+  "views": {
+    "type": "type/different type/AVP0230",
+    "condition": "condition/geometric_markers/AVP0230"
+  },
+  "label": {
+    "Binding": "Left image: The magenta parabola labeled g. Right image: The construction curve through vertex A and point P on side BC.",
+    "Mathematical_type": "Left image: function. Right image: locus.",
+    "Mathematical_meanings": "Left image: The curve is the graph of the function g, distinguished from the solid graph f. Right image: The dotted arc is an auxiliary locus through A that meets side BC at P.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "The left image shows the dashed magenta upward-opening curve g. The curve is the graph of the function g, distinguished from the solid graph f. The right image shows the dotted arc crossing the triangle side near A and the base at P. The dotted arc is an auxiliary locus through A that meets side BC at P. The marked features serve different mathematical roles in their diagrams."
+  },
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A dashed curve on the left and a dotted curve on the right.",
+  "quality_review": {
+    "status": "gpt_review_passed",
+    "reviewer": "GPT-6.2",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "occurrence_count": {
+      "left": 1,
+      "right": 1
+    },
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The dashed magenta upward-opening curve g. Right image: The dotted arc crossing the triangle side near A and the base at P.",
+    "eligible_for_strict_scoring": true
+  }
+}

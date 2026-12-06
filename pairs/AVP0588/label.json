@@ -1,7 +1,7 @@
 {
-  "Binding": "Left image: The right marked angle between the sloped ray and rightward horizontal ray at their common vertex. Right image: The marked angle just above the lower of the two near-horizontal lines.",
-  "Mathematical_type": "Left image: angle identifier Right image: angle identifier",
-  "Mathematical_meanings": "Left image: 2 names the right marked angle at the vertex. Right image: 2 names the lower marked angle.",
-  "Same_mathematical_meanings": "yes",
-  "Rationales": "In the left image, the notation 2 appears above the arc to the right of the ray. In the right image, the notation 2 appears next to the lower intersection arc. The unadorned number 2 serves as the local index of the marked angle in each diagram."
+  "Binding": "Left image: The function f traced by the dark-blue curve with its minimum near x = 10. Right image: The function traced by the narrower blue U-shaped curve.",
+  "Mathematical_type": "Left image: function. Right image: function.",
+  "Mathematical_meanings": "Left image: The trace plots a function whose minimum is near (10, −10). Right image: The trace plots a function whose minimum is at the origin.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "The left image shows the U-shaped trace with its lowest point near (10, −10). The right image shows the U-shaped trace with its lowest point at the origin. Their lowest points occupy different coordinates, so the curves encode different input-to-output assignments."
 }

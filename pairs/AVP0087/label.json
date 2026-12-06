@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The left sloping side of the parallelogram. Right image: The positive time at which the plotted height returns to zero.",
+  "Mathematical_type": "Left image: length. Right image: time.",
+  "Mathematical_meanings": "Left image: 6 ft measures the slanted side. Right image: 6 s is the time at which the height returns to zero.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the notation 6 ft appears beside the left slanted side. In the right image, the notation 6 appears below the right intercept. The left number represents a length. The right number represents a time."
+}

@@ -1,27 +1,27 @@
-# AVP0549 — Numeric representation and conversion
+# AVP0549 — Mathematical roles of graphical elements
 
-![Left image](left.png)
-![Right image](right.png)
+[Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/265_A.jpg`
+[Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/1168_A.jpg`
 
 ## Visual feature
 
-The number 0.2.
+A solid straight line sloping downward from left to right.
 
 ## Visible evidence
 
-Left image: The notation 0.2 appears on the lower arrow from node B to node A. Right image: The notation 0.2 appears as the first coordinate of the marked point (0.2, 0.98).
+Left image: The falling line crossing each axis at its mark labeled 1. Right image: The descending segment joining opposite corners of the rectangle.
 
 ## Binding
 
-Left image: The directed transition from state B to state A. Right image: The marked point on the unit circle.
+Left image: The input-output relation with intercepts (1, 0) and (0, 1). Right image: The upper-left and lower-right corners of the rectangle.
 
 ## Mathematical type
 
-Left image: probability Right image: coordinate
+Left image: function. Right image: segment.
 
 ## Mathematical meanings
 
-Left image: 0.2 is the transition probability from B to A. Right image: 0.2 is the horizontal coordinate of the marked unit-circle point.
+Left image: The straight graph represents a function with a negative slope and crosses the vertical axis at y = 1. Right image: The segment is a diagonal within the rectangle.
 
 ## Same mathematical meanings
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the notation 0.2 appears on the lower arrow from node B to node A. In the right image, the notation 0.2 appears as the first coordinate of the marked point (0.2, 0.98). The left number represents a transition probability. The right number represents a horizontal coordinate.
+In the left image, the feature plots a negative-slope linear relationship, as shown by the falling line crossing each axis at its mark labeled 1. In the right image, it connects opposite vertices as a quadrilateral diagonal, as shown by the descending segment joining opposite corners of the rectangle.

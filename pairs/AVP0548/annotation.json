@@ -1,82 +1,90 @@
 {
   "pair_id": "AVP0548",
-  "schema_version": "0.10.0",
+  "schema_version": "0.10.1",
   "language": "en",
-  "authoring_id": "v10_AVP0548",
-  "condition": "numeric_representation",
-  "condition_name": "Numeric representation and conversion",
-  "subcondition": "numeral_role_difference",
-  "type_class": "different type",
+  "authoring_id": "v10_1_AVP0548",
+  "condition": "graphical_roles",
+  "condition_name": "Mathematical roles of graphical elements",
+  "subcondition": "u_shaped_curve",
+  "type_class": "same type",
   "semantic_relation": "different_meaning",
   "annotation_status": "ai_visually_reviewed_draft",
   "target_count": 1,
   "target": {
-    "visual_information": "The number 73.",
-    "left_evidence": "The notation 73 appears inside the green Grade 3 sector.",
-    "right_evidence": "The notation 73 appears in the Student A row and Science column.",
-    "left_meaning": "73 is the count of Grade 3 students.",
-    "right_meaning": "73 is Student A's science score.",
+    "visual_information": "A smooth U-shaped curve.",
+    "left_evidence": "The U-shaped trace with its lowest point where the curve touches the horizontal axis at x = −1.",
+    "right_evidence": "The U-shaped trace with its lowest point at the origin.",
+    "left_meaning": "The trace plots a function whose minimum is where the curve touches the horizontal axis at x = −1.",
+    "right_meaning": "The trace plots a function whose minimum is at the origin.",
     "same_meaning": false,
-    "reason": "In the left image, the notation 73 appears inside the green Grade 3 sector. In the right image, the notation 73 appears in the Student A row and Science column. The left number represents a count. The right number represents a score.",
-    "left_binding": "The group of students in Grade 3.",
-    "right_binding": "Student A's science result.",
-    "left_type": "count",
-    "right_type": "score"
+    "reason": "The left image shows the U-shaped trace with its lowest point where the curve touches the horizontal axis at x = −1. The right image shows the U-shaped trace with its lowest point at the origin. Their lowest points occupy different coordinates, so the curves encode different input-to-output assignments.",
+    "left_binding": "The function traced by the curve touching the horizontal axis at x = −1.",
+    "right_binding": "The function traced by the narrower blue U-shaped curve.",
+    "left_type": "function",
+    "right_type": "function"
   },
   "left": {
-    "dataset": "DynaMath",
-    "source_revision": "bc7fcd1ae58caa445d61f6dc0c241b0bb8a7f4c6",
+    "dataset": "VisioMath",
+    "source_revision": "4a912153e110001da261917902e1d3cc163b7c6a",
     "config": "default",
-    "split": "sample_variant1",
-    "problem_index": "428",
-    "sample_index": "428",
-    "problem_version": "sample_variant1",
-    "source_subject": "statistics",
+    "split": "benchmark",
+    "problem_index": "16_A",
+    "sample_index": "16",
+    "problem_version": "original",
+    "image_type": "function",
+    "source_subject": "Analytic Geometry",
     "source_metadata": {
-      "subject": "statistics",
-      "knowledge_level": "elementary school"
+      "upstream_question_index": 16,
+      "image_role": "A"
     },
-    "original_relative_path": "image/image428.png",
-    "sha256": "83352b0b5d56bd9198ccec3f58fde2e58ce7cede4183d6b2cb18d64718adb98c",
-    "width": 404,
-    "height": 427,
+    "original_relative_path": "images/16_A.jpg",
+    "sha256": "abb049e6f6ea9a3f30a1119ad53a9f40db76b9c58b44a33a3bda4f4cd6ba97ef",
+    "width": 145,
+    "height": 129,
     "original_image_modified": false,
-    "image_type": "statistical_chart",
-    "image_path": "pairs/AVP0548/left.png"
+    "image_path": null,
+    "image_archive": {
+      "url": "https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip",
+      "member": "images/16_A.jpg",
+      "start": 7068003,
+      "length": 2186,
+      "method": 8,
+      "media_type": "image/jpeg"
+    }
   },
   "right": {
     "dataset": "DynaMath",
     "source_revision": "bc7fcd1ae58caa445d61f6dc0c241b0bb8a7f4c6",
     "config": "default",
     "split": "sample_variant1",
-    "problem_index": "426",
-    "sample_index": "426",
+    "problem_index": "46",
+    "sample_index": "46",
     "problem_version": "sample_variant1",
-    "source_subject": "statistics",
+    "source_subject": "analytic geometry",
     "source_metadata": {
-      "subject": "statistics",
+      "subject": "analytic geometry",
       "knowledge_level": "high school"
     },
-    "original_relative_path": "image/image426.png",
-    "sha256": "a02ac0d0eec0783198a28eac4d659f388a840fcaa92f42af98a5c049ecd748c6",
-    "width": 950,
-    "height": 270,
+    "original_relative_path": "image/image46.png",
+    "sha256": "13b2c7b2b840421dc1994a309d81cf91419cb7d23d3f6391599e80eec924993f",
+    "width": 515,
+    "height": 389,
     "original_image_modified": false,
-    "image_type": "table",
+    "image_type": "function",
     "image_path": "pairs/AVP0548/right.png"
   },
   "views": {
-    "type": "type/different type/AVP0548",
-    "condition": "condition/numeric_representation/AVP0548"
+    "type": "type/same type/AVP0548",
+    "condition": "condition/graphical_roles/AVP0548"
   },
   "label": {
-    "Binding": "Left image: The group of students in Grade 3. Right image: Student A's science result.",
-    "Mathematical_type": "Left image: count Right image: score",
-    "Mathematical_meanings": "Left image: 73 is the count of Grade 3 students. Right image: 73 is Student A's science score.",
+    "Binding": "Left image: The function traced by the curve touching the horizontal axis at x = −1. Right image: The function traced by the narrower blue U-shaped curve.",
+    "Mathematical_type": "Left image: function. Right image: function.",
+    "Mathematical_meanings": "Left image: The trace plots a function whose minimum is where the curve touches the horizontal axis at x = −1. Right image: The trace plots a function whose minimum is at the origin.",
     "Same_mathematical_meanings": "no",
-    "Rationales": "In the left image, the notation 73 appears inside the green Grade 3 sector. In the right image, the notation 73 appears in the Student A row and Science column. The left number represents a count. The right number represents a score."
+    "Rationales": "The left image shows the U-shaped trace with its lowest point where the curve touches the horizontal axis at x = −1. The right image shows the U-shaped trace with its lowest point at the origin. Their lowest points occupy different coordinates, so the curves encode different input-to-output assignments."
   },
-  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The number 73.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A smooth U-shaped curve.",
   "quality_review": {
     "status": "gpt_review_passed",
     "reviewer": "GPT-6.2",
@@ -86,7 +94,7 @@
       "right": 1
     },
     "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
-    "finding": "Left image: The notation 73 appears inside the green Grade 3 sector. Right image: The notation 73 appears in the Student A row and Science column.",
+    "finding": "Left image: The U-shaped trace with its lowest point where the curve touches the horizontal axis at x = −1. Right image: The U-shaped trace with its lowest point at the origin.",
     "eligible_for_strict_scoring": true
   }
 }

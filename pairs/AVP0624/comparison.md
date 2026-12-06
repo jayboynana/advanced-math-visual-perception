@@ -1,27 +1,27 @@
-# AVP0624 — Numeric representation and conversion
+# AVP0624 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
-![Right image](right.jpg)
+[Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/16_A.jpg`
 
 ## Visual feature
 
-The notations 6 ft (left) and 6 (right).
+A smooth U-shaped curve.
 
 ## Visible evidence
 
-Left image: The notation 6 ft appears beside the left slanted side. Right image: The notation 6 appears below the right intercept.
+Left image: The U-shaped trace with its lowest point at the origin. Right image: The U-shaped trace with its lowest point where the curve touches the horizontal axis at x = −1.
 
 ## Binding
 
-Left image: The left sloping side of the parallelogram. Right image: The positive time at which the plotted height returns to zero.
+Left image: The function traced by the purple curve with its minimum at the origin. Right image: The function traced by the curve touching the horizontal axis at x = −1.
 
 ## Mathematical type
 
-Left image: length Right image: time
+Left image: function. Right image: function.
 
 ## Mathematical meanings
 
-Left image: 6 ft measures the slanted side. Right image: 6 s is the time at which the height returns to zero.
+Left image: The trace plots a function whose minimum is at the origin. Right image: The trace plots a function whose minimum is where the curve touches the horizontal axis at x = −1.
 
 ## Same mathematical meanings
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the notation 6 ft appears beside the left slanted side. In the right image, the notation 6 appears below the right intercept. The left number represents a length. The right number represents a time.
+The left image shows the U-shaped trace with its lowest point at the origin. The right image shows the U-shaped trace with its lowest point where the curve touches the horizontal axis at x = −1. Their lowest points occupy different coordinates, so the curves encode different input-to-output assignments.

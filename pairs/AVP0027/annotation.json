@@ -1,0 +1,96 @@
+{
+  "pair_id": "AVP0027",
+  "schema_version": "0.10.1",
+  "language": "en",
+  "authoring_id": "v10_1_AVP0027",
+  "condition": "geometric_markers",
+  "condition_name": "Geometric markers",
+  "subcondition": "circle_arc_dash_vs_function_curve_dash",
+  "type_class": "different type",
+  "semantic_relation": "different_meaning",
+  "annotation_status": "ai_visually_reviewed_draft",
+  "target_count": 1,
+  "target": {
+    "visual_information": "An upward-opening dashed curve.",
+    "left_evidence": "The upward-opening dashed arc from A to B in the left inner circle.",
+    "right_evidence": "The upward-opening dashed magenta curve to the left of the cyan graph.",
+    "left_meaning": "The upward-opening dashed arc is the lower half of the circumference of the left inner circle.",
+    "right_meaning": "It represents the graph of function g, distinguishing it from the cyan solid graph of function f.",
+    "same_meaning": false,
+    "reason": "The left image shows the upward-opening dashed arc from A to B in the left inner circle, where the upward-opening dashes form the lower semicircle of an inner circle. The right image shows the upward-opening dashed magenta curve to the left of the cyan graph, where the dashed curve plots the function’s output against its input.",
+    "left_binding": "The left inner circle between A and B.",
+    "right_binding": "The magenta parabola labeled g.",
+    "left_type": "boundary",
+    "right_type": "function"
+  },
+  "left": {
+    "dataset": "MathVerse",
+    "source_revision": "3bc86196678bad115a923d2851c6821dbe235939",
+    "config": "testmini",
+    "split": "testmini",
+    "problem_index": "787",
+    "sample_index": "3934",
+    "problem_version": "Vision Dominant",
+    "source_subject": "Plane Geometry",
+    "source_metadata": {
+      "split": "testmini",
+      "source": "GEOS",
+      "subject": "Plane Geometry",
+      "subfield": "Length"
+    },
+    "original_relative_path": "images_version_5/image_787.png",
+    "original_image_modified": false,
+    "image_type": "geometry",
+    "image_path": "pairs/AVP0027/left.png",
+    "sha256": "168a44e7cf5e1a3890975967d770e90c259a63e5b7aeccee04027e740a8be3be",
+    "width": 387,
+    "height": 365
+  },
+  "right": {
+    "dataset": "MathVerse",
+    "source_revision": "3bc86196678bad115a923d2851c6821dbe235939",
+    "config": "testmini",
+    "split": "testmini",
+    "problem_index": "568",
+    "sample_index": "2839",
+    "problem_version": "Vision Dominant",
+    "source_subject": "Functions",
+    "source_metadata": {
+      "split": "testmini",
+      "source": "Functions_collected",
+      "subject": "Functions",
+      "subfield": "Expression"
+    },
+    "original_relative_path": "images_version_5/image_568.png",
+    "original_image_modified": false,
+    "image_type": "function",
+    "image_path": "pairs/AVP0027/right.png",
+    "sha256": "1e3d232a22ba56d79145624e739075e15e878702f0840253466e0972869cea37",
+    "width": 276,
+    "height": 282
+  },
+  "views": {
+    "type": "type/different type/AVP0027",
+    "condition": "condition/geometric_markers/AVP0027"
+  },
+  "label": {
+    "Binding": "Left image: The left inner circle between A and B. Right image: The magenta parabola labeled g.",
+    "Mathematical_type": "Left image: boundary. Right image: function.",
+    "Mathematical_meanings": "Left image: The upward-opening dashed arc is the lower half of the circumference of the left inner circle. Right image: It represents the graph of function g, distinguishing it from the cyan solid graph of function f.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "The left image shows the upward-opening dashed arc from A to B in the left inner circle, where the upward-opening dashes form the lower semicircle of an inner circle. The right image shows the upward-opening dashed magenta curve to the left of the cyan graph, where the dashed curve plots the function’s output against its input."
+  },
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: An upward-opening dashed curve.",
+  "quality_review": {
+    "status": "gpt_review_passed",
+    "reviewer": "GPT-6.2",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "occurrence_count": {
+      "left": 1,
+      "right": 1
+    },
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The upward-opening dashed arc from A to B in the left inner circle. Right image: The upward-opening dashed magenta curve to the left of the cyan graph.",
+    "eligible_for_strict_scoring": true
+  }
+}

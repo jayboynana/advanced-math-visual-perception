@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: Segment BE and base DC at E. Right image: The vertical projection from the blue point and the horizontal x-axis at x = −4.",
-  "Mathematical_type": "Left image: perpendicularity Right image: perpendicularity",
-  "Mathematical_meanings": "Left image: BE is perpendicular to DC. Right image: The square shows that the vertical projection from the blue point is perpendicular to the x-axis.",
-  "Same_mathematical_meanings": "yes",
-  "Rationales": "The left image shows the square at E beside the vertical segment BE, and the right image shows the square beside the vertical projection at the horizontal axis, left of the origin. In both images, the square at the junction marks a 90° angle between the indicated lines or segments."
-}

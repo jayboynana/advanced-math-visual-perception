@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The function g with the vertex below the origin. Right image: The rear portion of the cylinder’s lower circular rim.",
+  "Mathematical_type": "Left image: function. Right image: boundary.",
+  "Mathematical_meanings": "Left image: The dashed trace is the graph of g. Right image: The dashed arc draws the occluded part of the cylinder’s lower circular rim.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the feature plots a function distinguishable from the solid trace, as shown by the dashed magenta parabola labeled g, with its vertex below the origin. In the right image, it shows the occluded part of a circular rim, as shown by the dashed rear part of the lower ellipse of the upright cylinder."
+}

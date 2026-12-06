@@ -1,27 +1,27 @@
-# AVP0596 — Numeric representation and conversion
+# AVP0596 — Mathematical roles of graphical elements
 
 ![Left image](left.png)
 ![Right image](right.png)
 
 ## Visual feature
 
-The numeral 2 in x^2.
+A solid straight line sloping downward from left to right.
 
 ## Visible evidence
 
-Left image: The notation x^2 appears in the first branch formula with coefficient 2. Right image: The notation x^2 appears in the first branch formula with coefficient −2.
+Left image: The descending segment joining A to B within the square. Right image: The downward sloping segment AC inside the parallelogram.
 
 ## Binding
 
-Left image: The base x in the term 2x² of the first formula. Right image: The base x in the term −2x² of the first formula.
+Left image: Opposite vertices A and B of the square. Right image: Opposite vertices A and C of the parallelogram.
 
 ## Mathematical type
 
-Left image: exponent Right image: exponent
+Left image: segment. Right image: segment.
 
 ## Mathematical meanings
 
-Left image: The variable x is squared in the first branch expression. Right image: The variable x is squared in the first branch expression.
+Left image: The segment is the diagonal joining opposite square vertices. Right image: The segment is a diagonal between opposite vertices A and C.
 
 ## Same mathematical meanings
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-In the left image, the notation x^2 appears in the first branch formula with coefficient 2. In the right image, the notation x^2 appears in the first branch formula with coefficient −2. The raised numeral applies the same operation, squaring, to the displayed base in each formula.
+The left image shows the descending segment joining A to B within the square, and the right image shows the downward sloping segment AC inside the parallelogram. In each context, the specified feature connects opposite vertices as a quadrilateral diagonal.

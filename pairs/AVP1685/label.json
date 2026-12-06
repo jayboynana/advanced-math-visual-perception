@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: The middle marked position on the horizontal axis. Right image: The graphed line with equation y = kx + b.",
-  "Mathematical_type": "Left image: coordinate Right image: parameter",
-  "Mathematical_meanings": "Left image: b marks a reference input on the horizontal axis. Right image: b gives the vertical intercept of the graphed line with equation y = kx + b.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "On the left, b marks a reference input on the horizontal axis. On the right, b gives the vertical intercept of the graphed line with equation y = kx + b."
-}

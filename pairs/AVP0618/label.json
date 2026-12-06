@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The triangular subregion inside the partitioned rectangle. Right image: The angle at M between ray MP and the southward ray MS.",
+  "Mathematical_type": "Left image: region. Right image: angle.",
+  "Mathematical_meanings": "Left image: The shading selects the triangular subarea with an apex on the top of the rectangle. Right image: The shading highlights the 50° angle between MP and MS.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the feature identifies a bounded geometric region for an area calculation, as shown by the gray triangle against the baseline of the partitioned rectangle. In the right image, it highlights the angle between the two rays, as shown by the red wedge at M between MP and MS."
+}

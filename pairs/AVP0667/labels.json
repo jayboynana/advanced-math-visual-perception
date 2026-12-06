@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The coordinate plane carrying the curve shown between −π and π. Right image: The coordinate plane carrying the circle centered at the origin.",
+  "Mathematical_type": "Left image: coordinate axis. Right image: coordinate axis.",
+  "Mathematical_meanings": "Left image: The axis measures the horizontal Cartesian input to the curve. Right image: The axis gives the horizontal coordinate in the plane containing the circle.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the x-axis labeled with −π and π. The right image shows the numbered horizontal line through the middle of the grid. Both axes give the first Cartesian coordinate of points in their respective plots."
+}

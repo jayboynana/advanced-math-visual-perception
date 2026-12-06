@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The highest labeled tick on the vertical axis. Right image: The tick immediately below the origin on the vertical axis.",
+  "Mathematical_type": "Left image: coordinate. Right image: coordinate.",
+  "Mathematical_meanings": "Left image: 1.0 is a vertical-axis coordinate. Right image: −1 gives the y-coordinate at the marked tick below the origin.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the notation 1.0 appears at the highest numbered vertical-axis tick. In the right image, the notation −1 appears at the marked tick below the horizontal axis. Both numbers give vertical coordinates. The opposite signs give different coordinate values."
+}

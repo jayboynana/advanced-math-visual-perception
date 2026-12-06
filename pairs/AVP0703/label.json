@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The meeting point of the two curved branches on the vertical axis. Right image: The origin O at the start of the rising trace.",
+  "Mathematical_type": "Left image: point. Right image: point.",
+  "Mathematical_meanings": "Left image: The hollow circle leaves the meeting point of the traces excluded. Right image: The open endpoint excludes the origin from the displayed graph.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the hollow circle on the vertical axis between the two curved branches. The right image shows the hollow circle at O at the start of the rising straight trace. Each hollow marker excludes its bound ordered pair from the plotted graph. The positions of the two excluded points belong to their respective bindings."
+}

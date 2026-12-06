@@ -1,27 +1,27 @@
-# AVP0170 — Numeric representation and conversion
+# AVP0170 — Geometric markers
 
 ![Left image](left.png)
-![Right image](right.png)
+![Right image](right.jpg)
 
 ## Visual feature
 
-The notations 21° (left) and 21 m (right).
+A circular arc.
 
 ## Visible evidence
 
-Left image: The notation 21° appears near the lower-right angle at C. Right image: The notation 21 m appears below the quadrilateral.
+Left image: The short curved mark just inside the orange apex. Right image: The large semicircular outline with a dashed diameter.
 
 ## Binding
 
-Left image: The interior angle at C of triangle ABC. Right image: The bottom edge of the quadrilateral.
+Left image: The apex angle of the outer triangle, labeled 1. Right image: The semicircular region above the dashed diameter.
 
 ## Mathematical type
 
-Left image: angle Right image: length
+Left image: angle. Right image: boundary.
 
 ## Mathematical meanings
 
-Left image: 21° measures the angle at C. Right image: 21 m measures the bottom edge.
+Left image: The arc identifies the triangle apex angle labeled 1. Right image: The arc bounds the semicircular region enclosing the rectangle.
 
 ## Same mathematical meanings
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the notation 21° appears near the lower-right angle at C. In the right image, the notation 21 m appears below the quadrilateral. The left number represents an angle measure. The right number represents a length.
+The left image shows the short curved mark just inside the orange apex, where the arc marks the vertex angle between its two enclosing rays or sides. The right image shows the large semicircular outline with a dashed diameter, where the curve runs between the ends of the diameter and traces the semicircle’s outer boundary.

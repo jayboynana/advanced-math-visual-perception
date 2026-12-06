@@ -1,27 +1,27 @@
-# AVP0025 — Numeric representation and conversion
+# AVP0025 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
 ## Visual feature
 
-The integer 35 in both images.
+An upward-sloping dashed straight line.
 
 ## Visible evidence
 
-Left image: The 35 beside the large triangle's right sloping side BD. Right image: The tick label 35 where the pink horizontal dashed line meets the vertical axis.
+Left image: The rising red dashed diagonal from (−6, −1) to (10, 5). Right image: The rising black dashed line separating the shaded and unshaded half-planes.
 
 ## Binding
 
-Left image: Segment BD, the right sloping side of the triangle. Right image: The dashed horizontal reference line through the plotted curve.
+Left image: The pair of opposite rectangle vertices (−6, −1) and (10, 5). Right image: The slanted edge of the shaded solution region.
 
 ## Mathematical type
 
-Left image: length Right image: coordinate
+Left image: segment. Right image: boundary.
 
 ## Mathematical meanings
 
-Left image: 35 gives the length of segment BD. Right image: 35 is the vertical coordinate of the dashed reference line.
+Left image: It is an auxiliary diagonal connecting a pair of opposite vertices of the rectangle. Right image: The dashed line is the boundary that separates the shaded solution half-plane from the unshaded half-plane.
 
 ## Same mathematical meanings
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-The left image shows the 35 beside the large triangle's right sloping side BD. The right image shows the tick label 35 where the pink horizontal dashed line meets the vertical axis. The left number represents a length. The right number represents a vertical coordinate.
+The left image shows the rising red dashed diagonal from (−6, −1) to (10, 5), where the dashes join opposite vertices and trace a diagonal inside the rectangle. The right image shows the rising black dashed line separating the shaded and unshaded half-planes, where the dashed line separates the shaded solution half-plane from the unshaded side.

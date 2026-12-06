@@ -1,0 +1,94 @@
+{
+  "pair_id": "AVP0259",
+  "schema_version": "0.10.1",
+  "language": "en",
+  "authoring_id": "v10_1_AVP0259",
+  "condition": "geometric_markers",
+  "condition_name": "Geometric markers",
+  "subcondition": "dashed_curve_function_trace_vs_hidden_rim",
+  "type_class": "different type",
+  "semantic_relation": "different_meaning",
+  "annotation_status": "ai_visually_reviewed_draft",
+  "target_count": 1,
+  "target": {
+    "visual_information": "A dashed curve.",
+    "left_evidence": "The dashed magenta parabola below the other parabola near the vertical axis.",
+    "right_evidence": "The dashed arc between the sides near the bottom of the cone.",
+    "left_meaning": "The dashed magenta parabola plots the function g.",
+    "right_meaning": "The arc depicts the hidden rear part of the cone base rim.",
+    "same_meaning": false,
+    "reason": "The left image shows the dashed magenta parabola below the other parabola near the vertical axis, where the dashed curve plots the function’s output against its input. The right image shows the dashed arc between the sides near the bottom of the cone, where the dashed arc depicts the far portion of a circular contour in a three-dimensional view.",
+    "left_binding": "The magenta parabola labeled g.",
+    "right_binding": "The base rim of cone AOB.",
+    "left_type": "function",
+    "right_type": "boundary"
+  },
+  "left": {
+    "dataset": "MathVerse",
+    "source_revision": "3bc86196678bad115a923d2851c6821dbe235939",
+    "config": "testmini",
+    "split": "testmini",
+    "problem_index": "569",
+    "sample_index": "2844",
+    "problem_version": "Vision Dominant",
+    "source_subject": "Functions",
+    "source_metadata": {
+      "split": "testmini",
+      "source": "Functions_collected",
+      "subject": "Functions",
+      "subfield": "Expression"
+    },
+    "original_relative_path": "images_version_5/image_569.png",
+    "original_image_modified": false,
+    "image_type": "function",
+    "image_path": "pairs/AVP0259/left.png",
+    "sha256": "9bf6498534b35a913a4812ba5fffcf129be125cd9133910e625801cdca1bdc6e",
+    "width": 280,
+    "height": 284
+  },
+  "right": {
+    "dataset": "DynaMath",
+    "source_revision": "bc7fcd1ae58caa445d61f6dc0c241b0bb8a7f4c6",
+    "config": "default",
+    "split": "sample_variant1",
+    "problem_index": "8",
+    "sample_index": "8",
+    "problem_version": "sample_variant1",
+    "source_subject": "plane geometry",
+    "source_metadata": {
+      "subject": "plane geometry",
+      "knowledge_level": "high school"
+    },
+    "original_relative_path": "image/image8.png",
+    "sha256": "a4b9bb067e47002fd1242c0d22b2bad2b50b1c5cc445a9b5fd68fe697b2a7f5c",
+    "width": 561,
+    "height": 766,
+    "original_image_modified": false,
+    "image_type": "solid_geometry",
+    "image_path": "pairs/AVP0259/right.png"
+  },
+  "views": {
+    "type": "type/different type/AVP0259",
+    "condition": "condition/geometric_markers/AVP0259"
+  },
+  "label": {
+    "Binding": "Left image: The magenta parabola labeled g. Right image: The base rim of cone AOB.",
+    "Mathematical_type": "Left image: function. Right image: boundary.",
+    "Mathematical_meanings": "Left image: The dashed magenta parabola plots the function g. Right image: The arc depicts the hidden rear part of the cone base rim.",
+    "Same_mathematical_meanings": "no",
+    "Rationales": "The left image shows the dashed magenta parabola below the other parabola near the vertical axis, where the dashed curve plots the function’s output against its input. The right image shows the dashed arc between the sides near the bottom of the cone, where the dashed arc depicts the far portion of a circular contour in a three-dimensional view."
+  },
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A dashed curve.",
+  "quality_review": {
+    "status": "gpt_review_passed",
+    "reviewer": "GPT-6.2",
+    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "occurrence_count": {
+      "left": 1,
+      "right": 1
+    },
+    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "finding": "Left image: The dashed magenta parabola below the other parabola near the vertical axis. Right image: The dashed arc between the sides near the bottom of the cone.",
+    "eligible_for_strict_scoring": true
+  }
+}

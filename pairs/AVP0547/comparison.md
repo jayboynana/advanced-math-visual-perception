@@ -1,27 +1,27 @@
-# AVP0547 — Numeric representation and conversion
+# AVP0547 — Mathematical roles of graphical elements
 
-![Left image](left.png)
-![Right image](right.png)
+[Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/1706_A.jpg`
+[Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/210_A.jpg`
 
 ## Visual feature
 
-The number 100.
+A circular outline with an unfilled interior.
 
 ## Visible evidence
 
-Left image: The notation 100 appears at the top of the right vertical axis. Right image: The notation 100 appears in the annotation area = 100 next to the left shaded region.
+Left image: The large circular outline through E, F and G. Right image: The hollow circle on the vertical axis between the two curved branches.
 
 ## Binding
 
-Left image: The endpoint of the cumulative percentage scale of the Pareto chart. Right image: The shaded region to the left of the vertical line at x = 1.
+Left image: The circle through E, F and G. Right image: The meeting point of the two curved branches on the vertical axis.
 
 ## Mathematical type
 
-Left image: percentage Right image: area
+Left image: circle. Right image: point.
 
 ## Mathematical meanings
 
-Left image: 100 sets the 100 percent point on the cumulative scale. Right image: 100 gives the numerical area of the left shaded region.
+Left image: The outline is the circumference containing E, F and G. Right image: The hollow circle leaves the meeting point of the traces excluded.
 
 ## Same mathematical meanings
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the notation 100 appears at the top of the right vertical axis. In the right image, the notation 100 appears in the annotation area = 100 next to the left shaded region. The left number represents a cumulative percentage. The right number represents an area.
+In the left image, the feature traces the circumference of a geometric circle, as shown by the large circular outline through E, F and G. In the right image, it marks a coordinate pair excluded from the graph, as shown by the hollow circle on the vertical axis between the two curved branches.

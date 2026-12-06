@@ -1,7 +1,0 @@
-{
-  "Binding": "Left image: Segment AB, the vertical leg of triangle ABC. Right image: The hypotenuse of the right triangle.",
-  "Mathematical_type": "Left image: length Right image: length",
-  "Mathematical_meanings": "Left image: √3 gives the vertical leg length AB. Right image: 8√3 gives the hypotenuse length.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "In the left image, the notation √3 appears left of AB. In the right image, the notation 8√3 appears beside the upper slanted edge. Both numbers specify a length. The radical multiplier changes the length value."
-}

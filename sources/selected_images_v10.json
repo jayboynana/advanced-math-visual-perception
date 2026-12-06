@@ -17,7 +17,7 @@
     "original_relative_path": "images_version_5/image_439.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1141/right.png",
+    "image_path": "pairs/AVP0241/right.png",
     "sha256": "23fafaf74b08d6d9e8b5c4b65e3feb3bb19e7c8444d49be70c26bd196a824056",
     "width": 254,
     "height": 259,
@@ -41,7 +41,7 @@
     "original_relative_path": "images_version_5/image_331.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1657/left.png",
+    "image_path": "pairs/AVP0757/left.png",
     "sha256": "20bd417a3861bf0ca6766004ded8f763b9e225c64e62e4625d36055a353bd46f",
     "width": 279,
     "height": 350,
@@ -89,7 +89,7 @@
     "original_relative_path": "images_version_5/image_4.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1874/left.png",
+    "image_path": "pairs/AVP0974/left.png",
     "sha256": "b6ac8b6724c9574d587e72c5a6414c1e35871f0afffab2911903bf2e7d989dca",
     "width": 301,
     "height": 231,
@@ -113,7 +113,7 @@
     "original_relative_path": "images_version_5/image_354.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1171/right.png",
+    "image_path": "pairs/AVP0271/right.png",
     "sha256": "d6126f23fabcc04eca8a6f1083864088d987dd45349a849353ff4a2dded4f271",
     "width": 316,
     "height": 211,
@@ -137,7 +137,7 @@
     "original_relative_path": "images_version_5/image_375.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1891/left.png",
+    "image_path": "pairs/AVP0991/left.png",
     "sha256": "35e714d8dcc200f1acebdff51240b07c2e83d02d98f07156009ace6927dbb316",
     "width": 242,
     "height": 231,
@@ -161,7 +161,7 @@
     "original_relative_path": "images_version_5/image_369.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1284/left.png",
+    "image_path": "pairs/AVP0384/left.png",
     "sha256": "e5031eabb94610b56b4ea8fd9e381d24b62d547331026a258b0808a34b7ef148",
     "width": 209,
     "height": 235,
@@ -185,7 +185,7 @@
     "original_relative_path": "images_version_5/image_398.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1325/right.png",
+    "image_path": "pairs/AVP0425/right.png",
     "sha256": "3304f6568a40b62f2c4c5f606eefdfb747b7425047b4bcea59f44e2d0d43f221",
     "width": 511,
     "height": 341,
@@ -209,7 +209,7 @@
     "original_relative_path": "images_version_5/image_556.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1636/right.png",
+    "image_path": "pairs/AVP0736/right.png",
     "sha256": "84de7b1fcd4c9e5b7cc6e9e9d1384b501b13c3b4d637eea1f136075aef73fe55",
     "width": 284,
     "height": 295,
@@ -233,7 +233,7 @@
     "original_relative_path": "images_version_5/image_531.png",
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1644/right.png",
+    "image_path": "pairs/AVP0744/right.png",
     "sha256": "0d4da8413824162cfe5cf18f5030b4c24190d64b23918b968231c89126f665c7",
     "width": 397,
     "height": 405,
@@ -257,7 +257,7 @@
     "original_relative_path": "images_version_5/image_535.png",
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1662/right.png",
+    "image_path": "pairs/AVP0762/right.png",
     "sha256": "c1b5f6ca197551097ed92bda0bb3856d86a10077749374bfb2a2a5e5cf3971b2",
     "width": 267,
     "height": 275,
@@ -281,7 +281,7 @@
     "original_relative_path": "images_version_5/image_532.png",
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1376/left.png",
+    "image_path": "pairs/AVP0476/left.png",
     "sha256": "851ec5a1cada2d7b88176a8c971320da0fd5254654370206c9abd00ecb3bf12d",
     "width": 360,
     "height": 366,
@@ -305,7 +305,7 @@
     "original_relative_path": "images_version_5/image_542.png",
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1653/right.png",
+    "image_path": "pairs/AVP0753/right.png",
     "sha256": "f0f9ec9c7cd61312db09be704f35d7d35020405b0dd14261098cce063299baeb",
     "width": 405,
     "height": 412,
@@ -329,7 +329,7 @@
     "original_relative_path": "images_version_5/image_516.png",
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1403/left.png",
+    "image_path": "pairs/AVP0503/left.png",
     "sha256": "b52f3a7ec85e87b5ed7eb86c9c217fba6634569371806f165e47fc124f59f851",
     "width": 565,
     "height": 494,
@@ -353,7 +353,7 @@
     "original_relative_path": "images_version_5/image_626.png",
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1389/right.jpg",
+    "image_path": "pairs/AVP0489/right.jpg",
     "sha256": "7f48e246f7eeeccb7a60e8e3ff8ff3565f4263ce773daa3cc6b22259fb45e5cf",
     "width": 777,
     "height": 748,
@@ -388,7 +388,7 @@
     "width": 258,
     "height": 291,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1898/right.png",
+    "image_path": "pairs/AVP0998/right.png",
     "source_key": "MathVista:137"
   },
   {
@@ -409,7 +409,7 @@
     "original_relative_path": "images_version_5/image_521.png",
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1370/right.png",
+    "image_path": "pairs/AVP0470/right.png",
     "sha256": "e8c9dc0fa535cd66aff2ebb5d8adc4cbfad187603881f024736bf1df1bae6393",
     "width": 1908,
     "height": 1960,
@@ -433,7 +433,7 @@
     "original_relative_path": "images_version_5/image_530.png",
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP0516/right.png",
+    "image_path": "pairs/AVP0060/right.png",
     "sha256": "ac12d4c4bd8d53c82fa7760943c76ce042f6858e5e4c1a6705d978871ae0fa4a",
     "width": 397,
     "height": 404,
@@ -457,7 +457,7 @@
     "original_relative_path": "images_version_5/image_44.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP0014/left.png",
+    "image_path": "pairs/AVP0011/left.png",
     "sha256": "259dec62573f681aac460a683fbef32c3f8f00633dc2bb3ac4f21e0c0bcc65ce",
     "width": 196,
     "height": 223,
@@ -481,7 +481,7 @@
     "original_relative_path": "images_version_5/image_541.png",
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1650/left.png",
+    "image_path": "pairs/AVP0750/left.png",
     "sha256": "15c006430df05ce312290886902a41087f21eddbe39bc4017b7f0e3131e15dc9",
     "width": 406,
     "height": 411,
@@ -505,7 +505,7 @@
     "original_relative_path": "images_version_5/image_363.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP0170/right.png",
+    "image_path": "pairs/AVP0043/right.png",
     "sha256": "38697bbecfa94edd11a39de9f487ba590f4fd124f39326f12079aacf46555c51",
     "width": 269,
     "height": 184,
@@ -529,7 +529,7 @@
     "original_relative_path": "images_version_5/image_373.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1402/left.png",
+    "image_path": "pairs/AVP0502/left.png",
     "sha256": "e27143dc5dd2b42ecffeaa6f506263275e05570344f05de17e6536aed8fee1e6",
     "width": 202,
     "height": 119,
@@ -553,7 +553,7 @@
     "original_relative_path": "images_version_5/image_416.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP0020/left.png",
+    "image_path": "pairs/AVP0014/left.png",
     "sha256": "af83e37554f9bccf575ba84c038064d79fd19b8b5eaf3339a00eea6b33eef130",
     "width": 616,
     "height": 618,
@@ -577,7 +577,7 @@
     "original_relative_path": "images_version_5/image_437.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1886/right.png",
+    "image_path": "pairs/AVP0986/right.png",
     "sha256": "3d91a2cf6769d1182d205fd7c6abe6ea825b8d64f93594e89e40e76d97146920",
     "width": 500,
     "height": 547,
@@ -601,7 +601,7 @@
     "original_relative_path": "images_version_5/image_543.png",
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP0021/right.png",
+    "image_path": "pairs/AVP0015/right.png",
     "sha256": "065c507db3422cd8cdeff680948de5e9dc65e8d71a6e6a174731ee5f4d866dbe",
     "width": 396,
     "height": 404,
@@ -625,7 +625,7 @@
     "original_relative_path": "images_version_5/image_570.png",
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP0022/right.png",
+    "image_path": "pairs/AVP0016/right.png",
     "sha256": "4f7f3e815ac21a661ffefa632c4599f738d2247cd94a0d9cff061c84085704bc",
     "width": 280,
     "height": 284,
@@ -649,7 +649,7 @@
     "original_relative_path": "images_version_5/image_600.png",
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1404/left.png",
+    "image_path": "pairs/AVP0504/left.png",
     "sha256": "c8646403da405ab70b067bacb6471a061668d051e2c99d5ab8284e72b9602bc8",
     "width": 1678,
     "height": 1189,
@@ -673,7 +673,7 @@
     "original_relative_path": "images_version_5/image_548.png",
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1659/left.png",
+    "image_path": "pairs/AVP0759/left.png",
     "sha256": "c4370ad4e74cb37b40f18c64f1f7ce984a58575c1dac3543db79415174212794",
     "width": 291,
     "height": 299,
@@ -697,7 +697,7 @@
     "original_relative_path": "images_version_5/image_405.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP0028/right.png",
+    "image_path": "pairs/AVP0020/right.png",
     "sha256": "f8363df33d14e574a17174cee671b3ad7108ad7e0c2041a3904e8c09d2c6b5bb",
     "width": 798,
     "height": 490,
@@ -722,7 +722,7 @@
     "width": 432,
     "height": 276,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1199/left.png",
+    "image_path": "pairs/AVP0299/left.png",
     "source_key": "We-Math:1415"
   },
   {
@@ -743,7 +743,7 @@
     "original_relative_path": "images_version_5/image_360.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP0029/right.png",
+    "image_path": "pairs/AVP0021/right.png",
     "sha256": "c332f8ccc9df6649067c478708b53a2d2a48d16bff2d1c2c0325635457d083b8",
     "width": 206,
     "height": 211,
@@ -767,7 +767,7 @@
     "original_relative_path": "images_version_5/image_371.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1396/right.png",
+    "image_path": "pairs/AVP0496/right.png",
     "sha256": "24baa2ce051de96d1ab18268bcdb27907ef4c18f20c50976cd4218c578b17809",
     "width": 244,
     "height": 136,
@@ -791,7 +791,7 @@
     "original_relative_path": "images_version_5/image_343.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1879/left.png",
+    "image_path": "pairs/AVP0979/left.png",
     "sha256": "4d9ef4aef05695fb26da16edf12c7e949c48805e540c625004a0754d273e0709",
     "width": 250,
     "height": 249,
@@ -815,7 +815,7 @@
     "original_relative_path": "images_version_5/image_357.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1135/right.png",
+    "image_path": "pairs/AVP0235/right.png",
     "sha256": "25bb0ad82c4c7addf6269e2cfe791fe4bb517655518f10eb5589f80e6e4c3254",
     "width": 316,
     "height": 216,
@@ -839,7 +839,7 @@
     "original_relative_path": "images_version_5/image_772.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1148/right.png",
+    "image_path": "pairs/AVP0248/right.png",
     "sha256": "cbffb5a67598e9f2df9691940a5bea2f61c3932c8e01bfa792b929a262c5a304",
     "width": 701,
     "height": 568,
@@ -863,7 +863,7 @@
     "original_relative_path": "images_version_5/image_458.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1213/right.png",
+    "image_path": "pairs/AVP0313/right.png",
     "sha256": "0ca0ec80c288b3262042f6e702035bc46575b58fb1a08e5b911c08fe4cb58e5b",
     "width": 801,
     "height": 536,
@@ -887,7 +887,7 @@
     "original_relative_path": "images_version_5/image_433.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP0040/left.png",
+    "image_path": "pairs/AVP0025/left.png",
     "sha256": "6d88e6d1823e2a53e9c7a7586cb1d9ee90bbdc70d0c5195b92f1654bec473bdd",
     "width": 514,
     "height": 294,
@@ -911,7 +911,7 @@
     "original_relative_path": "images_version_5/image_511.png",
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1648/right.png",
+    "image_path": "pairs/AVP0748/right.png",
     "sha256": "109efb1e544885f2857b69fd2bd851fa40e597078fac7d12c41fd0892c1f95ce",
     "width": 656,
     "height": 506,
@@ -935,7 +935,7 @@
     "original_relative_path": "images_version_5/image_359.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1881/left.png",
+    "image_path": "pairs/AVP0981/left.png",
     "sha256": "318ad4b420718b97b23b96207bb1b6e36304b6c1c9d2197dab6eee0889d8abd8",
     "width": 310,
     "height": 262,
@@ -959,7 +959,7 @@
     "original_relative_path": "images_version_5/image_787.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP0046/left.png",
+    "image_path": "pairs/AVP0027/left.png",
     "sha256": "168a44e7cf5e1a3890975967d770e90c259a63e5b7aeccee04027e740a8be3be",
     "width": 387,
     "height": 365,
@@ -983,7 +983,7 @@
     "original_relative_path": "images_version_5/image_568.png",
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1645/right.png",
+    "image_path": "pairs/AVP0745/right.png",
     "sha256": "1e3d232a22ba56d79145624e739075e15e878702f0840253466e0972869cea37",
     "width": 276,
     "height": 282,
@@ -1007,7 +1007,7 @@
     "original_relative_path": "images_version_5/image_346.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1819/left.png",
+    "image_path": "pairs/AVP0919/left.png",
     "sha256": "20ed4793fb3b05c010971fac8cd6de870c2f5929d924ce129c8e341b339b3b2f",
     "width": 294,
     "height": 225,
@@ -1031,7 +1031,7 @@
     "original_relative_path": "images_version_5/image_374.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1799/left.png",
+    "image_path": "pairs/AVP0899/left.png",
     "sha256": "18fe241509ad0d319c4d314578a19c0755433d15c9c099f3cfcc2a82f8399e44",
     "width": 260,
     "height": 179,
@@ -1055,7 +1055,7 @@
     "original_relative_path": "images_version_5/image_349.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1810/left.png",
+    "image_path": "pairs/AVP0910/left.png",
     "sha256": "a2c284843ff486e48ee39f96bd4eb03735b0ca8937bfa37ad0ada5c5eab3fab9",
     "width": 162,
     "height": 246,
@@ -1079,7 +1079,7 @@
     "original_relative_path": "images_version_5/image_366.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1794/left.png",
+    "image_path": "pairs/AVP0894/left.png",
     "sha256": "f1340605db234a42009b547cce8d64ff9476457a1f71b7ab8879f59625ae21e7",
     "width": 322,
     "height": 296,
@@ -1103,7 +1103,7 @@
     "original_relative_path": "images_version_5/image_358.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1859/left.png",
+    "image_path": "pairs/AVP0959/left.png",
     "sha256": "d1f3f04ff55352a0669c69d313ea380616babd052f8b5c9fe0ccd4870741b4d7",
     "width": 324,
     "height": 310,
@@ -1133,7 +1133,7 @@
     "width": 362,
     "height": 340,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1853/right.jpg",
+    "image_path": "pairs/AVP0953/right.jpg",
     "source_key": "MV-MATH:1047_1"
   },
   {
@@ -1166,7 +1166,7 @@
     "width": 144,
     "height": 124,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1277/right.jpg",
+    "image_path": "pairs/AVP0377/right.jpg",
     "source_key": "MathVista:587"
   },
   {
@@ -1199,7 +1199,7 @@
     "width": 615,
     "height": 376,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1408/left.png",
+    "image_path": "pairs/AVP0508/left.png",
     "source_key": "MathVista:698"
   },
   {
@@ -1232,7 +1232,7 @@
     "width": 367,
     "height": 279,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1313/right.png",
+    "image_path": "pairs/AVP0413/right.png",
     "source_key": "MathVista:815"
   },
   {
@@ -1265,7 +1265,7 @@
     "width": 721,
     "height": 370,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1320/left.png",
+    "image_path": "pairs/AVP0420/left.png",
     "source_key": "MathVista:360"
   },
   {
@@ -1286,7 +1286,7 @@
     "original_relative_path": "images_version_5/image_407.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1297/right.png",
+    "image_path": "pairs/AVP0397/right.png",
     "sha256": "8f296a7beb077c3e5a87e60fe1986df7ac85e83600e19fa3d59091ee2096c5a6",
     "width": 616,
     "height": 332,
@@ -1322,7 +1322,7 @@
     "width": 596,
     "height": 426,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1395/left.png",
+    "image_path": "pairs/AVP0495/left.png",
     "source_key": "MathVista:48"
   },
   {
@@ -1343,7 +1343,7 @@
     "original_relative_path": "images_version_5/image_342.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP0109/right.png",
+    "image_path": "pairs/AVP0034/right.png",
     "sha256": "257cfbd729eed24a92addba4d20dd8a6e747698426283e1289dc8ff322f47d0e",
     "width": 346,
     "height": 232,
@@ -1378,7 +1378,7 @@
     "width": 327,
     "height": 291,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1650/right.png",
+    "image_path": "pairs/AVP0750/right.png",
     "source_key": "MathVista:156"
   },
   {
@@ -1411,7 +1411,7 @@
     "width": 483,
     "height": 429,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1647/left.png",
+    "image_path": "pairs/AVP0747/left.png",
     "source_key": "MathVista:767"
   },
   {
@@ -1443,7 +1443,7 @@
     "width": 266,
     "height": 331,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1865/right.png",
+    "image_path": "pairs/AVP0965/right.png",
     "source_key": "MathVista:369"
   },
   {
@@ -1475,7 +1475,7 @@
     "width": 531,
     "height": 300,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1379/left.png",
+    "image_path": "pairs/AVP0479/left.png",
     "source_key": "MathVista:302"
   },
   {
@@ -1508,7 +1508,7 @@
     "width": 433,
     "height": 312,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1860/right.png",
+    "image_path": "pairs/AVP0960/right.png",
     "source_key": "MathVista:671"
   },
   {
@@ -1540,7 +1540,7 @@
     "width": 370,
     "height": 325,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1834/right.png",
+    "image_path": "pairs/AVP0934/right.png",
     "source_key": "MathVista:287"
   },
   {
@@ -1572,7 +1572,7 @@
     "width": 283,
     "height": 318,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1662/left.png",
+    "image_path": "pairs/AVP0762/left.png",
     "source_key": "MathVista:592"
   },
   {
@@ -1605,7 +1605,7 @@
     "width": 226,
     "height": 154,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1398/left.png",
+    "image_path": "pairs/AVP0498/left.png",
     "source_key": "MathVista:736"
   },
   {
@@ -1638,7 +1638,7 @@
     "width": 171,
     "height": 94,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1412/right.jpg",
+    "image_path": "pairs/AVP0512/right.jpg",
     "source_key": "MathVista:817"
   },
   {
@@ -1670,7 +1670,7 @@
     "width": 1114,
     "height": 744,
     "original_image_modified": false,
-    "image_path": "pairs/AVP0157/left.png",
+    "image_path": "pairs/AVP0041/left.png",
     "source_key": "MathVista:154"
   },
   {
@@ -1703,7 +1703,7 @@
     "width": 482,
     "height": 276,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1615/left.png",
+    "image_path": "pairs/AVP0715/left.png",
     "source_key": "MathVista:308"
   },
   {
@@ -1736,7 +1736,7 @@
     "width": 239,
     "height": 175,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1549/right.png",
+    "image_path": "pairs/AVP0649/right.png",
     "source_key": "MathVista:318"
   },
   {
@@ -1757,7 +1757,7 @@
     "original_relative_path": "images_version_5/image_339.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP0169/right.png",
+    "image_path": "pairs/AVP0042/right.png",
     "sha256": "26041a614444a959561bc3f15966184d2f40ded54198cc73cba9cfd7db89012a",
     "width": 345,
     "height": 232,
@@ -1793,7 +1793,7 @@
     "width": 319,
     "height": 465,
     "original_image_modified": false,
-    "image_path": "pairs/AVP0170/left.png",
+    "image_path": "pairs/AVP0043/left.png",
     "source_key": "MathVista:583"
   },
   {
@@ -1819,7 +1819,7 @@
     "width": 897,
     "height": 410,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1220/left.jpg",
+    "image_path": "pairs/AVP0320/left.jpg",
     "source_key": "MathVision:2063"
   },
   {
@@ -1845,7 +1845,7 @@
     "width": 422,
     "height": 536,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1205/right.jpg",
+    "image_path": "pairs/AVP0305/right.jpg",
     "source_key": "MathVision:2226"
   },
   {
@@ -1871,7 +1871,7 @@
     "width": 2520,
     "height": 2311,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1109/right.jpg",
+    "image_path": "pairs/AVP0209/right.jpg",
     "source_key": "MathVision:2958"
   },
   {
@@ -1892,7 +1892,7 @@
     "original_relative_path": "images_version_5/image_449.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1097/right.png",
+    "image_path": "pairs/AVP0197/right.png",
     "sha256": "33d7cb3199b9d4544e78306041f1d9ff14ecc76d2ccaa026a2d7704ac5da92ac",
     "width": 765,
     "height": 598,
@@ -1928,7 +1928,7 @@
     "width": 331,
     "height": 95,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1661/right.jpg",
+    "image_path": "pairs/AVP0761/right.jpg",
     "source_key": "MathVista:33"
   },
   {
@@ -1961,7 +1961,7 @@
     "width": 100,
     "height": 110,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1888/right.jpg",
+    "image_path": "pairs/AVP0988/right.jpg",
     "source_key": "MathVista:285"
   },
   {
@@ -1994,7 +1994,7 @@
     "width": 105,
     "height": 118,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1882/right.jpg",
+    "image_path": "pairs/AVP0982/right.jpg",
     "source_key": "MathVista:316"
   },
   {
@@ -2026,7 +2026,7 @@
     "width": 552,
     "height": 393,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1828/left.png",
+    "image_path": "pairs/AVP0928/left.png",
     "source_key": "MathVista:23"
   },
   {
@@ -2058,7 +2058,7 @@
     "width": 970,
     "height": 666,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1828/right.png",
+    "image_path": "pairs/AVP0928/right.png",
     "source_key": "MathVista:619"
   },
   {
@@ -2079,7 +2079,7 @@
     "original_relative_path": "images_version_5/image_344.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1855/left.png",
+    "image_path": "pairs/AVP0955/left.png",
     "sha256": "c8110abd278a6b0566a78f703338920611a1e7e7bd6f1d83a33895e5e6669b67",
     "width": 236,
     "height": 246,
@@ -2114,7 +2114,7 @@
     "width": 468,
     "height": 277,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1868/left.png",
+    "image_path": "pairs/AVP0968/left.png",
     "source_key": "MathVista:723"
   },
   {
@@ -2146,7 +2146,7 @@
     "width": 383,
     "height": 268,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1612/left.png",
+    "image_path": "pairs/AVP0712/left.png",
     "source_key": "MathVista:738"
   },
   {
@@ -2167,7 +2167,7 @@
     "original_relative_path": "images_version_5/image_571.png",
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1635/right.png",
+    "image_path": "pairs/AVP0735/right.png",
     "sha256": "295b49adabe60d01c3ab452e58cf6b9f52e0e4a0362379c29b0cd1a1f3ffcd8f",
     "width": 276,
     "height": 281,
@@ -2202,7 +2202,7 @@
     "width": 387,
     "height": 301,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1544/left.jpg",
+    "image_path": "pairs/AVP0644/left.jpg",
     "source_key": "MathVista:962"
   },
   {
@@ -2223,7 +2223,7 @@
     "original_relative_path": "images_version_5/image_507.png",
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1558/right.png",
+    "image_path": "pairs/AVP0658/right.png",
     "sha256": "80428d02fc6a5585ce727e1d1717ccd3c4fea159c4f2139cd62a36052437f57e",
     "width": 583,
     "height": 504,
@@ -2253,7 +2253,7 @@
     "width": 365,
     "height": 326,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1324/right.jpg",
+    "image_path": "pairs/AVP0424/right.jpg",
     "source_key": "MV-MATH:1854_2"
   },
   {
@@ -2274,7 +2274,7 @@
     "original_relative_path": "images_version_5/image_337.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1291/left.png",
+    "image_path": "pairs/AVP0391/left.png",
     "sha256": "7a7d8da5ca25264c089cb21380f9d10b49a556af0a8a0c3b2905c143fe915e32",
     "width": 346,
     "height": 239,
@@ -2304,7 +2304,7 @@
     "width": 254,
     "height": 271,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1866/left.jpg",
+    "image_path": "pairs/AVP0966/left.jpg",
     "source_key": "MV-MATH:973_1"
   },
   {
@@ -2331,7 +2331,7 @@
     "width": 757,
     "height": 528,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1245/left.jpg",
+    "image_path": "pairs/AVP0345/left.jpg",
     "source_key": "MV-MATH:1905_2"
   },
   {
@@ -2352,7 +2352,7 @@
     "original_relative_path": "images_version_5/image_341.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP0503/right.png",
+    "image_path": "pairs/AVP0056/right.png",
     "sha256": "14ea01d383047b3a77dcea6c93ef106e85448eb80dcd479677bc051edd45fd0e",
     "width": 341,
     "height": 232,
@@ -2376,7 +2376,7 @@
     "original_relative_path": "images_version_5/image_408.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1394/left.png",
+    "image_path": "pairs/AVP0494/left.png",
     "sha256": "b9a5aed3e214b69dabfcb2e244620f0825c33556eeae63cd8a948951cd5e8647",
     "width": 618,
     "height": 266,
@@ -2406,7 +2406,7 @@
     "width": 554,
     "height": 385,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1388/left.jpg",
+    "image_path": "pairs/AVP0488/left.jpg",
     "source_key": "MV-MATH:1830_2"
   },
   {
@@ -2433,7 +2433,7 @@
     "width": 366,
     "height": 377,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1344/left.jpg",
+    "image_path": "pairs/AVP0444/left.jpg",
     "source_key": "MV-MATH:359_1"
   },
   {
@@ -2460,7 +2460,7 @@
     "width": 551,
     "height": 337,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1402/right.jpg",
+    "image_path": "pairs/AVP0502/right.jpg",
     "source_key": "MV-MATH:1874_2"
   },
   {
@@ -2482,7 +2482,7 @@
     "height": 400,
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1288/left.png",
+    "image_path": "pairs/AVP0388/left.png",
     "source_key": "DynaMath:123"
   },
   {
@@ -2504,7 +2504,7 @@
     "height": 400,
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1249/left.png",
+    "image_path": "pairs/AVP0349/left.png",
     "source_key": "DynaMath:26"
   },
   {
@@ -2531,7 +2531,7 @@
     "width": 326,
     "height": 269,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1390/right.jpg",
+    "image_path": "pairs/AVP0490/right.jpg",
     "source_key": "MV-MATH:96_1"
   },
   {
@@ -2563,7 +2563,7 @@
     "width": 460,
     "height": 356,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1334/right.png",
+    "image_path": "pairs/AVP0434/right.png",
     "source_key": "MathVista:117"
   },
   {
@@ -2585,7 +2585,7 @@
     "height": 480,
     "original_image_modified": false,
     "image_type": "solid_geometry",
-    "image_path": "pairs/AVP1420/left.png",
+    "image_path": "pairs/AVP0520/left.png",
     "source_key": "DynaMath:320"
   },
   {
@@ -2617,7 +2617,7 @@
     "width": 1732,
     "height": 1274,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1357/right.png",
+    "image_path": "pairs/AVP0457/right.png",
     "source_key": "MathVista:661"
   },
   {
@@ -2639,7 +2639,7 @@
     "height": 480,
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1305/left.png",
+    "image_path": "pairs/AVP0405/left.png",
     "source_key": "DynaMath:12"
   },
   {
@@ -2661,7 +2661,7 @@
     "height": 445,
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1379/right.png",
+    "image_path": "pairs/AVP0479/right.png",
     "source_key": "DynaMath:86"
   },
   {
@@ -2683,7 +2683,7 @@
     "height": 445,
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1644/left.png",
+    "image_path": "pairs/AVP0744/left.png",
     "source_key": "DynaMath:87"
   },
   {
@@ -2705,7 +2705,7 @@
     "height": 333,
     "original_image_modified": false,
     "image_type": "set_diagram",
-    "image_path": "pairs/AVP1861/right.png",
+    "image_path": "pairs/AVP0961/right.png",
     "source_key": "DynaMath:470"
   },
   {
@@ -2727,7 +2727,7 @@
     "height": 324,
     "original_image_modified": false,
     "image_type": "set_diagram",
-    "image_path": "pairs/AVP1869/right.png",
+    "image_path": "pairs/AVP0969/right.png",
     "source_key": "DynaMath:469"
   },
   {
@@ -2754,7 +2754,7 @@
     "width": 631,
     "height": 334,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1336/left.jpg",
+    "image_path": "pairs/AVP0436/left.jpg",
     "source_key": "MV-MATH:1889_2"
   },
   {
@@ -2781,7 +2781,7 @@
     "width": 335,
     "height": 362,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1295/right.jpg",
+    "image_path": "pairs/AVP0395/right.jpg",
     "source_key": "MV-MATH:628_2"
   },
   {
@@ -2803,7 +2803,7 @@
     "height": 480,
     "original_image_modified": false,
     "image_type": "statistical_chart",
-    "image_path": "pairs/AVP1394/right.png",
+    "image_path": "pairs/AVP0494/right.png",
     "source_key": "DynaMath:380"
   },
   {
@@ -2825,7 +2825,7 @@
     "height": 320,
     "original_image_modified": false,
     "image_type": "table",
-    "image_path": "pairs/AVP0538/left.png",
+    "image_path": "pairs/AVP0069/left.png",
     "source_key": "DynaMath:424"
   },
   {
@@ -2852,7 +2852,7 @@
     "width": 331,
     "height": 255,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1832/left.jpg",
+    "image_path": "pairs/AVP0932/left.jpg",
     "source_key": "MV-MATH:526_1"
   },
   {
@@ -2874,7 +2874,7 @@
     "height": 487,
     "original_image_modified": false,
     "image_type": "statistical_chart",
-    "image_path": "pairs/AVP0547/left.png",
+    "image_path": "pairs/AVP0070/left.png",
     "source_key": "DynaMath:459"
   },
   {
@@ -2906,7 +2906,7 @@
     "width": 314,
     "height": 350,
     "original_image_modified": false,
-    "image_path": "pairs/AVP0547/right.png",
+    "image_path": "pairs/AVP0070/right.png",
     "source_key": "MathVista:717"
   },
   {
@@ -2928,7 +2928,7 @@
     "height": 427,
     "original_image_modified": false,
     "image_type": "statistical_chart",
-    "image_path": "pairs/AVP0548/left.png",
+    "image_path": "pairs/AVP0071/left.png",
     "source_key": "DynaMath:428"
   },
   {
@@ -2950,7 +2950,7 @@
     "height": 270,
     "original_image_modified": false,
     "image_type": "table",
-    "image_path": "pairs/AVP0548/right.png",
+    "image_path": "pairs/AVP0071/right.png",
     "source_key": "DynaMath:426"
   },
   {
@@ -2972,7 +2972,7 @@
     "height": 559,
     "original_image_modified": false,
     "image_type": "network_diagram",
-    "image_path": "pairs/AVP1899/right.png",
+    "image_path": "pairs/AVP0999/right.png",
     "source_key": "DynaMath:72"
   },
   {
@@ -2999,7 +2999,7 @@
     "width": 348,
     "height": 343,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1413/right.jpg",
+    "image_path": "pairs/AVP0513/right.jpg",
     "source_key": "MV-MATH:510_1"
   },
   {
@@ -3021,7 +3021,7 @@
     "height": 327,
     "original_image_modified": false,
     "image_type": "set_diagram",
-    "image_path": "pairs/AVP1861/left.png",
+    "image_path": "pairs/AVP0961/left.png",
     "source_key": "DynaMath:473"
   },
   {
@@ -3048,7 +3048,7 @@
     "width": 294,
     "height": 314,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1414/left.jpg",
+    "image_path": "pairs/AVP0514/left.jpg",
     "source_key": "MV-MATH:94_1"
   },
   {
@@ -3075,7 +3075,7 @@
     "width": 240,
     "height": 257,
     "original_image_modified": false,
-    "image_path": "pairs/AVP0579/left.jpg",
+    "image_path": "pairs/AVP0075/left.jpg",
     "source_key": "MV-MATH:59_1"
   },
   {
@@ -3102,7 +3102,7 @@
     "width": 331,
     "height": 266,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1385/right.jpg",
+    "image_path": "pairs/AVP0485/right.jpg",
     "source_key": "MV-MATH:103_1"
   },
   {
@@ -3129,7 +3129,7 @@
     "width": 169,
     "height": 105,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1407/right.jpg",
+    "image_path": "pairs/AVP0507/right.jpg",
     "source_key": "MV-MATH:1027_1"
   },
   {
@@ -3156,7 +3156,7 @@
     "width": 491,
     "height": 269,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1366/right.jpg",
+    "image_path": "pairs/AVP0466/right.jpg",
     "source_key": "MV-MATH:214_1"
   },
   {
@@ -3183,7 +3183,7 @@
     "width": 231,
     "height": 149,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1410/right.jpg",
+    "image_path": "pairs/AVP0510/right.jpg",
     "source_key": "MV-MATH:500_1"
   },
   {
@@ -3210,7 +3210,7 @@
     "width": 212,
     "height": 163,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1372/left.jpg",
+    "image_path": "pairs/AVP0472/left.jpg",
     "source_key": "MV-MATH:1086_1"
   },
   {
@@ -3237,7 +3237,7 @@
     "width": 348,
     "height": 154,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1406/right.jpg",
+    "image_path": "pairs/AVP0506/right.jpg",
     "source_key": "MV-MATH:951_1"
   },
   {
@@ -3264,7 +3264,7 @@
     "width": 343,
     "height": 231,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1418/left.jpg",
+    "image_path": "pairs/AVP0518/left.jpg",
     "source_key": "MV-MATH:481_1"
   },
   {
@@ -3291,7 +3291,7 @@
     "width": 260,
     "height": 138,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1412/left.jpg",
+    "image_path": "pairs/AVP0512/left.jpg",
     "source_key": "MV-MATH:1015_1"
   },
   {
@@ -3318,7 +3318,7 @@
     "width": 146,
     "height": 180,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1391/left.jpg",
+    "image_path": "pairs/AVP0491/left.jpg",
     "source_key": "MV-MATH:761_1"
   },
   {
@@ -3345,7 +3345,7 @@
     "width": 346,
     "height": 271,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1387/right.jpg",
+    "image_path": "pairs/AVP0487/right.jpg",
     "source_key": "MV-MATH:464_1"
   },
   {
@@ -3372,7 +3372,7 @@
     "width": 283,
     "height": 197,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1360/left.jpg",
+    "image_path": "pairs/AVP0460/left.jpg",
     "source_key": "MV-MATH:465_1"
   },
   {
@@ -3394,7 +3394,7 @@
     "height": 445,
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1416/right.png",
+    "image_path": "pairs/AVP0516/right.png",
     "source_key": "DynaMath:88"
   },
   {
@@ -3416,7 +3416,7 @@
     "height": 101,
     "original_image_modified": false,
     "image_type": "symbolic_expression",
-    "image_path": "pairs/AVP1374/right.png",
+    "image_path": "pairs/AVP0474/right.png",
     "source_key": "DynaMath:489"
   },
   {
@@ -3449,7 +3449,7 @@
     "width": 521,
     "height": 422,
     "original_image_modified": false,
-    "image_path": "pairs/AVP0597/right.png",
+    "image_path": "pairs/AVP0082/right.png",
     "source_key": "MathVista:713"
   },
   {
@@ -3476,7 +3476,7 @@
     "width": 431,
     "height": 343,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1388/right.jpg",
+    "image_path": "pairs/AVP0488/right.jpg",
     "source_key": "MV-MATH:1855_2"
   },
   {
@@ -3509,7 +3509,7 @@
     "width": 544,
     "height": 452,
     "original_image_modified": false,
-    "image_path": "pairs/AVP0606/left.png",
+    "image_path": "pairs/AVP0084/left.png",
     "source_key": "MathVista:990"
   },
   {
@@ -3536,7 +3536,7 @@
     "width": 271,
     "height": 277,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1278/left.jpg",
+    "image_path": "pairs/AVP0378/left.jpg",
     "source_key": "MV-MATH:624_1"
   },
   {
@@ -3558,7 +3558,7 @@
     "height": 400,
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP0610/left.png",
+    "image_path": "pairs/AVP0085/left.png",
     "source_key": "DynaMath:190"
   },
   {
@@ -3585,7 +3585,7 @@
     "width": 366,
     "height": 277,
     "original_image_modified": false,
-    "image_path": "pairs/AVP0621/left.jpg",
+    "image_path": "pairs/AVP0086/left.jpg",
     "source_key": "MV-MATH:10_3"
   },
   {
@@ -3607,7 +3607,7 @@
     "height": 328,
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP0624/left.png",
+    "image_path": "pairs/AVP0087/left.png",
     "source_key": "DynaMath:41"
   },
   {
@@ -3629,7 +3629,7 @@
     "width": 192,
     "height": 150,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1181/left.png",
+    "image_path": "pairs/AVP0281/left.png",
     "source_key": "We-Math:365"
   },
   {
@@ -3651,7 +3651,7 @@
     "width": 868,
     "height": 860,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1191/left.png",
+    "image_path": "pairs/AVP0291/left.png",
     "source_key": "We-Math:653"
   },
   {
@@ -3672,7 +3672,7 @@
     "original_relative_path": "images_version_5/image_546.png",
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1225/right.png",
+    "image_path": "pairs/AVP0325/right.png",
     "sha256": "53f2e293e688d277f5f6cd706966cd2944acb55d7eb030739f73a404d007ddbe",
     "width": 292,
     "height": 296,
@@ -3697,7 +3697,7 @@
     "width": 374,
     "height": 215,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1201/right.png",
+    "image_path": "pairs/AVP0301/right.png",
     "source_key": "We-Math:117"
   },
   {
@@ -3719,7 +3719,7 @@
     "width": 829,
     "height": 441,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1179/right.jpg",
+    "image_path": "pairs/AVP0279/right.jpg",
     "source_key": "We-Math:392"
   },
   {
@@ -3741,7 +3741,7 @@
     "height": 400,
     "original_image_modified": false,
     "image_type": "mapping_diagram",
-    "image_path": "pairs/AVP1873/right.png",
+    "image_path": "pairs/AVP0973/right.png",
     "source_key": "DynaMath:89"
   },
   {
@@ -3763,7 +3763,7 @@
     "height": 400,
     "original_image_modified": false,
     "image_type": "mapping_diagram",
-    "image_path": "pairs/AVP1870/right.png",
+    "image_path": "pairs/AVP0970/right.png",
     "source_key": "DynaMath:90"
   },
   {
@@ -3785,7 +3785,7 @@
     "height": 348,
     "original_image_modified": false,
     "image_type": "set_diagram",
-    "image_path": "pairs/AVP1862/left.png",
+    "image_path": "pairs/AVP0962/left.png",
     "source_key": "DynaMath:468"
   },
   {
@@ -3812,7 +3812,7 @@
     "width": 377,
     "height": 274,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1870/left.jpg",
+    "image_path": "pairs/AVP0970/left.jpg",
     "source_key": "MV-MATH:563_1"
   },
   {
@@ -3834,7 +3834,7 @@
     "height": 831,
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1695/left.png",
+    "image_path": "pairs/AVP0795/left.png",
     "source_key": "DynaMath:11"
   },
   {
@@ -3861,7 +3861,7 @@
     "width": 371,
     "height": 288,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1855/right.jpg",
+    "image_path": "pairs/AVP0955/right.jpg",
     "source_key": "MV-MATH:950_1"
   },
   {
@@ -3883,7 +3883,7 @@
     "height": 480,
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1868/right.png",
+    "image_path": "pairs/AVP0968/right.png",
     "source_key": "DynaMath:346"
   },
   {
@@ -3905,7 +3905,7 @@
     "height": 1434,
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1839/left.png",
+    "image_path": "pairs/AVP0939/left.png",
     "source_key": "DynaMath:178"
   },
   {
@@ -3927,7 +3927,7 @@
     "height": 101,
     "original_image_modified": false,
     "image_type": "symbolic_expression",
-    "image_path": "pairs/AVP1878/right.png",
+    "image_path": "pairs/AVP0978/right.png",
     "source_key": "DynaMath:478"
   },
   {
@@ -3954,7 +3954,7 @@
     "width": 283,
     "height": 197,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1880/right.jpg",
+    "image_path": "pairs/AVP0980/right.jpg",
     "source_key": "MV-MATH:219_1"
   },
   {
@@ -3981,7 +3981,7 @@
     "width": 371,
     "height": 392,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1831/left.jpg",
+    "image_path": "pairs/AVP0931/left.jpg",
     "source_key": "MV-MATH:634_1"
   },
   {
@@ -4003,7 +4003,7 @@
     "height": 480,
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1883/left.png",
+    "image_path": "pairs/AVP0983/left.png",
     "source_key": "DynaMath:204"
   },
   {
@@ -4085,7 +4085,7 @@
     "height": 400,
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1634/left.png",
+    "image_path": "pairs/AVP0734/left.png",
     "source_key": "DynaMath:53"
   },
   {
@@ -4166,7 +4166,7 @@
     "original_relative_path": "images_version_5/image_365.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1196/left.png",
+    "image_path": "pairs/AVP0296/left.png",
     "sha256": "2a02911745dec6a69c756a29d3d77a7c9d3848e08866c3bebd38223dc1b8b32c",
     "width": 419,
     "height": 210,
@@ -4190,7 +4190,7 @@
     "original_relative_path": "images_version_5/image_345.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1138/right.png",
+    "image_path": "pairs/AVP0238/right.png",
     "sha256": "586b4a377a1b5eb7eb394367ee1aa42f4f556f88707c0afbbe16233c3b10c5c3",
     "width": 290,
     "height": 316,
@@ -4225,7 +4225,7 @@
     "width": 588,
     "height": 348,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1197/right.jpg",
+    "image_path": "pairs/AVP0297/right.jpg",
     "source_key": "MathVision:2257"
   },
   {
@@ -4247,7 +4247,7 @@
     "width": 1694,
     "height": 682,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1223/left.png",
+    "image_path": "pairs/AVP0323/left.png",
     "source_key": "We-Math:244"
   },
   {
@@ -4269,7 +4269,7 @@
     "width": 673,
     "height": 207,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1187/left.png",
+    "image_path": "pairs/AVP0287/left.png",
     "source_key": "We-Math:654"
   },
   {
@@ -4290,7 +4290,7 @@
     "original_relative_path": "images_version_5/image_364.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1173/right.png",
+    "image_path": "pairs/AVP0273/right.png",
     "sha256": "e2f956256852eb826b29b31867007dd61f60b5a742c0401ecdd225f7cef01da9",
     "width": 415,
     "height": 296,
@@ -4345,7 +4345,7 @@
     "width": 351,
     "height": 216,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1210/right.png",
+    "image_path": "pairs/AVP0310/right.png",
     "source_key": "We-Math:116"
   },
   {
@@ -4427,7 +4427,7 @@
     "width": 1152,
     "height": 942,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1194/right.png",
+    "image_path": "pairs/AVP0294/right.png",
     "source_key": "We-Math:406"
   },
   {
@@ -4479,7 +4479,7 @@
     "width": 780,
     "height": 657,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1138/left.png",
+    "image_path": "pairs/AVP0238/left.png",
     "source_key": "We-Math:448"
   },
   {
@@ -4501,7 +4501,7 @@
     "width": 686,
     "height": 326,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1144/left.jpg",
+    "image_path": "pairs/AVP0244/left.jpg",
     "source_key": "We-Math:1562"
   },
   {
@@ -4522,7 +4522,7 @@
     "original_relative_path": "images_version_5/image_569.png",
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1638/left.png",
+    "image_path": "pairs/AVP0738/left.png",
     "sha256": "9bf6498534b35a913a4812ba5fffcf129be125cd9133910e625801cdca1bdc6e",
     "width": 280,
     "height": 284,
@@ -4588,7 +4588,7 @@
     "width": 285,
     "height": 179,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1380/right.jpg",
+    "image_path": "pairs/AVP0480/right.jpg",
     "source_key": "MathVista:523"
   },
   {
@@ -4610,7 +4610,7 @@
     "width": 570,
     "height": 498,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1229/left.png",
+    "image_path": "pairs/AVP0329/left.png",
     "source_key": "We-Math:995"
   },
   {
@@ -4632,7 +4632,7 @@
     "width": 301,
     "height": 216,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1230/left.png",
+    "image_path": "pairs/AVP0330/left.png",
     "source_key": "We-Math:1097"
   },
   {
@@ -4654,7 +4654,7 @@
     "width": 264,
     "height": 208,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1233/left.png",
+    "image_path": "pairs/AVP0333/left.png",
     "source_key": "We-Math:1422"
   },
   {
@@ -4676,7 +4676,7 @@
     "width": 212,
     "height": 144,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1234/left.png",
+    "image_path": "pairs/AVP0334/left.png",
     "source_key": "We-Math:1146"
   },
   {
@@ -4697,7 +4697,7 @@
     "original_relative_path": "images_version_5/image_402.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1174/right.png",
+    "image_path": "pairs/AVP0274/right.png",
     "sha256": "9697e90cfeb653f6e4c21db03483e29fcf9e42d3edf41bb6bab729c4c588dc9f",
     "width": 667,
     "height": 354,
@@ -4721,7 +4721,7 @@
     "original_relative_path": "images_version_5/image_544.png",
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1231/right.png",
+    "image_path": "pairs/AVP0331/right.png",
     "sha256": "b9c51556150d73c295728fb47b2df50830a2def5f02061cb463600aae616f8e3",
     "width": 344,
     "height": 356,
@@ -4746,7 +4746,7 @@
     "width": 296,
     "height": 302,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1058/right.png",
+    "image_path": "pairs/AVP0158/right.png",
     "source_key": "We-Math:94"
   },
   {
@@ -4768,7 +4768,7 @@
     "width": 472,
     "height": 476,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1187/right.png",
+    "image_path": "pairs/AVP0287/right.png",
     "source_key": "We-Math:442"
   },
   {
@@ -4790,7 +4790,7 @@
     "width": 266,
     "height": 226,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1188/right.png",
+    "image_path": "pairs/AVP0288/right.png",
     "source_key": "We-Math:1385"
   },
   {
@@ -4812,7 +4812,7 @@
     "width": 238,
     "height": 193,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1190/left.png",
+    "image_path": "pairs/AVP0290/left.png",
     "source_key": "We-Math:1304"
   },
   {
@@ -4838,7 +4838,7 @@
     "width": 924,
     "height": 970,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1223/right.jpg",
+    "image_path": "pairs/AVP0323/right.jpg",
     "source_key": "MathVision:2099"
   },
   {
@@ -4859,7 +4859,7 @@
     "original_relative_path": "images_version_5/image_582.png",
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1196/right.png",
+    "image_path": "pairs/AVP0296/right.png",
     "sha256": "3c433c2edb8940abc63e9c63b70121759c704d49a5ebce7ade23d0e935c7debd",
     "width": 556,
     "height": 500,
@@ -4895,7 +4895,7 @@
     "width": 352,
     "height": 179,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1216/right.png",
+    "image_path": "pairs/AVP0316/right.png",
     "source_key": "MathVista:737"
   },
   {
@@ -5006,7 +5006,7 @@
     "original_relative_path": "images_version_5/image_368.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1230/right.png",
+    "image_path": "pairs/AVP0330/right.png",
     "sha256": "91a2d312351bc19553ea2c8d0cce6511dea36968d60efd88bfcf4862f28f1abf",
     "width": 434,
     "height": 351,
@@ -5031,7 +5031,7 @@
     "width": 254,
     "height": 279,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1192/left.png",
+    "image_path": "pairs/AVP0292/left.png",
     "source_key": "We-Math:240"
   },
   {
@@ -5063,7 +5063,7 @@
     "width": 559,
     "height": 313,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1190/right.jpg",
+    "image_path": "pairs/AVP0290/right.jpg",
     "source_key": "MathVision:1434"
   },
   {
@@ -5085,7 +5085,7 @@
     "width": 273,
     "height": 224,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1164/left.png",
+    "image_path": "pairs/AVP0264/left.png",
     "source_key": "We-Math:1542"
   },
   {
@@ -5107,7 +5107,7 @@
     "width": 325,
     "height": 223,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1218/left.png",
+    "image_path": "pairs/AVP0318/left.png",
     "source_key": "We-Math:1261"
   },
   {
@@ -5163,7 +5163,7 @@
     "width": 545,
     "height": 510,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1185/right.jpg",
+    "image_path": "pairs/AVP0285/right.jpg",
     "source_key": "MathVision:2078"
   },
   {
@@ -5185,7 +5185,7 @@
     "width": 510,
     "height": 317,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1153/left.png",
+    "image_path": "pairs/AVP0253/left.png",
     "source_key": "We-Math:43"
   },
   {
@@ -5207,7 +5207,7 @@
     "width": 256,
     "height": 346,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1206/right.png",
+    "image_path": "pairs/AVP0306/right.png",
     "source_key": "We-Math:768"
   },
   {
@@ -5229,7 +5229,7 @@
     "height": 766,
     "original_image_modified": false,
     "image_type": "solid_geometry",
-    "image_path": "pairs/AVP1892/left.png",
+    "image_path": "pairs/AVP0992/left.png",
     "source_key": "DynaMath:8"
   },
   {
@@ -5250,7 +5250,7 @@
     "original_relative_path": "images_version_5/image_599.png",
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1638/right.png",
+    "image_path": "pairs/AVP0738/right.png",
     "sha256": "c716e7af74a21c81d2866bc7d962d9092cb46bf17fa09f9ddc1f5bf95c327127",
     "width": 1306,
     "height": 1479,
@@ -5285,7 +5285,7 @@
     "width": 508,
     "height": 455,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1178/left.jpg",
+    "image_path": "pairs/AVP0278/left.jpg",
     "source_key": "MathVision:2206"
   },
   {
@@ -5318,7 +5318,7 @@
     "width": 144,
     "height": 132,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1641/left.png",
+    "image_path": "pairs/AVP0741/left.png",
     "source_key": "MathVista:700"
   },
   {
@@ -5380,7 +5380,7 @@
     "width": 545,
     "height": 297,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1195/right.jpg",
+    "image_path": "pairs/AVP0295/right.jpg",
     "source_key": "MathVision:2157"
   },
   {
@@ -5402,7 +5402,7 @@
     "width": 388,
     "height": 246,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1178/right.png",
+    "image_path": "pairs/AVP0278/right.png",
     "source_key": "We-Math:115"
   },
   {
@@ -5423,7 +5423,7 @@
     "original_relative_path": "images_version_5/image_489.png",
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1227/right.png",
+    "image_path": "pairs/AVP0327/right.png",
     "sha256": "4fe681f63c0d93b39a562cd628beddcc4052fcffdd0a68ec430bf0118394212b",
     "width": 481,
     "height": 445,
@@ -5448,7 +5448,7 @@
     "width": 535,
     "height": 299,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1211/right.png",
+    "image_path": "pairs/AVP0311/right.png",
     "source_key": "We-Math:1447"
   },
   {
@@ -5470,7 +5470,7 @@
     "width": 355,
     "height": 216,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1224/right.png",
+    "image_path": "pairs/AVP0324/right.png",
     "source_key": "We-Math:1532"
   },
   {
@@ -5492,7 +5492,7 @@
     "width": 266,
     "height": 161,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1224/left.png",
+    "image_path": "pairs/AVP0324/left.png",
     "source_key": "We-Math:497"
   },
   {
@@ -5514,7 +5514,7 @@
     "width": 275,
     "height": 123,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1214/right.png",
+    "image_path": "pairs/AVP0314/right.png",
     "source_key": "We-Math:666"
   },
   {
@@ -5536,7 +5536,7 @@
     "width": 702,
     "height": 348,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1195/left.png",
+    "image_path": "pairs/AVP0295/left.png",
     "source_key": "We-Math:1364"
   },
   {
@@ -5558,7 +5558,7 @@
     "width": 462,
     "height": 360,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1143/left.jpg",
+    "image_path": "pairs/AVP0243/left.jpg",
     "source_key": "We-Math:175"
   },
   {
@@ -5580,7 +5580,7 @@
     "width": 321,
     "height": 176,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1198/right.png",
+    "image_path": "pairs/AVP0298/right.png",
     "source_key": "We-Math:267"
   },
   {
@@ -5602,7 +5602,7 @@
     "width": 386,
     "height": 198,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1199/right.png",
+    "image_path": "pairs/AVP0299/right.png",
     "source_key": "We-Math:1125"
   },
   {
@@ -5624,7 +5624,7 @@
     "width": 402,
     "height": 302,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1202/right.png",
+    "image_path": "pairs/AVP0302/right.png",
     "source_key": "We-Math:1400"
   },
   {
@@ -5646,7 +5646,7 @@
     "width": 532,
     "height": 446,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1219/left.jpg",
+    "image_path": "pairs/AVP0319/left.jpg",
     "source_key": "We-Math:1403"
   },
   {
@@ -5732,7 +5732,7 @@
     "width": 300,
     "height": 499,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1165/right.jpg",
+    "image_path": "pairs/AVP0265/right.jpg",
     "source_key": "MathVision:2088"
   },
   {
@@ -5758,7 +5758,7 @@
     "width": 2520,
     "height": 2520,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1212/right.jpg",
+    "image_path": "pairs/AVP0312/right.jpg",
     "source_key": "MathVision:2942"
   },
   {
@@ -5840,7 +5840,7 @@
     "width": 600,
     "height": 294,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1211/left.png",
+    "image_path": "pairs/AVP0311/left.png",
     "source_key": "We-Math:225"
   },
   {
@@ -5862,7 +5862,7 @@
     "width": 341,
     "height": 159,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1167/left.png",
+    "image_path": "pairs/AVP0267/left.png",
     "source_key": "We-Math:498"
   },
   {
@@ -5883,7 +5883,7 @@
     "original_relative_path": "images_version_5/image_334.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1639/right.png",
+    "image_path": "pairs/AVP0739/right.png",
     "sha256": "19217175a44c9c107adede704efd51918ae5bdd5e3490d3d67559d74c014a837",
     "width": 375,
     "height": 379,
@@ -5908,7 +5908,7 @@
     "width": 457,
     "height": 187,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1234/right.png",
+    "image_path": "pairs/AVP0334/right.png",
     "source_key": "We-Math:404"
   },
   {
@@ -5930,7 +5930,7 @@
     "width": 365,
     "height": 235,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1194/left.png",
+    "image_path": "pairs/AVP0294/left.png",
     "source_key": "We-Math:411"
   },
   {
@@ -5992,7 +5992,7 @@
     "width": 653,
     "height": 418,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1208/left.jpg",
+    "image_path": "pairs/AVP0308/left.jpg",
     "source_key": "MathVision:2249"
   },
   {
@@ -6024,7 +6024,7 @@
     "width": 588,
     "height": 568,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1197/left.jpg",
+    "image_path": "pairs/AVP0297/left.jpg",
     "source_key": "MathVision:2147"
   },
   {
@@ -6050,7 +6050,7 @@
     "width": 602,
     "height": 401,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1127/left.jpg",
+    "image_path": "pairs/AVP0227/left.jpg",
     "source_key": "MathVision:2530"
   },
   {
@@ -6072,7 +6072,7 @@
     "width": 305,
     "height": 152,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1153/right.png",
+    "image_path": "pairs/AVP0253/right.png",
     "source_key": "We-Math:1251"
   },
   {
@@ -6093,7 +6093,7 @@
     "original_relative_path": "images_version_5/image_482.png",
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1624/right.png",
+    "image_path": "pairs/AVP0724/right.png",
     "sha256": "b3bab1894e3e80eee6d4130e9718c91679d76fc01f8f9d293c816bec0ee78b67",
     "width": 462,
     "height": 465,
@@ -6122,7 +6122,7 @@
     "width": 616,
     "height": 550,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1163/left.jpg",
+    "image_path": "pairs/AVP0263/left.jpg",
     "source_key": "MathVision:2231"
   },
   {
@@ -6144,7 +6144,7 @@
     "width": 194,
     "height": 134,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1209/right.png",
+    "image_path": "pairs/AVP0309/right.png",
     "source_key": "We-Math:180"
   },
   {
@@ -6166,7 +6166,7 @@
     "width": 1326,
     "height": 892,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1228/right.png",
+    "image_path": "pairs/AVP0328/right.png",
     "source_key": "We-Math:1535"
   },
   {
@@ -6188,7 +6188,7 @@
     "width": 1264,
     "height": 1074,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1226/right.png",
+    "image_path": "pairs/AVP0326/right.png",
     "source_key": "We-Math:229"
   },
   {
@@ -6210,7 +6210,7 @@
     "width": 326,
     "height": 223,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1171/left.png",
+    "image_path": "pairs/AVP0271/left.png",
     "source_key": "We-Math:1426"
   },
   {
@@ -6243,7 +6243,7 @@
     "width": 356,
     "height": 227,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1216/left.png",
+    "image_path": "pairs/AVP0316/left.png",
     "source_key": "MathVista:822"
   },
   {
@@ -6265,7 +6265,7 @@
     "width": 284,
     "height": 168,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1133/left.jpg",
+    "image_path": "pairs/AVP0233/left.jpg",
     "source_key": "We-Math:119"
   },
   {
@@ -6287,7 +6287,7 @@
     "width": 346,
     "height": 277,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1164/right.png",
+    "image_path": "pairs/AVP0264/right.png",
     "source_key": "We-Math:1248"
   },
   {
@@ -6309,7 +6309,7 @@
     "width": 708,
     "height": 346,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1213/left.jpg",
+    "image_path": "pairs/AVP0313/left.jpg",
     "source_key": "We-Math:1271"
   },
   {
@@ -6341,7 +6341,7 @@
     "width": 594,
     "height": 348,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1220/right.jpg",
+    "image_path": "pairs/AVP0320/right.jpg",
     "source_key": "MathVision:2180"
   },
   {
@@ -6363,7 +6363,7 @@
     "width": 850,
     "height": 332,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1221/left.png",
+    "image_path": "pairs/AVP0321/left.png",
     "source_key": "We-Math:1407"
   },
   {
@@ -6425,7 +6425,7 @@
     "width": 343,
     "height": 303,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1209/left.jpg",
+    "image_path": "pairs/AVP0309/left.jpg",
     "source_key": "MathVision:2166"
   },
   {
@@ -6477,7 +6477,7 @@
     "width": 908,
     "height": 592,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1231/left.png",
+    "image_path": "pairs/AVP0331/left.png",
     "source_key": "We-Math:123"
   },
   {
@@ -6499,7 +6499,7 @@
     "width": 230,
     "height": 218,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1215/left.png",
+    "image_path": "pairs/AVP0315/left.png",
     "source_key": "We-Math:1377"
   },
   {
@@ -6521,7 +6521,7 @@
     "width": 296,
     "height": 208,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1232/right.png",
+    "image_path": "pairs/AVP0332/right.png",
     "source_key": "We-Math:1259"
   },
   {
@@ -6554,7 +6554,7 @@
     "width": 347,
     "height": 237,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1639/left.png",
+    "image_path": "pairs/AVP0739/left.png",
     "source_key": "MathVista:273"
   },
   {
@@ -6576,7 +6576,7 @@
     "width": 377,
     "height": 262,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1225/left.png",
+    "image_path": "pairs/AVP0325/left.png",
     "source_key": "We-Math:1524"
   },
   {
@@ -6608,7 +6608,7 @@
     "width": 702,
     "height": 696,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1217/right.jpg",
+    "image_path": "pairs/AVP0317/right.jpg",
     "source_key": "MathVision:2163"
   },
   {
@@ -6630,7 +6630,7 @@
     "width": 462,
     "height": 286,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1235/left.png",
+    "image_path": "pairs/AVP0335/left.png",
     "source_key": "We-Math:1574"
   },
   {
@@ -6652,7 +6652,7 @@
     "width": 191,
     "height": 169,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1222/right.png",
+    "image_path": "pairs/AVP0322/right.png",
     "source_key": "We-Math:366"
   },
   {
@@ -6708,7 +6708,7 @@
     "width": 2520,
     "height": 5489,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1184/left.jpg",
+    "image_path": "pairs/AVP0284/left.jpg",
     "source_key": "MathVision:2965"
   },
   {
@@ -6764,7 +6764,7 @@
     "width": 2520,
     "height": 1312,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1229/right.jpg",
+    "image_path": "pairs/AVP0329/right.jpg",
     "source_key": "MathVision:2944"
   },
   {
@@ -6786,7 +6786,7 @@
     "width": 346,
     "height": 296,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1204/left.png",
+    "image_path": "pairs/AVP0304/left.png",
     "source_key": "We-Math:239"
   },
   {
@@ -6818,7 +6818,7 @@
     "width": 480,
     "height": 286,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1158/left.jpg",
+    "image_path": "pairs/AVP0258/left.jpg",
     "source_key": "MathVision:2175"
   },
   {
@@ -6850,7 +6850,7 @@
     "width": 256,
     "height": 215,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1202/left.jpg",
+    "image_path": "pairs/AVP0302/left.jpg",
     "source_key": "MathVision:2176"
   },
   {
@@ -6872,7 +6872,7 @@
     "width": 376,
     "height": 227,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1228/left.png",
+    "image_path": "pairs/AVP0328/left.png",
     "source_key": "We-Math:1217"
   },
   {
@@ -6898,7 +6898,7 @@
     "width": 588,
     "height": 614,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1226/left.jpg",
+    "image_path": "pairs/AVP0326/left.jpg",
     "source_key": "MathVision:2235"
   },
   {
@@ -6925,7 +6925,7 @@
     "width": 280,
     "height": 268,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1401/left.jpg",
+    "image_path": "pairs/AVP0501/left.jpg",
     "source_key": "MV-MATH:221_1"
   },
   {
@@ -6958,7 +6958,7 @@
     "width": 164,
     "height": 247,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1864/left.png",
+    "image_path": "pairs/AVP0964/left.png",
     "source_key": "MathVista:386"
   },
   {
@@ -6990,7 +6990,7 @@
     "width": 304,
     "height": 202,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1414/right.png",
+    "image_path": "pairs/AVP0514/right.png",
     "source_key": "MathVista:217"
   },
   {
@@ -7012,7 +7012,7 @@
     "height": 101,
     "original_image_modified": false,
     "image_type": "symbolic_expression",
-    "image_path": "pairs/AVP1873/left.png",
+    "image_path": "pairs/AVP0973/left.png",
     "source_key": "DynaMath:475"
   },
   {
@@ -7034,7 +7034,7 @@
     "height": 101,
     "original_image_modified": false,
     "image_type": "symbolic_expression",
-    "image_path": "pairs/AVP1411/left.png",
+    "image_path": "pairs/AVP0511/left.png",
     "source_key": "DynaMath:487"
   },
   {
@@ -7067,7 +7067,7 @@
     "width": 361,
     "height": 330,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1395/right.png",
+    "image_path": "pairs/AVP0495/right.png",
     "source_key": "MathVista:633"
   },
   {
@@ -7100,7 +7100,7 @@
     "width": 417,
     "height": 278,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1401/right.png",
+    "image_path": "pairs/AVP0501/right.png",
     "source_key": "MathVista:938"
   },
   {
@@ -7122,7 +7122,7 @@
     "height": 200,
     "original_image_modified": false,
     "image_type": "symbolic_expression",
-    "image_path": "pairs/AVP1314/left.png",
+    "image_path": "pairs/AVP0414/left.png",
     "source_key": "DynaMath:492"
   },
   {
@@ -7143,7 +7143,7 @@
     "original_relative_path": "images_version_5/image_758.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1411/right.png",
+    "image_path": "pairs/AVP0511/right.png",
     "sha256": "80da398db3aac598c6471ecb9ace33213309c04da6d16f595c80427ef5047389",
     "width": 480,
     "height": 337,
@@ -7178,7 +7178,7 @@
     "width": 2560,
     "height": 2039,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1385/left.png",
+    "image_path": "pairs/AVP0485/left.png",
     "source_key": "MathVista:329"
   },
   {
@@ -7200,7 +7200,7 @@
     "height": 480,
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1247/right.png",
+    "image_path": "pairs/AVP0347/right.png",
     "source_key": "DynaMath:363"
   },
   {
@@ -7233,7 +7233,7 @@
     "width": 342,
     "height": 209,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1409/right.png",
+    "image_path": "pairs/AVP0509/right.png",
     "source_key": "MathVista:388"
   },
   {
@@ -7266,7 +7266,7 @@
     "width": 359,
     "height": 169,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1399/right.png",
+    "image_path": "pairs/AVP0499/right.png",
     "source_key": "MathVista:866"
   },
   {
@@ -7288,7 +7288,7 @@
     "height": 101,
     "original_image_modified": false,
     "image_type": "symbolic_expression",
-    "image_path": "pairs/AVP1895/left.png",
+    "image_path": "pairs/AVP0995/left.png",
     "source_key": "DynaMath:488"
   },
   {
@@ -7315,7 +7315,7 @@
     "width": 308,
     "height": 308,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1349/right.jpg",
+    "image_path": "pairs/AVP0449/right.jpg",
     "source_key": "MV-MATH:615_1"
   },
   {
@@ -7342,7 +7342,7 @@
     "width": 374,
     "height": 419,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1897/right.jpg",
+    "image_path": "pairs/AVP0997/right.jpg",
     "source_key": "MV-MATH:91_1"
   },
   {
@@ -7374,7 +7374,7 @@
     "width": 616,
     "height": 383,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1370/left.png",
+    "image_path": "pairs/AVP0470/left.png",
     "source_key": "MathVista:991"
   },
   {
@@ -7396,7 +7396,7 @@
     "height": 412,
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1340/right.png",
+    "image_path": "pairs/AVP0440/right.png",
     "source_key": "DynaMath:119"
   },
   {
@@ -7423,7 +7423,7 @@
     "width": 500,
     "height": 454,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1390/left.jpg",
+    "image_path": "pairs/AVP0490/left.jpg",
     "source_key": "MV-MATH:952_1"
   },
   {
@@ -7450,7 +7450,7 @@
     "width": 329,
     "height": 286,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1875/left.jpg",
+    "image_path": "pairs/AVP0975/left.jpg",
     "source_key": "MV-MATH:85_1"
   },
   {
@@ -7483,7 +7483,7 @@
     "width": 270,
     "height": 227,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1900/left.png",
+    "image_path": "pairs/AVP1000/left.png",
     "source_key": "MathVista:160"
   },
   {
@@ -7510,7 +7510,7 @@
     "width": 603,
     "height": 332,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1409/left.jpg",
+    "image_path": "pairs/AVP0509/left.jpg",
     "source_key": "MV-MATH:101_1"
   },
   {
@@ -7537,7 +7537,7 @@
     "width": 303,
     "height": 280,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1405/left.jpg",
+    "image_path": "pairs/AVP0505/left.jpg",
     "source_key": "MV-MATH:969_1"
   },
   {
@@ -7564,7 +7564,7 @@
     "width": 323,
     "height": 183,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1257/left.jpg",
+    "image_path": "pairs/AVP0357/left.jpg",
     "source_key": "MV-MATH:406_2"
   },
   {
@@ -7596,7 +7596,7 @@
     "width": 537,
     "height": 197,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1375/right.png",
+    "image_path": "pairs/AVP0475/right.png",
     "source_key": "MathVista:997"
   },
   {
@@ -7629,7 +7629,7 @@
     "width": 405,
     "height": 299,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1383/right.png",
+    "image_path": "pairs/AVP0483/right.png",
     "source_key": "MathVista:342"
   },
   {
@@ -7656,7 +7656,7 @@
     "width": 312,
     "height": 192,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1392/right.jpg",
+    "image_path": "pairs/AVP0492/right.jpg",
     "source_key": "MV-MATH:484_1"
   },
   {
@@ -7689,7 +7689,7 @@
     "width": 536,
     "height": 250,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1350/right.png",
+    "image_path": "pairs/AVP0450/right.png",
     "source_key": "MathVista:855"
   },
   {
@@ -7711,7 +7711,7 @@
     "height": 400,
     "original_image_modified": false,
     "image_type": "solid_geometry",
-    "image_path": "pairs/AVP1382/left.png",
+    "image_path": "pairs/AVP0482/left.png",
     "source_key": "DynaMath:36"
   },
   {
@@ -7733,7 +7733,7 @@
     "height": 480,
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1376/right.png",
+    "image_path": "pairs/AVP0476/right.png",
     "source_key": "DynaMath:14"
   },
   {
@@ -7755,7 +7755,7 @@
     "height": 480,
     "original_image_modified": false,
     "image_type": "table",
-    "image_path": "pairs/AVP1365/left.png",
+    "image_path": "pairs/AVP0465/left.png",
     "source_key": "DynaMath:108"
   },
   {
@@ -7776,7 +7776,7 @@
     "original_relative_path": "images_version_5/image_394.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1384/left.png",
+    "image_path": "pairs/AVP0484/left.png",
     "sha256": "fd7c142a7cc6b6c08897a6afb455531d074105bd53cdb786c1fa76aba3b98211",
     "width": 614,
     "height": 500,
@@ -7812,7 +7812,7 @@
     "width": 220,
     "height": 165,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1265/left.png",
+    "image_path": "pairs/AVP0365/left.png",
     "source_key": "MathVista:757"
   },
   {
@@ -7845,7 +7845,7 @@
     "width": 487,
     "height": 427,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1393/right.png",
+    "image_path": "pairs/AVP0493/right.png",
     "source_key": "MathVista:951"
   },
   {
@@ -7878,7 +7878,7 @@
     "width": 559,
     "height": 323,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1391/right.png",
+    "image_path": "pairs/AVP0491/right.png",
     "source_key": "MathVista:499"
   },
   {
@@ -7899,7 +7899,7 @@
     "original_relative_path": "images_version_5/image_379.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1364/right.png",
+    "image_path": "pairs/AVP0464/right.png",
     "sha256": "e0f7cec9a4305dc73caac9b7f2f3fead953e6f058704be317f6099242884a5d4",
     "width": 386,
     "height": 166,
@@ -7923,7 +7923,7 @@
     "original_relative_path": "images_version_5/image_361.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1413/left.png",
+    "image_path": "pairs/AVP0513/left.png",
     "sha256": "007c91369cd70d953c7e56691f864598df0919255c053ec0927da60ae8ab9657",
     "width": 380,
     "height": 244,
@@ -7947,7 +7947,7 @@
     "original_relative_path": "images_version_5/image_392.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1268/right.png",
+    "image_path": "pairs/AVP0368/right.png",
     "sha256": "2ce5d5693a803dc5e0576dc6890d3ae027779ca40bb09f37950be7f098d45bfe",
     "width": 297,
     "height": 281,
@@ -7972,7 +7972,7 @@
     "height": 150,
     "original_image_modified": false,
     "image_type": "symbolic_expression",
-    "image_path": "pairs/AVP1878/left.png",
+    "image_path": "pairs/AVP0978/left.png",
     "source_key": "DynaMath:474"
   },
   {
@@ -8005,7 +8005,7 @@
     "width": 703,
     "height": 293,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1403/right.png",
+    "image_path": "pairs/AVP0503/right.png",
     "source_key": "MathVista:375"
   },
   {
@@ -8038,7 +8038,7 @@
     "width": 157,
     "height": 110,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1406/left.jpg",
+    "image_path": "pairs/AVP0506/left.jpg",
     "source_key": "MathVista:355"
   },
   {
@@ -8071,7 +8071,7 @@
     "width": 275,
     "height": 161,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1663/left.png",
+    "image_path": "pairs/AVP0763/left.png",
     "source_key": "MathVista:665"
   },
   {
@@ -8092,7 +8092,7 @@
     "original_relative_path": "images_version_5/image_372.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1274/right.png",
+    "image_path": "pairs/AVP0374/right.png",
     "sha256": "6bf583f188c0ae7356cb9e591a00e69cbb68bc5718e6c83e69eb9658253d33ed",
     "width": 297,
     "height": 181,
@@ -8128,7 +8128,7 @@
     "width": 132,
     "height": 119,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1418/right.png",
+    "image_path": "pairs/AVP0518/right.png",
     "source_key": "MathVista:290"
   },
   {
@@ -8155,7 +8155,7 @@
     "width": 331,
     "height": 205,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1410/left.jpg",
+    "image_path": "pairs/AVP0510/left.jpg",
     "source_key": "MV-MATH:471_1"
   },
   {
@@ -8188,7 +8188,7 @@
     "width": 509,
     "height": 287,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1415/left.png",
+    "image_path": "pairs/AVP0515/left.png",
     "source_key": "MathVista:575"
   },
   {
@@ -8210,7 +8210,7 @@
     "height": 400,
     "original_image_modified": false,
     "image_type": "symbolic_expression",
-    "image_path": "pairs/AVP1419/right.png",
+    "image_path": "pairs/AVP0519/right.png",
     "source_key": "DynaMath:499"
   },
   {
@@ -8231,7 +8231,7 @@
     "original_relative_path": "images_version_5/image_393.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1278/right.png",
+    "image_path": "pairs/AVP0378/right.png",
     "sha256": "68a088616253cceee90ccc851e3e6cd79a911d24d48a8938c2595c314450e99c",
     "width": 507,
     "height": 349,
@@ -8267,7 +8267,7 @@
     "width": 305,
     "height": 292,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1280/left.png",
+    "image_path": "pairs/AVP0380/left.png",
     "source_key": "MathVista:176"
   },
   {
@@ -8294,7 +8294,7 @@
     "width": 186,
     "height": 228,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1381/right.jpg",
+    "image_path": "pairs/AVP0481/right.jpg",
     "source_key": "MV-MATH:552_1"
   },
   {
@@ -8316,7 +8316,7 @@
     "height": 101,
     "original_image_modified": false,
     "image_type": "symbolic_expression",
-    "image_path": "pairs/AVP1393/left.png",
+    "image_path": "pairs/AVP0493/left.png",
     "source_key": "DynaMath:485"
   },
   {
@@ -8349,7 +8349,7 @@
     "width": 362,
     "height": 238,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1872/right.png",
+    "image_path": "pairs/AVP0972/right.png",
     "source_key": "MathVista:408"
   },
   {
@@ -8382,7 +8382,7 @@
     "width": 388,
     "height": 310,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1284/right.png",
+    "image_path": "pairs/AVP0384/right.png",
     "source_key": "MathVista:920"
   },
   {
@@ -8415,7 +8415,7 @@
     "width": 559,
     "height": 416,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1348/right.png",
+    "image_path": "pairs/AVP0448/right.png",
     "source_key": "MathVista:283"
   },
   {
@@ -8437,7 +8437,7 @@
     "height": 400,
     "original_image_modified": false,
     "image_type": "solid_geometry",
-    "image_path": "pairs/AVP1350/left.png",
+    "image_path": "pairs/AVP0450/left.png",
     "source_key": "DynaMath:74"
   },
   {
@@ -8469,7 +8469,7 @@
     "width": 600,
     "height": 296,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1298/right.png",
+    "image_path": "pairs/AVP0398/right.png",
     "source_key": "MathVista:118"
   },
   {
@@ -8490,7 +8490,7 @@
     "original_relative_path": "images_version_5/image_377.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1408/right.png",
+    "image_path": "pairs/AVP0508/right.png",
     "sha256": "90f505913a083f6127a3613cdc440993734dd1bd4dc483056455923a8ded3baf",
     "width": 226,
     "height": 126,
@@ -8520,7 +8520,7 @@
     "width": 146,
     "height": 200,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1398/right.jpg",
+    "image_path": "pairs/AVP0498/right.jpg",
     "source_key": "MV-MATH:1012_1"
   },
   {
@@ -8547,7 +8547,7 @@
     "width": 319,
     "height": 257,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1293/right.jpg",
+    "image_path": "pairs/AVP0393/right.jpg",
     "source_key": "MV-MATH:934_1"
   },
   {
@@ -8580,7 +8580,7 @@
     "width": 317,
     "height": 237,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1295/left.png",
+    "image_path": "pairs/AVP0395/left.png",
     "source_key": "MathVista:786"
   },
   {
@@ -8601,7 +8601,7 @@
     "original_relative_path": "images_version_5/image_9.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1299/left.png",
+    "image_path": "pairs/AVP0399/left.png",
     "sha256": "ba57d6cdd945f4442a77e3d33af6fd08a0e7859ed5ae3a2bf455993ac5df924e",
     "width": 395,
     "height": 275,
@@ -8631,7 +8631,7 @@
     "width": 308,
     "height": 277,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1407/left.jpg",
+    "image_path": "pairs/AVP0507/left.jpg",
     "source_key": "MV-MATH:79_1"
   },
   {
@@ -8653,7 +8653,7 @@
     "height": 400,
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1389/left.png",
+    "image_path": "pairs/AVP0489/left.png",
     "source_key": "DynaMath:113"
   },
   {
@@ -8686,7 +8686,7 @@
     "width": 350,
     "height": 218,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1894/right.png",
+    "image_path": "pairs/AVP0994/right.png",
     "source_key": "MathVista:310"
   },
   {
@@ -8719,7 +8719,7 @@
     "width": 522,
     "height": 195,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1652/right.png",
+    "image_path": "pairs/AVP0752/right.png",
     "source_key": "MathVista:615"
   },
   {
@@ -8751,7 +8751,7 @@
     "width": 500,
     "height": 395,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1312/right.webp",
+    "image_path": "pairs/AVP0412/right.webp",
     "source_key": "MathVista:762"
   },
   {
@@ -8778,7 +8778,7 @@
     "width": 288,
     "height": 294,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1314/right.jpg",
+    "image_path": "pairs/AVP0414/right.jpg",
     "source_key": "MV-MATH:208_2"
   },
   {
@@ -8811,7 +8811,7 @@
     "width": 447,
     "height": 423,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1317/right.png",
+    "image_path": "pairs/AVP0417/right.png",
     "source_key": "MathVista:236"
   },
   {
@@ -8832,7 +8832,7 @@
     "original_relative_path": "images_version_5/image_347.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1320/right.png",
+    "image_path": "pairs/AVP0420/right.png",
     "sha256": "165268d2ba732b91111d8c94ca54fab8374e196e9e2a533e4bd11e595cb326ab",
     "width": 342,
     "height": 259,
@@ -8868,7 +8868,7 @@
     "width": 461,
     "height": 540,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1322/right.png",
+    "image_path": "pairs/AVP0422/right.png",
     "source_key": "MathVista:781"
   },
   {
@@ -8895,7 +8895,7 @@
     "width": 351,
     "height": 179,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1326/right.jpg",
+    "image_path": "pairs/AVP0426/right.jpg",
     "source_key": "MV-MATH:527_1"
   },
   {
@@ -8928,7 +8928,7 @@
     "width": 352,
     "height": 223,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1331/left.png",
+    "image_path": "pairs/AVP0431/left.png",
     "source_key": "MathVista:897"
   },
   {
@@ -8949,7 +8949,7 @@
     "original_relative_path": "images_version_5/image_351.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1877/left.png",
+    "image_path": "pairs/AVP0977/left.png",
     "sha256": "3251a6ac940771d0bc0ec4b686ed3bdb42b3f58a4c7451950800bacfd8afa2b1",
     "width": 1280,
     "height": 1150,
@@ -8974,7 +8974,7 @@
     "height": 400,
     "original_image_modified": false,
     "image_type": "solid_geometry",
-    "image_path": "pairs/AVP1336/right.png",
+    "image_path": "pairs/AVP0436/right.png",
     "source_key": "DynaMath:60"
   },
   {
@@ -9007,7 +9007,7 @@
     "width": 238,
     "height": 250,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1876/right.png",
+    "image_path": "pairs/AVP0976/right.png",
     "source_key": "MathVista:238"
   },
   {
@@ -9040,7 +9040,7 @@
     "width": 337,
     "height": 177,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1339/left.png",
+    "image_path": "pairs/AVP0439/left.png",
     "source_key": "MathVista:777"
   },
   {
@@ -9062,7 +9062,7 @@
     "height": 400,
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1341/right.png",
+    "image_path": "pairs/AVP0441/right.png",
     "source_key": "DynaMath:34"
   },
   {
@@ -9084,7 +9084,7 @@
     "height": 328,
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1342/right.png",
+    "image_path": "pairs/AVP0442/right.png",
     "source_key": "DynaMath:189"
   },
   {
@@ -9105,7 +9105,7 @@
     "original_relative_path": "images_version_5/image_387.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1356/left.png",
+    "image_path": "pairs/AVP0456/left.png",
     "sha256": "684d11d051dfabf564d62f423997776f866becac0da91e5256cc77e920a5f0fb",
     "width": 553,
     "height": 334,
@@ -9130,7 +9130,7 @@
     "height": 480,
     "original_image_modified": false,
     "image_type": "solid_geometry",
-    "image_path": "pairs/AVP1358/right.png",
+    "image_path": "pairs/AVP0458/right.png",
     "source_key": "DynaMath:129"
   },
   {
@@ -9163,7 +9163,7 @@
     "width": 297,
     "height": 149,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1417/left.png",
+    "image_path": "pairs/AVP0517/left.png",
     "source_key": "MathVista:333"
   },
   {
@@ -9185,7 +9185,7 @@
     "height": 328,
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1362/left.png",
+    "image_path": "pairs/AVP0462/left.png",
     "source_key": "DynaMath:70"
   },
   {
@@ -9207,7 +9207,7 @@
     "height": 400,
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1610/right.png",
+    "image_path": "pairs/AVP0710/right.png",
     "source_key": "DynaMath:97"
   },
   {
@@ -9234,7 +9234,7 @@
     "width": 320,
     "height": 394,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1365/right.jpg",
+    "image_path": "pairs/AVP0465/right.jpg",
     "source_key": "MV-MATH:1203_2"
   },
   {
@@ -9267,7 +9267,7 @@
     "width": 267,
     "height": 149,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1655/right.png",
+    "image_path": "pairs/AVP0755/right.png",
     "source_key": "MathVista:678"
   },
   {
@@ -9288,7 +9288,7 @@
     "original_relative_path": "images_version_5/image_8.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1369/left.png",
+    "image_path": "pairs/AVP0469/left.png",
     "sha256": "492449f10c236ba2e07d1d8f3c1077ef4a0c6ec5808c28155bcb2f6f77b7a0ca",
     "width": 413,
     "height": 227,
@@ -9324,7 +9324,7 @@
     "width": 731,
     "height": 611,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1894/left.png",
+    "image_path": "pairs/AVP0994/left.png",
     "source_key": "MathVista:206"
   },
   {
@@ -9346,7 +9346,7 @@
     "height": 400,
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1648/left.png",
+    "image_path": "pairs/AVP0748/left.png",
     "source_key": "DynaMath:122"
   },
   {
@@ -9379,7 +9379,7 @@
     "width": 428,
     "height": 400,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1374/left.png",
+    "image_path": "pairs/AVP0474/left.png",
     "source_key": "MathVista:819"
   },
   {
@@ -9412,7 +9412,7 @@
     "width": 347,
     "height": 273,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1377/right.png",
+    "image_path": "pairs/AVP0477/right.png",
     "source_key": "MathVista:114"
   },
   {
@@ -9445,7 +9445,7 @@
     "width": 589,
     "height": 424,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1397/left.png",
+    "image_path": "pairs/AVP0497/left.png",
     "source_key": "MathVista:776"
   },
   {
@@ -9478,7 +9478,7 @@
     "width": 379,
     "height": 272,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1400/right.png",
+    "image_path": "pairs/AVP0500/right.png",
     "source_key": "MathVista:816"
   },
   {
@@ -9530,7 +9530,7 @@
     "height": 328,
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1566/left.png",
+    "image_path": "pairs/AVP0666/left.png",
     "source_key": "DynaMath:176"
   },
   {
@@ -9593,7 +9593,7 @@
     "width": 335,
     "height": 209,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1651/left.png",
+    "image_path": "pairs/AVP0751/left.png",
     "source_key": "MathVista:606"
   },
   {
@@ -9615,7 +9615,7 @@
     "height": 407,
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1620/left.png",
+    "image_path": "pairs/AVP0720/left.png",
     "source_key": "DynaMath:109"
   },
   {
@@ -9636,7 +9636,7 @@
     "original_relative_path": "images_version_5/image_481.png",
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1611/right.png",
+    "image_path": "pairs/AVP0711/right.png",
     "sha256": "2afd4c96b4fc5abc26c6b29504bc652174dfe01315fac2792629998713df9fde",
     "width": 620,
     "height": 471,
@@ -9660,7 +9660,7 @@
     "original_relative_path": "images_version_5/image_525.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1616/right.png",
+    "image_path": "pairs/AVP0716/right.png",
     "sha256": "bc5d514fae47e0306fdf2dfbcb802aaa66336903c5b4c7083b6d1f4d2f72e814",
     "width": 271,
     "height": 281,
@@ -9685,7 +9685,7 @@
     "height": 480,
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1636/left.png",
+    "image_path": "pairs/AVP0736/left.png",
     "source_key": "DynaMath:52"
   },
   {
@@ -9737,7 +9737,7 @@
     "height": 328,
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1893/left.png",
+    "image_path": "pairs/AVP0993/left.png",
     "source_key": "DynaMath:206"
   },
   {
@@ -9759,7 +9759,7 @@
     "height": 400,
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1622/right.png",
+    "image_path": "pairs/AVP0722/right.png",
     "source_key": "DynaMath:47"
   },
   {
@@ -9792,7 +9792,7 @@
     "width": 200,
     "height": 202,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1637/right.png",
+    "image_path": "pairs/AVP0737/right.png",
     "source_key": "MathVista:82"
   },
   {
@@ -9813,7 +9813,7 @@
     "original_relative_path": "images_version_5/image_500.png",
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1482/right.png",
+    "image_path": "pairs/AVP0582/right.png",
     "sha256": "5d2b1c61370bdc09061867df3f331b878fe4b685fa9e9a993f93d7789bc3687d",
     "width": 384,
     "height": 477,
@@ -9838,7 +9838,7 @@
     "height": 480,
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1473/right.png",
+    "image_path": "pairs/AVP0573/right.png",
     "source_key": "DynaMath:61"
   },
   {
@@ -9901,7 +9901,7 @@
     "width": 168,
     "height": 100,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1656/right.png",
+    "image_path": "pairs/AVP0756/right.png",
     "source_key": "MathVista:32"
   },
   {
@@ -9923,7 +9923,7 @@
     "height": 480,
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1594/right.png",
+    "image_path": "pairs/AVP0694/right.png",
     "source_key": "DynaMath:1"
   },
   {
@@ -9944,7 +9944,7 @@
     "original_relative_path": "images_version_5/image_524.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1590/left.png",
+    "image_path": "pairs/AVP0690/left.png",
     "sha256": "386c6e2f22cf94163f2cab8e2094b6ebfc4d0380bc6028e895458dd000ffa9ff",
     "width": 274,
     "height": 274,
@@ -9998,7 +9998,7 @@
     "original_relative_path": "images_version_5/image_335.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1540/left.png",
+    "image_path": "pairs/AVP0640/left.png",
     "sha256": "994302f39d18918f5fa8aa97d574322ad1b623ab455b02c958b6eafaac033d87",
     "width": 364,
     "height": 377,
@@ -10083,7 +10083,7 @@
     "height": 389,
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1640/right.png",
+    "image_path": "pairs/AVP0740/right.png",
     "source_key": "DynaMath:143"
   },
   {
@@ -10104,7 +10104,7 @@
     "original_relative_path": "images_version_5/image_484.png",
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1658/left.png",
+    "image_path": "pairs/AVP0758/left.png",
     "sha256": "5844c98a000daf3806a1c699045613c63c06ebbe30edba41f4327d3f6d6af7e8",
     "width": 461,
     "height": 465,
@@ -10170,7 +10170,7 @@
     "width": 519,
     "height": 431,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1494/right.png",
+    "image_path": "pairs/AVP0594/right.png",
     "source_key": "MathVista:28"
   },
   {
@@ -10202,7 +10202,7 @@
     "width": 1430,
     "height": 776,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1617/right.png",
+    "image_path": "pairs/AVP0717/right.png",
     "source_key": "MathVista:223"
   },
   {
@@ -10223,7 +10223,7 @@
     "original_relative_path": "images_version_5/image_528.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1898/left.png",
+    "image_path": "pairs/AVP0998/left.png",
     "sha256": "e6b197b10a3a48f311e1feb1a6b1e1c4ad12247d438de1859a4ecc70702b29a7",
     "width": 269,
     "height": 276,
@@ -10338,7 +10338,7 @@
     "height": 400,
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1643/right.png",
+    "image_path": "pairs/AVP0743/right.png",
     "source_key": "DynaMath:112"
   },
   {
@@ -10359,7 +10359,7 @@
     "original_relative_path": "images_version_5/image_332.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1518/right.png",
+    "image_path": "pairs/AVP0618/right.png",
     "sha256": "a53d90ad1cba28f27d42b0d35b3e0e8ba316f50e03186ca40c786b77ddbfbf01",
     "width": 229,
     "height": 336,
@@ -10444,7 +10444,7 @@
     "height": 328,
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1889/left.png",
+    "image_path": "pairs/AVP0989/left.png",
     "source_key": "DynaMath:80"
   },
   {
@@ -10465,7 +10465,7 @@
     "original_relative_path": "images_version_5/image_591.png",
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1863/left.png",
+    "image_path": "pairs/AVP0963/left.png",
     "sha256": "aeffee992b482493fd3feb7aebcc4ae4c829c8cfe1003843e4fa52d0d2632820",
     "width": 289,
     "height": 300,
@@ -10490,7 +10490,7 @@
     "height": 389,
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1482/left.png",
+    "image_path": "pairs/AVP0582/left.png",
     "source_key": "DynaMath:105"
   },
   {
@@ -10511,7 +10511,7 @@
     "original_relative_path": "images_version_5/image_496.png",
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1488/left.png",
+    "image_path": "pairs/AVP0588/left.png",
     "sha256": "1db3ab99ff02fb2230a3aae3473fecf41a801c74dc3b4c5ee4a5cd01f274a7fd",
     "width": 314,
     "height": 319,
@@ -10535,7 +10535,7 @@
     "original_relative_path": "images_version_5/image_485.png",
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1597/left.png",
+    "image_path": "pairs/AVP0697/left.png",
     "sha256": "a41c9d6134507aebf1817590222f52260935475a66a8a35cc6a8baceb3bb226c",
     "width": 462,
     "height": 466,
@@ -10560,7 +10560,7 @@
     "height": 389,
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1660/left.png",
+    "image_path": "pairs/AVP0760/left.png",
     "source_key": "DynaMath:102"
   },
   {
@@ -10612,7 +10612,7 @@
     "height": 328,
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1632/right.png",
+    "image_path": "pairs/AVP0732/right.png",
     "source_key": "DynaMath:175"
   },
   {
@@ -10735,7 +10735,7 @@
     "width": 258,
     "height": 241,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1600/right.png",
+    "image_path": "pairs/AVP0700/right.png",
     "source_key": "MathVista:399"
   },
   {
@@ -10756,7 +10756,7 @@
     "original_relative_path": "images_version_5/image_413.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1549/left.png",
+    "image_path": "pairs/AVP0649/left.png",
     "sha256": "f0d8438a5e28df5102160e955da07f37a9850584b70fcbf5799baa85dbfbe9c6",
     "width": 824,
     "height": 490,
@@ -10781,7 +10781,7 @@
     "height": 600,
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1598/right.png",
+    "image_path": "pairs/AVP0698/right.png",
     "source_key": "DynaMath:213"
   },
   {
@@ -10813,7 +10813,7 @@
     "width": 312,
     "height": 320,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1602/right.png",
+    "image_path": "pairs/AVP0702/right.png",
     "source_key": "MathVista:120"
   },
   {
@@ -10925,7 +10925,7 @@
     "height": 389,
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1488/right.png",
+    "image_path": "pairs/AVP0588/right.png",
     "source_key": "DynaMath:46"
   },
   {
@@ -11108,7 +11108,7 @@
     "width": 358,
     "height": 356,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1844/left.png",
+    "image_path": "pairs/AVP0944/left.png",
     "source_key": "MathVista:409"
   },
   {
@@ -11249,7 +11249,7 @@
     "original_relative_path": "images_version_5/image_594.png",
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1581/left.png",
+    "image_path": "pairs/AVP0681/left.png",
     "sha256": "5f56913440d567c99b3c56c633320c096092489ca8ff5560ffb558fa0299b788",
     "width": 219,
     "height": 216,
@@ -11274,7 +11274,7 @@
     "height": 1349,
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1890/right.png",
+    "image_path": "pairs/AVP0990/right.png",
     "source_key": "DynaMath:55"
   },
   {
@@ -11295,7 +11295,7 @@
     "original_relative_path": "images_version_5/image_477.png",
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1598/left.png",
+    "image_path": "pairs/AVP0698/left.png",
     "sha256": "a92289fc5d67a4fd3c9993b2475d45a7fc10309db37147e08114b5f90a691fb8",
     "width": 459,
     "height": 465,
@@ -11349,7 +11349,7 @@
     "original_relative_path": "images_version_5/image_512.png",
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1651/right.png",
+    "image_path": "pairs/AVP0751/right.png",
     "sha256": "729e4821b611e24e3919c3332a4571557b5185e7ab28da2b93503b8a01068aca",
     "width": 636,
     "height": 517,
@@ -11445,7 +11445,7 @@
     "width": 493,
     "height": 524,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1543/right.png",
+    "image_path": "pairs/AVP0643/right.png",
     "source_key": "MathVista:804"
   },
   {
@@ -11497,7 +11497,7 @@
     "height": 480,
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1565/left.png",
+    "image_path": "pairs/AVP0665/left.png",
     "source_key": "DynaMath:106"
   },
   {
@@ -11548,7 +11548,7 @@
     "original_relative_path": "images_version_5/image_510.png",
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1572/left.png",
+    "image_path": "pairs/AVP0672/left.png",
     "sha256": "0b382d312e7c4a7426e2b85ebef8f03ca2c929d3fb0ffb5c9f048ce88a0298ed",
     "width": 576,
     "height": 513,
@@ -11644,7 +11644,7 @@
     "width": 309,
     "height": 222,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1543/left.png",
+    "image_path": "pairs/AVP0643/left.png",
     "source_key": "MathVista:640"
   },
   {
@@ -11676,7 +11676,7 @@
     "width": 408,
     "height": 410,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1871/right.png",
+    "image_path": "pairs/AVP0971/right.png",
     "source_key": "MathVista:37"
   },
   {
@@ -11698,7 +11698,7 @@
     "height": 400,
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1657/right.png",
+    "image_path": "pairs/AVP0757/right.png",
     "source_key": "DynaMath:154"
   },
   {
@@ -11731,7 +11731,7 @@
     "width": 320,
     "height": 292,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1634/right.png",
+    "image_path": "pairs/AVP0734/right.png",
     "source_key": "MathVista:67"
   },
   {
@@ -11764,7 +11764,7 @@
     "width": 202,
     "height": 295,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1607/left.png",
+    "image_path": "pairs/AVP0707/left.png",
     "source_key": "MathVista:56"
   },
   {
@@ -11796,7 +11796,7 @@
     "width": 412,
     "height": 266,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1578/right.png",
+    "image_path": "pairs/AVP0678/right.png",
     "source_key": "MathVista:235"
   },
   {
@@ -11877,7 +11877,7 @@
     "original_relative_path": "images_version_5/image_540.png",
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1547/left.png",
+    "image_path": "pairs/AVP0647/left.png",
     "sha256": "1b903026d49ef55fd6547601ffb43775b480c5b8147d0e82572b821338d7b30c",
     "width": 425,
     "height": 429,
@@ -11912,7 +11912,7 @@
     "width": 731,
     "height": 442,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1886/left.jpg",
+    "image_path": "pairs/AVP0986/left.jpg",
     "source_key": "MathVista:686"
   },
   {
@@ -11934,7 +11934,7 @@
     "height": 328,
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1613/left.png",
+    "image_path": "pairs/AVP0713/left.png",
     "source_key": "DynaMath:177"
   },
   {
@@ -11956,7 +11956,7 @@
     "height": 480,
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1629/right.png",
+    "image_path": "pairs/AVP0729/right.png",
     "source_key": "DynaMath:198"
   },
   {
@@ -11989,7 +11989,7 @@
     "width": 157,
     "height": 94,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1536/right.png",
+    "image_path": "pairs/AVP0636/right.png",
     "source_key": "MathVista:179"
   },
   {
@@ -12021,7 +12021,7 @@
     "width": 341,
     "height": 339,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1552/right.png",
+    "image_path": "pairs/AVP0652/right.png",
     "source_key": "MathVista:346"
   },
   {
@@ -12042,7 +12042,7 @@
     "original_relative_path": "images_version_5/image_592.png",
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1513/left.png",
+    "image_path": "pairs/AVP0613/left.png",
     "sha256": "76365ff3dd77ec1cba4e727035a4c870123c6b28b48e62a2008f6721fac8e6e5",
     "width": 290,
     "height": 292,
@@ -12186,7 +12186,7 @@
     "original_relative_path": "images_version_5/image_536.png",
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1569/left.png",
+    "image_path": "pairs/AVP0669/left.png",
     "sha256": "605e51304fa63dc275c0ffa1e9a14a0d5b1ed2b3854ca3cbdd63046f521dbfdc",
     "width": 269,
     "height": 275,
@@ -12241,7 +12241,7 @@
     "height": 480,
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1608/left.png",
+    "image_path": "pairs/AVP0708/left.png",
     "source_key": "DynaMath:15"
   },
   {
@@ -12274,7 +12274,7 @@
     "width": 258,
     "height": 241,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1628/left.png",
+    "image_path": "pairs/AVP0728/left.png",
     "source_key": "MathVista:441"
   },
   {
@@ -12356,7 +12356,7 @@
     "height": 886,
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1880/left.png",
+    "image_path": "pairs/AVP0980/left.png",
     "source_key": "DynaMath:81"
   },
   {
@@ -12383,7 +12383,7 @@
     "width": 617,
     "height": 80,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1867/left.jpg",
+    "image_path": "pairs/AVP0967/left.jpg",
     "source_key": "MV-MATH:448_1"
   },
   {
@@ -12405,7 +12405,7 @@
     "height": 480,
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1857/left.png",
+    "image_path": "pairs/AVP0957/left.png",
     "source_key": "DynaMath:182"
   },
   {
@@ -12427,7 +12427,7 @@
     "height": 1114,
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1895/right.png",
+    "image_path": "pairs/AVP0995/right.png",
     "source_key": "DynaMath:145"
   },
   {
@@ -12448,7 +12448,7 @@
     "original_relative_path": "images_version_5/image_493.png",
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1890/left.png",
+    "image_path": "pairs/AVP0990/left.png",
     "sha256": "2d2b8586bb1185d67f835db1ae4071e0378dc7e2dcb81e09dae968c00abfbb5d",
     "width": 382,
     "height": 391,
@@ -12472,7 +12472,7 @@
     "original_relative_path": "images_version_5/image_453.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1863/right.png",
+    "image_path": "pairs/AVP0963/right.png",
     "sha256": "4a609b1455170731ac72c2b141d23ebf2a36c01dc0818ded9b1ef89023faad71",
     "width": 585,
     "height": 509,
@@ -12508,7 +12508,7 @@
     "width": 102,
     "height": 114,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1882/left.jpg",
+    "image_path": "pairs/AVP0982/left.jpg",
     "source_key": "MathVista:270"
   },
   {
@@ -12530,7 +12530,7 @@
     "height": 1274,
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1846/left.png",
+    "image_path": "pairs/AVP0946/left.png",
     "source_key": "DynaMath:38"
   },
   {
@@ -12552,7 +12552,7 @@
     "height": 1331,
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1893/right.png",
+    "image_path": "pairs/AVP0993/right.png",
     "source_key": "DynaMath:85"
   },
   {
@@ -12585,7 +12585,7 @@
     "width": 497,
     "height": 356,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1859/right.png",
+    "image_path": "pairs/AVP0959/right.png",
     "source_key": "MathVista:512"
   },
   {
@@ -12612,7 +12612,7 @@
     "width": 231,
     "height": 266,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1881/right.jpg",
+    "image_path": "pairs/AVP0981/right.jpg",
     "source_key": "MV-MATH:1080_1"
   },
   {
@@ -12645,7 +12645,7 @@
     "width": 130,
     "height": 123,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1876/left.png",
+    "image_path": "pairs/AVP0976/left.png",
     "source_key": "MathVista:280"
   },
   {
@@ -12666,7 +12666,7 @@
     "original_relative_path": "images_version_5/image_558.png",
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1891/right.png",
+    "image_path": "pairs/AVP0991/right.png",
     "sha256": "dbb9ec91a196cfc13cf15d674d4d36532132ef9ea3ddec83cbbad540820cce4c",
     "width": 289,
     "height": 291,
@@ -12691,7 +12691,7 @@
     "height": 200,
     "original_image_modified": false,
     "image_type": "symbolic_expression",
-    "image_path": "pairs/AVP1887/right.png",
+    "image_path": "pairs/AVP0987/right.png",
     "source_key": "DynaMath:477"
   },
   {
@@ -12725,7 +12725,7 @@
     "width": 247,
     "height": 293,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1871/left.png",
+    "image_path": "pairs/AVP0971/left.png",
     "source_key": "MathVista:294"
   },
   {
@@ -12752,7 +12752,7 @@
     "width": 254,
     "height": 246,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1875/right.jpg",
+    "image_path": "pairs/AVP0975/right.jpg",
     "source_key": "MV-MATH:1063_1"
   },
   {
@@ -12779,7 +12779,7 @@
     "width": 260,
     "height": 226,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1858/right.jpg",
+    "image_path": "pairs/AVP0958/right.jpg",
     "source_key": "MV-MATH:610_1"
   },
   {
@@ -12801,7 +12801,7 @@
     "height": 101,
     "original_image_modified": false,
     "image_type": "symbolic_expression",
-    "image_path": "pairs/AVP1884/right.png",
+    "image_path": "pairs/AVP0984/right.png",
     "source_key": "DynaMath:481"
   },
   {
@@ -12833,7 +12833,7 @@
     "width": 479,
     "height": 479,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1856/left.png",
+    "image_path": "pairs/AVP0956/left.png",
     "source_key": "MathVista:34"
   },
   {
@@ -12854,7 +12854,7 @@
     "original_relative_path": "images_version_5/image_438.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1864/right.png",
+    "image_path": "pairs/AVP0964/right.png",
     "sha256": "2d7780a090731e19e70f38111301ebc582c6fb612c7c20606f76ead962daab04",
     "width": 581,
     "height": 441,
@@ -12879,7 +12879,7 @@
     "height": 480,
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1866/right.png",
+    "image_path": "pairs/AVP0966/right.png",
     "source_key": "DynaMath:203"
   },
   {
@@ -12912,7 +12912,7 @@
     "width": 303,
     "height": 286,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1900/right.png",
+    "image_path": "pairs/AVP1000/right.png",
     "source_key": "MathVista:250"
   },
   {
@@ -12939,7 +12939,7 @@
     "width": 154,
     "height": 157,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1885/right.jpg",
+    "image_path": "pairs/AVP0985/right.jpg",
     "source_key": "MV-MATH:963_1"
   },
   {
@@ -12961,7 +12961,7 @@
     "height": 480,
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1877/right.png",
+    "image_path": "pairs/AVP0977/right.png",
     "source_key": "DynaMath:64"
   },
   {
@@ -12983,7 +12983,7 @@
     "height": 480,
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1883/right.png",
+    "image_path": "pairs/AVP0983/right.png",
     "source_key": "DynaMath:345"
   },
   {
@@ -13010,7 +13010,7 @@
     "width": 286,
     "height": 283,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1879/right.jpg",
+    "image_path": "pairs/AVP0979/right.jpg",
     "source_key": "MV-MATH:505_1"
   },
   {
@@ -13031,7 +13031,7 @@
     "original_relative_path": "images_version_5/image_519.png",
     "original_image_modified": false,
     "image_type": "function",
-    "image_path": "pairs/AVP1865/left.png",
+    "image_path": "pairs/AVP0965/left.png",
     "sha256": "882ab1de0c3a84562e2b473bf15c4f7ff6efdedb31900d75c336c010315428c3",
     "width": 1597,
     "height": 1633,
@@ -13066,7 +13066,7 @@
     "width": 1920,
     "height": 1920,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1860/left.png",
+    "image_path": "pairs/AVP0960/left.png",
     "source_key": "MathVista:167"
   },
   {
@@ -13088,7 +13088,7 @@
     "height": 376,
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1887/left.png",
+    "image_path": "pairs/AVP0987/left.png",
     "source_key": "DynaMath:62"
   },
   {
@@ -13110,7 +13110,7 @@
     "height": 480,
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1889/right.png",
+    "image_path": "pairs/AVP0989/right.png",
     "source_key": "DynaMath:181"
   },
   {
@@ -13132,7 +13132,7 @@
     "height": 480,
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1896/right.png",
+    "image_path": "pairs/AVP0996/right.png",
     "source_key": "DynaMath:184"
   },
   {
@@ -13159,7 +13159,7 @@
     "width": 348,
     "height": 286,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1835/left.jpg",
+    "image_path": "pairs/AVP0935/left.jpg",
     "source_key": "MV-MATH:635_1"
   },
   {
@@ -13191,7 +13191,7 @@
     "width": 533,
     "height": 142,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1884/left.png",
+    "image_path": "pairs/AVP0984/left.png",
     "source_key": "MathVista:577"
   },
   {
@@ -13212,7 +13212,7 @@
     "original_relative_path": "images_version_5/image_16.png",
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1850/left.png",
+    "image_path": "pairs/AVP0950/left.png",
     "sha256": "8e2ea9250908bf34fdf1e64c0f5f0a8400e9fd90f1504b936a444152fd73ddbd",
     "width": 244,
     "height": 234,
@@ -13242,7 +13242,7 @@
     "width": 257,
     "height": 242,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1885/left.jpg",
+    "image_path": "pairs/AVP0985/left.jpg",
     "source_key": "MV-MATH:210_1"
   },
   {
@@ -13264,7 +13264,7 @@
     "height": 639,
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1896/left.png",
+    "image_path": "pairs/AVP0996/left.png",
     "source_key": "DynaMath:281"
   },
   {
@@ -13286,7 +13286,7 @@
     "height": 600,
     "original_image_modified": false,
     "image_type": "set_diagram",
-    "image_path": "pairs/AVP1869/left.png",
+    "image_path": "pairs/AVP0969/left.png",
     "source_key": "DynaMath:121"
   },
   {
@@ -13308,7 +13308,7 @@
     "height": 166,
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1836/left.png",
+    "image_path": "pairs/AVP0936/left.png",
     "source_key": "DynaMath:13"
   },
   {
@@ -13330,7 +13330,7 @@
     "height": 1044,
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1899/left.png",
+    "image_path": "pairs/AVP0999/left.png",
     "source_key": "DynaMath:195"
   },
   {
@@ -13363,7 +13363,7 @@
     "width": 157,
     "height": 146,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1874/right.jpg",
+    "image_path": "pairs/AVP0974/right.jpg",
     "source_key": "MathVista:59"
   },
   {
@@ -13385,7 +13385,7 @@
     "height": 480,
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1854/left.png",
+    "image_path": "pairs/AVP0954/left.png",
     "source_key": "DynaMath:135"
   },
   {
@@ -13418,7 +13418,7 @@
     "width": 117,
     "height": 113,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1892/right.jpg",
+    "image_path": "pairs/AVP0992/right.jpg",
     "source_key": "MathVista:30"
   },
   {
@@ -13451,7 +13451,7 @@
     "width": 215,
     "height": 157,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1872/left.png",
+    "image_path": "pairs/AVP0972/left.png",
     "source_key": "MathVista:434"
   },
   {
@@ -13478,7 +13478,7 @@
     "width": 237,
     "height": 263,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1844/right.jpg",
+    "image_path": "pairs/AVP0944/right.jpg",
     "source_key": "MV-MATH:996_1"
   },
   {
@@ -13511,7 +13511,7 @@
     "width": 123,
     "height": 104,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1888/left.jpg",
+    "image_path": "pairs/AVP0988/left.jpg",
     "source_key": "MathVista:79"
   },
   {
@@ -13533,7 +13533,7 @@
     "height": 549,
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1805/right.png",
+    "image_path": "pairs/AVP0905/right.png",
     "source_key": "DynaMath:93"
   },
   {
@@ -13555,7 +13555,7 @@
     "height": 1099,
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1840/left.png",
+    "image_path": "pairs/AVP0940/left.png",
     "source_key": "DynaMath:32"
   },
   {
@@ -13577,7 +13577,7 @@
     "height": 461,
     "original_image_modified": false,
     "image_type": "geometry",
-    "image_path": "pairs/AVP1897/left.png",
+    "image_path": "pairs/AVP0997/left.png",
     "source_key": "DynaMath:49"
   },
   {
@@ -13610,7 +13610,7 @@
     "width": 340,
     "height": 195,
     "original_image_modified": false,
-    "image_path": "pairs/AVP1845/left.jpg",
+    "image_path": "pairs/AVP0945/left.jpg",
     "source_key": "MathVista:630"
   }
 ]

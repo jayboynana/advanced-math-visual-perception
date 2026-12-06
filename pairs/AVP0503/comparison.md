@@ -1,32 +1,32 @@
 # AVP0503 — Numeric representation and conversion
 
-![Left image](left.jpg)
+![Left image](left.png)
 ![Right image](right.png)
 
 ## Visual feature
 
-The number 53°.
+The number 4.
 
 ## Visible evidence
 
-Left image: The notation 53° appears beside the arc at C. Right image: The notation 53° appears beside the purple wedge at B.
+Left image: The notation 4 appears in the formula y = 4ˣ. Right image: The notation 4 appears in 4x + 1 on the left side of the triangle.
 
 ## Binding
 
-Left image: The angle at C between CA and CB. Right image: The angle at B between the westward ray and ray BC.
+Left image: The exponential term 4ˣ in the function rule. Right image: The x term in the expression 4x + 1 for side AC.
 
 ## Mathematical type
 
-Left image: angle Right image: angle
+Left image: exponential base. Right image: coefficient.
 
 ## Mathematical meanings
 
-Left image: 53° measures the marked angle between CA and CB. Right image: 53° measures the angle between the westward ray and BC.
+Left image: 4 is the base of the exponential expression. Right image: 4 multiplies x in the length expression for AC.
 
 ## Same mathematical meanings
 
-yes
+no
 
 ## Rationales
 
-In the left image, the notation 53° appears beside the arc at C. In the right image, the notation 53° appears beside the purple wedge at B. Each number gives an angle measure of 53°.
+In the left image, the notation 4 appears in the formula y = 4ˣ. In the right image, the notation 4 appears in 4x + 1 on the left side of the triangle. The left number represents an exponential base. The right number represents a multiplicative coefficient.

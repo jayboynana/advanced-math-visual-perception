@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The indicated tick on the horizontal axis of the graph. Right image: The positive horizontal-axis tick beneath the region labeled R₂.",
+  "Mathematical_type": "Left image: coordinate. Right image: coordinate.",
+  "Mathematical_meanings": "Left image: π is the horizontal input coordinate at that tick. Right image: π gives the horizontal coordinate at that tick.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "In the left image, the notation π appears at the x-axis tick just right of π/2. In the right image, the notation π appears on the positive horizontal axis below the right region. The notation sets the same horizontal coordinate value in both."
+}

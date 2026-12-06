@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: The upper-left vertex of the trapezoid. Right image: The point on the x-axis above B.",
+  "Mathematical_type": "Left image: point. Right image: point.",
+  "Mathematical_meanings": "Left image: A identifies the upper-left vertex of the trapezoid. Right image: A identifies the point on the x-axis above B.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "On the left, A identifies the upper-left vertex of the trapezoid. On the right, A identifies the point on the x-axis above B. Both uses have the role of point name."
+}

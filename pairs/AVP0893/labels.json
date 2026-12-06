@@ -1,7 +1,7 @@
 {
-  "Binding": "Left image: The rear portion of the circular base rim on the cone at the right. Right image: The hidden portion of the circular rim at the cylinder’s right end.",
-  "Mathematical_type": "Left image: boundary Right image: boundary",
-  "Mathematical_meanings": "Left image: The dashed arc draws the hidden part of the circular cone base. Right image: The dashed arc represents the hidden portion of the rim of the cylinder’s right end.",
+  "Binding": "Left image: The 2 × 2 decimal matrix. Right image: The leftmost of three matrices.",
+  "Mathematical_type": "Left image: matrix. Right image: matrix.",
+  "Mathematical_meanings": "Left image: A names the 2 × 2 decimal matrix. Right image: A names the leftmost of three matrices.",
   "Same_mathematical_meanings": "yes",
-  "Rationales": "The left image shows the curved dashed arc at the rear of the cone base, and the right image shows the dashed arc on the back half of the right cylinder end. In each context, the specified feature shows the occluded part of a circular rim."
+  "Rationales": "On the left, A names the 2 × 2 decimal matrix. On the right, A names the leftmost of three matrices. Both uses have the role of matrix name."
 }

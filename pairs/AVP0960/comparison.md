@@ -1,32 +1,32 @@
-# AVP0960 — Mathematical roles of graphical elements
+# AVP0960 — Mathematical roles of symbols
 
-[Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/1022_A.jpg`
-[Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/1336_A.jpg`
+![Left image](left.png)
+![Right image](right.png)
 
 ## Visual feature
 
-A solid straight line sloping upward from left to right.
+The lowercase letter f.
 
 ## Visible evidence
 
-Left image: The rising diagonal crossing the x-axis left of O. Right image: The rising straight line inside the rectangle.
+Left image: f at the f in the fraction formula beside the blue cubic graph. Right image: f at the f in the square-root formula above the semicircle.
 
 ## Binding
 
-Left image: The Cartesian input-output relation traced by the steep oblique line. Right image: The lower-left and upper-right vertices of the rectangle.
+Left image: The function written as a fraction beside the blue cubic graph. Right image: The square-root function graphed as an upper semicircle.
 
 ## Mathematical type
 
-Left image: function Right image: segment
+Left image: function. Right image: function.
 
 ## Mathematical meanings
 
-Left image: The straight graph represents a function with a positive slope and a positive vertical intercept. Right image: The straight segment is the diagonal connecting the lower-left and upper-right corners.
+Left image: f names the function written as a fraction beside the blue cubic graph. Right image: f names the square-root function graphed as an upper semicircle.
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-In the left image, the feature plots a positive-slope linear relationship, as shown by the rising diagonal crossing the x-axis left of O. In the right image, it connects opposite vertices as a quadrilateral diagonal, as shown by the rising straight line inside the rectangle.
+On the left, f names the function written as a fraction beside the blue cubic graph. On the right, f names the square-root function graphed as an upper semicircle. Both uses have the role of function name.

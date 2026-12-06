@@ -1,0 +1,7 @@
+{
+  "Binding": "Left image: Opposite vertices A and B of the square. Right image: The input-output relation with intercepts (1, 0) and (0, 2).",
+  "Mathematical_type": "Left image: segment. Right image: function.",
+  "Mathematical_meanings": "Left image: The segment is the diagonal joining opposite square vertices. Right image: The straight graph represents a function with a negative slope and crosses the vertical axis at y = 2.",
+  "Same_mathematical_meanings": "no",
+  "Rationales": "In the left image, the feature connects opposite vertices as a quadrilateral diagonal, as shown by the descending segment joining A to B within the square. In the right image, it plots a negative-slope linear relationship, as shown by the cyan falling line crossing the y-axis at 2 and x-axis at 1."
+}

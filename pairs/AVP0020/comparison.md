@@ -1,32 +1,32 @@
-# AVP0020 — Numeric representation and conversion
+# AVP0020 — Geometric markers
 
 ![Left image](left.png)
 ![Right image](right.png)
 
 ## Visual feature
 
-The expressions 2π (left) and −2π (right).
+A shaded wedge.
 
 ## Visible evidence
 
-Left image: The 2π in the label 2π cm above arc JK. Right image: The first component, −2π, of the upper-left peak point's coordinate label (−2π,9.8).
+Left image: The red wedge at A between the two rays. Right image: The purple wedge at the sector vertex.
 
 ## Binding
 
-Left image: Arc JK of the sector. Right image: The orange point marked at the peak on the left side of the graph.
+Left image: The angle at A between AP and the north ray. Right image: The central angle between the two radii of the sector.
 
 ## Mathematical type
 
-Left image: length Right image: coordinate
+Left image: angle. Right image: angle.
 
 ## Mathematical meanings
 
-Left image: Arc JK is 2π cm long. Right image: The peak point has x-coordinate −2π.
+Left image: The wedge marks the angle between the two rays at A, measuring 45°. Right image: The wedge marks the angle between the two radii of the sector, measuring 36°.
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-The positive 2π beside arc JK is part of the length label 2π cm. The right label’s first entry gives x = −2π at the marked peak. The types and signed values both differ.
+The left image shows the red wedge at A between the two rays. The wedge marks the angle between the two rays at A, measuring 45°. The right image shows the purple wedge at the sector vertex. The wedge marks the angle between the two radii of the sector, measuring 36°. The target plays the same mathematical role in both diagrams.

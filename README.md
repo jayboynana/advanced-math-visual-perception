@@ -2,7 +2,7 @@
 
 [Browse the dataset](https://jayboynana.github.io/advanced-math-visual-perception/)
 
-Version 0.10.0 contains 1,000 image pairs across four conditions. Each pair includes two original images, one specified visual feature, and an English reference annotation. The labels are an AI-reviewed draft.
+Version 0.10.1 contains 1,000 image pairs across four conditions, numbered `AVP0001` through `AVP1000`. Each pair includes two original images, one specified visual feature, and an English reference annotation. The labels are an AI-reviewed draft. [v0.10.0 to v0.10.1 ID mapping](pair_id_map.json)
 
 | Condition | Pairs |
 |---|---:|
