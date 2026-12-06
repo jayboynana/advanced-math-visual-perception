@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The lowercase letter x.
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-On the left, x denotes the unknown measure of the angle between the horizontal base and slanted side at C. On the right, x denotes the unknown measure of the angle CBO. Both uses have the role of unknown angle measure.
+In the left image, x appears at the wedge between the base and slanted side at C. In the right image, x appears at the x° label between BC and BO. In both images, the letter denotes an unknown angle measure.

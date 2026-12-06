@@ -3,17 +3,17 @@
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Visual feature
+## Shared or similar visual information
 
 The uppercase letter O.
 
 ## Visible evidence
 
-Left image: O at the center dot on the diameter AB. Right image: O at the dot at the common endpoint of the two rays.
+Left image: O at the center dot on the diameter AB. Right image: O at the dot at the common endpoint of segments OA and OB.
 
 ## Binding
 
-Left image: The center dot on the diameter AB. Right image: The center of the circle, the dot at the common endpoint of the two rays.
+Left image: The center dot on the diameter AB. Right image: The center of the circle, the dot at the common endpoint of segments OA and OB.
 
 ## Mathematical type
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-On the left, O names the center of the shown circle. On the right, O names the center of the shown circle. Both uses have the role of circle center name.
+In the left image, O appears at the center dot on the diameter AB. In the right image, O appears at the dot at the common endpoint of segments OA and OB. In both images, the letter O names the center of a circle.

@@ -3,9 +3,9 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
-The number 3 as a complete entry inside parentheses in each image.
+The coordinate entry 3 inside parentheses.
 
 ## Visible evidence
 
@@ -13,7 +13,7 @@ Left image: The second component, 3, of the upper hyperbola vertex's label (−1
 
 ## Binding
 
-Left image: The upper vertex of the hyperbola. Right image: The marked red point on the dashed parabola g.
+Left image: The upper vertex of the hyperbola. Right image: The marked magenta point on the dashed parabola g.
 
 ## Mathematical type
 

@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 A vertical dashed line.
 
@@ -13,7 +13,7 @@ Left image: The vertical dashed segment from the right endpoint down to b. Right
 
 ## Binding
 
-Left image: The curve's right endpoint and its projection on the horizontal axis at b. Right image: Trapezoid ABCD and the central line through H and G on its parallel bases.
+Left image: The curve's right endpoint and its projection on the horizontal axis at b. Right image: Trapezoid ABDC and the central line through H and G on its parallel bases.
 
 ## Mathematical type
 

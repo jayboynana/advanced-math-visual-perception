@@ -3,7 +3,7 @@
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The notations 6 (left) and 6 cm (right).
 

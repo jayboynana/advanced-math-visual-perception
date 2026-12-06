@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 A dashed curve.
 
@@ -13,7 +13,7 @@ Left image: The dashed magenta downward-opening curve g. Right image: The dashed
 
 ## Binding
 
-Left image: The magenta parabola labeled g. Right image: The circular base rim of the cone.
+Left image: The downward-opening dashed magenta parabola labeled g. Right image: The circular base rim of the cone.
 
 ## Mathematical type
 

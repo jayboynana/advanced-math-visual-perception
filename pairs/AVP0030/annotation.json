@@ -1,14 +1,14 @@
 {
   "pair_id": "AVP0030",
-  "schema_version": "0.10.1",
+  "schema_version": "1.0.0",
   "language": "en",
-  "authoring_id": "v10_1_AVP0030",
+  "authoring_id": "v11_AVP0030",
   "condition": "symbolic_roles",
   "condition_name": "Mathematical roles of symbols",
   "subcondition": "width_vs_function_output",
   "type_class": "different type",
   "semantic_relation": "different_meaning",
-  "annotation_status": "ai_visually_reviewed_draft",
+  "annotation_status": "antigravity_visually_audited_v1",
   "target_count": 1,
   "target": {
     "visual_information": "The lowercase letter y.",
@@ -17,7 +17,7 @@
     "left_meaning": "y denotes the unknown length of the full horizontal span between the outer projections.",
     "right_meaning": "y names the vertical coordinate axis.",
     "same_meaning": false,
-    "reason": "On the left, y denotes the unknown length of the full horizontal span between the outer projections. On the right, y names the vertical coordinate axis.",
+    "reason": "In the left image, y appears on the longest horizontal dimension line below the geometric construction. In the right image, we see the single y label beside the arrowhead at the top of the vertical axis. Thus the symbol serves as a length in the left image, whereas it serves as a coordinate axis in the right image, conveying different mathematical meanings.",
     "left_binding": "The full horizontal span between the outer projections.",
     "right_binding": "The vertical coordinate axis.",
     "left_type": "length",
@@ -81,19 +81,19 @@
     "Mathematical_type": "Left image: length. Right image: coordinate axis.",
     "Mathematical_meanings": "Left image: y denotes the unknown length of the full horizontal span between the outer projections. Right image: y names the vertical coordinate axis.",
     "Same_mathematical_meanings": "no",
-    "Rationales": "On the left, y denotes the unknown length of the full horizontal span between the outer projections. On the right, y names the vertical coordinate axis."
+    "Rationales": "In the left image, y appears on the longest horizontal dimension line below the geometric construction. In the right image, we see the single y label beside the arrowhead at the top of the vertical axis. Thus the symbol serves as a length in the left image, whereas it serves as a coordinate axis in the right image, conveying different mathematical meanings."
   },
   "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The lowercase letter y.",
   "quality_review": {
-    "status": "gpt_review_passed",
-    "reviewer": "GPT-6.2",
-    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "status": "visual_audit_passed",
+    "reviewer": "Antigravity (full 866-item visual & semantic audit)",
+    "method": "100% source-image visual inspection across 145 contact sheets plus unified cross-condition semantic consistency review",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
-    "finding": "Left image: y on the longest horizontal dimension line below the geometric construction Right image: The single y label beside the arrowhead at the top of the vertical axis.",
+    "semantic_scope_status": "cues_bindings_types_meanings_judgments_and_rationales_verified",
+    "finding": "Left image: y on the longest horizontal dimension line below the geometric construction. Right image: The single y label beside the arrowhead at the top of the vertical axis.",
     "eligible_for_strict_scoring": true
   }
 }

@@ -1,14 +1,14 @@
 {
   "pair_id": "AVP0675",
-  "schema_version": "0.10.1",
+  "schema_version": "1.0.0",
   "language": "en",
-  "authoring_id": "v10_1_AVP0675",
+  "authoring_id": "v11_AVP0675",
   "condition": "graphical_roles",
   "condition_name": "Mathematical roles of graphical elements",
   "subcondition": "horizontal_solid_segment",
   "type_class": "same type",
-  "semantic_relation": "different_meaning",
-  "annotation_status": "ai_visually_reviewed_draft",
+  "semantic_relation": "same_meaning",
+  "annotation_status": "antigravity_visually_audited_v1",
   "target_count": 1,
   "target": {
     "visual_information": "A solid horizontal line segment other than an axis or gridline.",
@@ -16,8 +16,8 @@
     "right_evidence": "The flat top of the plotted trace between t = 4 and t = 8, at S = 16.",
     "left_meaning": "The graph segment indicates that the temperature remains 100 °C during that time interval.",
     "right_meaning": "The horizontal piece plots constant area S = 16 over that time interval.",
-    "same_meaning": false,
-    "reason": "The left image shows the solid flat part of the temperature trace at 100 °C. The right image shows the flat top of the plotted trace between t = 4 and t = 8, at S = 16. The plateaus encode different constant outputs on their respective intervals. The left output is T = 100 °C, and the right output is S = 16 cm².",
+    "same_meaning": true,
+    "reason": "The left image shows the solid flat part of the temperature trace at 100 °C. The right image shows the flat top of the plotted trace between t = 4 and t = 8, at S = 16. In both images, the solid horizontal segment represents a constant-output interval on a piecewise function graph.",
     "left_binding": "The temperature-versus-time graph during the interval at 100 °C.",
     "right_binding": "The S-versus-time graph on t = 4 to t = 8.",
     "left_type": "function",
@@ -89,19 +89,19 @@
     "Binding": "Left image: The temperature-versus-time graph during the interval at 100 °C. Right image: The S-versus-time graph on t = 4 to t = 8.",
     "Mathematical_type": "Left image: function. Right image: function.",
     "Mathematical_meanings": "Left image: The graph segment indicates that the temperature remains 100 °C during that time interval. Right image: The horizontal piece plots constant area S = 16 over that time interval.",
-    "Same_mathematical_meanings": "no",
-    "Rationales": "The left image shows the solid flat part of the temperature trace at 100 °C. The right image shows the flat top of the plotted trace between t = 4 and t = 8, at S = 16. The plateaus encode different constant outputs on their respective intervals. The left output is T = 100 °C, and the right output is S = 16 cm²."
+    "Same_mathematical_meanings": "yes",
+    "Rationales": "The left image shows the solid flat part of the temperature trace at 100 °C. The right image shows the flat top of the plotted trace between t = 4 and t = 8, at S = 16. In both images, the solid horizontal segment represents a constant-output interval on a piecewise function graph."
   },
   "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A solid horizontal line segment other than an axis or gridline.",
   "quality_review": {
-    "status": "gpt_review_passed",
-    "reviewer": "GPT-6.2",
-    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "status": "visual_audit_passed",
+    "reviewer": "Antigravity (full 866-item visual & semantic audit)",
+    "method": "100% source-image visual inspection across 145 contact sheets plus unified cross-condition semantic consistency review",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "semantic_scope_status": "cues_bindings_types_meanings_judgments_and_rationales_verified",
     "finding": "Left image: The solid flat part of the temperature trace at 100 °C. Right image: The flat top of the plotted trace between t = 4 and t = 8, at S = 16.",
     "eligible_for_strict_scoring": true
   }

@@ -3,17 +3,17 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The expressions 45° (left) and (1/4)π (right).
 
 ## Visible evidence
 
-Left image: The single 45° label inside the red angle at A. Right image: The (1/4)π expression as the first component of the upper orange point annotation.
+Left image: The single 45° label above the red shaded wedge at A. Right image: The (1/4)π expression as the first component of the upper orange point annotation.
 
 ## Binding
 
-Left image: The angle at A between the northward ray and ray AP. Right image: The upper orange peak on the oscillating curve.
+Left image: The angle at A between vertical segment AN and segment AP. Right image: The upper orange peak on the oscillating curve.
 
 ## Mathematical type
 

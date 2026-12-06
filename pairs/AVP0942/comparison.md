@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The lowercase letter x.
 
@@ -25,8 +25,8 @@ Left image: x denotes the unknown length of the vertical segment TR. Right image
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-On the left, x denotes the unknown length of the vertical segment TR. On the right, x denotes the unknown diameter of the circle with vertical diameter JL. Both are in the length category, with different roles as length of part of a triangle leg and circle diameter.
+In the left image, x appears at the label beside the vertical segment TR. In the right image, x appears at the label x cm beside the vertical diameter dimension arrow. In both images, the letter denotes an unknown linear length in a geometric diagram.

@@ -3,9 +3,9 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
-A region shaded with a single fill color.
+A shaded region.
 
 ## Visible evidence
 
@@ -25,8 +25,8 @@ Left image: The shading selects the area bounded by the three semicircular arcs.
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-The left image shows the pale blue patch inside the large semicircle and above the two smaller ones. The right image shows the lavender triangle with three 2 in side labels. The left fill selects the remainder after unshaded pieces are removed. The right fill selects the full interior of the indicated polygon.
+The left image shows the pale blue patch inside the large semicircle and above the two smaller ones. The right image shows the lavender triangle with three 2 in side labels. In both images, the shaded region highlights a bounded planar geometric region to designate its area.

@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The uppercase letter A.
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-On the left, A names the set inside the left red circle, including its overlap with B. On the right, A names the leftmost of three matrices.
+In the left image, A appears at the label under the left circle containing 5 and 10 in its exclusive region. In the right image, A appears at the label before the leftmost of three matrices. Thus the symbol serves as a set in the left image, whereas it serves as a matrix in the right image, conveying different mathematical meanings.

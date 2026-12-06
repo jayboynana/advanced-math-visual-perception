@@ -1,5 +1,5 @@
 {
-  "Binding": "Left image: The region inside the larger arc and outside the semicircle in the square. Right image: The angle at M between ray MP and the southward ray MS.",
+  "Binding": "Left image: The region inside the larger arc and outside the semicircle in the square. Right image: The angle at M between segment MP and the southward ray MS.",
   "Mathematical_type": "Left image: region. Right image: angle.",
   "Mathematical_meanings": "Left image: The shading selects the area inside the arc and outside the semicircle within the square. Right image: The shading highlights the 50° angle between MP and MS.",
   "Same_mathematical_meanings": "no",

@@ -1,5 +1,5 @@
 {
-  "Binding": "Left image: The angle at A between tangent ray AB and secant ray AC. Right image: Segment PM, the horizontal leg.",
+  "Binding": "Left image: The angle at A between tangent segment AB and secant segment AC. Right image: Segment PM, the horizontal leg.",
   "Mathematical_type": "Left image: angle. Right image: length.",
   "Mathematical_meanings": "Left image: The marked angle at A is 36 degrees. Right image: 36 gives the length of the horizontal leg PM.",
   "Same_mathematical_meanings": "no",

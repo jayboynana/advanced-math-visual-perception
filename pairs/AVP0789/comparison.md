@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The uppercase letter A.
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-On the left, A identifies the upper-left corner of the rectangle. On the right, A names the set inside the larger green circle, including its overlap with B.
+In the left image, A appears at the upper-left corner of the rectangle. In the right image, A appears at the label inside the larger green circle. Thus the symbol serves as a point in the left image, whereas it serves as a set in the right image, conveying different mathematical meanings.

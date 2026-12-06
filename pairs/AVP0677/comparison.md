@@ -3,7 +3,7 @@
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/1654_A.jpg`
 [Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/1703_A.jpg`
 
-## Visual feature
+## Shared or similar visual information
 
 A horizontal dashed or dotted line.
 
@@ -25,8 +25,8 @@ Left image: The dashed line projects the plateau height onto the S axis. Right i
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-The left image shows the horizontal dashed segment from S = 24 to the start of the plateau. The right image shows the horizontal dashed segment from the vertical-axis label 6 + 2√3 to the left corner of the plateau. The left horizontal reference aligns with S = 24 cm², and the right horizontal reference aligns with y = 6 + 2√3. The two lines specify different vertical levels.
+The left image shows the horizontal dashed segment from S = 24 to the start of the plateau. The right image shows the horizontal dashed segment from the vertical-axis label 6 + 2√3 to the left corner of the plateau. In both images, the horizontal dashed line projects a feature of the plotted graph onto the vertical axis to read its ordinate value.

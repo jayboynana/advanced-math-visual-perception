@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 A dashed curve.
 
@@ -13,7 +13,7 @@ Left image: The dashed arc between the sides near the bottom of the cone. Right 
 
 ## Binding
 
-Left image: The base rim of cone AOB. Right image: The magenta parabola labeled g.
+Left image: The base rim of cone AOB. Right image: The downward-opening dashed magenta parabola labeled g.
 
 ## Mathematical type
 

@@ -3,9 +3,9 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
-The 3 ft label (left) and the complete number 3 without a minus sign (right).
+The notations 3 ft (left) and standalone positive 3 (right).
 
 ## Visible evidence
 

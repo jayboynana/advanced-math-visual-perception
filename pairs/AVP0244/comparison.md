@@ -3,7 +3,7 @@
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 An upward-pointing arrow on a vertical line.
 

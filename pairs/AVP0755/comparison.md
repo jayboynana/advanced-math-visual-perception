@@ -3,7 +3,7 @@
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/435_A.jpg`
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 A solid horizontal line segment other than an axis or gridline.
 
@@ -25,8 +25,8 @@ Left image: The horizontal segment is the designated base of the triangle. Right
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-The left image shows the bottom side marked a. The right image shows the bottom blue side joining the two lower vertices. The right segment is opposite the marked right angle, so it serves as the hypotenuse. The left segment serves as the lower side of its triangle.
+The left image shows the bottom side marked a. The right image shows the bottom blue side joining the two lower vertices. In both images, the solid horizontal segment forms the horizontal base side of a triangle.

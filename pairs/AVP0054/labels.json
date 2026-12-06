@@ -1,7 +1,7 @@
 {
-  "Binding": "Left image: The angle at B between BA and BH. Right image: The angle at the origin between the positive x-axis and ray OA.",
+  "Binding": "Left image: The angle at B between BA and BH. Right image: The angle at the origin between the positive x-axis and the radius segment from the origin to A.",
   "Mathematical_type": "Left image: angle. Right image: angle.",
-  "Mathematical_meanings": "Left image: 45° measures the angle between BA and BH. Right image: π/4 radians measures the angle at the origin between the positive horizontal ray and OA.",
+  "Mathematical_meanings": "Left image: 45° measures the angle between BA and BH. Right image: π/4 radians measures the angle at the origin between the positive horizontal ray and the radius segment to A.",
   "Same_mathematical_meanings": "yes",
   "Rationales": "The left 45° is placed next to the arc at B. The right π/4 is next to the arc at the origin. They are equal angle measures after converting radians to degrees."
 }

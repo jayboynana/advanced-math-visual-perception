@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The lowercase letter f.
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-On the left, f names the absolute-value function f(x) = |2x − 3| + 1. On the right, f names the quadratic function graphed as a parabola. Both uses have the role of function name.
+In the left image, we see f(x) = |2x − 3| + 1 beside the V-shaped graph. In the right image, we see f(x) = x² above the parabola. In both images, the letter names a mathematical function.

@@ -3,7 +3,7 @@
 ![Left image](left.jpg)
 ![Right image](right.jpg)
 
-## Visual feature
+## Shared or similar visual information
 
 The number 45°.
 
@@ -13,7 +13,7 @@ Left image: The notation 45° appears beside the angle arc at B. Right image: Th
 
 ## Binding
 
-Left image: The angle at B between BA and BH. Right image: The angle at A between the northward ray and ray AM.
+Left image: The angle at B between BA and BH. Right image: The angle at A between the vertical northward segment and segment AM.
 
 ## Mathematical type
 

@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The uppercase letter A.
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-On the left, A identifies the upper-left vertex of the parallelogram. On the right, A identifies the upper-left vertex of the trapezoid. Both uses have the role of point name.
+In the left image, A appears at the upper-left vertex of the parallelogram. In the right image, A appears at the upper-left vertex of the trapezoid. In both images, the letter labels a geometric point.

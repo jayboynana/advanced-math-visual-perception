@@ -2,6 +2,6 @@
   "Binding": "Left image: The input-output relation traced by the green line through the highlighted intercept. Right image: The input-output relation traced by the line across both axes.",
   "Mathematical_type": "Left image: function. Right image: function.",
   "Mathematical_meanings": "Left image: The straight graph represents a function with a negative slope and a negative vertical intercept. Right image: The straight graph represents a function with a negative slope and a positive vertical intercept.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "The left image shows the green line through the marked point near (−1, 0). The right image shows the straight trace descending from upper left to lower right through the axes. The left graph meets the vertical axis below the origin, while the right graph meets the vertical axis above the origin. The straight traces share a function type and encode different intercepts."
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the green line through the marked point near (−1, 0). The right image shows the straight trace descending from upper left to lower right through the axes. In both images, the downward-sloping straight line represents the plotted graph of a decreasing linear function on coordinate axes; the specific slope and intercept belong to each image's local binding."
 }

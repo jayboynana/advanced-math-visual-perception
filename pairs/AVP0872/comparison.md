@@ -3,7 +3,7 @@
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The uppercase letter A.
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-On the left, A identifies the upper-left vertex of the crossing triangles. On the right, A names the set inside the left red circle, including its overlap with B.
+In the left image, A appears at the upper-left vertex of the crossing triangles. In the right image, A appears at the label under the left circle containing 5 and 10 in its exclusive region. Thus the symbol serves as a point in the left image, whereas it serves as a set in the right image, conveying different mathematical meanings.

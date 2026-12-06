@@ -3,9 +3,9 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
-A circular outline with an unfilled interior.
+A hollow circle.
 
 ## Visible evidence
 
@@ -25,8 +25,8 @@ Left image: The outline represents a unit-circle locus defined by distance one f
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-The left image shows the blue circle crossing the axes at unit distance from the origin. The right image shows the single outer circle passing through all four corners of the tilted square. The left outline represents a unit-circle locus defined by distance one from the coordinate origin, and the right outline represents the circumcircle of an inscribed square.
+The left image shows the blue circle crossing the axes at unit distance from the origin. The right image shows the single outer circle passing through all four corners of the tilted square. In both images, the hollow circle traces the circumference of a geometric circle in the plane; its specific relation to surrounding points or polygons belongs to each image's local binding.

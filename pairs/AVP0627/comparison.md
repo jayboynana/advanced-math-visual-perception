@@ -3,7 +3,7 @@
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/540_A.jpg`
 [Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/132_A.jpg`
 
-## Visual feature
+## Shared or similar visual information
 
 A solid horizontal line segment other than an axis or gridline.
 
@@ -25,8 +25,8 @@ Left image: The graph segment indicates that the temperature remains 100 °C dur
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-The left image shows the solid flat part of the temperature trace at 100 °C. The right image shows the flat graph segment from t = 2 to t = 4 at S = 4. The plateaus encode different constant outputs on their respective intervals. The left output is T = 100 °C, and the right output is S = 4.
+The left image shows the solid flat part of the temperature trace at 100 °C. The right image shows the flat graph segment from t = 2 to t = 4 at S = 4. In both images, the solid horizontal segment represents a constant-output interval on a piecewise function graph.

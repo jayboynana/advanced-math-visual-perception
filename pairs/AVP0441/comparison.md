@@ -3,13 +3,13 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The notations 3 (left) and 3 ft (right).
 
 ## Visible evidence
 
-Left image: The notation 3 appears inside the absolute value bars in 2x − 3. Right image: The notation 3 ft appears under the short extension to the left of the altitude.
+Left image: The notation 3 appears inside the absolute value bars in 2x − 3. Right image: The notation 3 ft appears under the short left portion of the bottom base to the left of the altitude.
 
 ## Binding
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the notation 3 appears inside the absolute value bars in 2x − 3. In the right image, the notation 3 ft appears under the short extension to the left of the altitude. The left number represents an additive constant. The right number represents a length.
+In the left image, the notation 3 appears inside the absolute value bars in 2x − 3. In the right image, the notation 3 ft appears under the short left portion of the bottom base. The left number represents an additive constant. The right number represents a length.

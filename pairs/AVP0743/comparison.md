@@ -3,9 +3,9 @@
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/612_A.jpg`
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
-A region shaded with a single fill color.
+A shaded region.
 
 ## Visible evidence
 
@@ -25,8 +25,8 @@ Left image: The shading selects the area of the triangle drawn across the assemb
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-The left image shows the dark triangular patch crossing the lines of the square assembly. The right image shows the pale blue patch between the semicircle and the arc inside the square. The right fill selects the remainder after unshaded pieces are removed. The left fill selects the full interior of the indicated polygon.
+The left image shows the dark triangular patch crossing the lines of the square assembly. The right image shows the pale blue patch between the semicircle and the arc inside the square. In both images, the shaded region highlights a bounded planar geometric region to designate its area.

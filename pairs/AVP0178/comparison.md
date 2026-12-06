@@ -3,7 +3,7 @@
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 A vertical dashed line.
 

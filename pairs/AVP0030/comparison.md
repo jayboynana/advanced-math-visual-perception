@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Visual feature
+## Shared or similar visual information
 
 The lowercase letter y.
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-On the left, y denotes the unknown length of the full horizontal span between the outer projections. On the right, y names the vertical coordinate axis.
+In the left image, y appears on the longest horizontal dimension line below the geometric construction. In the right image, we see the single y label beside the arrowhead at the top of the vertical axis. Thus the symbol serves as a length in the left image, whereas it serves as a coordinate axis in the right image, conveying different mathematical meanings.

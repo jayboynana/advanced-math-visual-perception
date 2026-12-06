@@ -3,5 +3,5 @@
   "Mathematical_type": "Left image: point. Right image: state.",
   "Mathematical_meanings": "Left image: A identifies the upper-left corner of the square. Right image: A names the blue state node with a self-loop.",
   "Same_mathematical_meanings": "no",
-  "Rationales": "On the left, A identifies the upper-left corner of the square. On the right, A names the blue state node with a self-loop."
+  "Rationales": "In the left image, A appears at the upper-left corner of the square. In the right image, A appears at the label inside the blue node with a loop. Thus the symbol serves as a point in the left image, whereas it serves as a state in the right image, conveying different mathematical meanings."
 }

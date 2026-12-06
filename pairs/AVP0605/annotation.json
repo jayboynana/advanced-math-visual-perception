@@ -1,23 +1,23 @@
 {
   "pair_id": "AVP0605",
-  "schema_version": "0.10.1",
+  "schema_version": "1.0.0",
   "language": "en",
-  "authoring_id": "v10_1_AVP0605",
+  "authoring_id": "v11_AVP0605",
   "condition": "graphical_roles",
   "condition_name": "Mathematical roles of graphical elements",
   "subcondition": "hollow_circle",
   "type_class": "same type",
-  "semantic_relation": "different_meaning",
-  "annotation_status": "ai_visually_reviewed_draft",
+  "semantic_relation": "same_meaning",
+  "annotation_status": "antigravity_visually_audited_v1",
   "target_count": 1,
   "target": {
-    "visual_information": "A circular outline with an unfilled interior.",
+    "visual_information": "A hollow circle.",
     "left_evidence": "The blue circle through A, C, E and F.",
     "right_evidence": "The single outer circle passing through all four corners of the tilted square.",
     "left_meaning": "The outline is the circumference centered at B.",
     "right_meaning": "The outline is the circumcircle of the inscribed square.",
-    "same_meaning": false,
-    "reason": "The left image shows the blue circle through A, C, E and F. The right image shows the single outer circle passing through all four corners of the tilted square. The right circle circumscribes the square, with all four vertices on its boundary. The left circle is specified by its marked center and radii.",
+    "same_meaning": true,
+    "reason": "The left image shows the blue circle through A, C, E and F. The right image shows the single outer circle passing through all four corners of the tilted square. In both images, the hollow circle traces the circumference of a geometric circle in the plane; its specific relation to surrounding points or polygons belongs to each image's local binding.",
     "left_binding": "The circle centered at B and passing through A, C, E and F.",
     "right_binding": "The circle through the four vertices of the inscribed square.",
     "left_type": "circle",
@@ -95,19 +95,19 @@
     "Binding": "Left image: The circle centered at B and passing through A, C, E and F. Right image: The circle through the four vertices of the inscribed square.",
     "Mathematical_type": "Left image: circle. Right image: circle.",
     "Mathematical_meanings": "Left image: The outline is the circumference centered at B. Right image: The outline is the circumcircle of the inscribed square.",
-    "Same_mathematical_meanings": "no",
-    "Rationales": "The left image shows the blue circle through A, C, E and F. The right image shows the single outer circle passing through all four corners of the tilted square. The right circle circumscribes the square, with all four vertices on its boundary. The left circle is specified by its marked center and radii."
+    "Same_mathematical_meanings": "yes",
+    "Rationales": "The left image shows the blue circle through A, C, E and F. The right image shows the single outer circle passing through all four corners of the tilted square. In both images, the hollow circle traces the circumference of a geometric circle in the plane; its specific relation to surrounding points or polygons belongs to each image's local binding."
   },
-  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A circular outline with an unfilled interior.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A hollow circle.",
   "quality_review": {
-    "status": "gpt_review_passed",
-    "reviewer": "GPT-6.2",
-    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "status": "visual_audit_passed",
+    "reviewer": "Antigravity (full 866-item visual & semantic audit)",
+    "method": "100% source-image visual inspection across 145 contact sheets plus unified cross-condition semantic consistency review",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "semantic_scope_status": "cues_bindings_types_meanings_judgments_and_rationales_verified",
     "finding": "Left image: The blue circle through A, C, E and F. Right image: The single outer circle passing through all four corners of the tilted square.",
     "eligible_for_strict_scoring": true
   }

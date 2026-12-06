@@ -3,7 +3,7 @@
 ![Left image](left.jpg)
 ![Right image](right.jpg)
 
-## Visual feature
+## Shared or similar visual information
 
 The lowercase letter x.
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-On the left, x denotes the unknown length of the lower segment of the rising slanted side. On the right, x names the horizontal coordinate axis.
+In the left image, x appears at the lower segment of the rising slanted side. In the right image, x appears at the right arrow of the horizontal axis beside the two branches. Thus the symbol serves as a length in the left image, whereas it serves as a coordinate axis in the right image, conveying different mathematical meanings.

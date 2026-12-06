@@ -3,7 +3,7 @@
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The number 10.
 
@@ -21,7 +21,7 @@ Left image: outcome identifier. Right image: length.
 
 ## Mathematical meanings
 
-Left image: 10 labels one possible spinner outcome. Right image: 10 gives the length of the exterior secant segment.
+Left image: 10 labels one possible spinner outcome. Right image: 10 gives the length of the portion of segment LM outside the circle.
 
 ## Same mathematical meanings
 

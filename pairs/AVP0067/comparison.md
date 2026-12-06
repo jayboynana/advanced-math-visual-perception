@@ -3,7 +3,7 @@
 ![Left image](left.jpg)
 ![Right image](right.jpg)
 
-## Visual feature
+## Shared or similar visual information
 
 The notations 150° (left) and 150 m (right).
 

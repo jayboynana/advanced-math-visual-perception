@@ -1,62 +1,33 @@
 {
-  "schema_version": "0.10.1",
+  "schema_version": "1.0.0",
   "language": "en",
+  "baseline_version": "0.10.1 (Codex GPT-6.2)",
   "pair_count": 1000,
   "target_count": 1000,
   "targets_per_pair": 1,
-  "preserved_pair_count": 1000,
-  "unique_problem_count": 511,
-  "unique_image_hash_count": 511,
-  "unique_decoded_image_count": 511,
+  "unique_source_image_count": 510,
+  "unique_decoded_image_count": 510,
   "source_image_counts": {
-    "MathVerse": 105,
-    "MathVista": 109,
-    "We-Math": 56,
+    "DynaMath": 91,
     "MV-MATH": 58,
+    "MathVerse": 105,
     "MathVision": 23,
-    "DynaMath": 92,
-    "VisioMath": 68
+    "MathVista": 109,
+    "VisioMath": 68,
+    "We-Math": 56
   },
   "source_pair_counts": {
-    "DynaMath": 305,
-    "MV-MATH": 181,
-    "MathVerse": 360,
-    "MathVision": 68,
-    "MathVista": 368,
-    "VisioMath": 203,
-    "We-Math": 159
+    "DynaMath": 385,
+    "MV-MATH": 223,
+    "MathVerse": 417,
+    "MathVision": 77,
+    "MathVista": 429,
+    "VisioMath": 265,
+    "We-Math": 204
   },
-  "source_pair_combinations": {
-    "MathVerse / MathVerse": 59,
-    "MathVerse / MathVista": 105,
-    "MathVerse / We-Math": 44,
-    "MV-MATH / MathVerse": 36,
-    "MathVista / MathVista": 60,
-    "MathVision / MathVision": 9,
-    "MathVerse / MathVision": 12,
-    "MV-MATH / MV-MATH": 40,
-    "DynaMath / DynaMath": 81,
-    "MV-MATH / MathVista": 70,
-    "DynaMath / MV-MATH": 35,
-    "DynaMath / MathVista": 86,
-    "DynaMath / MathVerse": 66,
-    "We-Math / We-Math": 45,
-    "MathVista / VisioMath": 36,
-    "DynaMath / VisioMath": 32,
-    "VisioMath / VisioMath": 62,
-    "MathVision / We-Math": 33,
-    "VisioMath / We-Math": 24,
-    "MathVision / VisioMath": 11,
-    "MathVerse / VisioMath": 38,
-    "MathVista / We-Math": 9,
-    "DynaMath / MathVision": 1,
-    "MathVision / MathVista": 2,
-    "DynaMath / We-Math": 4
-  },
-  "cross_dataset_pair_count": 644,
   "type_counts": {
-    "same type": 566,
-    "different type": 434
+    "same type": 567,
+    "different type": 433
   },
   "condition_counts": {
     "numeric_representation": 250,
@@ -64,53 +35,15 @@
     "symbolic_roles": 250,
     "graphical_roles": 250
   },
-  "condition_source_pair_counts": {
-    "numeric_representation": {
-      "DynaMath": 86,
-      "MV-MATH": 105,
-      "MathVerse": 82,
-      "MathVision": 0,
-      "MathVista": 141,
-      "VisioMath": 0,
-      "We-Math": 0
-    },
-    "geometric_markers": {
-      "DynaMath": 8,
-      "MV-MATH": 0,
-      "MathVerse": 95,
-      "MathVision": 68,
-      "MathVista": 25,
-      "VisioMath": 63,
-      "We-Math": 159
-    },
-    "symbolic_roles": {
-      "DynaMath": 118,
-      "MV-MATH": 76,
-      "MathVerse": 77,
-      "MathVision": 0,
-      "MathVista": 112,
-      "VisioMath": 0,
-      "We-Math": 0
-    },
-    "graphical_roles": {
-      "DynaMath": 93,
-      "MV-MATH": 0,
-      "MathVerse": 106,
-      "MathVision": 0,
-      "MathVista": 90,
-      "VisioMath": 140,
-      "We-Math": 0
-    }
-  },
   "semantic_counts": {
-    "same_meaning": 424,
-    "different_meaning": 576
+    "same_meaning": 498,
+    "different_meaning": 502
   },
   "joint_counts": {
-    "same type|same_meaning": 333,
-    "same type|different_meaning": 233,
-    "different type|different_meaning": 343,
-    "different type|same_meaning": 91
+    "same type|same_meaning": 402,
+    "same type|different_meaning": 165,
+    "different type|different_meaning": 337,
+    "different type|same_meaning": 96
   },
   "condition_semantic_counts": {
     "numeric_representation": {
@@ -118,26 +51,21 @@
       "different_meaning": 112
     },
     "geometric_markers": {
-      "same_meaning": 101,
-      "different_meaning": 149
+      "same_meaning": 114,
+      "different_meaning": 136
     },
     "symbolic_roles": {
-      "different_meaning": 140,
-      "same_meaning": 110
+      "different_meaning": 127,
+      "same_meaning": 123
     },
     "graphical_roles": {
-      "different_meaning": 175,
-      "same_meaning": 75
+      "different_meaning": 127,
+      "same_meaning": 123
     }
   },
-  "max_problem_reuse": 12,
-  "max_decoded_image_reuse": 12,
-  "annotation_status": "ai_visually_reviewed_draft",
-  "split": "pilot_unsplit",
-  "revised_source_pair_count": 0,
   "mathematical_type_counts": {
     "additive constant": 9,
-    "angle": 193,
+    "angle": 191,
     "angle identifier": 97,
     "area": 1,
     "boundary": 147,
@@ -156,7 +84,7 @@
     "function": 158,
     "function input": 3,
     "graph asymptote": 9,
-    "length": 234,
+    "length": 236,
     "locus": 12,
     "matrix": 33,
     "matrix entry": 20,
@@ -220,12 +148,12 @@
       "segment": 1
     },
     "symbolic_roles": {
-      "angle": 33,
+      "angle": 31,
       "angle identifier": 20,
       "coordinate": 15,
       "coordinate axis": 92,
       "function": 20,
-      "length": 62,
+      "length": 64,
       "matrix": 33,
       "parameter": 17,
       "point": 156,
@@ -251,7 +179,12 @@
       "segment": 48
     }
   },
-  "previous_release": "0.10.0",
-  "changed_meaning_judgments": 0,
-  "renumbered_pairs": 996
+  "audit_summary": {
+    "total_source_cue_items_visually_audited": 866,
+    "replaced_source_pairs": 3,
+    "refined_cues": 149,
+    "visual_factual_fixes": 160,
+    "unified_semantic_judgments": 73,
+    "upgraded_symbolic_rationales": 250
+  }
 }

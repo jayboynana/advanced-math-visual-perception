@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The lowercase letter y.
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-On the left, y denotes the unknown length of the full vertical span from ground level to the top of the lighthouse. On the right, y names the vertical coordinate axis.
+In the left image, y appears at the label beside the longest vertical dimension arrow at the lighthouse. In the right image, y appears at the top of the vertical axis on the hyperbola diagram. Thus the symbol serves as a length in the left image, whereas it serves as a coordinate axis in the right image, conveying different mathematical meanings.

@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The uppercase letter O.
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-On the left, O identifies the common intersection of the horizontal and sloping lines. On the right, O identifies the interior vertex of the broken line from B to C. Both uses have the role of point name.
+In the left image, O appears at the common intersection of the horizontal and sloping lines. In the right image, O appears at the interior vertex of the broken line from B to C. In both images, the letter labels a geometric point.

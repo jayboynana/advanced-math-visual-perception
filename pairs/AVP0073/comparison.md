@@ -3,13 +3,13 @@
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The number 3.
 
 ## Visible evidence
 
-Left image: The notation 3 appears inside the right-hand sector of the spinner. Right image: The notation 3 appears at the top of the B-only region.
+Left image: The notation 3 appears inside the upper-right sector pointed to by the spinner arrow of the spinner. Right image: The notation 3 appears at the top of the B-only region.
 
 ## Binding
 

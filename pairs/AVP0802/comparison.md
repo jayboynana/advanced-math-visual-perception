@@ -3,7 +3,7 @@
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The lowercase letter b.
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-On the left, b gives the vertical intercept of the graphed line with equation y = kx + b. On the right, b scales the input and controls the period of the sine function shown above the plot. Both are in the parameter category, with different roles as vertical intercept parameter and input scale parameter.
+In the left image, b appears at the final term in y = kx + b. In the right image, b appears at the factor multiplying x inside the sine argument. Although both are function parameters, b acts as an additive vertical intercept in y = kx + b on the left and as a multiplicative input-frequency scaling factor controlling the period on the right.

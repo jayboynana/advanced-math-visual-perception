@@ -3,9 +3,9 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
-A circular outline with an unfilled interior.
+A hollow circle.
 
 ## Visible evidence
 
@@ -25,8 +25,8 @@ Left image: The outline is the circumference centered at B. Right image: The out
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-The left image shows the blue circle through A, C, E and F. The right image shows the single outer circle passing through all four corners of the tilted square. The right circle circumscribes the square, with all four vertices on its boundary. The left circle is specified by its marked center and radii.
+The left image shows the blue circle through A, C, E and F. The right image shows the single outer circle passing through all four corners of the tilted square. In both images, the hollow circle traces the circumference of a geometric circle in the plane; its specific relation to surrounding points or polygons belongs to each image's local binding.

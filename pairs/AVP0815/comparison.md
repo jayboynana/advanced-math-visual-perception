@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The lowercase letter y.
 
@@ -25,8 +25,8 @@ Left image: y denotes the unknown length of the full vertical span from ground l
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-On the left, y denotes the unknown length of the full vertical span from ground level to the top of the lighthouse. On the right, y denotes the unknown length of the full horizontal span between the outer projections. Both are in the length category, with different roles as overall vertical height and overall horizontal width.
+In the left image, y appears at the label beside the longest vertical dimension arrow at the lighthouse. In the right image, y appears at the label on the bottom arrow spanning the full width. In both images, the letter denotes an unknown linear length in a geometric diagram.

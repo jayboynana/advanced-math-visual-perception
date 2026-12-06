@@ -1,5 +1,5 @@
 {
-  "Binding": "Left image: The triangular subregion inside the partitioned rectangle. Right image: The angle at M between ray MP and the southward ray MS.",
+  "Binding": "Left image: The triangular subregion inside the partitioned rectangle. Right image: The angle at M between segment MP and the southward ray MS.",
   "Mathematical_type": "Left image: region. Right image: angle.",
   "Mathematical_meanings": "Left image: The shading selects the triangular subarea with an apex on the top of the rectangle. Right image: The shading highlights the 50° angle between MP and MS.",
   "Same_mathematical_meanings": "no",

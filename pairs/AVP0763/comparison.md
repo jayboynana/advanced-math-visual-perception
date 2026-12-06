@@ -3,9 +3,9 @@
 ![Left image](left.png)
 [Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/1256_A.jpg`
 
-## Visual feature
+## Shared or similar visual information
 
-A solid horizontal line segment other than an axis or gridline.
+A solid horizontal line segment other than an axis, gridline, or corner marker.
 
 ## Visible evidence
 

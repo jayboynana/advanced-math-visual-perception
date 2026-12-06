@@ -2,6 +2,6 @@
   "Binding": "Left image: The coordinate relation traced by the red line across the graph. Right image: The input-output relation whose horizontal intercept is right of O.",
   "Mathematical_type": "Left image: function. Right image: function.",
   "Mathematical_meanings": "Left image: The straight graph represents a function with a positive slope and a positive vertical intercept. Right image: The straight graph represents a function with a positive slope and a negative vertical intercept.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "The left image shows the red straight line rising from left to right. The right image shows the rising diagonal crossing the horizontal axis to the right of O. The left graph meets the vertical axis above the origin, while the right graph meets the vertical axis below the origin. The straight traces share a function type and encode different intercepts."
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the red straight line rising from left to right. The right image shows the rising diagonal crossing the horizontal axis to the right of O. In both images, the upward-sloping straight line represents the plotted graph of an increasing linear function on coordinate axes; the specific slope and intercept belong to each image's local binding."
 }

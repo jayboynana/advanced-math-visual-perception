@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The uppercase letter A.
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-On the left, A names the three-row decimal matrix. On the right, A identifies the top output element reached by the arrow from 2.
+In the left image, A appears at the label before the three-row decimal matrix. In the right image, A appears at the top element in the f(x) oval receiving an arrow from 2. Thus the symbol serves as a matrix in the left image, whereas it serves as a set element in the right image, conveying different mathematical meanings.

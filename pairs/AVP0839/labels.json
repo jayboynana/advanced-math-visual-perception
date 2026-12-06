@@ -3,5 +3,5 @@
   "Mathematical_type": "Left image: angle. Right image: length.",
   "Mathematical_meanings": "Left image: x denotes the unknown measure of the angle DBC. Right image: x denotes the unknown length of the altitude from the right-angle vertex to the hypotenuse.",
   "Same_mathematical_meanings": "no",
-  "Rationales": "On the left, x denotes the unknown measure of the angle DBC. On the right, x denotes the unknown length of the altitude from the right-angle vertex to the hypotenuse."
+  "Rationales": "In the left image, x appears at the wedge between dotted BD and diagonal BC. In the right image, x appears at the label beside the perpendicular from the lower-left vertex to the hypotenuse. Thus the symbol serves as an angle in the left image, whereas it serves as a length in the right image, conveying different mathematical meanings."
 }

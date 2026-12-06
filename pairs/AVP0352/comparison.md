@@ -3,9 +3,9 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
-The numeral 3 in the expressions x³ and x^3.
+The superscript 3 in x³ (left) and the numeral 3 after ^ in x^3 (right).
 
 ## Visible evidence
 

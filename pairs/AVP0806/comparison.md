@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The lowercase letter x.
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-On the left, x denotes the unknown length of the lower leg of the right triangle. On the right, x denotes the independent input of the cosine function shown above the plot.
+In the left image, x appears at the label beside the lower leg of the right triangle. In the right image, x appears at the input multiplied by b inside cos(b * x). Thus the symbol serves as a length in the left image, whereas it serves as a variable in the right image, conveying different mathematical meanings.

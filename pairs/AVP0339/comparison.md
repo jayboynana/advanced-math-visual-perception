@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Visual feature
+## Shared or similar visual information
 
 The notations 1.0 (left) and −1 (right).
 

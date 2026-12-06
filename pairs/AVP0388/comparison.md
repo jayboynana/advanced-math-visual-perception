@@ -3,13 +3,13 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The number 120°.
 
 ## Visible evidence
 
-Left image: The notation 120° appears beside the arc at the sector vertex. Right image: The notation 120° appears inside the upper-left vertex T.
+Left image: The notation 120° appears just below the sector vertex. Right image: The notation 120° appears inside the upper-left vertex T.
 
 ## Binding
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-In the left image, the notation 120° appears beside the arc at the sector vertex. In the right image, the notation 120° appears inside the upper-left vertex T. Each number gives an angle measure of 120°.
+In the left image, the notation 120° appears just below the sector vertex. In the right image, the notation 120° appears inside the upper-left vertex T. Each number gives an angle measure of 120°.

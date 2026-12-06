@@ -3,9 +3,9 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
-A smooth U-shaped curve.
+A U-shaped curve.
 
 ## Visible evidence
 
@@ -25,8 +25,8 @@ Left image: The trace plots a function whose minimum is at (0, 1). Right image: 
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-The left image shows the U-shaped trace with its lowest point at (0, 1). The right image shows the U-shaped trace with its lowest point just left of the vertical axis at about y = 1. Their lowest points occupy different coordinates, so the curves encode different input-to-output assignments.
+The left image shows the U-shaped trace with its lowest point at (0, 1). The right image shows the U-shaped trace with its lowest point just left of the vertical axis at about y = 1. In both images, the U-shaped curve represents the plotted graph of a convex quadratic/parabolic function on Cartesian axes; the specific vertex coordinates belong to each image's local binding.

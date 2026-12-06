@@ -3,5 +3,5 @@
   "Mathematical_type": "Left image: length. Right image: coordinate.",
   "Mathematical_meanings": "Left image: a denotes the unknown length of the left segment of the triangle’s base. Right image: a marks a reference input on the horizontal axis.",
   "Same_mathematical_meanings": "no",
-  "Rationales": "On the left, a denotes the unknown length of the left segment of the triangle’s base. On the right, a marks a reference input on the horizontal axis."
+  "Rationales": "In the left image, a appears at the label under the left portion of the triangle base. In the right image, a appears at the label above the first marked tick on the horizontal axis. Thus the symbol serves as a length in the left image, whereas it serves as a coordinate in the right image, conveying different mathematical meanings."
 }

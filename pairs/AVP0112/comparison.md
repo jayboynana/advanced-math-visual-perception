@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Visual feature
+## Shared or similar visual information
 
 A horizontal double-headed arrow.
 
@@ -25,8 +25,8 @@ Left image: The double-headed arrow marks the diameter across the cylinder’s l
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-The left image shows the lower horizontal double-headed arrow. The double-headed arrow marks the diameter across the cylinder’s lower circular base. The right image shows the horizontal arrow beneath the pair of sight lines. The double-headed arrow marks the horizontal separation of observation points A and B. The endpoints of the two arrows select different mathematical dimensions.
+The left image shows the lower horizontal double-headed arrow. The right image shows the horizontal arrow beneath the pair of sight lines. In both images, the horizontal double-headed arrow acts as a linear dimension marker indicating the spatial length or horizontal distance between its two marked endpoints.

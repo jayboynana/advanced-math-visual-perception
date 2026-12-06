@@ -3,17 +3,17 @@
 ![Left image](left.jpg)
 ![Right image](right.jpg)
 
-## Visual feature
+## Shared or similar visual information
 
 The standalone number 1.
 
 ## Visible evidence
 
-Left image: The notation 1 appears right of the middle ray above the horizontal ray. Right image: The notation 1 appears beside the lower-left arc at the chord intersection.
+Left image: The notation 1 appears right of the middle segment above the horizontal segment. Right image: The notation 1 appears beside the lower-left arc at the chord intersection.
 
 ## Binding
 
-Left image: The angle between the rightward sloping ray and the horizontal ray at the common vertex. Right image: The left-hand marked angle where chords AD and BC intersect.
+Left image: The angle between the rightward sloping segment and the horizontal segment at the common vertex. Right image: The left-hand marked angle where chords AD and BC intersect.
 
 ## Mathematical type
 

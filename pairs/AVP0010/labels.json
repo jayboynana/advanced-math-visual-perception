@@ -1,7 +1,7 @@
 {
-  "Binding": "Left image: The angle at the origin between the positive x-axis and ray OA. Right image: The upper orange peak on the oscillating curve.",
+  "Binding": "Left image: The angle at the origin between the positive x-axis and the radius segment from the origin to A. Right image: The upper orange peak on the oscillating curve.",
   "Mathematical_type": "Left image: angle. Right image: coordinate.",
-  "Mathematical_meanings": "Left image: π/4 radians measures the angle from the positive x-axis to ray OA. Right image: π/4 is the x-coordinate of the upper orange peak.",
+  "Mathematical_meanings": "Left image: π/4 radians measures the angle from the positive x-axis to the radius segment from the origin to A. Right image: π/4 is the x-coordinate of the upper orange peak.",
   "Same_mathematical_meanings": "no",
   "Rationales": "The left notation is next to an angle arc, while the right notation is the first component of a plotted coordinate pair. The fractional layouts represent the same number, but the arc denotes angular magnitude and the coordinate pair gives a horizontal position."
 }

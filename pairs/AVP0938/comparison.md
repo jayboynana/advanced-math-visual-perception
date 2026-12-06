@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The uppercase letter B.
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-On the left, B names the right bracketed array. On the right, B names the central bracketed array. Both uses have the role of matrix name.
+In the left image, B appears at the letter before the right bracketed array. In the right image, B appears at the letter before the central bracketed array. In both images, the letter names a matrix.

@@ -3,9 +3,9 @@
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/413_A.jpg`
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
-A region shaded with a single fill color.
+A shaded region.
 
 ## Visible evidence
 
@@ -13,7 +13,7 @@ Left image: The gray triangle against the baseline of the partitioned rectangle.
 
 ## Binding
 
-Left image: The triangular subregion inside the partitioned rectangle. Right image: The angle at M between ray MP and the southward ray MS.
+Left image: The triangular subregion inside the partitioned rectangle. Right image: The angle at M between segment MP and the southward ray MS.
 
 ## Mathematical type
 

@@ -3,7 +3,7 @@
 ![Left image](left.jpg)
 ![Right image](right.jpg)
 
-## Visual feature
+## Shared or similar visual information
 
 The uppercase letter O.
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-On the left, O names the center of the shown circle. On the right, O names the coordinate origin, the point at the crossing of the graph axes. Both are in the point category, with different roles as circle center name and coordinate origin name.
+In the left image, O appears at the center dot on the diameter AB. In the right image, O appears at the label at the crossing of the graph axes. Although both belong to the point category, O names a circle's geometric center in one image and the coordinate-plane origin (0, 0) in the other, which are distinct mathematical roles.

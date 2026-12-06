@@ -3,9 +3,9 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
-A region shaded with a single fill color.
+A shaded region.
 
 ## Visible evidence
 
@@ -25,8 +25,8 @@ Left image: The shading selects the central area left outside the four corner se
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-The left image shows the pale blue central patch between four quarter-circle arcs in the square. The right image shows the dark segment enclosed by the chord and arc in the upper-right of the circle. The left fill selects the remainder after unshaded pieces are removed. The right fill selects the circular segment enclosed by an arc and a chord.
+The left image shows the pale blue central patch between four quarter-circle arcs in the square. The right image shows the dark segment enclosed by the chord and arc in the upper-right of the circle. In both images, the shaded region highlights a bounded planar geometric region to designate its area.

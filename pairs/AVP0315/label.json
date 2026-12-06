@@ -2,6 +2,6 @@
   "Binding": "Left image: Horizontal diagonal BD. Right image: The full horizontal span y from the left upright edge to the far right of the construction.",
   "Mathematical_type": "Left image: length. Right image: length.",
   "Mathematical_meanings": "Left image: The double-headed arrow marks the length of diagonal BD. Right image: The double-headed arrow marks the full horizontal extent of the construction.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "The left image shows the horizontal arrow labeled 3 cm above the four-vertex figure. The double-headed arrow marks the length of diagonal BD. The right image shows the double-headed horizontal arrow labeled y above the geometry. The double-headed arrow marks the full horizontal extent of the construction. The endpoints of the two arrows select different mathematical dimensions."
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the horizontal arrow labeled 3 cm above the four-vertex figure. The right image shows the double-headed horizontal arrow labeled y above the geometry. In both images, the horizontal double-headed arrow acts as a linear dimension marker indicating the spatial length or horizontal distance between its two marked endpoints."
 }

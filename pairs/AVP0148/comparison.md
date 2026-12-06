@@ -3,7 +3,7 @@
 ![Left image](left.jpg)
 ![Right image](right.jpg)
 
-## Visual feature
+## Shared or similar visual information
 
 A small square at the junction of two lines.
 

@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The uppercase letter B.
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-On the left, B identifies the lower-left vertex of the square. On the right, B names the smaller tilted square region attached to the triangle.
+In the left image, B appears at the lower-left vertex of the square. In the right image, B appears at the label inside the smaller tilted square. Thus the symbol serves as a point in the left image, whereas it serves as a region in the right image, conveying different mathematical meanings.

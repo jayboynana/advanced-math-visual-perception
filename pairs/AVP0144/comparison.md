@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 A circular arc.
 
@@ -13,7 +13,7 @@ Left image: The arc at O along the curved edge of the blue wedge. Right image: T
 
 ## Binding
 
-Left image: The angle at O between the east ray and ray OA. Right image: The angle at the School point between the bookstore route and the horizontal base.
+Left image: The angle at O between the east ray and segment OA. Right image: The angle at the School point between the bookstore route and the horizontal base.
 
 ## Mathematical type
 

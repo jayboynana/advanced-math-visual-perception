@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The uppercase letter A.
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-On the left, A identifies the apex above base BC. On the right, A identifies the black point at the upper-left corner of the square. Both uses have the role of point name.
+In the left image, A appears at the apex above base BC. In the right image, A appears at the black point at the upper-left corner of the square. In both images, the letter labels a geometric point.

@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Visual feature
+## Shared or similar visual information
 
 A dashed curve.
 
@@ -13,7 +13,7 @@ Left image: The dashed curved arc near the cone base. Right image: The dashed re
 
 ## Binding
 
-Left image: The circular base rim of the cone. Right image: The circular base rim of the cone in the right-hand drawing.
+Left image: The circular base rim of the cone. Right image: The rear portion of the circular base rim on the cone at the right.
 
 ## Mathematical type
 

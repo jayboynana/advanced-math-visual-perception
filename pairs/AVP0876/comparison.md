@@ -3,13 +3,13 @@
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The lowercase letter a.
 
 ## Visible evidence
 
-Left image: a at the label under the left portion of the triangle base. Right image: a at the label under the first marked position on the horizontal axis.
+Left image: a at the label under the left portion of the triangle base. Right image: a at the label above the first marked tick on the horizontal axis.
 
 ## Binding
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-On the left, a denotes the unknown length of the left segment of the triangle’s base. On the right, a marks a reference input on the horizontal axis.
+In the left image, a appears at the label under the left portion of the triangle base. In the right image, a appears at the label above the first marked tick on the horizontal axis. Thus the symbol serves as a length in the left image, whereas it serves as a coordinate in the right image, conveying different mathematical meanings.

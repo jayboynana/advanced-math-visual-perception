@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The uppercase letter A.
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-On the left, A identifies the upper vertex of the inscribed quadrilateral. On the right, A identifies the upper-left vertex of the parallelogram. Both uses have the role of point name.
+In the left image, A appears at the upper vertex of the inscribed quadrilateral. In the right image, A appears at the upper-left vertex of the parallelogram. In both images, the letter labels a geometric point.

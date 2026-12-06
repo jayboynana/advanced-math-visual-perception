@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Visual feature
+## Shared or similar visual information
 
 The lowercase letter b.
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-On the left, b gives the x-coordinate of the right endpoint of the plotted trace. On the right, b gives the vertical intercept of the graphed line with equation y = kx + b.
+In the left image, b appears at the label beneath the right dashed projection. In the right image, b appears at the final term in y = kx + b. Thus the symbol serves as a coordinate in the left image, whereas it serves as a parameter in the right image, conveying different mathematical meanings.

@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The lowercase letter x.
 
@@ -25,8 +25,8 @@ Left image: x denotes the unknown length of the horizontal leg of the right tria
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-On the left, x denotes the unknown length of the horizontal leg of the right triangle. On the right, x denotes the unknown length of the horizontal segment AB from the observer to the first pole. Both are in the length category, with different roles as right-triangle leg length and horizontal sightline distance.
+In the left image, x appears at the label below the right triangle’s base. In the right image, x appears at the label along the horizontal distance AB to the first pole. In both images, the letter denotes an unknown linear length in a geometric diagram.

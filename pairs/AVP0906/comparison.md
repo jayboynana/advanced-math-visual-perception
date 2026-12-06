@@ -3,13 +3,13 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The lowercase letter b.
 
 ## Visible evidence
 
-Left image: b at the b° label at O beside the dashed flight segment. Right image: b at the label beneath the right dashed projection.
+Left image: b at the b° label at O beside the solid flight segment. Right image: b at the label beneath the right dashed projection.
 
 ## Binding
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-On the left, b denotes the unknown measure of the angle between due south from Sydney and the route to the plane. On the right, b gives the x-coordinate of the right endpoint of the plotted trace.
+In the left image, b appears at the b° label at O beside the solid flight segment. In the right image, b appears at the label beneath the right dashed projection. Thus the symbol serves as an angle in the left image, whereas it serves as a coordinate in the right image, conveying different mathematical meanings.

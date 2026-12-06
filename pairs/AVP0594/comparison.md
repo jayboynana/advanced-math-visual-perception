@@ -3,9 +3,9 @@
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/510_A.jpg`
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
-A circular outline with an unfilled interior.
+A hollow circle.
 
 ## Visible evidence
 
@@ -25,8 +25,8 @@ Left image: The outline represents the incircle tangent to the three sides of th
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-The left image shows the circular outline touching the three sides of the triangle. The right image shows the circular outline through A, B and C. The left outline represents the incircle tangent to the three sides of the triangle, and the right outline represents the circumcircle of triangle ABC with AB as a diameter.
+The left image shows the circular outline touching the three sides of the triangle. The right image shows the circular outline through A, B and C. In both images, the hollow circle traces the circumference of a geometric circle in the plane; its specific relation to surrounding points or polygons belongs to each image's local binding.

@@ -3,9 +3,9 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
-A region shaded with a single fill color.
+A shaded region.
 
 ## Visible evidence
 
@@ -13,7 +13,7 @@ Left image: The red wedge beside 45° at A. Right image: The pale blue central p
 
 ## Binding
 
-Left image: The angle at A between the vertical north ray and ray AP. Right image: The central region of the square outside the four corner sectors.
+Left image: The angle at A between vertical segment AN and segment AP. Right image: The central region of the square outside the four corner sectors.
 
 ## Mathematical type
 
@@ -21,7 +21,7 @@ Left image: angle. Right image: region.
 
 ## Mathematical meanings
 
-Left image: The shading highlights the angle between the northward ray and ray AP. Right image: The shading selects the central area left outside the four corner sectors.
+Left image: The shading highlights the angle between vertical segment AN and segment AP. Right image: The shading selects the central area left outside the four corner sectors.
 
 ## Same mathematical meanings
 

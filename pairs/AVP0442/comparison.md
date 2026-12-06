@@ -3,13 +3,13 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The notations 3 (left) and 3 ft (right).
 
 ## Visible evidence
 
-Left image: The notation 3 appears in the bottom-right cell of matrix A. Right image: The notation 3 ft appears below the short horizontal extension.
+Left image: The notation 3 appears in the bottom-right cell of matrix A. Right image: The notation 3 ft appears below the short left portion of the bottom base to the left of the altitude.
 
 ## Binding
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the notation 3 appears in the bottom-right cell of matrix A. In the right image, the notation 3 ft appears below the short horizontal extension. The left number represents a matrix entry. The right number represents a length.
+In the left image, the notation 3 appears in the bottom-right cell of matrix A. In the right image, the notation 3 ft appears below the short left portion of the bottom base. The left number represents a matrix entry. The right number represents a length.

@@ -1,24 +1,24 @@
 {
   "pair_id": "AVP0010",
-  "schema_version": "0.10.1",
+  "schema_version": "1.0.0",
   "language": "en",
-  "authoring_id": "v10_1_AVP0010",
+  "authoring_id": "v11_AVP0010",
   "condition": "numeric_representation",
   "condition_name": "Numeric representation and conversion",
   "subcondition": "same_pi_value_angle_vs_abscissa",
   "type_class": "different type",
   "semantic_relation": "different_meaning",
-  "annotation_status": "ai_visually_reviewed_draft",
+  "annotation_status": "antigravity_visually_audited_v1",
   "target_count": 1,
   "target": {
     "visual_information": "The expressions π/4 (left) and (1/4)π (right).",
     "left_evidence": "The angle label π/4 at the origin.",
     "right_evidence": "The first component, (1/4)π, of the upper orange point's coordinate label ((1/4)π,−2.2).",
-    "left_meaning": "π/4 radians measures the angle from the positive x-axis to ray OA.",
+    "left_meaning": "π/4 radians measures the angle from the positive x-axis to the radius segment from the origin to A.",
     "right_meaning": "π/4 is the x-coordinate of the upper orange peak.",
     "same_meaning": false,
     "reason": "The left notation is next to an angle arc, while the right notation is the first component of a plotted coordinate pair. The fractional layouts represent the same number, but the arc denotes angular magnitude and the coordinate pair gives a horizontal position.",
-    "left_binding": "The angle at the origin between the positive x-axis and ray OA.",
+    "left_binding": "The angle at the origin between the positive x-axis and the radius segment from the origin to A.",
     "right_binding": "The upper orange peak on the oscillating curve.",
     "left_type": "angle",
     "right_type": "coordinate"
@@ -74,22 +74,22 @@
     "condition": "condition/numeric_representation/AVP0010"
   },
   "label": {
-    "Binding": "Left image: The angle at the origin between the positive x-axis and ray OA. Right image: The upper orange peak on the oscillating curve.",
+    "Binding": "Left image: The angle at the origin between the positive x-axis and the radius segment from the origin to A. Right image: The upper orange peak on the oscillating curve.",
     "Mathematical_type": "Left image: angle. Right image: coordinate.",
-    "Mathematical_meanings": "Left image: π/4 radians measures the angle from the positive x-axis to ray OA. Right image: π/4 is the x-coordinate of the upper orange peak.",
+    "Mathematical_meanings": "Left image: π/4 radians measures the angle from the positive x-axis to the radius segment from the origin to A. Right image: π/4 is the x-coordinate of the upper orange peak.",
     "Same_mathematical_meanings": "no",
     "Rationales": "The left notation is next to an angle arc, while the right notation is the first component of a plotted coordinate pair. The fractional layouts represent the same number, but the arc denotes angular magnitude and the coordinate pair gives a horizontal position."
   },
   "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The expressions π/4 (left) and (1/4)π (right).",
   "quality_review": {
-    "status": "gpt_review_passed",
-    "reviewer": "GPT-6.2",
-    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "status": "visual_audit_passed",
+    "reviewer": "Antigravity (full 866-item visual & semantic audit)",
+    "method": "100% source-image visual inspection across 145 contact sheets plus unified cross-condition semantic consistency review",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "semantic_scope_status": "cues_bindings_types_meanings_judgments_and_rationales_verified",
     "finding": "Left image: The angle label π/4 at the origin. Right image: The first component, (1/4)π, of the upper orange point's coordinate label ((1/4)π,−2.2).",
     "eligible_for_strict_scoring": true
   }

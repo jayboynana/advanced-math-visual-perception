@@ -3,7 +3,7 @@
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The standalone number 2.
 
@@ -13,7 +13,7 @@ Left image: The notation 2 appears beside the lower intersection arc. Right imag
 
 ## Binding
 
-Left image: The marked angle just above the lower horizontal line at the lower crossing. Right image: The angle below the lower sloping line and to the right of the left vertical line.
+Left image: The marked angle just above the lower horizontal line at the lower junction. Right image: The angle below the lower sloping line and to the right of the left vertical line.
 
 ## Mathematical type
 
@@ -21,7 +21,7 @@ Left image: angle identifier. Right image: angle identifier.
 
 ## Mathematical meanings
 
-Left image: 2 names the marked angle at the lower crossing. Right image: 2 names the marked angle in that wedge.
+Left image: 2 names the marked angle at the lower junction. Right image: 2 names the marked angle in that wedge.
 
 ## Same mathematical meanings
 

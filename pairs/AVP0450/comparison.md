@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The notations 4 ft (left) and 4 (right).
 
@@ -13,7 +13,7 @@ Left image: The notation 4 ft appears beside the upper-left slanted edge of the 
 
 ## Binding
 
-Left image: The top edge running front to back on the rectangular prism. Right image: The x term in the formula (4x + 1)° for the angle at the left crossing.
+Left image: The top edge running front to back on the rectangular prism. Right image: The x term in the formula (4x + 11)° for the angle at the left crossing.
 
 ## Mathematical type
 

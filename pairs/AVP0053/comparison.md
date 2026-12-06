@@ -3,7 +3,7 @@
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 A solid straight line sloping upward from left to right.
 
@@ -25,8 +25,8 @@ Left image: The straight graph connects equal axis values such as (0, 0) and (10
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-The left image shows the rising straight trace joining the lower-left and upper-right corners of the plot. The right image shows the black straight line crossing the axes and rising to the right. The left graph meets the origin, while the right graph meets the vertical axis at y = 3. The straight traces share a function type and encode different intercepts.
+The left image shows the rising straight trace joining the lower-left and upper-right corners of the plot. The right image shows the black straight line crossing the axes and rising to the right. In both images, the upward-sloping straight line represents the plotted graph of an increasing linear function on coordinate axes; the specific slope and intercept belong to each image's local binding.

@@ -3,7 +3,7 @@
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/643_A.jpg`
 [Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/483_A.jpg`
 
-## Visual feature
+## Shared or similar visual information
 
 A solid straight line sloping downward from left to right.
 
@@ -25,8 +25,8 @@ Left image: The straight graph represents a function with a negative slope and a
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-The left image shows the straight trace descending from upper left to lower right through the axes. The right image shows the straight line descending across the axes through a negative y-intercept. The left graph meets the vertical axis above the origin, while the right graph meets the vertical axis below the origin. The straight traces share a function type and encode different intercepts.
+The left image shows the straight trace descending from upper left to lower right through the axes. The right image shows the straight line descending across the axes through a negative y-intercept. In both images, the downward-sloping straight line represents the plotted graph of a decreasing linear function on coordinate axes; the specific slope and intercept belong to each image's local binding.

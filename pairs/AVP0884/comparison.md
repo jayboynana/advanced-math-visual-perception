@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The lowercase letter f.
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-On the left, f names the function graphed as the cyan parabola y = 5x − x². On the right, f names the absolute-value function f(x) = |2x − 3| + 1. Both uses have the role of function name.
+In the left image, f appears at the label beside the cyan parabola. In the right image, f appears at the f in the absolute-value formula beside the blue V. In both images, the letter names a mathematical function.

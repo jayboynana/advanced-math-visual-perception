@@ -3,7 +3,7 @@
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The notations 45° (left) and π/4 (right).
 
@@ -13,7 +13,7 @@ Left image: The notation 45° appears beside the angle arc at B. Right image: Th
 
 ## Binding
 
-Left image: The angle at B between BA and BH. Right image: The angle at the origin between the positive x-axis and ray OA.
+Left image: The angle at B between BA and BH. Right image: The angle at the origin between the positive x-axis and the radius segment from the origin to A.
 
 ## Mathematical type
 
@@ -21,7 +21,7 @@ Left image: angle. Right image: angle.
 
 ## Mathematical meanings
 
-Left image: 45° measures the angle between BA and BH. Right image: π/4 radians measures the angle at the origin between the positive horizontal ray and OA.
+Left image: 45° measures the angle between BA and BH. Right image: π/4 radians measures the angle at the origin between the positive horizontal ray and the radius segment to A.
 
 ## Same mathematical meanings
 

@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 A circular arc.
 
@@ -13,7 +13,7 @@ Left image: The arc edge of the shaded wedge at the town O. Right image: The arc
 
 ## Binding
 
-Left image: The angle at the town O between north and the route to the clearing. Right image: The angle at A between AP and the north ray.
+Left image: The angle at the town O between north and the route to the clearing. Right image: The angle at A between segment AP and vertical segment AN.
 
 ## Mathematical type
 
@@ -21,7 +21,7 @@ Left image: angle. Right image: angle.
 
 ## Mathematical meanings
 
-Left image: The arc marks the angle between the northerly direction and the direction toward the clearing. Right image: The arc marks the 45-degree angle between AP and the north ray.
+Left image: The arc marks the angle between the northerly direction and the direction toward the clearing. Right image: The arc marks the 45-degree angle between segment AP and vertical segment AN.
 
 ## Same mathematical meanings
 

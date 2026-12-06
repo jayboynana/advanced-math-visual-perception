@@ -1,7 +1,7 @@
 {
   "Binding": "Left image: The right endpoint of the plotted segment. Right image: The orange point in the three-dimensional coordinate plot.",
   "Mathematical_type": "Left image: coordinate. Right image: coordinate.",
-  "Mathematical_meanings": "Left image: 5 is the horizontal coordinate of the segment's right endpoint. Right image: 5 gives the first coordinate of the orange point.",
+  "Mathematical_meanings": "Left image: 5 is the horizontal coordinate of the segment's right endpoint. Right image: 5 gives the first coordinate of the red point.",
   "Same_mathematical_meanings": "yes",
-  "Rationales": "In the left image, the notation 5 appears on the x-axis beneath the second vertical guide. In the right image, the notation 5 appears as the first entry of the orange point label (5, 2, 1). The notation sets the same horizontal coordinate value in both."
+  "Rationales": "In the left image, the notation 5 appears on the x-axis beneath the second vertical guide. In the right image, the notation 5 appears as the first entry of the red point label (5, 2, 1). The notation sets the same horizontal coordinate value in both."
 }

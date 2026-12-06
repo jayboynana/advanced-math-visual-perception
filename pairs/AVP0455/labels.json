@@ -1,5 +1,5 @@
 {
-  "Binding": "Left image: The left marked angle between the leftward horizontal ray and the ray that slopes upward to the left. Right image: The interior angle at the upper-left vertex of the parallelogram.",
+  "Binding": "Left image: The left marked angle between the leftward horizontal segment and the segment that slopes upward to the left. Right image: The interior angle at the upper-left vertex of the parallelogram.",
   "Mathematical_type": "Left image: angle identifier. Right image: angle identifier.",
   "Mathematical_meanings": "Left image: 1 names the left marked angle. Right image: 1 names the marked upper-left angle.",
   "Same_mathematical_meanings": "yes",

@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The lowercase letter y.
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-On the left, y denotes the unknown length of the horizontal segment AC from the observer to the second pole. On the right, y denotes the dependent output of the quadratic function written above the plot.
+In the left image, y appears at the label beside the lower dimension line from A to C. In the right image, y appears at the left-hand side of y = −(x + 5)(x − 5). Thus the symbol serves as a length in the left image, whereas it serves as a variable in the right image, conveying different mathematical meanings.

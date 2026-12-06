@@ -3,9 +3,9 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
-A smoothly oscillating curve.
+A wave-shaped curve.
 
 ## Visible evidence
 
@@ -25,8 +25,8 @@ Left image: The trace graphs a periodic function with a labeled trough at output
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-The left image shows the cyan wave with the labeled trough (4.75, −6.25). The right image shows the blue wave with regularly spaced peaks of height 1. The left trace has a labeled trough at output −6.25, and the right trace has peaks near 1 and troughs near −1. The periodic graphs have different output extrema.
+The left image shows the cyan wave with the labeled trough (4.75, −6.25). The right image shows the blue wave with regularly spaced peaks of height 1. In both images, the wave-shaped curve represents the plotted graph of a periodic oscillating function; the specific amplitude and extrema belong to each image's local binding.

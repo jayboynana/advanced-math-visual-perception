@@ -1,5 +1,5 @@
 {
-  "Binding": "Left image: The plotted point (5, 12) and its projection on the x-axis. Right image: Trapezoid ABCD and the line through H and G on its parallel bases.",
+  "Binding": "Left image: The plotted point (5, 12) and its projection on the x-axis. Right image: Trapezoid ABDC and the line through H and G on its parallel bases.",
   "Mathematical_type": "Left image: coordinate projection. Right image: reflection axis.",
   "Mathematical_meanings": "Left image: The line projects the point with y = 12 to its horizontal coordinate 5. Right image: The line is the given symmetry axis of the trapezoid.",
   "Same_mathematical_meanings": "no",

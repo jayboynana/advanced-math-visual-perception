@@ -3,7 +3,7 @@
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The lowercase letter a.
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-On the left, a denotes the unknown length of the triangle’s left sloping side. On the right, a gives the x-coordinate of the left endpoint of the plotted trace.
+In the left image, a appears at the label along the left side of the triangle. In the right image, a appears at the label beneath the left dashed projection. Thus the symbol serves as a length in the left image, whereas it serves as a coordinate in the right image, conveying different mathematical meanings.

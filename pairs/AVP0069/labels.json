@@ -1,5 +1,5 @@
 {
-  "Binding": "Left image: Student B's math result. Right image: The angle formed between the interior segment and the ray along BC toward C, at the segment's foot on BC.",
+  "Binding": "Left image: Student B's math result. Right image: The angle formed between the interior segment and the portion of base BC toward C, at the segment's foot on BC.",
   "Mathematical_type": "Left image: score. Right image: angle.",
   "Mathematical_meanings": "Left image: 78 is Student B's math score. Right image: 78° measures the angle between the interior segment and the portion of the base that leads toward C.",
   "Same_mathematical_meanings": "no",

@@ -3,9 +3,9 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
-A region shaded with a single fill color.
+A shaded region.
 
 ## Visible evidence
 
@@ -13,7 +13,7 @@ Left image: The pale blue patch between the semicircle and the arc inside the sq
 
 ## Binding
 
-Left image: The region inside the larger arc and outside the semicircle in the square. Right image: The angle at M between ray MP and the southward ray MS.
+Left image: The region inside the larger arc and outside the semicircle in the square. Right image: The angle at M between segment MP and the southward ray MS.
 
 ## Mathematical type
 

@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Visual feature
+## Shared or similar visual information
 
 A vertical dashed line.
 
@@ -13,7 +13,7 @@ Left image: The vertical dashed line HG through the center of the trapezoid. Rig
 
 ## Binding
 
-Left image: Trapezoid ABCD and the central line through H and G on its parallel bases. Right image: Triangle ABC and the external vertical line ℓ on the grid.
+Left image: Trapezoid ABDC and the central line through H and G on its parallel bases. Right image: Triangle ABC and the external vertical line ℓ on the grid.
 
 ## Mathematical type
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-Line HG runs through the center of the trapezoid, marking a symmetry of that figure. Triangle ABC lies entirely to the left of line ℓ, which serves as an external mirror line in the grid construction. Both lines involve reflection, and they play different roles for the original figures.
+Line HG runs through the center of the trapezoid, marking a symmetry of that figure. Triangle ABC lies entirely to the left of line ℓ, which serves as an external mirror line in the grid construction. Although both dashed lines involve reflection, they play different roles: one is an intrinsic axis of symmetry of the trapezoid, whereas the other is an external mirror line for reflecting the triangle.

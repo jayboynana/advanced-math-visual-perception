@@ -3,7 +3,7 @@
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/1414_A.jpg`
 ![Right image](right.jpg)
 
-## Visual feature
+## Shared or similar visual information
 
 A dashed curve.
 
@@ -13,7 +13,7 @@ Left image: The dashed rear arc of the larger bottom rim. Right image: The dashe
 
 ## Binding
 
-Left image: The lower circular rim of the truncated cone. Right image: The circular base rim of the cone in the right-hand drawing.
+Left image: The lower circular rim of the truncated cone. Right image: The rear portion of the circular base rim on the cone at the right.
 
 ## Mathematical type
 

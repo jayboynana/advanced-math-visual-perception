@@ -3,13 +3,13 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The number −π.
 
 ## Visible evidence
 
-Left image: The notation −π appears at the negative tangent zero on the horizontal axis. Right image: The notation −π appears at the x-axis tick between −3π/2 and −π/2.
+Left image: The notation −π appears at the negative tangent zero on the horizontal axis. Right image: The notation −π appears at the horizontal-axis tick between −3π/2 and −π/2.
 
 ## Binding
 

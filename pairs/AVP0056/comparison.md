@@ -3,7 +3,7 @@
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The number 53°.
 
@@ -13,7 +13,7 @@ Left image: The notation 53° appears beside the arc at C. Right image: The nota
 
 ## Binding
 
-Left image: The angle at C between CA and CB. Right image: The angle at B between the westward ray and ray BC.
+Left image: The angle at C between CA and CB. Right image: The angle at B between the horizontal dashed segment BA and dashed segment BC.
 
 ## Mathematical type
 

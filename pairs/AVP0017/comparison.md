@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The notations 36° (left) and 36 (right).
 
@@ -13,7 +13,7 @@ Left image: The 36 in the angle label 36° at A in the lower-left part of the im
 
 ## Binding
 
-Left image: The angle at A between the tangent ray AB and the secant ray AC. Right image: The formula 36 − x² for the parabola.
+Left image: The angle at A between tangent segment AB and secant segment AC. Right image: The formula 36 − x² for the parabola.
 
 ## Mathematical type
 

@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Visual feature
+## Shared or similar visual information
 
 The uppercase letter B.
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-On the left, B identifies the angle above the lower horizontal line, to the right of the transversal. On the right, B identifies the left-hand point on the circle.
+In the left image, B appears at the arc above the lower horizontal line. In the right image, B appears at the left-hand point on the circle. Thus the symbol serves as an angle identifier in the left image, whereas it serves as a point in the right image, conveying different mathematical meanings.

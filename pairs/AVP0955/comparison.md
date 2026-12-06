@@ -3,13 +3,13 @@
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Visual feature
+## Shared or similar visual information
 
 The lowercase letter b.
 
 ## Visible evidence
 
-Left image: b at the b° label at O beside the dashed flight segment. Right image: b at the final term in y = kx + b.
+Left image: b at the b° label at O beside the solid flight segment. Right image: b at the final term in y = kx + b.
 
 ## Binding
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-On the left, b denotes the unknown measure of the angle between due south from Sydney and the route to the plane. On the right, b gives the vertical intercept of the graphed line with equation y = kx + b.
+In the left image, b appears at the b° label at O beside the solid flight segment. In the right image, b appears at the final term in y = kx + b. Thus the symbol serves as an angle in the left image, whereas it serves as a parameter in the right image, conveying different mathematical meanings.

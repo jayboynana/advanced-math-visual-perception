@@ -3,5 +3,5 @@
   "Mathematical_type": "Left image: point. Right image: point.",
   "Mathematical_meanings": "Left image: O names the center of the shown circle. Right image: O names the coordinate origin, the point at the crossing of the graph axes.",
   "Same_mathematical_meanings": "no",
-  "Rationales": "On the left, O names the center of the shown circle. On the right, O names the coordinate origin, the point at the crossing of the graph axes. Both are in the point category, with different roles as circle center name and coordinate origin name."
+  "Rationales": "In the left image, O appears at the center dot on the diameter AB. In the right image, O appears at the label at the crossing of the graph axes. Although both belong to the point category, O names a circle's geometric center in one image and the coordinate-plane origin (0, 0) in the other, which are distinct mathematical roles."
 }

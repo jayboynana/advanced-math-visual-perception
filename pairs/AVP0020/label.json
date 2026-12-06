@@ -1,7 +1,7 @@
 {
-  "Binding": "Left image: The angle at A between AP and the north ray. Right image: The central angle between the two radii of the sector.",
+  "Binding": "Left image: The angle at A between segment AP and vertical segment AN. Right image: The central angle between the two radii of the sector.",
   "Mathematical_type": "Left image: angle. Right image: angle.",
-  "Mathematical_meanings": "Left image: The wedge marks the angle between the two rays at A, measuring 45°. Right image: The wedge marks the angle between the two radii of the sector, measuring 36°.",
+  "Mathematical_meanings": "Left image: The wedge marks the angle between vertical segment AN and segment AP at A, measuring 45°. Right image: The wedge marks the angle between the two radii of the sector, measuring 36°.",
   "Same_mathematical_meanings": "yes",
   "Rationales": "The left image shows the red wedge at A between the two rays. The wedge marks the angle between the two rays at A, measuring 45°. The right image shows the purple wedge at the sector vertex. The wedge marks the angle between the two radii of the sector, measuring 36°. The target plays the same mathematical role in both diagrams."
 }

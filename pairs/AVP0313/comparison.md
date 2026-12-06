@@ -3,7 +3,7 @@
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 A small square at the junction of two lines.
 
@@ -13,7 +13,7 @@ Left image: The square at E beside the vertical segment BE. Right image: The squ
 
 ## Binding
 
-Left image: Segment BE and base DC at E. Right image: The vertical projection from the blue point and the horizontal x-axis at x = −4.
+Left image: Segment BE and base DC at E. Right image: The vertical projection from the blue point and the horizontal axis at −4.
 
 ## Mathematical type
 

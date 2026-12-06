@@ -3,13 +3,13 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 A filled circular dot.
 
 ## Visible evidence
 
-Left image: The orange point labeled (1, 1.5) near the bottom of a wave. Right image: The filled purple point at (1, 2) starting the descending branch.
+Left image: The orange point labeled (1, 1.5) near the bottom of a wave. Right image: The filled blue point at (1, 2) starting the descending branch.
 
 ## Binding
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the feature highlights a particular point along a continuing function graph, as shown by the orange point labeled (1, 1.5) near the bottom of a wave. In the right image, it marks an endpoint included in the plotted branch, as shown by the filled purple point at (1, 2) starting the descending branch.
+In the left image, the feature highlights a particular point along a continuing function graph, as shown by the orange point labeled (1, 1.5) near the bottom of a wave. In the right image, it marks an endpoint included in the plotted branch, as shown by the filled blue point at (1, 2) starting the descending branch.

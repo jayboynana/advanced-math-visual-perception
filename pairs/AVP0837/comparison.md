@@ -3,7 +3,7 @@
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The uppercase letter A.
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-On the left, A identifies the lower-left corner of the rectangle. On the right, A identifies the angle above the upper horizontal line, to the right of the transversal.
+In the left image, A appears at the lower-left corner of the rectangle. In the right image, A appears at the angle arc above the upper horizontal line. Thus the symbol serves as a point in the left image, whereas it serves as an angle identifier in the right image, conveying different mathematical meanings.

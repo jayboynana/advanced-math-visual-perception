@@ -3,7 +3,7 @@
 ![Left image](left.jpg)
 ![Right image](right.jpg)
 
-## Visual feature
+## Shared or similar visual information
 
 The uppercase letter O.
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-On the left, O names the coordinate origin, the point at the crossing of the axes to the right of the parabola’s vertex. On the right, O names the coordinate origin, the point at the crossing of the axes beside the parabola. Both uses have the role of coordinate origin name.
+In the left image, O appears at the label at the crossing of the axes to the right of the parabola’s vertex. In the right image, O appears at the label at the crossing of the axes beside the parabola. In both images, the letter O names the coordinate origin where the axes intersect.

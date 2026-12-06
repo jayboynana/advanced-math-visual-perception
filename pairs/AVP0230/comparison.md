@@ -3,7 +3,7 @@
 ![Left image](left.png)
 [Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/380_A.jpg`
 
-## Visual feature
+## Shared or similar visual information
 
 A dashed curve on the left and a dotted curve on the right.
 

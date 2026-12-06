@@ -3,7 +3,7 @@
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/446_A.jpg`
 [Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/591_A.jpg`
 
-## Visual feature
+## Shared or similar visual information
 
 A horizontal dashed or dotted line.
 
@@ -25,8 +25,8 @@ Left image: The dashed line aligns the peak with its output value of 900. Right 
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-The left image shows the dashed horizontal segment from 900 to the graph’s peak. The right image shows the dashed horizontal segment joining the sloped graph to the y-axis at 12. The left horizontal reference aligns with y = 900, and the right horizontal reference aligns with y = 12. The two lines specify different vertical levels.
+The left image shows the dashed horizontal segment from 900 to the graph’s peak. The right image shows the dashed horizontal segment joining the sloped graph to the y-axis at 12. In both images, the horizontal dashed line projects a feature of the plotted graph onto the vertical axis to read its ordinate value.

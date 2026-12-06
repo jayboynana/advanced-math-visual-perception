@@ -1,23 +1,23 @@
 {
   "pair_id": "AVP0442",
-  "schema_version": "0.10.1",
+  "schema_version": "1.0.0",
   "language": "en",
-  "authoring_id": "v10_1_AVP0442",
+  "authoring_id": "v11_AVP0442",
   "condition": "numeric_representation",
   "condition_name": "Numeric representation and conversion",
   "subcondition": "numeral_role_difference",
   "type_class": "different type",
   "semantic_relation": "different_meaning",
-  "annotation_status": "ai_visually_reviewed_draft",
+  "annotation_status": "antigravity_visually_audited_v1",
   "target_count": 1,
   "target": {
     "visual_information": "The notations 3 (left) and 3 ft (right).",
     "left_evidence": "The notation 3 appears in the bottom-right cell of matrix A.",
-    "right_evidence": "The notation 3 ft appears below the short horizontal extension.",
+    "right_evidence": "The notation 3 ft appears below the short left portion of the bottom base to the left of the altitude.",
     "left_meaning": "3 is the bottom-right entry of A.",
     "right_meaning": "3 ft gives the offset from the left vertex to the foot of the altitude.",
     "same_meaning": false,
-    "reason": "In the left image, the notation 3 appears in the bottom-right cell of matrix A. In the right image, the notation 3 ft appears below the short horizontal extension. The left number represents a matrix entry. The right number represents a length.",
+    "reason": "In the left image, the notation 3 appears in the bottom-right cell of matrix A. In the right image, the notation 3 ft appears below the short left portion of the bottom base. The left number represents a matrix entry. The right number represents a length.",
     "left_binding": "Row 2, column 2 of matrix A.",
     "right_binding": "The short horizontal segment from the far left vertex to the foot of the perpendicular.",
     "left_type": "matrix entry",
@@ -74,19 +74,19 @@
     "Mathematical_type": "Left image: matrix entry. Right image: length.",
     "Mathematical_meanings": "Left image: 3 is the bottom-right entry of A. Right image: 3 ft gives the offset from the left vertex to the foot of the altitude.",
     "Same_mathematical_meanings": "no",
-    "Rationales": "In the left image, the notation 3 appears in the bottom-right cell of matrix A. In the right image, the notation 3 ft appears below the short horizontal extension. The left number represents a matrix entry. The right number represents a length."
+    "Rationales": "In the left image, the notation 3 appears in the bottom-right cell of matrix A. In the right image, the notation 3 ft appears below the short left portion of the bottom base. The left number represents a matrix entry. The right number represents a length."
   },
   "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The notations 3 (left) and 3 ft (right).",
   "quality_review": {
-    "status": "gpt_review_passed",
-    "reviewer": "GPT-6.2",
-    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "status": "visual_audit_passed",
+    "reviewer": "Antigravity (full 866-item visual & semantic audit)",
+    "method": "100% source-image visual inspection across 145 contact sheets plus unified cross-condition semantic consistency review",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
-    "finding": "Left image: The notation 3 appears in the bottom-right cell of matrix A. Right image: The notation 3 ft appears below the short horizontal extension.",
+    "semantic_scope_status": "cues_bindings_types_meanings_judgments_and_rationales_verified",
+    "finding": "Left image: The notation 3 appears in the bottom-right cell of matrix A. Right image: The notation 3 ft appears below the short left portion of the bottom base to the left of the altitude.",
     "eligible_for_strict_scoring": true
   }
 }

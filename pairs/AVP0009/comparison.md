@@ -3,9 +3,9 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
-The raised numeral 2 on x in x².
+The superscript 2 in x².
 
 ## Visible evidence
 

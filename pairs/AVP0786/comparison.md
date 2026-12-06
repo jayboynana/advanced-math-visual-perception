@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The uppercase letter A.
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-On the left, A identifies the angle below the upper horizontal line, to the left of the transversal. On the right, A identifies the angle above the upper horizontal line, to the right of the transversal. Both uses have the role of angle identifier.
+In the left image, A appears at the angle arc below the upper horizontal line. In the right image, A appears at the angle arc above the upper horizontal line. In both images, the letter serves as an angle identifier.

@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 A purple shaded wedge.
 
@@ -13,7 +13,7 @@ Left image: The purple wedge at O beside the a° annotation. Right image: The pu
 
 ## Binding
 
-Left image: The angle at O between the north ray and the line to the clearing. Right image: The angle at B between BA and BC.
+Left image: The angle at O between the vertical line toward N and the line to the clearing. Right image: The angle at B between BA and BC.
 
 ## Mathematical type
 

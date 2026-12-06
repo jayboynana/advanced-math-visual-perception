@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Visual feature
+## Shared or similar visual information
 
 The number 48°.
 
@@ -13,7 +13,7 @@ Left image: The notation 48° appears next to the purple wedge at B. Right image
 
 ## Binding
 
-Left image: The angle at B between the westward ray and ray BC. Right image: The triangle's interior angle at its top vertex between the sides labeled a and c.
+Left image: The angle at B between the horizontal dashed segment BA and dashed segment BC. Right image: The triangle's interior angle at its top vertex between the sides labeled a and c.
 
 ## Mathematical type
 
@@ -21,7 +21,7 @@ Left image: angle. Right image: angle.
 
 ## Mathematical meanings
 
-Left image: 48° measures the bearing offset between the westward horizontal ray and BC. Right image: 48° measures the interior angle at the top vertex.
+Left image: 48° measures the bearing offset between the horizontal dashed segment BA and dashed segment BC. Right image: 48° measures the interior angle at the top vertex.
 
 ## Same mathematical meanings
 

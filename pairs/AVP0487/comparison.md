@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Visual feature
+## Shared or similar visual information
 
 The standalone number 1.
 
@@ -13,7 +13,7 @@ Left image: The notation 1 appears beside the arc at A below the transversal. Ri
 
 ## Binding
 
-Left image: The marked angle at A between the horizontal rightward ray and ray AB. Right image: The marked angle just below the upper horizontal line at the upper crossing.
+Left image: The marked angle at A between the horizontal segment through E and segment AB. Right image: The marked angle just below the upper horizontal line at the upper crossing.
 
 ## Mathematical type
 

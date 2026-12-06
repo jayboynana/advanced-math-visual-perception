@@ -3,13 +3,13 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
-The numeral 2 in the expressions (x − 2)² and x^2.
+The superscript 2 in (x − 2)² (left) and the numeral 2 after ^ in x^2 (right).
 
 ## Visible evidence
 
-Left image: The notation (x − 2)² appears next to the upper-right branch formula. Right image: The notation x^2 appears in the first branch formula with coefficient −2.
+Left image: The notation (x − 2)² appears in the upper-right branch formula f(x) = (x − 2)². Right image: The notation x^2 appears in the first branch formula with coefficient −2.
 
 ## Binding
 

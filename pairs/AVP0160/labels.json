@@ -3,5 +3,5 @@
   "Mathematical_type": "Left image: perpendicularity. Right image: perpendicularity.",
   "Mathematical_meanings": "Left image: AB is perpendicular to BC. Right image: BD is perpendicular to AC.",
   "Same_mathematical_meanings": "yes",
-  "Rationales": "The left image shows the square at B between the vertical side and the horizontal base, and the right image shows the square at D on the diagonal through A and C. In both images, the square at the junction marks a 90° angle between the indicated lines or segments."
+  "Rationales": "The left image shows the square at B between the vertical side and the horizontal base, and the right image shows the square at D on the slanted side AC. In both images, the square at the junction marks a 90° angle between the indicated lines or segments."
 }

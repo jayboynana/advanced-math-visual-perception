@@ -3,7 +3,7 @@
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/591_A.jpg`
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 A vertical dashed line.
 
@@ -13,7 +13,7 @@ Left image: The vertical dashes descending to x = 5. Right image: The vertical d
 
 ## Binding
 
-Left image: The plotted point (5, 12) and its projection on the x-axis. Right image: Trapezoid ABCD and the line through H and G on its parallel bases.
+Left image: The plotted point (5, 12) and its projection on the x-axis. Right image: Trapezoid ABDC and the line through H and G on its parallel bases.
 
 ## Mathematical type
 

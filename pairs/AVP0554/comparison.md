@@ -3,13 +3,13 @@
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/1022_A.jpg`
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 A solid straight line sloping upward from left to right.
 
 ## Visible evidence
 
-Left image: The rising diagonal crossing the x-axis left of O. Right image: The rising cyan line on the total-cost versus time plot.
+Left image: The rising diagonal crossing the x-axis to the left of the origin. Right image: The rising cyan line on the total-cost versus time plot.
 
 ## Binding
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-The left image shows the rising diagonal crossing the x-axis left of O. The right image shows the rising cyan line on the total-cost versus time plot. Both straight graphs express a increasing affine relation with a positive vertical intercept.
+The left image shows the rising diagonal crossing the x-axis to the left of the origin. The right image shows the rising cyan line on the total-cost versus time plot. Both straight graphs express an increasing affine relation with a positive vertical intercept.

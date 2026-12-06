@@ -3,7 +3,7 @@
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 A dashed curve.
 
@@ -13,7 +13,7 @@ Left image: The dashed curved arc at the back of the cone base. Right image: The
 
 ## Binding
 
-Left image: The rear portion of the circular base rim on the cone at the right. Right image: The downward-opening function g with the marked point (2, −4).
+Left image: The rear portion of the circular base rim on the cone at the right. Right image: The downward-opening dashed magenta parabola labeled g.
 
 ## Mathematical type
 

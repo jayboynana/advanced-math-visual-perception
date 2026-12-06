@@ -3,7 +3,7 @@
 ![Left image](left.jpg)
 ![Right image](right.jpg)
 
-## Visual feature
+## Shared or similar visual information
 
 The uppercase letter A.
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-On the left, A identifies the upper vertex of the triangle with the 78° interior construction. On the right, A identifies the point on the x-axis above B. Both uses have the role of point name.
+In the left image, A appears at the upper vertex of the triangle with the 78° interior construction. In the right image, A appears at the point on the x-axis above B. In both images, the letter labels a geometric point.

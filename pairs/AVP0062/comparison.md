@@ -3,9 +3,9 @@
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Visual feature
+## Shared or similar visual information
 
-The numeral 3 written without a minus sign.
+The positive number 3.
 
 ## Visible evidence
 

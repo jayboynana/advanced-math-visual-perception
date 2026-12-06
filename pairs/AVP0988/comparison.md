@@ -3,7 +3,7 @@
 ![Left image](left.jpg)
 ![Right image](right.jpg)
 
-## Visual feature
+## Shared or similar visual information
 
 The uppercase letter O.
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-On the left, O names the center of the shown circle. On the right, O names the center of the shown circle. Both uses have the role of circle center name.
+In the left image, O appears at the interior dot in the circle with an inscribed quadrilateral. In the right image, O appears at the center dot on the diameter AB. In both images, the letter O names the center of a circle.

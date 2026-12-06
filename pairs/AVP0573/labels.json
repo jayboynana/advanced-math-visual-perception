@@ -2,6 +2,6 @@
   "Binding": "Left image: The function traced by the red curve with its minimum on the vertical axis. Right image: The function traced by the blue U-shaped curve with its vertex left of the vertical axis.",
   "Mathematical_type": "Left image: function. Right image: function.",
   "Mathematical_meanings": "Left image: The trace plots a function whose minimum is at (0, 1). Right image: The trace plots a function whose minimum is just left of the vertical axis at about y = 1.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "The left image shows the U-shaped trace with its lowest point at (0, 1). The right image shows the U-shaped trace with its lowest point just left of the vertical axis at about y = 1. Their lowest points occupy different coordinates, so the curves encode different input-to-output assignments."
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the U-shaped trace with its lowest point at (0, 1). The right image shows the U-shaped trace with its lowest point just left of the vertical axis at about y = 1. In both images, the U-shaped curve represents the plotted graph of a convex quadratic/parabolic function on Cartesian axes; the specific vertex coordinates belong to each image's local binding."
 }

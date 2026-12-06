@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The lowercase letter x.
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-On the left, x denotes the unknown measure of the interior angle ABC. On the right, x denotes the unknown length of the vertical segment TR.
+In the left image, x appears at the x° label inside the top angle at B. In the right image, x appears at the label beside the vertical segment TR. Thus the symbol serves as an angle in the left image, whereas it serves as a length in the right image, conveying different mathematical meanings.

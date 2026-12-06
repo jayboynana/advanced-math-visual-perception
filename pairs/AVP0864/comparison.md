@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The lowercase letter a.
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-On the left, a gives the x-coordinate of the left endpoint of the plotted trace. On the right, a sets the vertical scale of the sine function shown above the plot, with amplitude |a|.
+In the left image, a appears at the label beneath the left dashed projection. In the right image, a appears at the factor before sin in the formula above the graph. Thus the symbol serves as a coordinate in the left image, whereas it serves as a parameter in the right image, conveying different mathematical meanings.

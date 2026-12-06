@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The lowercase letter x.
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-On the left, x names the horizontal coordinate axis. On the right, x names the horizontal coordinate axis. Both uses have the role of horizontal coordinate axis name.
+In the left image, x appears at the right tip of the horizontal axis beside the V-shaped graph. In the right image, x appears at the right tip of the horizontal axis through the blue circle. In both images, the letter labels the horizontal coordinate axis.

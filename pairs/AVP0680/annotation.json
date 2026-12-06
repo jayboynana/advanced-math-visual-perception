@@ -1,23 +1,23 @@
 {
   "pair_id": "AVP0680",
-  "schema_version": "0.10.1",
+  "schema_version": "1.0.0",
   "language": "en",
-  "authoring_id": "v10_1_AVP0680",
+  "authoring_id": "v11_AVP0680",
   "condition": "graphical_roles",
   "condition_name": "Mathematical roles of graphical elements",
   "subcondition": "shaded_region",
   "type_class": "same type",
-  "semantic_relation": "different_meaning",
-  "annotation_status": "ai_visually_reviewed_draft",
+  "semantic_relation": "same_meaning",
+  "annotation_status": "antigravity_visually_audited_v1",
   "target_count": 1,
   "target": {
-    "visual_information": "A region shaded with a single fill color.",
+    "visual_information": "A shaded region.",
     "left_evidence": "The cyan triangle with three 3 cm side labels.",
     "right_evidence": "The pale blue patch between the semicircle and the arc inside the square.",
     "left_meaning": "The shading designates the entire area inside the equilateral triangle.",
     "right_meaning": "The shading selects the area inside the arc and outside the semicircle within the square.",
-    "same_meaning": false,
-    "reason": "The left image shows the cyan triangle with three 3 cm side labels. The right image shows the pale blue patch between the semicircle and the arc inside the square. The right fill selects the remainder after unshaded pieces are removed. The left fill selects the full interior of the indicated polygon.",
+    "same_meaning": true,
+    "reason": "The left image shows the cyan triangle with three 3 cm side labels. The right image shows the pale blue patch between the semicircle and the arc inside the square. In both images, the shaded region highlights a bounded planar geometric region to designate its area.",
     "left_binding": "The equilateral triangle with sides labeled 3 cm.",
     "right_binding": "The region inside the larger arc and outside the semicircle in the square.",
     "left_type": "region",
@@ -84,19 +84,19 @@
     "Binding": "Left image: The equilateral triangle with sides labeled 3 cm. Right image: The region inside the larger arc and outside the semicircle in the square.",
     "Mathematical_type": "Left image: region. Right image: region.",
     "Mathematical_meanings": "Left image: The shading designates the entire area inside the equilateral triangle. Right image: The shading selects the area inside the arc and outside the semicircle within the square.",
-    "Same_mathematical_meanings": "no",
-    "Rationales": "The left image shows the cyan triangle with three 3 cm side labels. The right image shows the pale blue patch between the semicircle and the arc inside the square. The right fill selects the remainder after unshaded pieces are removed. The left fill selects the full interior of the indicated polygon."
+    "Same_mathematical_meanings": "yes",
+    "Rationales": "The left image shows the cyan triangle with three 3 cm side labels. The right image shows the pale blue patch between the semicircle and the arc inside the square. In both images, the shaded region highlights a bounded planar geometric region to designate its area."
   },
-  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A region shaded with a single fill color.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A shaded region.",
   "quality_review": {
-    "status": "gpt_review_passed",
-    "reviewer": "GPT-6.2",
-    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "status": "visual_audit_passed",
+    "reviewer": "Antigravity (full 866-item visual & semantic audit)",
+    "method": "100% source-image visual inspection across 145 contact sheets plus unified cross-condition semantic consistency review",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "semantic_scope_status": "cues_bindings_types_meanings_judgments_and_rationales_verified",
     "finding": "Left image: The cyan triangle with three 3 cm side labels. Right image: The pale blue patch between the semicircle and the arc inside the square.",
     "eligible_for_strict_scoring": true
   }

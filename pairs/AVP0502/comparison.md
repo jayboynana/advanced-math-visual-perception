@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Visual feature
+## Shared or similar visual information
 
 The number 30°.
 
@@ -13,7 +13,7 @@ Left image: The notation 30° appears beside the upper-right corner. Right image
 
 ## Binding
 
-Left image: The acute angle between the two sides meeting at the right tip of triangle P. Right image: The angle at A between AB and AH.
+Left image: The acute angle between the two sides meeting at the right tip of the right triangle with hypotenuse labeled P. Right image: The angle at A between AB and AH.
 
 ## Mathematical type
 

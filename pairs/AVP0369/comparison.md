@@ -3,13 +3,13 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The number π.
 
 ## Visible evidence
 
-Left image: The notation π appears at the x-axis tick just right of π/2. Right image: The notation π appears on the positive horizontal axis below the right region.
+Left image: The notation π appears at the horizontal-axis tick just right of π/2. Right image: The notation π appears on the positive horizontal axis below the right region.
 
 ## Binding
 

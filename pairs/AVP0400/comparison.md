@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The standalone number 8.
 
@@ -13,7 +13,7 @@ Left image: The notation 8 appears in the lower-left wedge at the middle crossin
 
 ## Binding
 
-Left image: The angle to the left of line m and below transversal t. Right image: The angle between the rays toward C and D at the intersection of the diagonals.
+Left image: The angle to the left of line m and below transversal t. Right image: The angle between the diagonal segments toward C and D at the intersection of the diagonals.
 
 ## Mathematical type
 

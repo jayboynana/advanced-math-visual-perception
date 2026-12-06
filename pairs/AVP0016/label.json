@@ -1,5 +1,5 @@
 {
-  "Binding": "Left image: The upper vertex of the hyperbola. Right image: The marked red point on the dashed parabola g.",
+  "Binding": "Left image: The upper vertex of the hyperbola. Right image: The marked magenta point on the dashed parabola g.",
   "Mathematical_type": "Left image: coordinate. Right image: coordinate.",
   "Mathematical_meanings": "Left image: The marked hyperbola vertex has y-coordinate 3. Right image: 3 is the y-coordinate of the marked point on the dashed parabola g.",
   "Same_mathematical_meanings": "yes",

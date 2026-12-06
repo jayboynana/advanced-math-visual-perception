@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Visual feature
+## Shared or similar visual information
 
 The notations 78 (left) and 78° (right).
 
@@ -13,7 +13,7 @@ Left image: The notation 78 appears in the Student B row and Math column. Right 
 
 ## Binding
 
-Left image: Student B's math result. Right image: The angle formed between the interior segment and the ray along BC toward C, at the segment's foot on BC.
+Left image: Student B's math result. Right image: The angle formed between the interior segment and the portion of base BC toward C, at the segment's foot on BC.
 
 ## Mathematical type
 

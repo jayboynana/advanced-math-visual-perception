@@ -1,7 +1,7 @@
 {
-  "Binding": "Left image: The angle at B between the westward ray and ray BC. Right image: The left vertical side, perpendicular to both bases of the trapezoid.",
+  "Binding": "Left image: The angle at B between the horizontal dashed segment BA and dashed segment BC. Right image: The left vertical side, perpendicular to both bases of the trapezoid.",
   "Mathematical_type": "Left image: angle. Right image: length.",
-  "Mathematical_meanings": "Left image: 48° measures the bearing offset between the westward horizontal ray and BC. Right image: 48 ft gives the height between the parallel bases.",
+  "Mathematical_meanings": "Left image: 48° measures the bearing offset between the horizontal dashed segment BA and dashed segment BC. Right image: 48 ft gives the height between the parallel bases.",
   "Same_mathematical_meanings": "no",
   "Rationales": "In the left image, the notation 48° appears next to the purple wedge at B. In the right image, the notation 48 ft appears beside the left vertical side. The left number represents an angle measure. The right number represents a length."
 }

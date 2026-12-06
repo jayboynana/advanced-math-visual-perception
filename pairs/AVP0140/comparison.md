@@ -3,7 +3,7 @@
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 A dashed curve.
 
@@ -13,7 +13,7 @@ Left image: The dashed back portion of the ellipse drawn across the sphere. Righ
 
 ## Binding
 
-Left image: The circular cross-section shown on the sphere. Right image: The magenta parabola labeled g.
+Left image: The circular cross-section shown on the sphere. Right image: The downward-opening dashed magenta parabola labeled g.
 
 ## Mathematical type
 

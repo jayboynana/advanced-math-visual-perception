@@ -1,23 +1,23 @@
 {
   "pair_id": "AVP0395",
-  "schema_version": "0.10.1",
+  "schema_version": "1.0.0",
   "language": "en",
-  "authoring_id": "v10_1_AVP0395",
+  "authoring_id": "v11_AVP0395",
   "condition": "numeric_representation",
   "condition_name": "Numeric representation and conversion",
   "subcondition": "numeral_role_difference",
   "type_class": "same type",
   "semantic_relation": "different_meaning",
-  "annotation_status": "ai_visually_reviewed_draft",
+  "annotation_status": "antigravity_visually_audited_v1",
   "target_count": 1,
   "target": {
     "visual_information": "The notations 80° (left) and 80 m (right).",
     "left_evidence": "The notation 80° appears beside the lower-left vertex M.",
-    "right_evidence": "The notation 80 m appears beneath the horizontal dimension arrow.",
+    "right_evidence": "The notation 80 m appears inline at the center of the horizontal dimension arrow below the base of the arch.",
     "left_meaning": "80° measures the angle between MJ and ML.",
     "right_meaning": "80 m gives the span between the parabola's two base points.",
     "same_meaning": false,
-    "reason": "In the left image, the notation 80° appears beside the lower-left vertex M. In the right image, the notation 80 m appears beneath the horizontal dimension arrow. The left number represents an angle measure. The right number represents a length.",
+    "reason": "In the left image, the notation 80° appears beside the lower-left vertex M. In the right image, the notation 80 m appears inline within the horizontal dimension arrow. The left number represents an angle measure. The right number represents a length.",
     "left_binding": "The interior angle at M between MJ and ML.",
     "right_binding": "The full horizontal span between the two points where the arch meets its base.",
     "left_type": "angle",
@@ -90,19 +90,19 @@
     "Mathematical_type": "Left image: angle. Right image: length.",
     "Mathematical_meanings": "Left image: 80° measures the angle between MJ and ML. Right image: 80 m gives the span between the parabola's two base points.",
     "Same_mathematical_meanings": "no",
-    "Rationales": "In the left image, the notation 80° appears beside the lower-left vertex M. In the right image, the notation 80 m appears beneath the horizontal dimension arrow. The left number represents an angle measure. The right number represents a length."
+    "Rationales": "In the left image, the notation 80° appears beside the lower-left vertex M. In the right image, the notation 80 m appears inline within the horizontal dimension arrow. The left number represents an angle measure. The right number represents a length."
   },
   "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The notations 80° (left) and 80 m (right).",
   "quality_review": {
-    "status": "gpt_review_passed",
-    "reviewer": "GPT-6.2",
-    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "status": "visual_audit_passed",
+    "reviewer": "Antigravity (full 866-item visual & semantic audit)",
+    "method": "100% source-image visual inspection across 145 contact sheets plus unified cross-condition semantic consistency review",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
-    "finding": "Left image: The notation 80° appears beside the lower-left vertex M. Right image: The notation 80 m appears beneath the horizontal dimension arrow.",
+    "semantic_scope_status": "cues_bindings_types_meanings_judgments_and_rationales_verified",
+    "finding": "Left image: The notation 80° appears beside the lower-left vertex M. Right image: The notation 80 m appears inline at the center of the horizontal dimension arrow below the base of the arch.",
     "eligible_for_strict_scoring": true
   }
 }

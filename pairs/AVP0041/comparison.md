@@ -3,13 +3,13 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The number 0.5.
 
 ## Visible evidence
 
-Left image: The notation 0.5 appears in g(x) = 0.5ˣ. Right image: The notation 0.5 appears at the vertical-axis tick midway above the x-axis.
+Left image: The notation 0.5 appears in g(x) = 0.5ˣ. Right image: The notation 0.5 appears at the vertical-axis tick midway between the horizontal axis and 1.0.
 
 ## Binding
 

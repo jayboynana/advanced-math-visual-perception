@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The lowercase letter x.
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-On the left, x denotes the unknown length of the horizontal span between the two vertical projections. On the right, x names the horizontal coordinate axis.
+In the left image, x appears at the label under the span between the two vertical projections. In the right image, x appears at the right tip of the horizontal axis beside the V-shaped graph. Thus the symbol serves as a length in the left image, whereas it serves as a coordinate axis in the right image, conveying different mathematical meanings.

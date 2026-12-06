@@ -3,9 +3,9 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
-A region shaded with a single fill color.
+A shaded region.
 
 ## Visible evidence
 
@@ -25,8 +25,8 @@ Left image: The shading designates the entire area inside the equilateral triang
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-The left image shows the cyan triangle with three 3 cm side labels. The right image shows the pale blue patch between the semicircle and the arc inside the square. The right fill selects the remainder after unshaded pieces are removed. The left fill selects the full interior of the indicated polygon.
+The left image shows the cyan triangle with three 3 cm side labels. The right image shows the pale blue patch between the semicircle and the arc inside the square. In both images, the shaded region highlights a bounded planar geometric region to designate its area.

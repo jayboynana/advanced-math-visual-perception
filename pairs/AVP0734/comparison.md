@@ -3,9 +3,9 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
-A region shaded with a single fill color.
+A shaded region.
 
 ## Visible evidence
 
@@ -25,8 +25,8 @@ Left image: The shading designates the annular area inside the outer circle and 
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-The left image shows the light-blue ring between the circles marked R = 7 and r = 5. The right image shows the green square with 4 m on its sides. The left fill selects the remainder after unshaded pieces are removed. The right fill selects the full interior of the indicated polygon.
+The left image shows the light-blue ring between the circles marked R = 7 and r = 5. The right image shows the green square with 4 m on its sides. In both images, the shaded region highlights a bounded planar geometric region to designate its area.

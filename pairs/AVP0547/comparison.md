@@ -3,9 +3,9 @@
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/1706_A.jpg`
 [Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/210_A.jpg`
 
-## Visual feature
+## Shared or similar visual information
 
-A circular outline with an unfilled interior.
+A hollow circle.
 
 ## Visible evidence
 

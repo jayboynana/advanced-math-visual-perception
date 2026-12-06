@@ -1,23 +1,23 @@
 {
   "pair_id": "AVP0573",
-  "schema_version": "0.10.1",
+  "schema_version": "1.0.0",
   "language": "en",
-  "authoring_id": "v10_1_AVP0573",
+  "authoring_id": "v11_AVP0573",
   "condition": "graphical_roles",
   "condition_name": "Mathematical roles of graphical elements",
   "subcondition": "u_shaped_curve",
   "type_class": "same type",
-  "semantic_relation": "different_meaning",
-  "annotation_status": "ai_visually_reviewed_draft",
+  "semantic_relation": "same_meaning",
+  "annotation_status": "antigravity_visually_audited_v1",
   "target_count": 1,
   "target": {
-    "visual_information": "A smooth U-shaped curve.",
+    "visual_information": "A U-shaped curve.",
     "left_evidence": "The U-shaped trace with its lowest point at (0, 1).",
     "right_evidence": "The U-shaped trace with its lowest point just left of the vertical axis at about y = 1.",
     "left_meaning": "The trace plots a function whose minimum is at (0, 1).",
     "right_meaning": "The trace plots a function whose minimum is just left of the vertical axis at about y = 1.",
-    "same_meaning": false,
-    "reason": "The left image shows the U-shaped trace with its lowest point at (0, 1). The right image shows the U-shaped trace with its lowest point just left of the vertical axis at about y = 1. Their lowest points occupy different coordinates, so the curves encode different input-to-output assignments.",
+    "same_meaning": true,
+    "reason": "The left image shows the U-shaped trace with its lowest point at (0, 1). The right image shows the U-shaped trace with its lowest point just left of the vertical axis at about y = 1. In both images, the U-shaped curve represents the plotted graph of a convex quadratic/parabolic function on Cartesian axes; the specific vertex coordinates belong to each image's local binding.",
     "left_binding": "The function traced by the red curve with its minimum on the vertical axis.",
     "right_binding": "The function traced by the blue U-shaped curve with its vertex left of the vertical axis.",
     "left_type": "function",
@@ -83,19 +83,19 @@
     "Binding": "Left image: The function traced by the red curve with its minimum on the vertical axis. Right image: The function traced by the blue U-shaped curve with its vertex left of the vertical axis.",
     "Mathematical_type": "Left image: function. Right image: function.",
     "Mathematical_meanings": "Left image: The trace plots a function whose minimum is at (0, 1). Right image: The trace plots a function whose minimum is just left of the vertical axis at about y = 1.",
-    "Same_mathematical_meanings": "no",
-    "Rationales": "The left image shows the U-shaped trace with its lowest point at (0, 1). The right image shows the U-shaped trace with its lowest point just left of the vertical axis at about y = 1. Their lowest points occupy different coordinates, so the curves encode different input-to-output assignments."
+    "Same_mathematical_meanings": "yes",
+    "Rationales": "The left image shows the U-shaped trace with its lowest point at (0, 1). The right image shows the U-shaped trace with its lowest point just left of the vertical axis at about y = 1. In both images, the U-shaped curve represents the plotted graph of a convex quadratic/parabolic function on Cartesian axes; the specific vertex coordinates belong to each image's local binding."
   },
-  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A smooth U-shaped curve.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A U-shaped curve.",
   "quality_review": {
-    "status": "gpt_review_passed",
-    "reviewer": "GPT-6.2",
-    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "status": "visual_audit_passed",
+    "reviewer": "Antigravity (full 866-item visual & semantic audit)",
+    "method": "100% source-image visual inspection across 145 contact sheets plus unified cross-condition semantic consistency review",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "semantic_scope_status": "cues_bindings_types_meanings_judgments_and_rationales_verified",
     "finding": "Left image: The U-shaped trace with its lowest point at (0, 1). Right image: The U-shaped trace with its lowest point just left of the vertical axis at about y = 1.",
     "eligible_for_strict_scoring": true
   }

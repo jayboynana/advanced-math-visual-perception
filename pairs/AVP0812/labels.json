@@ -3,5 +3,5 @@
   "Mathematical_type": "Left image: angle identifier. Right image: matrix.",
   "Mathematical_meanings": "Left image: A identifies the angle above the upper horizontal line, to the right of the transversal. Right image: A names the first parenthesized matrix.",
   "Same_mathematical_meanings": "no",
-  "Rationales": "On the left, A identifies the angle above the upper horizontal line, to the right of the transversal. On the right, A names the first parenthesized matrix."
+  "Rationales": "In the left image, A appears at the angle arc above the upper horizontal line. In the right image, A appears at the label before the first parenthesized matrix. Thus the symbol serves as an angle identifier in the left image, whereas it serves as a matrix in the right image, conveying different mathematical meanings."
 }

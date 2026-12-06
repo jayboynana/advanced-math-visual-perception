@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The uppercase letter A.
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-On the left, A identifies the top output element reached by the arrow from 2. On the right, A identifies the top output element reached by the arrows from 1 and 4. Both uses have the role of output-set element name.
+In the left image, A appears at the top element in the f(x) oval receiving an arrow from 2. In the right image, A appears at the top element in the f(x) oval receiving arrows from 1 and 4. In both images, the letter identifies an element in the output set of a mapping diagram.

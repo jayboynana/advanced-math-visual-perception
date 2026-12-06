@@ -3,5 +3,5 @@
   "Mathematical_type": "Left image: function. Right image: function.",
   "Mathematical_meanings": "Left image: The straight graph represents a function with a positive slope and a negative vertical intercept. Right image: The straight graph represents a function with a positive slope and a negative vertical intercept.",
   "Same_mathematical_meanings": "yes",
-  "Rationales": "The left image shows the shallow rising diagonal crossing the x-axis to the right of O. The right image shows the rising diagonal that crosses the y-axis below the origin. Both straight graphs express a increasing affine relation with a negative vertical intercept."
+  "Rationales": "The left image shows the shallow rising diagonal crossing the x-axis to the right of O. The right image shows the rising diagonal that crosses the y-axis below the origin. Both straight graphs express an increasing affine relation with a negative vertical intercept."
 }

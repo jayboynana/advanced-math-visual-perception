@@ -3,13 +3,13 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 A filled circular dot.
 
 ## Visible evidence
 
-Left image: The solid red point below the open point at x = 1. Right image: The filled purple point at (1, 2) starting the descending branch.
+Left image: The solid red point below the open point at x = 1. Right image: The filled blue point at (1, 2) starting the descending branch.
 
 ## Binding
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the feature provides an included value separate from the nearby trace at the same input, as shown by the solid red point below the open point at x = 1. In the right image, it marks an endpoint included in the plotted branch, as shown by the filled purple point at (1, 2) starting the descending branch.
+In the left image, the feature provides an included value separate from the nearby trace at the same input, as shown by the solid red point below the open point at x = 1. In the right image, it marks an endpoint included in the plotted branch, as shown by the filled blue point at (1, 2) starting the descending branch.

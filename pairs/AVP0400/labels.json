@@ -1,5 +1,5 @@
 {
-  "Binding": "Left image: The angle to the left of line m and below transversal t. Right image: The angle between the rays toward C and D at the intersection of the diagonals.",
+  "Binding": "Left image: The angle to the left of line m and below transversal t. Right image: The angle between the diagonal segments toward C and D at the intersection of the diagonals.",
   "Mathematical_type": "Left image: angle identifier. Right image: angle identifier.",
   "Mathematical_meanings": "Left image: 8 names the indicated angle at that crossing. Right image: 8 names the right-hand angle formed by the diagonals.",
   "Same_mathematical_meanings": "yes",

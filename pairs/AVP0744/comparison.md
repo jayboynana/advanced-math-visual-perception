@@ -3,13 +3,13 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 A filled circular dot.
 
 ## Visible evidence
 
-Left image: The filled purple point at (1, 2) starting the descending branch. Right image: The orange point labeled (1.2, 5.5) at the curve’s peak.
+Left image: The filled blue point at (1, 2) starting the descending branch. Right image: The orange point labeled (1.2, 5.5) at the curve’s peak.
 
 ## Binding
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the feature marks an endpoint included in the plotted branch, as shown by the filled purple point at (1, 2) starting the descending branch. In the right image, it highlights a particular point along a continuing function graph, as shown by the orange point labeled (1.2, 5.5) at the curve’s peak.
+In the left image, the feature marks an endpoint included in the plotted branch, as shown by the filled blue point at (1, 2) starting the descending branch. In the right image, it highlights a particular point along a continuing function graph, as shown by the orange point labeled (1.2, 5.5) at the curve’s peak.

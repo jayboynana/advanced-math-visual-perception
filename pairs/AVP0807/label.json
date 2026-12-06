@@ -3,5 +3,5 @@
   "Mathematical_type": "Left image: angle. Right image: length.",
   "Mathematical_meanings": "Left image: x denotes the unknown measure of the interior angle ABC. Right image: x denotes the unknown length of the vertical segment TR.",
   "Same_mathematical_meanings": "no",
-  "Rationales": "On the left, x denotes the unknown measure of the interior angle ABC. On the right, x denotes the unknown length of the vertical segment TR."
+  "Rationales": "In the left image, x appears at the x° label inside the top angle at B. In the right image, x appears at the label beside the vertical segment TR. Thus the symbol serves as an angle in the left image, whereas it serves as a length in the right image, conveying different mathematical meanings."
 }

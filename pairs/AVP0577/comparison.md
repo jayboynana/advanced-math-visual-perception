@@ -3,9 +3,9 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
-A region shaded with a single fill color.
+A shaded region.
 
 ## Visible evidence
 
@@ -13,7 +13,7 @@ Left image: The red wedge at M between MP and MS. Right image: The light-blue ri
 
 ## Binding
 
-Left image: The angle at M between ray MP and the southward ray MS. Right image: The annulus between the circles of radii 7 and 5.
+Left image: The angle at M between segment MP and the southward ray MS. Right image: The annulus between the circles of radii 7 and 5.
 
 ## Mathematical type
 

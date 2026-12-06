@@ -3,5 +3,5 @@
   "Mathematical_type": "Left image: parameter. Right image: parameter.",
   "Mathematical_meanings": "Left image: b gives the vertical intercept of the graphed line with equation y = kx + b. Right image: b scales the input and controls the period of the cosine function shown above the plot.",
   "Same_mathematical_meanings": "no",
-  "Rationales": "On the left, b gives the vertical intercept of the graphed line with equation y = kx + b. On the right, b scales the input and controls the period of the cosine function shown above the plot. Both are in the parameter category, with different roles as vertical intercept parameter and input scale parameter."
+  "Rationales": "In the left image, b appears at the final term in y = kx + b. In the right image, b appears at the factor multiplying x inside the cosine argument. Although both are function parameters, b acts as an additive vertical intercept in y = kx + b on the left and as a multiplicative input-frequency scaling factor controlling the period on the right."
 }

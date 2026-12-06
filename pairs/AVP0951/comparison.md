@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The uppercase letter B.
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-On the left, B identifies the lower-left vertex of the square. On the right, B identifies the marked point on the right of the base rim. Both uses have the role of point name.
+In the left image, B appears at the lower-left vertex of the square. In the right image, B appears at the marked point on the right of the base rim. In both images, the letter labels a geometric point.

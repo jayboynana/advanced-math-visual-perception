@@ -3,9 +3,9 @@
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
-The number 8.
+The positive number 8.
 
 ## Visible evidence
 

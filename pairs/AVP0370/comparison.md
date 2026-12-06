@@ -3,9 +3,9 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
-The printed minus sign followed by the decimal 0.5 in both images.
+The notation −0.5.
 
 ## Visible evidence
 

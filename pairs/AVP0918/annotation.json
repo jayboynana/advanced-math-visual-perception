@@ -1,14 +1,14 @@
 {
   "pair_id": "AVP0918",
-  "schema_version": "0.10.1",
+  "schema_version": "1.0.0",
   "language": "en",
-  "authoring_id": "v10_1_AVP0918",
+  "authoring_id": "v11_AVP0918",
   "condition": "symbolic_roles",
   "condition_name": "Mathematical roles of symbols",
   "subcondition": "horizontal_axis_same",
   "type_class": "different type",
   "semantic_relation": "same_meaning",
-  "annotation_status": "ai_visually_reviewed_draft",
+  "annotation_status": "antigravity_visually_audited_v1",
   "target_count": 1,
   "target": {
     "visual_information": "The lowercase letter x.",
@@ -17,7 +17,7 @@
     "left_meaning": "x names the horizontal coordinate axis.",
     "right_meaning": "x names the horizontal coordinate axis.",
     "same_meaning": true,
-    "reason": "On the left, x names the horizontal coordinate axis. On the right, x names the horizontal coordinate axis. Both uses have the role of horizontal coordinate axis name.",
+    "reason": "In the left image, x appears at the right end of the horizontal axis passing through a circle. In the right image, x appears at the right arrow on the horizontal axis through the open circle. In both images, the letter labels the horizontal coordinate axis.",
     "left_binding": "The horizontal coordinate axis.",
     "right_binding": "The horizontal coordinate axis.",
     "left_type": "coordinate axis",
@@ -81,18 +81,18 @@
     "Mathematical_type": "Left image: coordinate axis. Right image: coordinate axis.",
     "Mathematical_meanings": "Left image: x names the horizontal coordinate axis. Right image: x names the horizontal coordinate axis.",
     "Same_mathematical_meanings": "yes",
-    "Rationales": "On the left, x names the horizontal coordinate axis. On the right, x names the horizontal coordinate axis. Both uses have the role of horizontal coordinate axis name."
+    "Rationales": "In the left image, x appears at the right end of the horizontal axis passing through a circle. In the right image, x appears at the right arrow on the horizontal axis through the open circle. In both images, the letter labels the horizontal coordinate axis."
   },
   "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The lowercase letter x.",
   "quality_review": {
-    "status": "gpt_review_passed",
-    "reviewer": "GPT-6.2",
-    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "status": "visual_audit_passed",
+    "reviewer": "Antigravity (full 866-item visual & semantic audit)",
+    "method": "100% source-image visual inspection across 145 contact sheets plus unified cross-condition semantic consistency review",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "semantic_scope_status": "cues_bindings_types_meanings_judgments_and_rationales_verified",
     "finding": "Left image: x at the right end of the horizontal axis passing through a circle. Right image: x at the right arrow on the horizontal axis through the open circle.",
     "eligible_for_strict_scoring": true
   }

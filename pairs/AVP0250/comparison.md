@@ -3,7 +3,7 @@
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/1571_A.jpg`
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 A vertical dashed line.
 
@@ -13,7 +13,7 @@ Left image: The vertical dashed segment descending from the right endpoint to 4.
 
 ## Binding
 
-Left image: The curve's right endpoint and its projection onto the x-axis at 4. Right image: Trapezoid ABCD and the central line through H and G on its parallel bases.
+Left image: The curve's right endpoint and its projection onto the x-axis at 4. Right image: Trapezoid ABDC and the central line through H and G on its parallel bases.
 
 ## Mathematical type
 

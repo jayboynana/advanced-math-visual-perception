@@ -2,6 +2,6 @@
   "Binding": "Left image: The lower pair of vertices of the outlined triangle. Right image: The two acute-angle vertices of the right triangle, joined by the bottom side.",
   "Mathematical_type": "Left image: segment. Right image: segment.",
   "Mathematical_meanings": "Left image: The horizontal segment is the base of the geometric triangle. Right image: The horizontal segment forms the lower side of the triangle, opposite the right-angle marker at the upper vertex. It is the triangle’s hypotenuse.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "The left image shows the horizontal line closing the bottom of the triangle. The right image shows the bottom blue side joining the two lower vertices. The right segment is opposite the marked right angle, so it serves as the hypotenuse. The left segment serves as the lower side of its triangle."
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the horizontal line closing the bottom of the triangle. The right image shows the bottom blue side joining the two lower vertices. In both images, the solid horizontal segment forms the horizontal base side of a triangle."
 }

@@ -3,5 +3,5 @@
   "Mathematical_type": "Left image: point. Right image: angle identifier.",
   "Mathematical_meanings": "Left image: A identifies the lower-left endpoint of the blue segment on the grid. Right image: A identifies the angle above the upper horizontal line, to the right of the transversal.",
   "Same_mathematical_meanings": "no",
-  "Rationales": "On the left, A identifies the lower-left endpoint of the blue segment on the grid. On the right, A identifies the angle above the upper horizontal line, to the right of the transversal."
+  "Rationales": "In the left image, A appears at the lower-left endpoint of the blue segment on the grid. In the right image, A appears at the angle arc above the upper horizontal line. Thus the symbol serves as a point in the left image, whereas it serves as an angle identifier in the right image, conveying different mathematical meanings."
 }

@@ -1,5 +1,5 @@
 {
-  "Binding": "Left image: The angle at the circle's center between the negative x-axis and the radius to A. Right image: The angle at A between the tangent ray AB and the secant ray AC.",
+  "Binding": "Left image: The angle at the circle's center between the negative x-axis and the radius to A. Right image: The angle at A between tangent segment AB and secant segment AC.",
   "Mathematical_type": "Left image: angle. Right image: angle.",
   "Mathematical_meanings": "Left image: The local angle at the circle's center measures π/5 radians. Right image: The local angle at A measures 36 degrees.",
   "Same_mathematical_meanings": "yes",

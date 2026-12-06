@@ -3,7 +3,7 @@
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/59_A.jpg`
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 A dashed or dotted curve.
 
@@ -13,7 +13,7 @@ Left image: The dashed arc on the back half of the right cylinder end. Right ima
 
 ## Binding
 
-Left image: The hidden portion of the circular rim at the cylinder’s right end. Right image: The downward-opening function g with the marked point (2, −4).
+Left image: The hidden portion of the circular rim at the cylinder’s right end. Right image: The downward-opening dashed magenta parabola labeled g.
 
 ## Mathematical type
 

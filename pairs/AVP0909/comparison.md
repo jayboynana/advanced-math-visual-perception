@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The lowercase letter f.
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-On the left, f names the function written as a fraction beside the blue cubic graph. On the right, f names the cubic function f(x) = x³. Both uses have the role of function name.
+In the left image, f appears at the f in the fraction formula beside the blue cubic graph. In the right image, f appears at the f in the formula f(x) = x³. In both images, the letter names a mathematical function.

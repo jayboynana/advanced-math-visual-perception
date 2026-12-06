@@ -1,14 +1,14 @@
 {
   "pair_id": "AVP0677",
-  "schema_version": "0.10.1",
+  "schema_version": "1.0.0",
   "language": "en",
-  "authoring_id": "v10_1_AVP0677",
+  "authoring_id": "v11_AVP0677",
   "condition": "graphical_roles",
   "condition_name": "Mathematical roles of graphical elements",
   "subcondition": "horizontal_dashed_line",
   "type_class": "same type",
-  "semantic_relation": "different_meaning",
-  "annotation_status": "ai_visually_reviewed_draft",
+  "semantic_relation": "same_meaning",
+  "annotation_status": "antigravity_visually_audited_v1",
   "target_count": 1,
   "target": {
     "visual_information": "A horizontal dashed or dotted line.",
@@ -16,8 +16,8 @@
     "right_evidence": "The horizontal dashed segment from the vertical-axis label 6 + 2√3 to the left corner of the plateau.",
     "left_meaning": "The dashed line projects the plateau height onto the S axis.",
     "right_meaning": "The dashed line identifies the output level of the flat segment.",
-    "same_meaning": false,
-    "reason": "The left image shows the horizontal dashed segment from S = 24 to the start of the plateau. The right image shows the horizontal dashed segment from the vertical-axis label 6 + 2√3 to the left corner of the plateau. The left horizontal reference aligns with S = 24 cm², and the right horizontal reference aligns with y = 6 + 2√3. The two lines specify different vertical levels.",
+    "same_meaning": true,
+    "reason": "The left image shows the horizontal dashed segment from S = 24 to the start of the plateau. The right image shows the horizontal dashed segment from the vertical-axis label 6 + 2√3 to the left corner of the plateau. In both images, the horizontal dashed line projects a feature of the plotted graph onto the vertical axis to read its ordinate value.",
     "left_binding": "The trace’s plateau at S = 24 cm².",
     "right_binding": "The graph’s plateau at y = 6 + 2√3.",
     "left_type": "coordinate projection",
@@ -89,19 +89,19 @@
     "Binding": "Left image: The trace’s plateau at S = 24 cm². Right image: The graph’s plateau at y = 6 + 2√3.",
     "Mathematical_type": "Left image: coordinate projection. Right image: coordinate projection.",
     "Mathematical_meanings": "Left image: The dashed line projects the plateau height onto the S axis. Right image: The dashed line identifies the output level of the flat segment.",
-    "Same_mathematical_meanings": "no",
-    "Rationales": "The left image shows the horizontal dashed segment from S = 24 to the start of the plateau. The right image shows the horizontal dashed segment from the vertical-axis label 6 + 2√3 to the left corner of the plateau. The left horizontal reference aligns with S = 24 cm², and the right horizontal reference aligns with y = 6 + 2√3. The two lines specify different vertical levels."
+    "Same_mathematical_meanings": "yes",
+    "Rationales": "The left image shows the horizontal dashed segment from S = 24 to the start of the plateau. The right image shows the horizontal dashed segment from the vertical-axis label 6 + 2√3 to the left corner of the plateau. In both images, the horizontal dashed line projects a feature of the plotted graph onto the vertical axis to read its ordinate value."
   },
   "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A horizontal dashed or dotted line.",
   "quality_review": {
-    "status": "gpt_review_passed",
-    "reviewer": "GPT-6.2",
-    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "status": "visual_audit_passed",
+    "reviewer": "Antigravity (full 866-item visual & semantic audit)",
+    "method": "100% source-image visual inspection across 145 contact sheets plus unified cross-condition semantic consistency review",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "semantic_scope_status": "cues_bindings_types_meanings_judgments_and_rationales_verified",
     "finding": "Left image: The horizontal dashed segment from S = 24 to the start of the plateau. Right image: The horizontal dashed segment from the vertical-axis label 6 + 2√3 to the left corner of the plateau.",
     "eligible_for_strict_scoring": true
   }

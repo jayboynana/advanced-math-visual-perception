@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The notations π/5 and 36°.
 
@@ -13,7 +13,7 @@ Left image: The angle label π/5 below and to the left of the origin, between th
 
 ## Binding
 
-Left image: The angle at the circle's center between the negative x-axis and the radius to A. Right image: The angle at A between the tangent ray AB and the secant ray AC.
+Left image: The angle at the circle's center between the negative x-axis and the radius to A. Right image: The angle at A between tangent segment AB and secant segment AC.
 
 ## Mathematical type
 

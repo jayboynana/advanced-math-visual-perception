@@ -3,17 +3,17 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
-A small square where a vertical line meets a horizontal line.
+A small square at the junction of two lines.
 
 ## Visible evidence
 
-Left image: The small unfilled square at the upper intersection of lines ℓ and k. Right image: The unfilled square where the downward projection reaches the x-axis left of the origin.
+Left image: The small unfilled square at the intersection of lines ℓ and k. Right image: The unfilled square where the vertical segment from (−4, −6) meets the horizontal axis to the left of the origin.
 
 ## Binding
 
-Left image: Lines k and ℓ at their upper intersection. Right image: The vertical projection from the blue point and the horizontal x-axis at x = −4.
+Left image: Lines k and ℓ at their intersection. Right image: The vertical projection from the blue point and the horizontal axis at −4.
 
 ## Mathematical type
 
@@ -21,7 +21,7 @@ Left image: perpendicularity. Right image: perpendicularity.
 
 ## Mathematical meanings
 
-Left image: It indicates that k is perpendicular to ℓ. Right image: The square marks the perpendicular meeting of the blue point’s vertical projection and the x-axis.
+Left image: It indicates that k is perpendicular to ℓ. Right image: The square marks the perpendicular meeting of the blue point’s vertical projection and the horizontal axis.
 
 ## Same mathematical meanings
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-The left image shows the small unfilled square at the upper intersection of lines ℓ and k, and the right image shows the unfilled square where the downward projection reaches the x-axis left of the origin. In both images, the square at the junction marks a 90° angle between the indicated lines or segments.
+The left image shows the small unfilled square at the intersection of lines ℓ and k, and the right image shows the unfilled square where the vertical segment from (−4, −6) meets the horizontal axis to the left of the origin. In both images, the square at the junction marks a 90° angle between the indicated lines or segments.

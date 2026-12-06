@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 A horizontal double-headed arrow.
 
@@ -25,8 +25,8 @@ Left image: The double-headed arrow marks the radius from O to the outer circula
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-The left image shows the horizontal arrow from the left edge toward O. The double-headed arrow marks the radius from O to the outer circular arc of region A. The right image shows the horizontal double-headed arrow across the lower circular face. The double-headed arrow marks the diameter across the cylinder’s lower circular base. The endpoints of the two arrows select different mathematical dimensions.
+The left image shows the horizontal arrow from the left edge toward O. The right image shows the horizontal double-headed arrow across the lower circular face. In both images, the horizontal double-headed arrow acts as a linear dimension marker indicating the spatial length or horizontal distance between its two marked endpoints.

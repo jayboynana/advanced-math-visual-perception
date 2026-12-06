@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The uppercase letter A.
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-On the left, A identifies the lower-left endpoint of the blue segment on the grid. On the right, A names the three-row decimal matrix.
+In the left image, A appears at the lower-left endpoint of the blue segment on the grid. In the right image, A appears at the label before the three-row decimal matrix. Thus the symbol serves as a point in the left image, whereas it serves as a matrix in the right image, conveying different mathematical meanings.

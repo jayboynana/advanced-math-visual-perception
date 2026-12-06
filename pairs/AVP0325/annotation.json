@@ -1,17 +1,17 @@
 {
   "pair_id": "AVP0325",
-  "schema_version": "0.10.1",
+  "schema_version": "1.0.0",
   "language": "en",
-  "authoring_id": "v10_1_AVP0325",
+  "authoring_id": "v11_AVP0325",
   "condition": "geometric_markers",
   "condition_name": "Geometric markers",
   "subcondition": "horizontal_span_arrow_spatial_dimension_vs_function_period",
   "type_class": "different type",
   "semantic_relation": "different_meaning",
-  "annotation_status": "ai_visually_reviewed_draft",
+  "annotation_status": "antigravity_visually_audited_v1",
   "target_count": 1,
   "target": {
-    "visual_information": "A horizontal double-headed arrow.",
+    "visual_information": "A horizontal double-headed arrow not along an axis.",
     "left_evidence": "The double-headed horizontal arrow beneath the triangle.",
     "right_evidence": "The magenta arrow joining the first two peaks near y = 50.",
     "left_meaning": "The double-headed arrow marks the length of base BC.",
@@ -78,16 +78,16 @@
     "Same_mathematical_meanings": "no",
     "Rationales": "The left image shows the double-headed horizontal arrow beneath the triangle. The double-headed arrow marks the length of base BC. The right image shows the magenta arrow joining the first two peaks near y = 50. The arrow gives one period of the graph, from t = 1 to t = 5. The physical dimension and the interval for one repetition are different quantities."
   },
-  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A horizontal double-headed arrow.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A horizontal double-headed arrow not along an axis.",
   "quality_review": {
-    "status": "gpt_review_passed",
-    "reviewer": "GPT-6.2",
-    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "status": "visual_audit_passed",
+    "reviewer": "Antigravity (full 866-item visual & semantic audit)",
+    "method": "100% source-image visual inspection across 145 contact sheets plus unified cross-condition semantic consistency review",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "semantic_scope_status": "cues_bindings_types_meanings_judgments_and_rationales_verified",
     "finding": "Left image: The double-headed horizontal arrow beneath the triangle. Right image: The magenta arrow joining the first two peaks near y = 50.",
     "eligible_for_strict_scoring": true
   }

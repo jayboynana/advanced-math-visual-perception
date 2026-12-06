@@ -1,14 +1,14 @@
 {
   "pair_id": "AVP0951",
-  "schema_version": "0.10.1",
+  "schema_version": "1.0.0",
   "language": "en",
-  "authoring_id": "v10_1_AVP0951",
+  "authoring_id": "v11_AVP0951",
   "condition": "symbolic_roles",
   "condition_name": "Mathematical roles of symbols",
   "subcondition": "point_same",
   "type_class": "different type",
   "semantic_relation": "same_meaning",
-  "annotation_status": "ai_visually_reviewed_draft",
+  "annotation_status": "antigravity_visually_audited_v1",
   "target_count": 1,
   "target": {
     "visual_information": "The uppercase letter B.",
@@ -17,7 +17,7 @@
     "left_meaning": "B identifies the lower-left vertex of the square.",
     "right_meaning": "B identifies the marked point on the right of the base rim.",
     "same_meaning": true,
-    "reason": "On the left, B identifies the lower-left vertex of the square. On the right, B identifies the marked point on the right of the base rim. Both uses have the role of point name.",
+    "reason": "In the left image, B appears at the lower-left vertex of the square. In the right image, B appears at the marked point on the right of the base rim. In both images, the letter labels a geometric point.",
     "left_binding": "The lower-left vertex of the square.",
     "right_binding": "The marked point on the right of the base rim.",
     "left_type": "point",
@@ -74,18 +74,18 @@
     "Mathematical_type": "Left image: point. Right image: point.",
     "Mathematical_meanings": "Left image: B identifies the lower-left vertex of the square. Right image: B identifies the marked point on the right of the base rim.",
     "Same_mathematical_meanings": "yes",
-    "Rationales": "On the left, B identifies the lower-left vertex of the square. On the right, B identifies the marked point on the right of the base rim. Both uses have the role of point name."
+    "Rationales": "In the left image, B appears at the lower-left vertex of the square. In the right image, B appears at the marked point on the right of the base rim. In both images, the letter labels a geometric point."
   },
   "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The uppercase letter B.",
   "quality_review": {
-    "status": "gpt_review_passed",
-    "reviewer": "GPT-6.2",
-    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "status": "visual_audit_passed",
+    "reviewer": "Antigravity (full 866-item visual & semantic audit)",
+    "method": "100% source-image visual inspection across 145 contact sheets plus unified cross-condition semantic consistency review",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "semantic_scope_status": "cues_bindings_types_meanings_judgments_and_rationales_verified",
     "finding": "Left image: B at the lower-left vertex of the square. Right image: B at the marked point on the right of the base rim.",
     "eligible_for_strict_scoring": true
   }

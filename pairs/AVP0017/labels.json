@@ -1,5 +1,5 @@
 {
-  "Binding": "Left image: The angle at A between the tangent ray AB and the secant ray AC. Right image: The formula 36 − x² for the parabola.",
+  "Binding": "Left image: The angle at A between tangent segment AB and secant segment AC. Right image: The formula 36 − x² for the parabola.",
   "Mathematical_type": "Left image: angle. Right image: additive constant.",
   "Mathematical_meanings": "Left image: The marked angle measures 36 degrees. Right image: The quadratic function expression has constant term 36.",
   "Same_mathematical_meanings": "no",

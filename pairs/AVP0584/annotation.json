@@ -1,23 +1,23 @@
 {
   "pair_id": "AVP0584",
-  "schema_version": "0.10.1",
+  "schema_version": "1.0.0",
   "language": "en",
-  "authoring_id": "v10_1_AVP0584",
+  "authoring_id": "v11_AVP0584",
   "condition": "graphical_roles",
   "condition_name": "Mathematical roles of graphical elements",
   "subcondition": "oval_outline",
   "type_class": "same type",
-  "semantic_relation": "different_meaning",
-  "annotation_status": "ai_visually_reviewed_draft",
+  "semantic_relation": "same_meaning",
+  "annotation_status": "antigravity_visually_audited_v1",
   "target_count": 1,
   "target": {
-    "visual_information": "A closed oval with a solid outline.",
+    "visual_information": "A solid oval.",
     "left_evidence": "The closed curve through A1, A2, B1 and B2.",
     "right_evidence": "The plane oval through A1 at x = 4 and A2 at x = −4.",
-    "left_meaning": "The ellipse has horizontal semiaxis 5, as shown by the vertices at x = −5 and x = 5.",
+    "left_meaning": "The oval is the plotted ellipse centered at the origin with vertical semiaxis 3 and horizontal vertices A2 and A1 between ±4 and ±5.",
     "right_meaning": "The ellipse has horizontal semiaxis 4, as shown by the vertices at x = −4 and x = 4.",
-    "same_meaning": false,
-    "reason": "The left image shows the closed curve through A1, A2, B1 and B2. The right image shows the plane oval through A1 at x = 4 and A2 at x = −4. The marked horizontal vertices give semiaxis 5 on the left and 4 on the right, so the ellipses define different loci.",
+    "same_meaning": true,
+    "reason": "The left image shows the closed curve through A1, A2, B1 and B2. The right image shows the plane oval through A1 at x = 4 and A2 at x = −4. In both images, the solid oval represents a plotted ellipse centered at the origin on Cartesian axes; the specific semiaxis lengths belong to each image's local binding.",
     "left_binding": "The planar locus through the four labeled vertices A1, A2, B1 and B2.",
     "right_binding": "The planar locus through the four labeled vertices with A1 and A2 at x = ±4.",
     "left_type": "ellipse",
@@ -72,20 +72,20 @@
   "label": {
     "Binding": "Left image: The planar locus through the four labeled vertices A1, A2, B1 and B2. Right image: The planar locus through the four labeled vertices with A1 and A2 at x = ±4.",
     "Mathematical_type": "Left image: ellipse. Right image: ellipse.",
-    "Mathematical_meanings": "Left image: The ellipse has horizontal semiaxis 5, as shown by the vertices at x = −5 and x = 5. Right image: The ellipse has horizontal semiaxis 4, as shown by the vertices at x = −4 and x = 4.",
-    "Same_mathematical_meanings": "no",
-    "Rationales": "The left image shows the closed curve through A1, A2, B1 and B2. The right image shows the plane oval through A1 at x = 4 and A2 at x = −4. The marked horizontal vertices give semiaxis 5 on the left and 4 on the right, so the ellipses define different loci."
+    "Mathematical_meanings": "Left image: The oval is the plotted ellipse centered at the origin with vertical semiaxis 3 and horizontal vertices A2 and A1 between ±4 and ±5. Right image: The ellipse has horizontal semiaxis 4, as shown by the vertices at x = −4 and x = 4.",
+    "Same_mathematical_meanings": "yes",
+    "Rationales": "The left image shows the closed curve through A1, A2, B1 and B2. The right image shows the plane oval through A1 at x = 4 and A2 at x = −4. In both images, the solid oval represents a plotted ellipse centered at the origin on Cartesian axes; the specific semiaxis lengths belong to each image's local binding."
   },
-  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A closed oval with a solid outline.",
+  "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: A solid oval.",
   "quality_review": {
-    "status": "gpt_review_passed",
-    "reviewer": "GPT-6.2",
-    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "status": "visual_audit_passed",
+    "reviewer": "Antigravity (full 866-item visual & semantic audit)",
+    "method": "100% source-image visual inspection across 145 contact sheets plus unified cross-condition semantic consistency review",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "semantic_scope_status": "cues_bindings_types_meanings_judgments_and_rationales_verified",
     "finding": "Left image: The closed curve through A1, A2, B1 and B2. Right image: The plane oval through A1 at x = 4 and A2 at x = −4.",
     "eligible_for_strict_scoring": true
   }

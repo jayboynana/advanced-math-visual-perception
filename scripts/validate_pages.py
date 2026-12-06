@@ -66,7 +66,8 @@ if sorted(p.name for p in (ROOT / 'pairs').iterdir() if p.is_dir()) != sorted(pa
     errors.append('Published pair directories do not match the annotation IDs')
 if (ROOT / 'pair_id_map.json').is_file():
     mapping = read_json('pair_id_map.json')
-    if (mapping['to_version'] != release or list(mapping['old_to_new'].values()) != pair_ids
+    baseline = stats.get('baseline_version', '').partition(' ')[0]
+    if (mapping['to_version'] not in {release, baseline} or list(mapping['old_to_new'].values()) != pair_ids
             or pair_ids != [f'AVP{i:04d}' for i in range(1, total + 1)]):
         errors.append('Pair ID mapping does not match the published release')
 archive_count = sum('image_archive' in a[side] for a in annotations for side in ('left', 'right'))

@@ -3,17 +3,17 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 A shaded wedge.
 
 ## Visible evidence
 
-Left image: The red wedge at A between the two rays. Right image: The purple wedge at the sector vertex.
+Left image: The red wedge at A between segments AN and AP. Right image: The purple wedge at the sector vertex.
 
 ## Binding
 
-Left image: The angle at A between AP and the north ray. Right image: The central angle between the two radii of the sector.
+Left image: The angle at A between segment AP and vertical segment AN. Right image: The central angle between the two radii of the sector.
 
 ## Mathematical type
 
@@ -21,7 +21,7 @@ Left image: angle. Right image: angle.
 
 ## Mathematical meanings
 
-Left image: The wedge marks the angle between the two rays at A, measuring 45°. Right image: The wedge marks the angle between the two radii of the sector, measuring 36°.
+Left image: The wedge marks the angle between vertical segment AN and segment AP at A, measuring 45°. Right image: The wedge marks the angle between the two radii of the sector, measuring 36°.
 
 ## Same mathematical meanings
 

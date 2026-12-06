@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 A vertical dashed line.
 
@@ -13,7 +13,7 @@ Left image: The vertical dashed line HG through both bases of the trapezoid. Rig
 
 ## Binding
 
-Left image: Trapezoid ABCD and the line through H and G on its parallel bases. Right image: Triangle ABC along the line through apex A and point D on the base.
+Left image: Trapezoid ABDC and the line through H and G on its parallel bases. Right image: Triangle ABC along the line through apex A and point D on the base.
 
 ## Mathematical type
 

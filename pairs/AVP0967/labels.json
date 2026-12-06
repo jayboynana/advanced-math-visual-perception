@@ -1,7 +1,7 @@
 {
-  "Binding": "Left image: The middle black point on the horizontal ray. Right image: The point on the x-axis above B.",
+  "Binding": "Left image: The middle black point on the horizontal directed line. Right image: The point on the x-axis above B.",
   "Mathematical_type": "Left image: point. Right image: point.",
-  "Mathematical_meanings": "Left image: A identifies the middle black point on the horizontal ray. Right image: A identifies the point on the x-axis above B.",
+  "Mathematical_meanings": "Left image: A identifies the middle black point on the horizontal directed line. Right image: A identifies the point on the x-axis above B.",
   "Same_mathematical_meanings": "yes",
-  "Rationales": "On the left, A identifies the middle black point on the horizontal ray. On the right, A identifies the point on the x-axis above B. Both uses have the role of point name."
+  "Rationales": "In the left image, A appears at the middle black point on the horizontal directed line. In the right image, A appears at the point on the x-axis above B. In both images, the letter labels a geometric point."
 }

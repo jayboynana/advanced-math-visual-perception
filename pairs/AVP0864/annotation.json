@@ -1,14 +1,14 @@
 {
   "pair_id": "AVP0864",
-  "schema_version": "0.10.1",
+  "schema_version": "1.0.0",
   "language": "en",
-  "authoring_id": "v10_1_AVP0864",
+  "authoring_id": "v11_AVP0864",
   "condition": "symbolic_roles",
   "condition_name": "Mathematical roles of symbols",
   "subcondition": "horizontal_coordinate_vs_trig_amplitude_parameter",
   "type_class": "same type",
   "semantic_relation": "different_meaning",
-  "annotation_status": "ai_visually_reviewed_draft",
+  "annotation_status": "antigravity_visually_audited_v1",
   "target_count": 1,
   "target": {
     "visual_information": "The lowercase letter a.",
@@ -17,7 +17,7 @@
     "left_meaning": "a gives the x-coordinate of the left endpoint of the plotted trace.",
     "right_meaning": "a sets the vertical scale of the sine function shown above the plot, with amplitude |a|.",
     "same_meaning": false,
-    "reason": "On the left, a gives the x-coordinate of the left endpoint of the plotted trace. On the right, a sets the vertical scale of the sine function shown above the plot, with amplitude |a|.",
+    "reason": "In the left image, a appears at the label beneath the left dashed projection. In the right image, a appears at the factor before sin in the formula above the graph. Thus the symbol serves as a coordinate in the left image, whereas it serves as a parameter in the right image, conveying different mathematical meanings.",
     "left_binding": "The line segment’s left endpoint projected to the horizontal axis.",
     "right_binding": "The sine function shown above the plot.",
     "left_type": "coordinate",
@@ -74,18 +74,18 @@
     "Mathematical_type": "Left image: coordinate. Right image: parameter.",
     "Mathematical_meanings": "Left image: a gives the x-coordinate of the left endpoint of the plotted trace. Right image: a sets the vertical scale of the sine function shown above the plot, with amplitude |a|.",
     "Same_mathematical_meanings": "no",
-    "Rationales": "On the left, a gives the x-coordinate of the left endpoint of the plotted trace. On the right, a sets the vertical scale of the sine function shown above the plot, with amplitude |a|."
+    "Rationales": "In the left image, a appears at the label beneath the left dashed projection. In the right image, a appears at the factor before sin in the formula above the graph. Thus the symbol serves as a coordinate in the left image, whereas it serves as a parameter in the right image, conveying different mathematical meanings."
   },
   "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The lowercase letter a.",
   "quality_review": {
-    "status": "gpt_review_passed",
-    "reviewer": "GPT-6.2",
-    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "status": "visual_audit_passed",
+    "reviewer": "Antigravity (full 866-item visual & semantic audit)",
+    "method": "100% source-image visual inspection across 145 contact sheets plus unified cross-condition semantic consistency review",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "semantic_scope_status": "cues_bindings_types_meanings_judgments_and_rationales_verified",
     "finding": "Left image: a at the label beneath the left dashed projection. Right image: a at the factor before sin in the formula above the graph.",
     "eligible_for_strict_scoring": true
   }

@@ -1,5 +1,5 @@
 {
-  "Binding": "Left image: The angle at Y between YW and YX. Right image: The angle at A between the eastward ray and ray AC.",
+  "Binding": "Left image: The angle at Y between YW and YX. Right image: The angle at A between the eastward ray and dashed segment AC.",
   "Mathematical_type": "Left image: angle. Right image: angle.",
   "Mathematical_meanings": "Left image: 38° measures the angle at Y between YW and YX. Right image: 38° measures the angle between the eastward ray and AC.",
   "Same_mathematical_meanings": "yes",

@@ -3,5 +3,5 @@
   "Mathematical_type": "Left image: matrix. Right image: matrix.",
   "Mathematical_meanings": "Left image: A names the 2 × 2 decimal matrix. Right image: A names the leftmost of three matrices.",
   "Same_mathematical_meanings": "yes",
-  "Rationales": "On the left, A names the 2 × 2 decimal matrix. On the right, A names the leftmost of three matrices. Both uses have the role of matrix name."
+  "Rationales": "In the left image, A appears at the label before the 2 × 2 decimal matrix. In the right image, A appears at the label before the leftmost of three matrices. In both images, the letter names a matrix."
 }

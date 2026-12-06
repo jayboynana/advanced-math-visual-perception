@@ -3,9 +3,9 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
-The numeral 2 in the expressions x^2 and (x − 3)².
+The numeral 2 after ^ in x^2 (left) and the superscript 2 in (x − 3)² (right).
 
 ## Visible evidence
 

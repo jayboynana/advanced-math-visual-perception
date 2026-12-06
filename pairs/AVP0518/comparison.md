@@ -3,7 +3,7 @@
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The standalone number 1.
 
@@ -13,7 +13,7 @@ Left image: The notation 1 appears under the horizontal line at the left interse
 
 ## Binding
 
-Left image: The marked angle below the horizontal line at the left crossing. Right image: The marked angle at A between the horizontal rightward ray and ray AB.
+Left image: The marked angle below the horizontal line at the left junction. Right image: The marked angle at A between the horizontal segment through E and segment AB.
 
 ## Mathematical type
 

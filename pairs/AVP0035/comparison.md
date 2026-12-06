@@ -3,13 +3,13 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
-The raised numeral 2 in the expressions x² and (x − 2)².
+The superscript 2 in x² (left) and the superscript 2 in (x − 2)² (right).
 
 ## Visible evidence
 
-Left image: The notation x² appears in the blue expression f(x) = x². Right image: The notation (x − 2)² appears next to the upper-right branch formula.
+Left image: The notation x² appears in the blue expression f(x) = x². Right image: The notation (x − 2)² appears in the upper-right branch formula f(x) = (x − 2)².
 
 ## Binding
 

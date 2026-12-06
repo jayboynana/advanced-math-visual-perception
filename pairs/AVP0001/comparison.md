@@ -3,17 +3,17 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The notations π/4 and 45°.
 
 ## Visible evidence
 
-Left image: The angle label π/4 at the origin in the lower-left corner. Right image: The label 45° inside the red sector, above vertex A.
+Left image: The angle label π/4 at the origin in the lower-left corner. Right image: The label 45° above the red sector at vertex A.
 
 ## Binding
 
-Left image: The angle at the origin between the positive x-axis and ray OA. Right image: The angle at A between the northward ray and ray AP.
+Left image: The angle at the origin between the positive x-axis and the radius segment from the origin to A. Right image: The angle at A between vertical segment AN and segment AP.
 
 ## Mathematical type
 

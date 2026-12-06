@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 A horizontal double-headed arrow.
 
@@ -25,8 +25,8 @@ Left image: The double-headed arrow marks the combined horizontal extent of the 
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-The left image shows the horizontal double-headed arrow at the bottom. The double-headed arrow marks the combined horizontal extent of the two circles. The right image shows the horizontal arrow labeled 3 cm above the four-vertex figure. The double-headed arrow marks the length of diagonal BD. The endpoints of the two arrows select different mathematical dimensions.
+The left image shows the horizontal double-headed arrow at the bottom. The right image shows the horizontal arrow labeled 3 cm above the four-vertex figure. In both images, the horizontal double-headed arrow acts as a linear dimension marker indicating the spatial length or horizontal distance between its two marked endpoints.

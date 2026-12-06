@@ -3,13 +3,13 @@
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Visual feature
+## Shared or similar visual information
 
 The lowercase letter x.
 
 ## Visible evidence
 
-Left image: x at the right arrow of the axis passing through the hyperbola center. Right image: x at the right arrow on the horizontal axis under the ray.
+Left image: x at the right arrow of the axis passing through the hyperbola center. Right image: x at the right arrow on the horizontal axis of the first-quadrant line-segment plot.
 
 ## Binding
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-On the left, x names the horizontal coordinate axis. On the right, x names the horizontal coordinate axis. Both uses have the role of horizontal coordinate axis name.
+In the left image, x appears at the right arrow of the axis passing through the hyperbola center. In the right image, x appears at the right arrow on the horizontal axis of the first-quadrant line-segment plot. In both images, the letter labels the horizontal coordinate axis.

@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 An unfilled square outline.
 
@@ -13,7 +13,7 @@ Left image: The four-sided outline to the right of the two octagons. Right image
 
 ## Binding
 
-Left image: The separate polygon at the far right of the row. Right image: Lines k and ℓ at their upper intersection.
+Left image: The separate polygon at the far right of the row. Right image: Lines k and ℓ at their intersection.
 
 ## Mathematical type
 

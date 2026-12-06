@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The uppercase letter A.
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-On the left, A names the set inside the larger green circle, including its overlap with B. On the right, A names the set inside the left red circle, including its overlap with B. Both uses have the role of set name.
+In the left image, A appears at the label inside the larger green circle. In the right image, A appears at the label under the left circle containing 9 and 11 in its exclusive region. In both images, the letter names a set in a Venn diagram.

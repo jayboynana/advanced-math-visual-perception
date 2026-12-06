@@ -3,7 +3,7 @@
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The uppercase letter A.
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-On the left, A identifies the upper vertex of the triangle with the 78° interior construction. On the right, A names the first parenthesized matrix.
+In the left image, A appears at the upper vertex of the triangle with the 78° interior construction. In the right image, A appears at the label before the first parenthesized matrix. Thus the symbol serves as a point in the left image, whereas it serves as a matrix in the right image, conveying different mathematical meanings.

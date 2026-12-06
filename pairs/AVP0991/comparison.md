@@ -3,13 +3,13 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The lowercase letter x.
 
 ## Visible evidence
 
-Left image: x at the label beside the hypotenuse. Right image: x at the right tip of the horizontal axis under graph h.
+Left image: x at the label beside the hypotenuse. Right image: x at the right tip of the horizontal axis on the grid with piecewise-linear graph h.
 
 ## Binding
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-On the left, x denotes the unknown length of the hypotenuse of the right triangle. On the right, x names the horizontal coordinate axis.
+In the left image, x appears at the label beside the hypotenuse. In the right image, x appears at the right tip of the horizontal axis on the grid with piecewise-linear graph h. Thus the symbol serves as a length in the left image, whereas it serves as a coordinate axis in the right image, conveying different mathematical meanings.

@@ -3,5 +3,5 @@
   "Mathematical_type": "Left image: point. Right image: set element.",
   "Mathematical_meanings": "Left image: A identifies the lower-left corner of the rectangle. Right image: A identifies the top output element reached by the arrows from 1 and 4.",
   "Same_mathematical_meanings": "no",
-  "Rationales": "On the left, A identifies the lower-left corner of the rectangle. On the right, A identifies the top output element reached by the arrows from 1 and 4."
+  "Rationales": "In the left image, A appears at the lower-left corner of the rectangle. In the right image, A appears at the top element in the f(x) oval receiving arrows from 1 and 4. Thus the symbol serves as a point in the left image, whereas it serves as a set element in the right image, conveying different mathematical meanings."
 }

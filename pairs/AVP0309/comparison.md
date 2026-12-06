@@ -3,13 +3,13 @@
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 A small square at the junction of two lines.
 
 ## Visible evidence
 
-Left image: The square at D on the diagonal through A and C. Right image: The square at B where AB meets the triangle base.
+Left image: The square at D on the slanted side AC. Right image: The square at B where AB meets the triangle base.
 
 ## Binding
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-The left image shows the square at D on the diagonal through A and C, and the right image shows the square at B where AB meets the triangle base. In both images, the square at the junction marks a 90° angle between the indicated lines or segments.
+The left image shows the square at D on the slanted side AC, and the right image shows the square at B where AB meets the triangle base. In both images, the square at the junction marks a 90° angle between the indicated lines or segments.

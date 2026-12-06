@@ -3,5 +3,5 @@
   "Mathematical_type": "Left image: point. Right image: region.",
   "Mathematical_meanings": "Left image: B identifies the right endpoint of the horizontal leg. Right image: B names the smaller tilted square region attached to the triangle.",
   "Same_mathematical_meanings": "no",
-  "Rationales": "On the left, B identifies the right endpoint of the horizontal leg. On the right, B names the smaller tilted square region attached to the triangle."
+  "Rationales": "In the left image, B appears at the right endpoint of the horizontal leg. In the right image, B appears at the label inside the smaller tilted square. Thus the symbol serves as a point in the left image, whereas it serves as a region in the right image, conveying different mathematical meanings."
 }

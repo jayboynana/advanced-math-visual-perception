@@ -3,13 +3,13 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The lowercase letter b.
 
 ## Visible evidence
 
-Left image: b at the b° label at O beside the dashed flight segment. Right image: b at the factor multiplying x inside the sine argument.
+Left image: b at the b° label at O beside the solid flight segment. Right image: b at the factor multiplying x inside the sine argument.
 
 ## Binding
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-On the left, b denotes the unknown measure of the angle between due south from Sydney and the route to the plane. On the right, b scales the input and controls the period of the sine function shown above the plot.
+In the left image, b appears at the b° label at O beside the solid flight segment. In the right image, b appears at the factor multiplying x inside the sine argument. Thus the symbol serves as an angle in the left image, whereas it serves as a parameter in the right image, conveying different mathematical meanings.

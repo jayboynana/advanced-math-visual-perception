@@ -2,6 +2,6 @@
   "Binding": "Left image: The peak of the piecewise-linear graph at output 900. Right image: The point on the sloping graph at input 5 and output 12.",
   "Mathematical_type": "Left image: coordinate projection. Right image: coordinate projection.",
   "Mathematical_meanings": "Left image: The dashed line aligns the peak with its output value of 900. Right image: The dashed line reads off the output 12 at x = 5.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "The left image shows the dashed horizontal segment from 900 to the graph’s peak. The right image shows the dashed horizontal segment joining the sloped graph to the y-axis at 12. The left horizontal reference aligns with y = 900, and the right horizontal reference aligns with y = 12. The two lines specify different vertical levels."
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "The left image shows the dashed horizontal segment from 900 to the graph’s peak. The right image shows the dashed horizontal segment joining the sloped graph to the y-axis at 12. In both images, the horizontal dashed line projects a feature of the plotted graph onto the vertical axis to read its ordinate value."
 }

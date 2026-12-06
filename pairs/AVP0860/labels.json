@@ -3,5 +3,5 @@
   "Mathematical_type": "Left image: length. Right image: coordinate axis.",
   "Mathematical_meanings": "Left image: x denotes the unknown length of the vertical segment TR. Right image: x names the horizontal coordinate axis.",
   "Same_mathematical_meanings": "no",
-  "Rationales": "On the left, x denotes the unknown length of the vertical segment TR. On the right, x names the horizontal coordinate axis."
+  "Rationales": "In the left image, x appears at the label beside the vertical segment TR. In the right image, x appears at the right tip of the horizontal axis beside the V-shaped graph. Thus the symbol serves as a length in the left image, whereas it serves as a coordinate axis in the right image, conveying different mathematical meanings."
 }

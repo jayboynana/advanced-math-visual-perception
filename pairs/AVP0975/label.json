@@ -3,5 +3,5 @@
   "Mathematical_type": "Left image: point. Right image: point.",
   "Mathematical_meanings": "Left image: O names the coordinate origin, the point at the crossing of the axes beside the parabola. Right image: O names the coordinate origin where the x- and h-axes meet.",
   "Same_mathematical_meanings": "yes",
-  "Rationales": "On the left, O names the coordinate origin, the point at the crossing of the axes beside the parabola. On the right, O names the coordinate origin where the x- and h-axes meet. Both uses have the role of coordinate origin name."
+  "Rationales": "In the left image, O appears at the label at the crossing of the axes beside the parabola. In the right image, O appears at the label where the x and h axes meet. In both images, the letter O names the coordinate origin where the axes intersect."
 }

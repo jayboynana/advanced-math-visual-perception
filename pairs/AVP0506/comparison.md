@@ -3,7 +3,7 @@
 ![Left image](left.jpg)
 ![Right image](right.jpg)
 
-## Visual feature
+## Shared or similar visual information
 
 The standalone number 2.
 
@@ -13,7 +13,7 @@ Left image: The notation 2 appears beside the arc above line b. Right image: The
 
 ## Binding
 
-Left image: The angle above line b and to the left of the transversal c. Right image: The right marked angle between the ray that slopes upward to the left and the rightward ray.
+Left image: The angle above line b and to the left of the transversal c. Right image: The right marked angle between the segment sloping upward to the left and the rightward segment.
 
 ## Mathematical type
 

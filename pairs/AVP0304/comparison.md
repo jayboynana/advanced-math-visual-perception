@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 A circular arc.
 
@@ -13,7 +13,7 @@ Left image: The arc at the upper-right corner of the hexagon. Right image: The a
 
 ## Binding
 
-Left image: Interior angle 2 at the upper-right vertex of the hexagon. Right image: The angle at A between AP and the north ray.
+Left image: Interior angle 2 at the upper-right vertex of the hexagon. Right image: The angle at A between segment AP and vertical segment AN.
 
 ## Mathematical type
 
@@ -21,7 +21,7 @@ Left image: angle. Right image: angle.
 
 ## Mathematical meanings
 
-Left image: The arc identifies the interior angle labeled 2. Right image: The arc marks the 45-degree angle between AP and the north ray.
+Left image: The arc identifies the interior angle labeled 2. Right image: The arc marks the 45-degree angle between segment AP and vertical segment AN.
 
 ## Same mathematical meanings
 

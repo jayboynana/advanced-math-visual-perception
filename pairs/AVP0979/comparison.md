@@ -1,32 +1,32 @@
 # AVP0979 — Mathematical roles of symbols
 
-![Left image](left.png)
+![Left image](left.jpg)
 ![Right image](right.jpg)
 
-## Visual feature
+## Shared or similar visual information
 
 The lowercase letter a.
 
 ## Visible evidence
 
-Left image: a at the a° label on the wedge at O. Right image: a at the label under the left portion of the triangle base.
+Left image: a printed beside the triangle’s left sloping side. Right image: a at the label under the left portion of the triangle base.
 
 ## Binding
 
-Left image: The angle between due north and the route from the town to the clearing. Right image: The left segment of the triangle’s base.
+Left image: The triangle’s left sloping side. Right image: The left segment of the triangle’s base.
 
 ## Mathematical type
 
-Left image: angle. Right image: length.
+Left image: length. Right image: length.
 
 ## Mathematical meanings
 
-Left image: a denotes the unknown measure of the angle between due north and the route from the town to the clearing. Right image: a denotes the unknown length of the left segment of the triangle’s base.
+Left image: a denotes the unknown length of the triangle’s left sloping side. Right image: a denotes the unknown length of the left segment of the triangle’s base.
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-On the left, a denotes the unknown measure of the angle between due north and the route from the town to the clearing. On the right, a denotes the unknown length of the left segment of the triangle’s base.
+In the left image, a is printed beside the triangle’s left sloping side. In the right image, a appears at the label under the left portion of the triangle base. In both images, the letter denotes an unknown linear length in a geometric diagram.

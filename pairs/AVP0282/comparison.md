@@ -3,7 +3,7 @@
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 A horizontal double-headed arrow.
 
@@ -25,8 +25,8 @@ Left image: The double-headed arrow marks the horizontal separation of observati
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-The left image shows the horizontal arrow beneath the pair of sight lines. The double-headed arrow marks the horizontal separation of observation points A and B. The right image shows the double-headed horizontal arrow labeled y above the geometry. The double-headed arrow marks the full horizontal extent of the construction. The endpoints of the two arrows select different mathematical dimensions.
+The left image shows the horizontal arrow beneath the pair of sight lines. The right image shows the double-headed horizontal arrow labeled y above the geometry. In both images, the horizontal double-headed arrow acts as a linear dimension marker indicating the spatial length or horizontal distance between its two marked endpoints.

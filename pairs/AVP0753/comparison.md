@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 A horizontal dashed or dotted line.
 
@@ -25,8 +25,8 @@ Left image: The horizontal guide indicates that the oscillation is centered on y
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-The left image shows the orange dashed horizontal line through the tick at 1. The right image shows the pink dashed horizontal line through the marked point of height 3.3. The left horizontal reference aligns with y = 1, and the right horizontal reference aligns with y = 3.3. The two lines specify different vertical levels.
+The left image shows the orange dashed horizontal line through the tick at 1. The right image shows the pink dashed horizontal line through the marked point of height 3.3. In both images, the horizontal dashed line marks the midline (central equilibrium level) about which the periodic curve oscillates.

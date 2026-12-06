@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The lowercase letter y.
 
@@ -13,7 +13,7 @@ Left image: y at the wedge between the vertical dotted segment and the slanted s
 
 ## Binding
 
-Left image: The angle between the dashed vertical ray and the slanted side at C. Right image: The vertical coordinate axis.
+Left image: The angle between the vertical dotted segment and the slanted side at C. Right image: The vertical coordinate axis.
 
 ## Mathematical type
 
@@ -21,7 +21,7 @@ Left image: angle. Right image: coordinate axis.
 
 ## Mathematical meanings
 
-Left image: y denotes the unknown measure of the angle between the dashed vertical ray and the slanted side at C. Right image: y names the vertical coordinate axis.
+Left image: y denotes the unknown measure of the angle between the vertical dotted segment and the slanted side at C. Right image: y names the vertical coordinate axis.
 
 ## Same mathematical meanings
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-On the left, y denotes the unknown measure of the angle between the dashed vertical ray and the slanted side at C. On the right, y names the vertical coordinate axis.
+In the left image, y appears at the wedge between the vertical dotted segment and the slanted side. In the right image, y appears at the upper end of the vertical axis passing through points 1 and 3. Thus the symbol serves as an angle in the left image, whereas it serves as a coordinate axis in the right image, conveying different mathematical meanings.

@@ -3,7 +3,7 @@
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 A circular arc.
 
@@ -13,7 +13,7 @@ Left image: The large semicircular outline above the baseline. Right image: The 
 
 ## Binding
 
-Left image: The semicircular region that encloses the rectangle. Right image: The angle at A between AP and the north ray.
+Left image: The semicircular region that encloses the rectangle. Right image: The angle at A between segment AP and vertical segment AN.
 
 ## Mathematical type
 
@@ -21,7 +21,7 @@ Left image: boundary. Right image: angle.
 
 ## Mathematical meanings
 
-Left image: The arc is the curved boundary of the semicircular figure enclosing the rectangle. Right image: The arc marks the 45-degree angle between AP and the north ray.
+Left image: The arc is the curved boundary of the semicircular figure enclosing the rectangle. Right image: The arc marks the 45-degree angle between segment AP and vertical segment AN.
 
 ## Same mathematical meanings
 

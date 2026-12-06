@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The lowercase letter x.
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-On the left, x denotes the unknown measure of the angle CBO. On the right, x denotes the unknown measure of the interior angle ABC. Both uses have the role of unknown angle measure.
+In the left image, x appears at the x° label between BC and BO. In the right image, x appears at the x° label inside the top angle at B. In both images, the letter denotes an unknown angle measure.

@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The uppercase letter A.
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-On the left, A identifies the top of the left vertical side. On the right, A names the larger tilted square region attached to the triangle.
+In the left image, A appears at the top of the left vertical side. In the right image, A appears at the label inside the large tilted square. Thus the symbol serves as a point in the left image, whereas it serves as a region in the right image, conveying different mathematical meanings.

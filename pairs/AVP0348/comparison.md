@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The notations 36° (left) and 36 (right).
 
@@ -13,7 +13,7 @@ Left image: The label 36° is in the angle above AB at vertex A, outside the cir
 
 ## Binding
 
-Left image: The angle at A between tangent ray AB and secant ray AC. Right image: Segment PM, the horizontal leg.
+Left image: The angle at A between tangent segment AB and secant segment AC. Right image: Segment PM, the horizontal leg.
 
 ## Mathematical type
 

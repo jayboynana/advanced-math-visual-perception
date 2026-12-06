@@ -3,7 +3,7 @@
 ![Left image](left.jpg)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The uppercase letter A.
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-On the left, A identifies the upper-left vertex of the crossing triangles. On the right, A identifies the upper-left corner of the rectangle. Both uses have the role of point name.
+In the left image, A appears at the upper-left vertex of the crossing triangles. In the right image, A appears at the upper-left corner of the rectangle. In both images, the letter labels a geometric point.

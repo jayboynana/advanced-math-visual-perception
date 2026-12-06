@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The expressions π/4 (left) and (1/4)π (right).
 
@@ -13,7 +13,7 @@ Left image: The angle label π/4 at the origin. Right image: The first component
 
 ## Binding
 
-Left image: The angle at the origin between the positive x-axis and ray OA. Right image: The upper orange peak on the oscillating curve.
+Left image: The angle at the origin between the positive x-axis and the radius segment from the origin to A. Right image: The upper orange peak on the oscillating curve.
 
 ## Mathematical type
 
@@ -21,7 +21,7 @@ Left image: angle. Right image: coordinate.
 
 ## Mathematical meanings
 
-Left image: π/4 radians measures the angle from the positive x-axis to ray OA. Right image: π/4 is the x-coordinate of the upper orange peak.
+Left image: π/4 radians measures the angle from the positive x-axis to the radius segment from the origin to A. Right image: π/4 is the x-coordinate of the upper orange peak.
 
 ## Same mathematical meanings
 

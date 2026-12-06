@@ -3,9 +3,9 @@
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/285_A.jpg`
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
-A closed oval with a solid outline.
+A solid oval.
 
 ## Visible evidence
 
@@ -21,7 +21,7 @@ Left image: circle. Right image: ellipse.
 
 ## Mathematical meanings
 
-Left image: The oval is the perspective drawing of the top circular rim. Right image: The oval is the plotted ellipse with horizontal semiaxis 5 and vertical semiaxis 3.
+Left image: The oval is the perspective drawing of the top circular rim. Right image: The oval is the plotted ellipse centered at the origin with vertical semiaxis 3 and horizontal vertices A2 and A1 between ±4 and ±5.
 
 ## Same mathematical meanings
 

@@ -3,13 +3,13 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The lowercase letter a.
 
 ## Visible evidence
 
-Left image: a at the label under the first marked position on the horizontal axis. Right image: a at the label beneath the left dashed projection.
+Left image: a at the label above the first marked tick on the horizontal axis. Right image: a at the label beneath the left dashed projection.
 
 ## Binding
 
@@ -25,8 +25,8 @@ Left image: a marks a reference input on the horizontal axis. Right image: a giv
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-On the left, a marks a reference input on the horizontal axis. On the right, a gives the x-coordinate of the left endpoint of the plotted trace. Both are in the coordinate category, with different roles as reference input coordinate and left endpoint coordinate.
+In the left image, a appears at the label above the first marked tick on the horizontal axis. In the right image, a appears at the label beneath the left dashed projection. In both images, the letter denotes a horizontal-axis coordinate on a function plot.

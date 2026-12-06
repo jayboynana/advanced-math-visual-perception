@@ -1,5 +1,5 @@
 {
-  "Binding": "Left image: The angle between BA and the leftward ray of line b at B. Right image: The left marked angle between the leftward horizontal ray and the ray that slopes upward to the left.",
+  "Binding": "Left image: The angle between BA and the leftward ray of line b at B. Right image: The left marked angle between the leftward horizontal segment and the segment that slopes upward to the left.",
   "Mathematical_type": "Left image: angle identifier. Right image: angle identifier.",
   "Mathematical_meanings": "Left image: 1 names the angle marked at B. Right image: 1 names the left marked angle.",
   "Same_mathematical_meanings": "yes",

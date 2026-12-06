@@ -3,17 +3,17 @@
 ![Left image](left.jpg)
 ![Right image](right.jpg)
 
-## Visual feature
+## Shared or similar visual information
 
 The uppercase letter A.
 
 ## Visible evidence
 
-Left image: A at the middle black point on the horizontal ray. Right image: A at the upper vertex of the triangle with the 78° interior construction.
+Left image: A at the middle black point on the horizontal directed line. Right image: A at the upper vertex of the triangle with the 78° interior construction.
 
 ## Binding
 
-Left image: The middle black point on the horizontal ray. Right image: The upper vertex of the triangle with the 78° interior construction.
+Left image: The middle black point on the horizontal directed line. Right image: The upper vertex of the triangle with the 78° interior construction.
 
 ## Mathematical type
 
@@ -21,7 +21,7 @@ Left image: point. Right image: point.
 
 ## Mathematical meanings
 
-Left image: A identifies the middle black point on the horizontal ray. Right image: A identifies the upper vertex of the triangle with the 78° interior construction.
+Left image: A identifies the middle black point on the horizontal directed line. Right image: A identifies the upper vertex of the triangle with the 78° interior construction.
 
 ## Same mathematical meanings
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-On the left, A identifies the middle black point on the horizontal ray. On the right, A identifies the upper vertex of the triangle with the 78° interior construction. Both uses have the role of point name.
+In the left image, A appears at the middle black point on the horizontal directed line. In the right image, A appears at the upper vertex of the triangle with the 78° interior construction. In both images, the letter labels a geometric point.

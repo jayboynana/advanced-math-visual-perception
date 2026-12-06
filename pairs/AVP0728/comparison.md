@@ -3,9 +3,9 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
-A region shaded with a single fill color.
+A shaded region.
 
 ## Visible evidence
 
@@ -13,7 +13,7 @@ Left image: The cyan triangle with three 3 cm side labels. Right image: The red 
 
 ## Binding
 
-Left image: The equilateral triangle with sides labeled 3 cm. Right image: The angle at A between the vertical north ray and ray AP.
+Left image: The equilateral triangle with sides labeled 3 cm. Right image: The angle at A between vertical segment AN and segment AP.
 
 ## Mathematical type
 
@@ -21,7 +21,7 @@ Left image: region. Right image: angle.
 
 ## Mathematical meanings
 
-Left image: The shading designates the entire area inside the equilateral triangle. Right image: The shading highlights the angle between the northward ray and ray AP.
+Left image: The shading designates the entire area inside the equilateral triangle. Right image: The shading highlights the angle between vertical segment AN and segment AP.
 
 ## Same mathematical meanings
 

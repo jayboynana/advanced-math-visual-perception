@@ -3,5 +3,5 @@
   "Mathematical_type": "Left image: matrix. Right image: point.",
   "Mathematical_meanings": "Left image: B names the right bracketed array. Right image: B identifies the right endpoint of the horizontal leg.",
   "Same_mathematical_meanings": "no",
-  "Rationales": "On the left, B names the right bracketed array. On the right, B identifies the right endpoint of the horizontal leg."
+  "Rationales": "In the left image, B appears at the letter before the right bracketed array. In the right image, B appears at the right endpoint of the horizontal leg. Thus the symbol serves as a matrix in the left image, whereas it serves as a point in the right image, conveying different mathematical meanings."
 }

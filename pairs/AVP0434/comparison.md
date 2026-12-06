@@ -3,9 +3,9 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
-The notation 3.000000 on the left and the numeral 3 without a minus sign on the right.
+The notations 3.000000 (left) and positive 3 (right).
 
 ## Visible evidence
 

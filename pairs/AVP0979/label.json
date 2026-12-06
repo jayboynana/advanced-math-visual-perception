@@ -1,7 +1,7 @@
 {
-  "Binding": "Left image: The angle between due north and the route from the town to the clearing. Right image: The left segment of the triangle’s base.",
-  "Mathematical_type": "Left image: angle. Right image: length.",
-  "Mathematical_meanings": "Left image: a denotes the unknown measure of the angle between due north and the route from the town to the clearing. Right image: a denotes the unknown length of the left segment of the triangle’s base.",
-  "Same_mathematical_meanings": "no",
-  "Rationales": "On the left, a denotes the unknown measure of the angle between due north and the route from the town to the clearing. On the right, a denotes the unknown length of the left segment of the triangle’s base."
+  "Binding": "Left image: The triangle’s left sloping side. Right image: The left segment of the triangle’s base.",
+  "Mathematical_type": "Left image: length. Right image: length.",
+  "Mathematical_meanings": "Left image: a denotes the unknown length of the triangle’s left sloping side. Right image: a denotes the unknown length of the left segment of the triangle’s base.",
+  "Same_mathematical_meanings": "yes",
+  "Rationales": "In the left image, a is printed beside the triangle’s left sloping side. In the right image, a appears at the label under the left portion of the triangle base. In both images, the letter denotes an unknown linear length in a geometric diagram."
 }

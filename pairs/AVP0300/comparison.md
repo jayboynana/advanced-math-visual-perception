@@ -3,7 +3,7 @@
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/349_A.jpg`
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 A dashed curve.
 
@@ -13,7 +13,7 @@ Left image: The dashed part of the bottom rim, behind the solid front arc. Right
 
 ## Binding
 
-Left image: The lower circular rim of the cylinder. Right image: The magenta parabola labeled g.
+Left image: The lower circular rim of the cylinder. Right image: The downward-opening dashed magenta parabola labeled g.
 
 ## Mathematical type
 

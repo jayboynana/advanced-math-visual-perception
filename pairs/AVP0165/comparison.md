@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 A horizontal double-headed arrow.
 
@@ -25,8 +25,8 @@ Left image: The double-headed arrow marks the length of the rhombus’s horizont
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-The left image shows the lower horizontal arrow labeled 2x. The double-headed arrow marks the length of the rhombus’s horizontal diagonal. The right image shows the double-headed horizontal arrow beneath the triangle. The double-headed arrow marks the length of base BC. The endpoints of the two arrows select different mathematical dimensions.
+The left image shows the lower horizontal arrow labeled 2x. The right image shows the double-headed horizontal arrow beneath the triangle. In both images, the horizontal double-headed arrow acts as a linear dimension marker indicating the spatial length or horizontal distance between its two marked endpoints.

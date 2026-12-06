@@ -3,7 +3,7 @@
 ![Left image](left.png)
 [Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/107_A.jpg`
 
-## Visual feature
+## Shared or similar visual information
 
 A solid straight line sloping upward from left to right.
 
@@ -25,8 +25,8 @@ Left image: The straight graph represents a function with a positive slope and c
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-The left image shows the cyan rising straight trace with y-intercept −1. The right image shows the oblique straight trace rising across both coordinate axes. The left graph meets the vertical axis at y = −1, while the right graph meets the vertical axis above the origin. The straight traces share a function type and encode different intercepts.
+The left image shows the cyan rising straight trace with y-intercept −1. The right image shows the oblique straight trace rising across both coordinate axes. In both images, the upward-sloping straight line represents the plotted graph of an increasing linear function on coordinate axes; the specific slope and intercept belong to each image's local binding.

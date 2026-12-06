@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Visual feature
+## Shared or similar visual information
 
 The number 40°.
 
@@ -13,7 +13,7 @@ Left image: The notation 40° appears next to the shaded wedge at the sector ver
 
 ## Binding
 
-Left image: The angle at the left vertex of the sector between its two radii. Right image: The angle at O between rays OD and OC.
+Left image: The angle at the left vertex of the sector between its two radii. Right image: The angle at O between segments OD and OC.
 
 ## Mathematical type
 
@@ -21,7 +21,7 @@ Left image: angle. Right image: angle.
 
 ## Mathematical meanings
 
-Left image: 40° measures the angle between the sector radii. Right image: 40° measures the angle at O formed by rays OD and OC.
+Left image: 40° measures the angle between the sector radii. Right image: 40° measures the angle at O formed by segments OD and OC.
 
 ## Same mathematical meanings
 

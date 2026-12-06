@@ -3,5 +3,5 @@
   "Mathematical_type": "Left image: angle identifier. Right image: region.",
   "Mathematical_meanings": "Left image: A identifies the angle below the upper horizontal line, to the left of the transversal. Right image: A names the larger tilted square region attached to the triangle.",
   "Same_mathematical_meanings": "no",
-  "Rationales": "On the left, A identifies the angle below the upper horizontal line, to the left of the transversal. On the right, A names the larger tilted square region attached to the triangle."
+  "Rationales": "In the left image, A appears at the angle arc below the upper horizontal line. In the right image, A appears at the label inside the large tilted square. Thus the symbol serves as an angle identifier in the left image, whereas it serves as a region in the right image, conveying different mathematical meanings."
 }

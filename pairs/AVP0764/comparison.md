@@ -3,7 +3,7 @@
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/1291_A.jpg`
 [Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/1655_A.jpg`
 
-## Visual feature
+## Shared or similar visual information
 
 A horizontal dashed or dotted line.
 
@@ -25,8 +25,8 @@ Left image: The dashed line aligns the junction with its output of 2. Right imag
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-The left image shows the dashed horizontal segment from S = 2 to the junction of the curved and sloping pieces. The right image shows the horizontal dashed segment from 78 to the graph’s left plateau corner. The left horizontal reference aligns with S = 2, and the right horizontal reference aligns with y = 78 cm². The two lines specify different vertical levels.
+The left image shows the dashed horizontal segment from S = 2 to the junction of the curved and sloping pieces. The right image shows the horizontal dashed segment from 78 to the graph’s left plateau corner. In both images, the horizontal dashed line projects a feature of the plotted graph onto the vertical axis to read its ordinate value.

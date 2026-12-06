@@ -3,5 +3,5 @@
   "Mathematical_type": "Left image: coordinate. Right image: parameter.",
   "Mathematical_meanings": "Left image: a marks a reference input on the horizontal axis. Right image: a sets the vertical scale of the sine function shown above the plot, with amplitude |a|.",
   "Same_mathematical_meanings": "no",
-  "Rationales": "On the left, a marks a reference input on the horizontal axis. On the right, a sets the vertical scale of the sine function shown above the plot, with amplitude |a|."
+  "Rationales": "In the left image, a appears at the label above the first marked tick on the horizontal axis. In the right image, a appears at the factor before sin in the formula above the graph. Thus the symbol serves as a coordinate in the left image, whereas it serves as a parameter in the right image, conveying different mathematical meanings."
 }

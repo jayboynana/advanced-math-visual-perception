@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Visual feature
+## Shared or similar visual information
 
 A small square at the junction of two lines.
 
@@ -13,7 +13,7 @@ Left image: The square beside the vertical projection at the horizontal axis, le
 
 ## Binding
 
-Left image: The vertical projection from the blue point and the horizontal x-axis at x = −4. Right image: The two interior segments, one descending to the lower-right corner and the other running from M to the upper-right corner.
+Left image: The vertical projection from the blue point and the horizontal axis at −4. Right image: The two interior segments, one descending to the lower-right corner and the other running from M to the upper-right corner.
 
 ## Mathematical type
 

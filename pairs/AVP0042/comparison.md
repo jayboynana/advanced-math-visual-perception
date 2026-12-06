@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The notations 41 ft (left) and 41° (right).
 
@@ -13,7 +13,7 @@ Left image: The notation 41 ft appears above the trapezoid. Right image: The not
 
 ## Binding
 
-Left image: The upper horizontal base of the trapezoid. Right image: The angle at B between the westward ray and ray BC.
+Left image: The upper horizontal base of the trapezoid. Right image: The angle at B between the horizontal dashed segment BA and dashed segment BC.
 
 ## Mathematical type
 

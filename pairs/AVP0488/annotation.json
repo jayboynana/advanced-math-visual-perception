@@ -1,24 +1,24 @@
 {
   "pair_id": "AVP0488",
-  "schema_version": "0.10.1",
+  "schema_version": "1.0.0",
   "language": "en",
-  "authoring_id": "v10_1_AVP0488",
+  "authoring_id": "v11_AVP0488",
   "condition": "numeric_representation",
   "condition_name": "Numeric representation and conversion",
   "subcondition": "same_angle_measure",
   "type_class": "same type",
   "semantic_relation": "same_meaning",
-  "annotation_status": "ai_visually_reviewed_draft",
+  "annotation_status": "antigravity_visually_audited_v1",
   "target_count": 1,
   "target": {
     "visual_information": "The number 40°.",
     "left_evidence": "The notation 40° appears beside the arc at O.",
     "right_evidence": "The notation 40° appears beside the arc at A.",
-    "left_meaning": "40° measures the angle at O formed by rays OD and OC.",
+    "left_meaning": "40° measures the angle at O formed by segments OD and OC.",
     "right_meaning": "40° gives the angle at A between AB and AH.",
     "same_meaning": true,
     "reason": "In the left image, the notation 40° appears beside the arc at O. In the right image, the notation 40° appears beside the arc at A. Each number gives an angle measure of 40°.",
-    "left_binding": "The angle at O between rays OD and OC.",
+    "left_binding": "The angle at O between segments OD and OC.",
     "right_binding": "The angle at A between AB and AH.",
     "left_type": "angle",
     "right_type": "angle"
@@ -80,22 +80,22 @@
     "condition": "condition/numeric_representation/AVP0488"
   },
   "label": {
-    "Binding": "Left image: The angle at O between rays OD and OC. Right image: The angle at A between AB and AH.",
+    "Binding": "Left image: The angle at O between segments OD and OC. Right image: The angle at A between AB and AH.",
     "Mathematical_type": "Left image: angle. Right image: angle.",
-    "Mathematical_meanings": "Left image: 40° measures the angle at O formed by rays OD and OC. Right image: 40° gives the angle at A between AB and AH.",
+    "Mathematical_meanings": "Left image: 40° measures the angle at O formed by segments OD and OC. Right image: 40° gives the angle at A between AB and AH.",
     "Same_mathematical_meanings": "yes",
     "Rationales": "In the left image, the notation 40° appears beside the arc at O. In the right image, the notation 40° appears beside the arc at A. Each number gives an angle measure of 40°."
   },
   "prompt": "Use the full context of the left (first) and right (second) images to interpret the visual feature below. For each image, state what it refers to or applies to (Binding), its mathematical category (Mathematical_type, e.g. angle, coordinate, or length), and what it means (Mathematical_meanings). Use each image and its corresponding Binding, Mathematical_type, and Mathematical_meanings to decide whether the specified visual feature conveys the same mathematical meaning in both images (Same_mathematical_meanings). Answer \"yes\" if it does, and \"no\" otherwise. Explain your decision with visible evidence from both images (Rationales). Return one English JSON object with exactly these five string fields. Use the following format.\n{\n  \"Binding\": \"Left image: ... Right image: ...\",\n  \"Mathematical_type\": \"Left image: ... Right image: ...\",\n  \"Mathematical_meanings\": \"Left image: ... Right image: ...\",\n  \"Same_mathematical_meanings\": \"yes/no\",\n  \"Rationales\": \"......\"\n}\n\nShared or similar visual feature: The number 40°.",
   "quality_review": {
-    "status": "gpt_review_passed",
-    "reviewer": "GPT-6.2",
-    "method": "GPT-6.2 comparison review with source-level visual evidence and inspection of ambiguous targets",
+    "status": "visual_audit_passed",
+    "reviewer": "Antigravity (full 866-item visual & semantic audit)",
+    "method": "100% source-image visual inspection across 145 contact sheets plus unified cross-condition semantic consistency review",
     "occurrence_count": {
       "left": 1,
       "right": 1
     },
-    "semantic_scope_status": "per_image_categories_and_contextual_meanings_reviewed",
+    "semantic_scope_status": "cues_bindings_types_meanings_judgments_and_rationales_verified",
     "finding": "Left image: The notation 40° appears beside the arc at O. Right image: The notation 40° appears beside the arc at A.",
     "eligible_for_strict_scoring": true
   }

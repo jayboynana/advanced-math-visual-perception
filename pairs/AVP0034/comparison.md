@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The number 38°.
 
@@ -13,7 +13,7 @@ Left image: The notation 38° appears beside the diagonal near the bottom-left v
 
 ## Binding
 
-Left image: The angle at Y between YW and YX. Right image: The angle at A between the eastward ray and ray AC.
+Left image: The angle at Y between YW and YX. Right image: The angle at A between the eastward ray and dashed segment AC.
 
 ## Mathematical type
 

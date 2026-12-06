@@ -1,7 +1,7 @@
 {
   "Binding": "Left image: The rim of the squat cylinder’s top circular face. Right image: The planar locus through the four labeled vertices A1, A2, B1 and B2.",
   "Mathematical_type": "Left image: circle. Right image: ellipse.",
-  "Mathematical_meanings": "Left image: The oval is the perspective drawing of the top circular rim. Right image: The oval is the plotted ellipse with horizontal semiaxis 5 and vertical semiaxis 3.",
+  "Mathematical_meanings": "Left image: The oval is the perspective drawing of the top circular rim. Right image: The oval is the plotted ellipse centered at the origin with vertical semiaxis 3 and horizontal vertices A2 and A1 between ±4 and ±5.",
   "Same_mathematical_meanings": "no",
   "Rationales": "In the left image, the feature shows a circular rim of a solid in perspective, as shown by the continuous oval at the top of the squat cylinder. In the right image, it traces a planar ellipse on coordinate axes, as shown by the closed curve through A1, A2, B1 and B2."
 }

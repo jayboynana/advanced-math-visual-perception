@@ -3,13 +3,13 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The lowercase letter x.
 
 ## Visible evidence
 
-Left image: x at the right tip of the horizontal axis under graph h. Right image: x at the right end of the horizontal axis passing through a circle.
+Left image: x at the right tip of the horizontal axis on the grid with piecewise-linear graph h. Right image: x at the right end of the horizontal axis passing through a circle.
 
 ## Binding
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-On the left, x names the horizontal coordinate axis. On the right, x names the horizontal coordinate axis. Both uses have the role of horizontal coordinate axis name.
+In the left image, x appears at the right tip of the horizontal axis on the grid with piecewise-linear graph h. In the right image, x appears at the right end of the horizontal axis passing through a circle. In both images, the letter labels the horizontal coordinate axis.

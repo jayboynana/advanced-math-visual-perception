@@ -3,5 +3,5 @@
   "Mathematical_type": "Left image: function. Right image: function.",
   "Mathematical_meanings": "Left image: f names the function graphed as the cyan parabola y = 5x − x². Right image: f names the absolute-value function f(x) = |2x − 3| + 1.",
   "Same_mathematical_meanings": "yes",
-  "Rationales": "On the left, f names the function graphed as the cyan parabola y = 5x − x². On the right, f names the absolute-value function f(x) = |2x − 3| + 1. Both uses have the role of function name."
+  "Rationales": "In the left image, f appears at the label beside the cyan parabola. In the right image, f appears at the f in the absolute-value formula beside the blue V. In both images, the letter names a mathematical function."
 }

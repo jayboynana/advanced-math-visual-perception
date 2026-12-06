@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The decimal labels 8.5 (left) and −8.5 (right).
 
@@ -13,7 +13,7 @@ Left image: The label 8.5 beside the short side on the left of the triangle. Rig
 
 ## Binding
 
-Left image: The left sloping leg leading to the right-angle marker of triangle P. Right image: The lower orange point at the trough of the oscillating curve.
+Left image: The left sloping leg leading to the right-angle marker of the right triangle with hypotenuse labeled P. Right image: The lower orange point at the trough of the oscillating curve.
 
 ## Mathematical type
 

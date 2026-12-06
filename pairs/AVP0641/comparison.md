@@ -3,7 +3,7 @@
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/265_A.jpg`
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 A solid straight line sloping downward from left to right.
 
@@ -25,8 +25,8 @@ Left image: The straight graph represents a function with a negative slope and c
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-The left image shows the falling line crossing each axis at its mark labeled 1. The right image shows the cyan falling line crossing the y-axis at 2 and x-axis at 1. The left graph meets the vertical axis at y = 1, while the right graph meets the vertical axis at y = 2. The straight traces share a function type and encode different intercepts.
+The left image shows the falling line crossing each axis at its mark labeled 1. The right image shows the cyan falling line crossing the y-axis at 2 and x-axis at 1. In both images, the downward-sloping straight line represents the plotted graph of a decreasing linear function on coordinate axes; the specific slope and intercept belong to each image's local binding.

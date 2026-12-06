@@ -3,9 +3,9 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
-The raised numeral 2 in the expressions x² and (x − 3)².
+The superscript 2 in x² (left) and the superscript 2 in (x − 3)² (right).
 
 ## Visible evidence
 

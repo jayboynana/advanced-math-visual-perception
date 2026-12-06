@@ -3,9 +3,9 @@
 ![Left image](left.png)
 [Right image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/16_A.jpg`
 
-## Visual feature
+## Shared or similar visual information
 
-A smooth U-shaped curve.
+A U-shaped curve.
 
 ## Visible evidence
 
@@ -25,8 +25,8 @@ Left image: The trace plots a function whose minimum is at the origin. Right ima
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-The left image shows the U-shaped trace with its lowest point at the origin. The right image shows the U-shaped trace with its lowest point where the curve touches the horizontal axis at x = −1. Their lowest points occupy different coordinates, so the curves encode different input-to-output assignments.
+The left image shows the U-shaped trace with its lowest point at the origin. The right image shows the U-shaped trace with its lowest point where the curve touches the horizontal axis at x = −1. In both images, the U-shaped curve represents the plotted graph of a convex quadratic/parabolic function on Cartesian axes; the specific vertex coordinates belong to each image's local binding.

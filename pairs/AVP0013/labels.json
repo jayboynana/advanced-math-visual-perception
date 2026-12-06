@@ -1,5 +1,5 @@
 {
-  "Binding": "Left image: The left sloping leg leading to the right-angle marker of triangle P. Right image: The lower orange point at the trough of the oscillating curve.",
+  "Binding": "Left image: The left sloping leg leading to the right-angle marker of the right triangle with hypotenuse labeled P. Right image: The lower orange point at the trough of the oscillating curve.",
   "Mathematical_type": "Left image: length. Right image: coordinate.",
   "Mathematical_meanings": "Left image: 8.5 gives the length of the left leg of the right triangle. Right image: The function's trough point has negative y-coordinate −8.5.",
   "Same_mathematical_meanings": "no",

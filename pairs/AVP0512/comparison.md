@@ -3,17 +3,17 @@
 ![Left image](left.jpg)
 ![Right image](right.jpg)
 
-## Visual feature
+## Shared or similar visual information
 
 The standalone number 1.
 
 ## Visible evidence
 
-Left image: The notation 1 appears to the left of the oblique ray. Right image: The notation 1 appears at B beside the arc above line b.
+Left image: The notation 1 appears to the left of the oblique segment. Right image: The notation 1 appears at B beside the arc above line b.
 
 ## Binding
 
-Left image: The left marked angle between the leftward horizontal ray and sloped ray at their common vertex. Right image: The angle between BA and the leftward ray of line b at B.
+Left image: The left marked angle between the leftward horizontal segment and the sloped segment at their common vertex. Right image: The angle between BA and the leftward ray of line b at B.
 
 ## Mathematical type
 

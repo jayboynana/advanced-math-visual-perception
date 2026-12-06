@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.jpg)
 
-## Visual feature
+## Shared or similar visual information
 
 The number 15.
 
@@ -13,7 +13,7 @@ Left image: The notation 15 appears above the sloping side opposite the right-an
 
 ## Binding
 
-Left image: The hypotenuse opposite the red right-angle marker. Right image: The flat portion of the graph between the two sloping segments.
+Left image: The hypotenuse opposite the pink right-angle marker. Right image: The flat portion of the graph between the two sloping segments.
 
 ## Mathematical type
 

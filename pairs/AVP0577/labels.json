@@ -1,5 +1,5 @@
 {
-  "Binding": "Left image: The angle at M between ray MP and the southward ray MS. Right image: The annulus between the circles of radii 7 and 5.",
+  "Binding": "Left image: The angle at M between segment MP and the southward ray MS. Right image: The annulus between the circles of radii 7 and 5.",
   "Mathematical_type": "Left image: angle. Right image: region.",
   "Mathematical_meanings": "Left image: The shading highlights the 50° angle between MP and MS. Right image: The shading designates the annular area inside the outer circle and outside the inner circle.",
   "Same_mathematical_meanings": "no",

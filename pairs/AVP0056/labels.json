@@ -1,5 +1,5 @@
 {
-  "Binding": "Left image: The angle at C between CA and CB. Right image: The angle at B between the westward ray and ray BC.",
+  "Binding": "Left image: The angle at C between CA and CB. Right image: The angle at B between the horizontal dashed segment BA and dashed segment BC.",
   "Mathematical_type": "Left image: angle. Right image: angle.",
   "Mathematical_meanings": "Left image: 53° measures the marked angle between CA and CB. Right image: 53° measures the angle between the westward ray and BC.",
   "Same_mathematical_meanings": "yes",

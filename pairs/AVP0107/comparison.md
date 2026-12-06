@@ -3,7 +3,7 @@
 [Left image in official archive](https://raw.githubusercontent.com/Nefefilibata/VisioMath/4a912153e110001da261917902e1d3cc163b7c6a/data/images.zip) · `images/577_A.jpg`
 ![Right image](right.jpg)
 
-## Visual feature
+## Shared or similar visual information
 
 An upward-pointing arrow on a vertical line.
 

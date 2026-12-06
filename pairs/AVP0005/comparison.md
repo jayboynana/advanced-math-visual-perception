@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The fraction 1/5 (left) and the decimal 0.2 (right).
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-The left 1/5 is followed by cm and lies next to the arrow from the circle’s center to its rim. The right 0.2 is the first entry of the marked point’s coordinate pair. The digits express equal real numbers and refer to different quantities.
+The left 1/5 is followed by cm and lies next to the arrow from the circle’s center to its rim. The right 0.2 is the first entry of the marked point’s coordinate pair. Although the two notations represent equal numerical values, they refer to different mathematical quantities.

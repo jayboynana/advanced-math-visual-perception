@@ -3,9 +3,9 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
-A circular outline with an unfilled interior.
+A hollow circle.
 
 ## Visible evidence
 

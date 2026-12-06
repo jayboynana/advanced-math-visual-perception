@@ -3,7 +3,7 @@
 ![Left image](left.jpg)
 ![Right image](right.jpg)
 
-## Visual feature
+## Shared or similar visual information
 
 The standalone number 1.
 
@@ -13,7 +13,7 @@ Left image: The notation 1 appears beside the left wedge at the common vertex. R
 
 ## Binding
 
-Left image: The left marked angle between the leftward horizontal ray and the ray that slopes upward to the left. Right image: The interior angle at the upper-left vertex of the parallelogram.
+Left image: The left marked angle between the leftward horizontal segment and the segment that slopes upward to the left. Right image: The interior angle at the upper-left vertex of the parallelogram.
 
 ## Mathematical type
 

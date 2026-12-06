@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The lowercase letter y.
 
@@ -29,4 +29,4 @@ yes
 
 ## Rationales
 
-On the left, y names the vertical coordinate axis. On the right, y names the vertical coordinate axis. Both uses have the role of vertical coordinate axis name.
+In the left image, y appears at the top of the vertical axis on the hyperbola diagram. In the right image, y appears at the upper arrow above the trigonometric curves. In both images, the letter labels the vertical coordinate axis.

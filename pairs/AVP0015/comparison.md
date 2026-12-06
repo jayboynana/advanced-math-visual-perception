@@ -3,9 +3,9 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
-The number −3 as a complete entry inside parentheses in each image.
+The coordinate entry −3 inside parentheses.
 
 ## Visible evidence
 

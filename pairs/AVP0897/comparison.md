@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The lowercase letter x.
 
@@ -25,8 +25,8 @@ Left image: x denotes the unknown length of the lower leg of the right triangle.
 
 ## Same mathematical meanings
 
-no
+yes
 
 ## Rationales
 
-On the left, x denotes the unknown length of the lower leg of the right triangle. On the right, x denotes the unknown length of the altitude from the right-angle vertex to the hypotenuse. Both are in the length category, with different roles as right-triangle leg length and length of the altitude to the hypotenuse.
+In the left image, x appears at the label beside the lower leg of the right triangle. In the right image, x appears at the label beside the perpendicular from the lower-left vertex to the hypotenuse. In both images, the letter denotes an unknown linear length in a geometric diagram.

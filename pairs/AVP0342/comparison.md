@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The notations 2 (left) and −2 (right).
 
@@ -29,4 +29,4 @@ no
 
 ## Rationales
 
-In the left image, the notation 2 appears in the top-right cell of matrix B. In the right image, the notation −2 appears in the bottom-left cell of matrix A. Each number is a matrix entry, and the entries have opposite signs.
+In the left image, the notation 2 appears in the top-right cell of matrix B. In the right image, the notation −2 appears in the bottom-left cell of matrix A. Although both numbers are matrix entries, they carry opposite signs and therefore have different values.

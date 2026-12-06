@@ -3,7 +3,7 @@
 ![Left image](left.png)
 ![Right image](right.png)
 
-## Visual feature
+## Shared or similar visual information
 
 The notations 20 (left) and 20° (right).
 
@@ -13,7 +13,7 @@ Left image: The notation 20 appears beside the sloping side opposite the pink sq
 
 ## Binding
 
-Left image: The hypotenuse opposite the red right-angle marker. Right image: The angle at Z between the leftward horizontal ray and the sloping ray toward G.
+Left image: The hypotenuse opposite the pink right-angle marker. Right image: The angle at Z between the leftward horizontal ray and the sloping ray toward G.
 
 ## Mathematical type
 
